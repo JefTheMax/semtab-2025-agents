@@ -11,7 +11,7 @@ from pathlib import Path
 import yaml
 
 from scripts.download import records, windows
-from src.preprocessing import prepare
+from src.preprocessing import fix_spelling, prepare, spelling_dictionary
 
 csv.field_size_limit(10000000)
 
@@ -52,6 +52,8 @@ def mammotab(cfg):
 
 
 def secu():
+    dictionary = spelling_dictionary()
+    changes = {}
     with zipfile.ZipFile("data/raw/secu_table/secutable.zip") as z:
 
         def read(n):
@@ -62,10 +64,13 @@ def secu():
             if "/ground_truth/tables/" in n and n.endswith(".csv"):
                 rows = read(n)
                 name = Path(n).stem
+                table = prepare(name, rows[0], rows[1:], True)
+                changes[name] = fix_spelling(table, dictionary)
                 save(
                     Path("data/prepared/secu_table") / (name + ".json"),
-                    prepare(name, rows[0], rows[1:], True),
+                    table,
                 )
+        save(Path("results/secu_table/cleaned.json"), changes)
         for task in ("cea", "cta", "cpa"):
             prefix = "secutable_v2/ground_truth/sepses/"
             filename = task + "_target_gt.csv"

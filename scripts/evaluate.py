@@ -53,6 +53,9 @@ def main():
                 )
     Path("results/metrics.json").write_text(json.dumps(summary, indent=2))
     print(json.dumps(summary, indent=2))
+    from scripts.analysis import analyze
+
+    analyze()
 
 
 if __name__ == "__main__":

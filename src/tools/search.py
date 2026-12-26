@@ -21,6 +21,9 @@ class Index:
         self.by_code = {}
         self.by_words = defaultdict(set)
         self.fields = {}
+        self.links = defaultdict(lambda: defaultdict(set))
+        self.service_pages = set()
+        self.column_types = {}
         if track == "mammotab":
             for row in graph.query(f"?id <{LABEL}> ?name ; <{DESC}> ?description ."):
                 q = row["id"].split("/")[-1]
@@ -28,6 +31,23 @@ class Index:
                 self.names[norm(row["name"])].append(q)
             for row in graph.query(f"?id <{ALT}> ?label"):
                 self.names[norm(row["label"])].append(row["id"].split("/")[-1])
+            for row in graph.query(
+                '?id ?p ?o . FILTER(STRSTARTS(STR(?p), "http://www.wikidata.org/prop/direct/"))'
+            ):
+                self.links[row["id"].split("/")[-1]][row["p"].split("/")[-1]].add(
+                    row["o"].split("/")[-1]
+                )
+            for q, (name, desc) in self.items.items():
+                if "disambiguation" in desc.lower() or self.links[q]["P31"] & {
+                    "Q4167410",
+                    "Q22808320",
+                    "Q13406463",
+                }:
+                    self.service_pages.add(q)
+            for key in list(self.names):
+                self.names[key] = sorted(set(self.names[key]) - self.service_pages)
+                if not self.names[key]:
+                    del self.names[key]
         else:
             self.fields = schema(graph)
             for r in graph.query(
@@ -39,7 +59,7 @@ class Index:
                 self.items[q] = (r["name"], r["description"])
                 self.names[norm(r["name"])].append(q)
                 self.names[norm(r["description"][:120])].append(q)
-        for key in self.names:
+        for key in sorted(self.names):
             self.buckets[key[:2]].append(key)
 
     @lru_cache(maxsize=60000)

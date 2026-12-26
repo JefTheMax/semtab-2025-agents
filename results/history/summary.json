@@ -1,0 +1,21 @@
+{
+  "cutoff": "2024-07-20T23:59:59Z",
+  "requested": 10454,
+  "statuses": {
+    "ok": 10306,
+    "no_en_label": 19,
+    "redirect": 1,
+    "no_revision_by_cutoff": 128
+  },
+  "included": {
+    "initial": 8856,
+    "alternative": 1030,
+    "linked": 420
+  },
+  "entities": 10306,
+  "triples": 106970,
+  "latest": "2024-07-20T23:50:36Z",
+  "earliest": "2015-08-10T16:48:06Z",
+  "disambiguation": 1765,
+  "sha256": "b9311b23b73df1bb9010e73d3d9465dccd5e29a5336fdabc4c856c35f7f6a6b9"
+}

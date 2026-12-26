@@ -1,0 +1,36 @@
+"""Проверка, повторный расчёт или полный прогон без доступа в Интернет."""
+
+import argparse
+import sys
+import unittest
+
+from scripts.evaluate import main as evaluate
+from scripts.verify import check
+from src.offline import local_only
+
+
+def run():
+    local_only()
+    p = argparse.ArgumentParser()
+    p.add_argument(
+        "mode",
+        choices=["verify", "evaluate", "resume", "fresh"],
+        nargs="?",
+        default="verify",
+    )
+    args = p.parse_args()
+    check()
+    if args.mode in ("resume", "fresh"):
+        from main import experiment
+
+        experiment(argparse.Namespace(fresh=args.mode == "fresh", track="all"))
+    if args.mode != "verify":
+        evaluate()
+    suite = unittest.defaultTestLoader.discover("tests")
+    result = unittest.TextTestRunner(verbosity=2).run(suite)
+    if not result.wasSuccessful():
+        sys.exit(1)
+
+
+if __name__ == "__main__":
+    run()

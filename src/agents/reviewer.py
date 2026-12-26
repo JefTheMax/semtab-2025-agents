@@ -13,10 +13,10 @@ def audit(model, index, example):
     return model.choose("reviewer", text, "AR")
 
 
-def revise(index, text, context, tool, initial, mode):
+def revise(index, text, context, tool, initial, mode, classes=None):
     q, label, sim = initial
     if q == "NIL" and len(text) >= 5 and not text.isdecimal():
-        candidate = rank(index, text, context, tool, True)
+        candidate = rank(index, text, context, tool, True, classes)
         if candidate[2] >= (95 if mode == "R" else 90):
             return candidate[:2]
     if mode == "R" and 0 < sim < 100:

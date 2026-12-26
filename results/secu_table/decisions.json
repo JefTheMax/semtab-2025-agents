@@ -104,7 +104,7 @@
   {
     "table": "table30",
     "tool": "I",
-    "review": "R",
+    "review": "A",
     "corrections": 0
   },
   {
@@ -327,13 +327,13 @@
     "table": "table66",
     "tool": "I",
     "review": "R",
-    "corrections": 154
+    "corrections": 156
   },
   {
     "table": "table67",
     "tool": "I",
     "review": "R",
-    "corrections": 158
+    "corrections": 160
   },
   {
     "table": "table68",
@@ -345,7 +345,7 @@
     "table": "table69",
     "tool": "I",
     "review": "R",
-    "corrections": 105
+    "corrections": 108
   },
   {
     "table": "table7",
@@ -417,13 +417,13 @@
     "table": "table8",
     "tool": "I",
     "review": "R",
-    "corrections": 63
+    "corrections": 65
   },
   {
     "table": "table80",
     "tool": "I",
     "review": "R",
-    "corrections": 37
+    "corrections": 38
   },
   {
     "table": "table81",

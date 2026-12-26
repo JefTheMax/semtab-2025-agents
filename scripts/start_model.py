@@ -1,42 +1,95 @@
-"""Запуск существующего llama.cpp на loopback. Допускаются явные пути."""
+"""Запуск локального сервера llama.cpp. Модель и DLL находятся внутри проекта."""
 
 import argparse
+import os
 import subprocess
+import time
+from contextlib import contextmanager
 from pathlib import Path
+
+import requests
 
 
 def paths():
-    lab = Path(__file__).resolve().parents[3] / "Лаба 7"
-    for server in sorted(lab.glob("*/runtime/llama-server.exe")):
-        gguf = server.parents[1] / "models/qwen2.5-1.5b-instruct-q4_k_m.gguf"
-        if gguf.is_file():
-            return server, gguf
-    return None, None
+    root = Path(__file__).resolve().parents[1]
+    return root / "runtime" / (
+        "llama-server.exe" if os.name == "nt" else "llama-server"
+    ), root / "models/qwen2.5-1.5b-instruct-q4_k_m.gguf"
+
+
+def command(server, model):
+    for p in (server, model):
+        if not p.is_file():
+            raise FileNotFoundError(p)
+    return [
+        str(server),
+        "-m",
+        str(model),
+        "--alias",
+        model.name,
+        "--host",
+        "127.0.0.1",
+        "--port",
+        "18091",
+        "-c",
+        "4096",
+        "-t",
+        "6",
+        "-np",
+        "1",
+    ]
+
+
+@contextmanager
+def running():
+    server, model = paths()
+    with requests.Session() as client:
+        client.trust_env = False
+
+        def ready():
+            try:
+                r = client.get(
+                    "http://127.0.0.1:18091/v1/models", timeout=3, allow_redirects=False
+                )
+                if r.status_code == 503:
+                    return False
+                if not r.ok or model.name not in [x["id"] for x in r.json()["data"]]:
+                    raise RuntimeError("Порт 18091 занят другой моделью")
+                return True
+            except requests.ConnectionError:
+                return False
+
+        if ready():
+            yield
+            return
+        Path("results").mkdir(exist_ok=True)
+        with open("results/server.log", "w", encoding="utf8") as log:
+            proc = subprocess.Popen(
+                command(server, model),
+                stdout=log,
+                stderr=log,
+                creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0),
+            )
+            try:
+                for _ in range(90):
+                    if proc.poll() is not None:
+                        raise RuntimeError("Ошибка запуска. См. results/server.log")
+                    if ready():
+                        break
+                    time.sleep(1)
+                else:
+                    raise TimeoutError("Сервер не готов")
+                yield
+            finally:
+                if proc.poll() is None:
+                    proc.terminate()
+                    proc.wait(timeout=20)
 
 
 if __name__ == "__main__":
-    server, gguf = paths()
+    server, model = paths()
     parser = argparse.ArgumentParser()
     parser.add_argument("--server", type=Path, default=server)
-    parser.add_argument("--model", type=Path, default=gguf)
+    parser.add_argument("--model", type=Path, default=model)
     args = parser.parse_args()
-    if not args.server or not args.model:
-        parser.error("Укажите --server и --model")
-    subprocess.run(
-        [
-            str(args.server),
-            "-m",
-            str(args.model),
-            "--host",
-            "127.0.0.1",
-            "--port",
-            "18091",
-            "-c",
-            "4096",
-            "-t",
-            "6",
-            "-np",
-            "1",
-        ],
-        check=True,
-    )
+    subprocess.run(command(args.server, args.model), check=True)

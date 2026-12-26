@@ -1,6 +1,5 @@
 """Сборка двух локальных RDF-проекций, без использования целевых меток."""
 
-import json
 import sys
 import zipfile
 from pathlib import Path
@@ -12,7 +11,7 @@ from pyoxigraph import Literal as L
 from pyoxigraph import NamedNode as N
 from pyoxigraph import Quad, RdfFormat, Store
 
-from src.tools.sparql import ALT, CWE, DESC, LABEL, TYPE, WD
+from src.tools.sparql import CWE, LABEL, TYPE
 
 
 def sepses(folder):
@@ -56,26 +55,16 @@ def sepses(folder):
     return graph
 
 
-def wiki(folder):
-    graph = Store()
-    for f in sorted(folder.glob("*.json")):
-        triples = []
-        for q, label, desc, title, aliases in json.loads(f.read_text("utf8")):
-            s = N(WD + q)
-            triples.extend([Quad(s, N(LABEL), L(label)), Quad(s, N(DESC), L(desc))])
-            triples.extend(Quad(s, N(ALT), L(v)) for v in [title] + aliases if v)
-        graph.extend(triples)
-    return graph
-
-
 if __name__ == "__main__":
+    from scripts.snapshot import build
+
     paths = yaml.safe_load(Path("config/settings.yaml").read_text())["graphs"]
-    for name, build in [("sepses", sepses), ("wikidata", wiki)]:
-        if len(sys.argv) > 1 and name not in sys.argv:
-            continue
-        folder = Path(paths[name])
-        graph = build(folder)
+    if len(sys.argv) == 1 or "sepses" in sys.argv:
+        folder = Path(paths["sepses"])
+        graph = sepses(folder)
         if not bool(graph.query("ASK { ?s ?p ?o }")):
-            raise ValueError(name)
+            raise ValueError("empty graph")
         graph.dump(output=folder / "local.nq", format=RdfFormat.N_QUADS)
-        print(name, len(graph))
+        print("sepses", len(graph))
+    if len(sys.argv) == 1 or "wikidata" in sys.argv:
+        build()

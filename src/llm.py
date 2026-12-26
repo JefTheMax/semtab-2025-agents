@@ -1,8 +1,8 @@
 """Локальный вызов llama.cpp с ограниченным выбором инструмента."""
 
-import os
 import time
 from pathlib import Path
+from urllib.parse import urlsplit
 
 import requests
 
@@ -14,6 +14,10 @@ class Model:
             p.stem: p.read_text("utf8") for p in Path("prompts").glob("*.md")
         }
         self.http = requests.Session()
+        self.http.trust_env = False
+        u = urlsplit(cfg["endpoint"])
+        if u.scheme != "http" or u.hostname != "127.0.0.1" or u.port != 18091:
+            raise ValueError("Only the local llama.cpp server is supported")
 
     def choose(self, role, text, options):
         start = time.monotonic()
@@ -31,7 +35,10 @@ class Model:
         for n in range(self.cfg["max_retries"] + 1):
             try:
                 r = self.http.post(
-                    os.getenv("LLM_URL", self.cfg["endpoint"]), json=payload, timeout=90
+                    self.cfg["endpoint"],
+                    json=payload,
+                    timeout=90,
+                    allow_redirects=False,
                 )
                 r.raise_for_status()
                 obj = r.json()

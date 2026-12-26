@@ -1,4 +1,5 @@
 import re
+from collections import Counter, defaultdict
 
 from src.tools.search import norm
 
@@ -9,7 +10,26 @@ CUES = {
 }
 
 
-def rank(index, text, context, tool, approx=False):
+def column_profile(index, rows):
+    """Коллективный вывод. Голосуют только однозначные точные совпадения."""
+    counts = defaultdict(Counter)
+    profiles = defaultdict(set)
+    for row in rows:
+        for j, text in enumerate(row):
+            candidates = index.search(text)
+            if len(candidates) == 1:
+                q = candidates[0][0]
+                for prop in ("P31", "P106", "P641"):
+                    counts[j, prop].update(index.links[q].get(prop, set()))
+    # Идентичный тип «человек» не помогает отличить людей с разными занятиями.
+    for (j, prop), count in counts.items():
+        for value, n in sorted(count.items()):
+            if n >= 2 and 3 * n >= sum(count.values()):
+                profiles[j].add((prop, value))
+    return profiles
+
+
+def rank(index, text, context, tool, approx=False, classes=None):
     candidates = index.search(text, approx)
 
     def score(pair):
@@ -17,7 +37,31 @@ def rank(index, text, context, tool, approx=False):
         label, desc = index.items[q]
         overlap = len(set(norm(context).split()) & set(norm(desc).split()))
         prior = bool(tool in CUES and re.search(CUES[tool], desc.lower()))
-        return sim + min(overlap, 3) * 3 + prior * 4 + (norm(label) == norm(text)) * 3
+        facts = getattr(index, "links", {}).get(q, {})
+        shared = {prop for prop, v in (classes or set()) if v in facts.get(prop, set())}
+        related = {
+            index.items[v][0].casefold()
+            for p in ("P17", "P27", "P131", "P54", "P106", "P641", "P495")
+            for v in facts.get(p, [])
+            if v in index.items
+        }
+        geographic = any(len(v) > 2 and v in context.casefold() for v in related)
+        year = any(
+            y and y in context
+            for p in ("P569", "P571", "P577")
+            for y in facts.get(p, [])
+        )
+        return (
+            sim
+            + min(overlap, 3) * 3
+            + prior * 4
+            + (norm(label) == norm(text)) * 3
+            + ("P31" in shared) * 9
+            + ("P106" in shared) * 9
+            + ("P641" in shared) * 9
+            + geographic * 8
+            + year * 7
+        )
 
     if not candidates:
         return ("NIL", "", 0)

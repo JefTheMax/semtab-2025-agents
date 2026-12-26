@@ -1,0 +1,11 @@
+{
+  "input": 227079,
+  "output": 5912,
+  "seconds": 645.452999999281,
+  "tokens": 232991,
+  "calls": 2956,
+  "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+  "tables": 1478,
+  "stage_seconds": 686.9849999998696,
+  "corrections": 12450
+}

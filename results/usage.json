@@ -1,24 +1,26 @@
 {
   "secu_table": {
-    "input": 17005,
+    "input": 16935,
     "output": 304,
-    "seconds": 88.36300000012852,
-    "tokens": 17309,
+    "seconds": 53.33900000085123,
+    "tokens": 17239,
     "calls": 152,
     "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
     "tables": 76,
-    "corrections": 2426,
-    "stage_seconds": 0.7660000000614673
+    "corrections": 2436,
+    "stage_seconds": 26.703999999910593,
+    "elapsed_seconds": 54.438
   },
   "mammotab": {
-    "input": 104395,
+    "input": 105493,
     "output": 2000,
-    "seconds": 353.6629999964498,
-    "tokens": 106395,
+    "seconds": 285.3220000024885,
+    "tokens": 107493,
     "calls": 1000,
     "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
     "tables": 500,
-    "corrections": 89,
-    "stage_seconds": 200.38999999989755
+    "corrections": 98,
+    "stage_seconds": 149.73499999986961,
+    "elapsed_seconds": 149.797
   }
 }

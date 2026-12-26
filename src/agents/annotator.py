@@ -9,4 +9,4 @@ def plan(model, table):
         )
         return model.choose("weakness", sample, "DI")
     sample = "\n".join(" | ".join(v[:28] for v in r[:5])[:85] for r in rows[:2])
-    return model.choose("annotator", sample, "CPGSO")
+    return model.choose("annotator", sample, "PGSO")

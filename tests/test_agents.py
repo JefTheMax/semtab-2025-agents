@@ -4,6 +4,7 @@ from src.agents.reviewer import resolve_weakness, revise
 from src.tasks.cea import rank
 from src.tasks.cpa import relation
 from src.tasks.cta import classify
+from src.tasks.cve import consistent
 from src.tools.search import Index
 from src.tools.sparql import LocalGraph
 
@@ -16,6 +17,12 @@ class Agents(unittest.TestCase):
     def test_correction(self):
         self.assertEqual(resolve_weakness("a", "b", "a", "R"), "b")
         self.assertEqual(resolve_weakness("a", "b", "a", "A"), "a")
+
+    def test_column_context(self):
+        values = ["CVE-2019-8001", "CVE-2019-8002", "CVE-2019-8003"]
+        self.assertTrue(consistent(values, 1, values[1]))
+        self.assertFalse(consistent(values, 1, "CVE-2020-8002"))
+        self.assertFalse(consistent(values, 0, values[0]))
 
     def test_unknown(self):
         self.assertEqual(rank(self.index, "zxyrtbb", "other", "O")[0], "NIL")

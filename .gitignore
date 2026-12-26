@@ -13,3 +13,9 @@ results/cache/
 ~$*
 *.gguf
 report/*.pdf
+runtime/
+models/
+offline/
+.local/
+.venv*/
+*.tmp

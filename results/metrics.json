@@ -1,11 +1,11 @@
 {
   "mammotab_cea": {
-    "correct": 13050,
+    "correct": 13725,
     "submitted": 19110,
     "targets": 19110,
-    "precision": 0.6828885400313972,
-    "recall": 0.6828885400313972,
-    "f1": 0.6828885400313972,
+    "precision": 0.7182103610675039,
+    "recall": 0.7182103610675039,
+    "f1": 0.7182103610675038,
     "tables": 500,
     "raw_gold": 19110,
     "duplicates": 0,
@@ -13,17 +13,17 @@
     "predictions": 68115
   },
   "secu_table_cea": {
-    "correct": 7951,
-    "submitted": 8775,
+    "correct": 7961,
+    "submitted": 8785,
     "targets": 8922,
-    "precision": 0.9060968660968661,
-    "recall": 0.8911678995740865,
-    "f1": 0.8985703791603096,
+    "precision": 0.9062037564029596,
+    "recall": 0.8922887245012329,
+    "f1": 0.8991924097814423,
     "tables": 76,
     "raw_gold": 8922,
     "duplicates": 0,
     "unscored": 0,
-    "predictions": 8775
+    "predictions": 8785
   },
   "secu_table_cta": {
     "correct": 345,

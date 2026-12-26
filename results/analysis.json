@@ -1,0 +1,42 @@
+{
+  "secu_test": {
+    "tables": 1478,
+    "rows": 445287,
+    "unlinked": 123800,
+    "no_matches": [
+      "table283",
+      "table342",
+      "table476",
+      "table477"
+    ],
+    "no_pairs": [
+      "table10",
+      "table3"
+    ],
+    "spelling_changes": 2666,
+    "cea": 321487,
+    "cta": 3233,
+    "cpa": 3738
+  },
+  "mammotab": {
+    "errors": {
+      "false_nil": 3302,
+      "wrong_entity": 1337,
+      "false_link": 746
+    },
+    "largest": "VALM6NFV",
+    "largest_nils": 2942,
+    "largest_targets": 5031,
+    "other_tables": {
+      "correct": 9065,
+      "submitted": 14079,
+      "targets": 14079,
+      "precision": 0.6438667518999929,
+      "recall": 0.6438667518999929,
+      "f1": 0.6438667518999929
+    },
+    "macro_accuracy": 0.580772990524145,
+    "eligible_qid_targets": 9693,
+    "qid_targets": 14142
+  }
+}
