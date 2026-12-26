@@ -3,7 +3,6 @@
 import csv
 import io
 import json
-import random
 import sys
 import zipfile
 from pathlib import Path
@@ -11,6 +10,7 @@ from pathlib import Path
 import yaml
 
 from scripts.download import records, windows
+from scripts.strata import select
 from src.preprocessing import fix_spelling, prepare, spelling_dictionary
 
 csv.field_size_limit(10000000)
@@ -27,20 +27,34 @@ def mammotab(cfg):
     for start in windows(seed):
         for name, body in records(start):
             pool[name] = (start, body)
-    keys = random.Random(seed).sample(sorted(pool), cfg["sample_size"])
+    # Проверка признаков отбора относительно локальных фрагментов до жеребьёвки.
+    meta = json.loads(Path("data/strata.json").read_text())
+    if pool.keys() != meta.keys():
+        raise ValueError("Pool mismatch")
+    for name, (offset, body) in pool.items():
+        obj = json.loads(body)
+        skip = len(obj["header"])
+        text = obj["text"][skip:]
+        labels = [q for row in obj["entity"][skip:] for q in row if q]
+        if [offset, len(text), len(text[0]), len(labels), labels.count("NIL")] != meta[
+            name
+        ][:5]:
+            raise ValueError(name)
+    keys = select(seed)
+    assert len(keys) == cfg["sample_size"]
     gt = []
     with open("data/mammotab_sample.csv", "w", newline="") as f:
         w = csv.writer(f)
-        w.writerow(["table", "offset", "rows", "columns"])
+        w.writerow(["table", "offset", "rows", "columns", "split"])
         for name in keys:
             start, body = pool[name]
             item = json.loads(body)
             skip = len(item["header"])
             rows = item["text"][skip:]
             cols = len(rows[0])
-            w.writerow([name, start, len(rows), cols])
+            w.writerow([name, start, len(rows), cols, keys[name]])
             save(
-                Path("data/prepared/mammotab") / (name + ".json"),
+                Path("data/prepared/stratified") / (name + ".json"),
                 prepare(name, ["col" + str(i) for i in range(cols)], rows),
             )
             for i, row in enumerate(item["entity"][skip:]):

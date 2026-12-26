@@ -1,3002 +1,7193 @@
 [
-  {
-    "table": "013AHFWC",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "07M245JB",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "0IPOZMNW",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "0OPCAKMD",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "0PQRQOYU",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "0RNHOIC7",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "0V27TM88",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "0VLKYLK2",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "0WAGU1TJ",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "0Z1P2TQJ",
-    "tool": "S",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "0ZNFD490",
-    "tool": "G",
-    "review": "R",
-    "corrections": 3
-  },
-  {
-    "table": "1EOR8HAY",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "1KPJIFFV",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "1VMESW1W",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "1YR8PJGG",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "25OVUDPF",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "284XHMQK",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "2CRGYTHQ",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "2EONCLNF",
-    "tool": "G",
-    "review": "A",
-    "corrections": 7
-  },
-  {
-    "table": "2OTHUC4F",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "2WC2ENX6",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "2YBACKQI",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "2ZJ00KTD",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "3CUXEOL3",
-    "tool": "G",
-    "review": "R",
-    "corrections": 1
-  },
-  {
-    "table": "3TUMDJOB",
-    "tool": "G",
-    "review": "A",
-    "corrections": 1
-  },
-  {
-    "table": "3XBRSVYU",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "45UXCYSJ",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "481OWDY2",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "4CNMWJKV",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "4DMD7B7Z",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "4EQOBYBW",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "4MSJF8HK",
-    "tool": "G",
-    "review": "A",
-    "corrections": 1
-  },
-  {
-    "table": "4OA4UKHF",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "4OLVABGR",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "4VATQYG7",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "4VRUZUK4",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "58YUMDJU",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "5IQLJEVO",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "5WGIQRNW",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "5YUGAXM1",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "6146MOIM",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "6EWPB4SW",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "6HNCIDKH",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "6J4FBTOM",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "6KUPEGWT",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "6P7CP5M3",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "6W0EVUQU",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "779NGEZV",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "7HWIGOUJ",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "7Q3M9ZQI",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "7UBHWXJ8",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "7VEIU93S",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "87WVV9PV",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "8JL84VQ4",
-    "tool": "G",
-    "review": "A",
-    "corrections": 2
-  },
-  {
-    "table": "8PORTHKO",
-    "tool": "S",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "8UFFBYJE",
-    "tool": "G",
-    "review": "A",
-    "corrections": 9
-  },
-  {
-    "table": "8X6SQK4D",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "8YXALYGF",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "98MAYKIR",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "9F5JFA9R",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "9NXUXWL3",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "9QXUT37H",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "9S4D2MLW",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "9U0A2FTC",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "9VQJ43QI",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "9X3LIXYI",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "9YDPUFKK",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "A28SBDXU",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "A2MTSCHR",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "A5VBMTHB",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "A7GKPS0D",
-    "tool": "S",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "A8K6BEB1",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "A8SHAPEM",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "A9IMHSDT",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "AAMVNRES",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "AB3ODAGO",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "ABIACAJ7",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "ACLXEAAS",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "ADJV1C79",
-    "tool": "P",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "AEUPFLNB",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "AFU8K413",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "AGFLNT5Y",
-    "tool": "G",
-    "review": "A",
-    "corrections": 1
-  },
-  {
-    "table": "ALSTJESZ",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "ANZBNPDK",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "ARX6U2QZ",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "AT05B1Z3",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "ATXGUMYS",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "AUKCZYDP",
-    "tool": "G",
-    "review": "A",
-    "corrections": 1
-  },
-  {
-    "table": "AV9JAA8A",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "AV9JG6PP",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "AVESZGEA",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "AVHY2PHS",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "AWXHSMIT",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "AYMGN80N",
-    "tool": "G",
-    "review": "A",
-    "corrections": 1
-  },
-  {
-    "table": "B3OFLPQV",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "B96IWPZX",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "BDKZAXNY",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "BEJHO7EB",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "BEJJOVDM",
-    "tool": "P",
-    "review": "A",
-    "corrections": 2
-  },
-  {
-    "table": "BEV8GBYP",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "BEWBGEEK",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "BF9FU79A",
-    "tool": "G",
-    "review": "A",
-    "corrections": 1
-  },
-  {
-    "table": "BFNTYZZN",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "BHKON2JX",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "BIE3CJ6Z",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "BL0JDX9K",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "BLACGK7C",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "BMICVZIZ",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "BOOGUBTD",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "BPIBKFAT",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "BTZ4ZV0O",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "C3ABTWQO",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "C8IAIYHU",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "CANMOT8A",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "CBZP9B8N",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "CC6XUVTB",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "CFBRD3WY",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "CFYXP2Z3",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "CLLMTE2D",
-    "tool": "S",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "CM2I6Z3O",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "CNPF5HJG",
-    "tool": "S",
-    "review": "A",
-    "corrections": 1
-  },
-  {
-    "table": "CNSR4DQU",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "COOCENTK",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "CTDW8TQF",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "CVSKM06D",
-    "tool": "P",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "CWAK7NWE",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "CYIWH9GL",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "CYRPWHVS",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "CZJ0TC9J",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "D0HR8TLJ",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "D8AWJGOA",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "DCRSBQDU",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "DF3H5MDH",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "DFEX0BMP",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "DFFGZ6PB",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "DFGFVGNW",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "DFI6OXBI",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "DGESDKIP",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "DHEVRYNU",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "DIQFKTMX",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "DJTIFGWM",
-    "tool": "G",
-    "review": "A",
-    "corrections": 1
-  },
-  {
-    "table": "DNPEZAHJ",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "DNQLLOYF",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "DRMKJV7C",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "DSRK1KK1",
-    "tool": "G",
-    "review": "A",
-    "corrections": 1
-  },
-  {
-    "table": "DTMIBRIB",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "DZ7LSIDU",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "E0SNOM2N",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "EEVKCOGU",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "EG8QABRV",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "EIC9JB1C",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "EIKS70MF",
-    "tool": "G",
-    "review": "R",
-    "corrections": 1
-  },
-  {
-    "table": "EJCTCPRC",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "ELLA7WBR",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "ELYPTDRR",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "ESJBFHNA",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "EUPDL1OR",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "EYCNDPZL",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "EZMNEXPH",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "F7NEIENN",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "FANUHV2H",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "FDDN3SQK",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "FDOKKMJJ",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "FFWKK9RN",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "FJGDILWB",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "FKASODTV",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "FMHJCUYK",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "FPMFAH9E",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "FQ7FEIKM",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "FQODSBBE",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "FSHTUYG8",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "FSWSRWL4",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "FTSLKFKK",
-    "tool": "G",
-    "review": "A",
-    "corrections": 1
-  },
-  {
-    "table": "FVFSIVDQ",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "FWM64EDD",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "FZS3CW1K",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "G2AHWXEI",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "G5JKS5IG",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "GA11SYHS",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "GCKXC3DB",
-    "tool": "S",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "GGHEEMVB",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "GHXFMUEC",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "GJJOLVC5",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "GJXBQLAD",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "GKEX7TQD",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "GMKURENW",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "GOAXFFMB",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "GRZIM485",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "GVBDFBXD",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "GX1GN0DE",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "GYO5GPCL",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "H3E9QU4E",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "H78SPZNR",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "HAVRB69A",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "HEOGOFNI",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "HGKEBLVU",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "HIA1W28M",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "HIMBID2E",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "HKT3L0ST",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "HLUT5YU5",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "HMR8R9WJ",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "HNCGD0WZ",
-    "tool": "G",
-    "review": "R",
-    "corrections": 1
-  },
-  {
-    "table": "HRW57RA2",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "HSJBBMEA",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "HV7HJSZJ",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "HWGQLABT",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "HWMBQDFN",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "HXUAM6DT",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "HXYSEGMI",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "HZ23ZMEK",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "I2F94QLH",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "I5EHZLYR",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "I6NHI5JL",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "I90QYBHG",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "IBXTPLCI",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "ID5WDZYG",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "IEVUZEMX",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "IILVEYB8",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "IJAYC1DN",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "INXUM48H",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "IOGN4OUW",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "IQUZIZZD",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "IQZ8LCFE",
-    "tool": "P",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "IRO9OQ5M",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "ISIKDBBY",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "IYWVRLKC",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "IZEU7GIW",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "IZEXX0CB",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "JAFYTWX7",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "JAXMWMJF",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "JB23G0MB",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "JBVCEUU1",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "JCPWCAQV",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "JDBCVSF2",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "JEM9BC0V",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "JEYWE034",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "JIDMDNWU",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "JIEEA8I0",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "JLQU1NVB",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "JO6UKDKZ",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "JQMJ01KA",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "JSLM7N1Y",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "JTQIA5EY",
-    "tool": "P",
-    "review": "A",
-    "corrections": 1
-  },
-  {
-    "table": "JTZSTHNC",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "JWQUQRDT",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "JXCRC4RG",
-    "tool": "G",
-    "review": "A",
-    "corrections": 3
-  },
-  {
-    "table": "JYVVHLRD",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "JZYQMWQT",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "K80EWUNU",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "K9S7ZJI6",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "KIA0KLOD",
-    "tool": "G",
-    "review": "A",
-    "corrections": 1
-  },
-  {
-    "table": "KIPVHPNR",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "KQWJKL7V",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "KTCNPGCX",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "KUX2CQDJ",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "KWOZFVET",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "KXQP2LB7",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "KYNEED72",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "KZ447TRI",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "LDBZURLM",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "LHTPS5EW",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "LLFPVDE3",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "LLO7M7BB",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "LM0OQROK",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "LQW9JOAW",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "LRMYSIID",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "LSPOGM2K",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "M6HKQN76",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "M6USSRTA",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "MFIAECZ3",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "MGQ3IU2D",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "MHLXX9HC",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "MHSWNC9S",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "MI28LL0K",
-    "tool": "G",
-    "review": "A",
-    "corrections": 1
-  },
-  {
-    "table": "MQVSI6CN",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "MRJNVAYM",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "MUBWX2DG",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "MYZ0GND4",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "N7WWPA8T",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "N7XYD3MK",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "NBQUFUZF",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "NFOC83NV",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "NGIS32BT",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "NH5WEESJ",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "NHHNTTUC",
-    "tool": "G",
-    "review": "A",
-    "corrections": 1
-  },
-  {
-    "table": "NKLVIZW3",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "NPX0EA7M",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "NQ6NQHW9",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "NSINGLO2",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "NT3N6HJN",
-    "tool": "G",
-    "review": "A",
-    "corrections": 1
-  },
-  {
-    "table": "NYKQXTPR",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "NZOIIR2B",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "NZYTAZGC",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "O2JELTSR",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "OEDEVOMF",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "OJEIVJCI",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "OKZRO4FG",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "OMPBGVVP",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "ORPAT6MJ",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "OSJBQAOV",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "OXLJRMKI",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "P6QT6PCC",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "PAD3X5HY",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "PBUF3SZH",
-    "tool": "G",
-    "review": "A",
-    "corrections": 4
-  },
-  {
-    "table": "PC7OCH3U",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "PGY2H566",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "PJ5ECVVM",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "POBWXPB7",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "PP2QK0SG",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "PRMFYWR4",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "PRO4L2LK",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "PSNHMY7C",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "PTSLMMOY",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "PTXSUO6Y",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "PUJYGWZ5",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "Q3MAV0QF",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "QAJRVLVY",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "QBK0LSHQ",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "QCJMP4FZ",
-    "tool": "G",
-    "review": "A",
-    "corrections": 1
-  },
-  {
-    "table": "QD53T0ZH",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "QDGKA1KP",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "QDHIZDGC",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "QDJ0TYME",
-    "tool": "G",
-    "review": "A",
-    "corrections": 2
-  },
-  {
-    "table": "QJIWE8I3",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "QK8UDO78",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "QKQWT7G2",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "QOXB0MIW",
-    "tool": "S",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "QPAGAABB",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "QPJJYUYS",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "QQZ4BNT8",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "QRLVNDWB",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "QROGJHAU",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "QTEGS731",
-    "tool": "G",
-    "review": "A",
-    "corrections": 5
-  },
-  {
-    "table": "QV12RD08",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "QXA9KJZY",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "QYEUZJV4",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "QYICUZ7E",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "QZ0PUDSH",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "QZUNBNO5",
-    "tool": "S",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "R07VGWZO",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "R1EJXDKL",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "R5TBROFV",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "R63OJP0C",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "RDWQWBDC",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "REHSKJFB",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "RFT2AMLY",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "RFYUU1JV",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "RIQQHNAZ",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "RODCTKGA",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "RRAZFVVQ",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "RVEDMAG0",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "RVO7RNZN",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "RZXEV8MZ",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "S8NLSY4O",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "SB7BFC3I",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "SBX4P6V1",
-    "tool": "G",
-    "review": "R",
-    "corrections": 7
-  },
-  {
-    "table": "SCD3QGCH",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "SCFSYPGW",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "SEYVXP1B",
-    "tool": "S",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "SGCVMJTV",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "SGLWT9OH",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "SHNICZWY",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "SHUIYJDH",
-    "tool": "S",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "SJYE9AM7",
-    "tool": "G",
-    "review": "A",
-    "corrections": 2
-  },
-  {
-    "table": "SNZDKZMM",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "SRE0E7OF",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "ST2J7VTG",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "STMKNJOP",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "SUXN6AU1",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "SYE1KNG0",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "SZRAM3DA",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "T17MC2U3",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "T8RK3OCX",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "TCNN8ZXD",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "TCS1RKN3",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "TCTNQZAZ",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "THMNQPGA",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "TKFDXOLJ",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "TKSW2F9J",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "TKSY6BYJ",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "TLQX8XEY",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "TM6NRF5W",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "TOVHXQZG",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "TTN0NNMU",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "TTRTBL6B",
-    "tool": "G",
-    "review": "R",
-    "corrections": 1
-  },
-  {
-    "table": "TVDL0RAW",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "TWMVQLSG",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "TXQPDNEA",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "TXWL56QQ",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "TZLZQW9L",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "U2KAZDUZ",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "U3X0TG64",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "U5QKDTQA",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "U61RWAZV",
-    "tool": "G",
-    "review": "A",
-    "corrections": 1
-  },
-  {
-    "table": "UABSWWTH",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "UAEJBZWD",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "UD29W2FS",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "UDKOPR5H",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "UGIQUFN7",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "UH0PVSYC",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "UHDSCQIW",
-    "tool": "S",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "UHEPXSB4",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "UHUZLW4Z",
-    "tool": "S",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "UNZQNK4L",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "UPCMD6GW",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "UPRLYN9R",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "UQ11O0TI",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "URISXXMJ",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "URTNMRVX",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "UUNVILTF",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "UVSG58JF",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "UVXFYWLK",
-    "tool": "S",
-    "review": "A",
-    "corrections": 1
-  },
-  {
-    "table": "UWSYLM19",
-    "tool": "S",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "UXF8ZXMG",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "UYHVRRCB",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "V1ZNUJ6T",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "V3Y8QRWB",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "V4SN0WRE",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "VALM6NFV",
-    "tool": "G",
-    "review": "R",
-    "corrections": 1
-  },
-  {
-    "table": "VCCCMNWU",
-    "tool": "G",
-    "review": "A",
-    "corrections": 1
-  },
-  {
-    "table": "VGI0SDB9",
-    "tool": "P",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "VGONPBLZ",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "VH0FYZ1U",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "VHYEAJPL",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "VIF9G1WV",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "VNMX3Y0Z",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "VO7ITIJE",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "VOOIPRTL",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "VPKXHAEE",
-    "tool": "S",
-    "review": "A",
-    "corrections": 1
-  },
-  {
-    "table": "VUS4MP6H",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "VWHFXWBT",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "VXHS3RJ9",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "W3YCLAQZ",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "WAAJAU2L",
-    "tool": "G",
-    "review": "R",
-    "corrections": 2
-  },
-  {
-    "table": "WAW1IX9Q",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "WB4LOCVN",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "WFBHHNTD",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "WFMTAUUH",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "WHQFYWY7",
-    "tool": "G",
-    "review": "A",
-    "corrections": 1
-  },
-  {
-    "table": "WMBZN4SU",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "WOEOPZK4",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "WP4ZT3NW",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "WSURU6QD",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "WU00QUOX",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "WYQ1JXSX",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "X1Q4TMKC",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "XBHVXTTT",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "XC8FRZTL",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "XJAIMFPK",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "XJZPGE8R",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "XKDWIMOX",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "XMLBRRVJ",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "XO3GZCYP",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "XPWYLLXK",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "XS6GTXGM",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "XVSJSRJ9",
-    "tool": "G",
-    "review": "A",
-    "corrections": 1
-  },
-  {
-    "table": "XXBOGLDQ",
-    "tool": "G",
-    "review": "A",
-    "corrections": 1
-  },
-  {
-    "table": "XXLYA5VJ",
-    "tool": "P",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "XY09HEB3",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "XYDLQVXL",
-    "tool": "G",
-    "review": "A",
-    "corrections": 18
-  },
-  {
-    "table": "Y1JBL38P",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "Y4AAWU1S",
-    "tool": "G",
-    "review": "A",
-    "corrections": 1
-  },
-  {
-    "table": "YANV8KQN",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "YDWV0AZ0",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "YFVVV5KO",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "YJQRXYUM",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "YLJKY59I",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "YLXFXSTI",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "YNEAACOM",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "YNH9F3TO",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "YO1TH30H",
-    "tool": "P",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "YPXQKEEX",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "YQ8OQZ9I",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "YX35YHTD",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "YXNOUUNP",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "YYUKVF1D",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "YZE9MO03",
-    "tool": "S",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "Z0SFEDUR",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "Z2JQAHO6",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "Z3TXVO3S",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "ZAJ4CE9C",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "ZCEXMU6C",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "ZD6WGA7C",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "ZE45AS9N",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "ZELG6A09",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "ZHCPR7EM",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "ZHNHJAUF",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "ZIKXA0VY",
-    "tool": "S",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "ZMWEPP5I",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "ZNC38D2J",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "ZTWJXXFM",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "ZU1T2S6E",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  },
-  {
-    "table": "ZU785R1H",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "ZU7ENRAZ",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "ZUHNEU4A",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "ZVCKKTCE",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "ZVRFR6AI",
-    "tool": "G",
-    "review": "A",
-    "corrections": 3
-  },
-  {
-    "table": "ZYM4EOQQ",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "ZYQNI1HO",
-    "tool": "G",
-    "review": "R",
-    "corrections": 0
-  },
-  {
-    "table": "ZZYJ58D9",
-    "tool": "G",
-    "review": "A",
-    "corrections": 0
-  }
+ {
+  "table": "ZIKXA0VY",
+  "plan": [
+   "65cac6fda590258c55d359e4",
+   "a8771a9703e71a3ca0c61393"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 6,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 18
+ },
+ {
+  "table": "XJAIMFPK",
+  "plan": [
+   "a9b9e3f67dcaeac5a8173cfe",
+   "76053e9ba9c89f75adae91b2"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 6,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 18
+ },
+ {
+  "table": "EYCNDPZL",
+  "plan": [
+   "441149d6ff99e23adf13ce8f",
+   "0f5235008c266db04e6ffef0"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 13,
+  "columns": 1,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 13
+ },
+ {
+  "table": "BEJHO7EB",
+  "plan": [
+   "c2dc29315dde7755a63cc02d",
+   "20b921ab058265b287d15676"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 5,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 20
+ },
+ {
+  "table": "FDOKKMJJ",
+  "plan": [
+   "f02bd55c8f1d82f731d045b9",
+   "7b27cb479dfa5da928c90ddc"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 5,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 15
+ },
+ {
+  "table": "GKEX7TQD",
+  "plan": [
+   "ae31277da805b3b90a280543",
+   "4974cb21f6fc11de764e0630"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 4,
+  "columns": 2,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 8
+ },
+ {
+  "table": "H3E9QU4E",
+  "plan": [
+   "1dfec51d8a2c8ccb70601d1d",
+   "8b1f5fef9b4e68d6dd0f4999"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 10,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 30
+ },
+ {
+  "table": "CFBRD3WY",
+  "plan": [
+   "b2392f824e882831b543999c",
+   "38d45cd4553b4180bd7272af"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 4,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 12
+ },
+ {
+  "table": "JIDMDNWU",
+  "plan": [
+   "c4e425b44cf6b4810cf0dc06",
+   "ef451d8ff18a708e769866a4"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 5,
+  "columns": 2,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 10
+ },
+ {
+  "table": "NGIS32BT",
+  "plan": [
+   "34ce59ccd261cffccf17e1f3",
+   "dc5bc5700a3a79de315a84a0"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 5,
+  "columns": 2,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 10
+ },
+ {
+  "table": "UQ11O0TI",
+  "plan": [
+   "22fee3b735d504b05078a33d",
+   "33bdbee3ada7e161d84e5989"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 3,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 12
+ },
+ {
+  "table": "BDKZAXNY",
+  "plan": [
+   "2d9d902cd2f0cb2ec3c10c30",
+   "0847b2507be4222333ebd6eb"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 4,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 12
+ },
+ {
+  "table": "RZXEV8MZ",
+  "plan": [
+   "b14f27788a55f9ec0f55e3e3",
+   "53d033ce10c17b7d337a1078",
+   "f80f4eb2ddc61f5c82bd855e"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 4,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 12
+ },
+ {
+  "table": "QQZ4BNT8",
+  "plan": [
+   "fcd06528a80c921b6a7591dc",
+   "af07b12ef56a1525ef9d1969"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 7,
+  "columns": 2,
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
+  "cea": 14
+ },
+ {
+  "table": "AFU8K413",
+  "plan": [
+   "c57ddf2bdaf56d0dd0103cdd",
+   "ed1dc3a40c5ceff77d1bcafa"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 6,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 18
+ },
+ {
+  "table": "IBXTPLCI",
+  "plan": [
+   "5b5ba16c4fe872a22d82ee41",
+   "e2f9978a2836317077eb271a"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 3,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 12
+ },
+ {
+  "table": "HEOGOFNI",
+  "plan": [
+   "7d20fb19cadff14bbd73d4de",
+   "29dd2cb385d589787955cd65"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 4,
+  "columns": 6,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 24
+ },
+ {
+  "table": "K80EWUNU",
+  "plan": [
+   "b7ce5f30e1ecd93aedb17735",
+   "b2aca7789e8abd0ad43e6ec1"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 6,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 18
+ },
+ {
+  "table": "WYQ1JXSX",
+  "plan": [
+   "a688064664fd81f8d67eb918",
+   "b69199b80b8b7525510a7442"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 8,
+  "columns": 2,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 16
+ },
+ {
+  "table": "AB3ODAGO",
+  "plan": [
+   "0fadb5c47920612c4c0450be",
+   "635fe60e9ee949d5ae37d6c3"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 8,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 24
+ },
+ {
+  "table": "CM2I6Z3O",
+  "plan": [
+   "540fb65fa2bfd4689318e76a",
+   "d2db9310c75adab9524ed81b"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 5,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 15
+ },
+ {
+  "table": "BOOGUBTD",
+  "plan": [
+   "c067895d5afbde6a7ed79e31",
+   "7467e58fa2487e3861efea1a"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 5,
+  "columns": 2,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 10
+ },
+ {
+  "table": "NYKQXTPR",
+  "plan": [
+   "98bdf183c553d22773e996b3",
+   "eb6a7f45d970214c23e18a1f"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 4,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 12
+ },
+ {
+  "table": "DIQFKTMX",
+  "plan": [
+   "2765044577e22f9bfa4ae72b",
+   "48a116e873abc02df7712afa"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 6,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 18
+ },
+ {
+  "table": "GHXFMUEC",
+  "plan": [
+   "e68d2463d9ced73b5c153aaf",
+   "83dd63d49b423c2176bb03fc"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 13,
+  "columns": 2,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 26
+ },
+ {
+  "table": "QV12RD08",
+  "plan": [
+   "4b828d3b7d19797b4baa970f",
+   "dddb05a35fd173fbed462708"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 6,
+  "columns": 1,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 6
+ },
+ {
+  "table": "ZNC38D2J",
+  "plan": [
+   "95b99ce48d7c6f0dd81896be",
+   "ce852a3c6a08cef82848e6d7"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 4,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 12
+ },
+ {
+  "table": "4OA4UKHF",
+  "plan": [
+   "826b6b51e9a05ac5aa938ac2",
+   "86163fc13e9f5ee9a2147fad"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 3,
+  "columns": 5,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 15
+ },
+ {
+  "table": "6J4FBTOM",
+  "plan": [
+   "7c5306c9d129d880eed1990d",
+   "aff86e926ee627deba5b9d59"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 3,
+  "columns": 2,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 6
+ },
+ {
+  "table": "ELYPTDRR",
+  "plan": [
+   "c6b96098879cb7fbad59c49d",
+   "a0e450a697c533b111d78545"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 3,
+  "columns": 5,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 15
+ },
+ {
+  "table": "YQ8OQZ9I",
+  "plan": [
+   "dc400775a8c52242a387921c",
+   "500794692a90b11f1bbb431a"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 6,
+  "columns": 1,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 6
+ },
+ {
+  "table": "IYWVRLKC",
+  "plan": [
+   "846d3965b7f91054ebe347c2",
+   "3f35ed91d26051433aab4508"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 6,
+  "columns": 2,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 12
+ },
+ {
+  "table": "DNQLLOYF",
+  "plan": [
+   "e1693fd20f2d0bae0ed105a4",
+   "82d851108cdfb82b98ecd5ca"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 13,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 39
+ },
+ {
+  "table": "HLUT5YU5",
+  "plan": [
+   "a9519a3041ee1bfbee66fb30",
+   "f3c8eb712bf2f782b7606198"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 8,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 24
+ },
+ {
+  "table": "ZU1T2S6E",
+  "plan": [
+   "efaff16dd776de6895631334",
+   "3876c384f2e45d8c9c378fc8"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 3,
+  "columns": 6,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 18
+ },
+ {
+  "table": "HZ23ZMEK",
+  "plan": [
+   "fa074cf6307afc4d2281e84a",
+   "292c96368f9aac5f32a6ffc6",
+   "5a856df0eefa9e654f747e3b"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 3,
+  "columns": 10,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 30
+ },
+ {
+  "table": "DFFGZ6PB",
+  "plan": [
+   "cf56cbb126777ee8bc5f5257",
+   "e7beaf7dbf4e2def2a55f94a"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 6,
+  "columns": 6,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 36
+ },
+ {
+  "table": "BPIBKFAT",
+  "plan": [
+   "d1fd08cc58d56e1b21736e1d",
+   "3c1f659e2cedb26d90892ab9"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 4,
+  "columns": 5,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 20
+ },
+ {
+  "table": "CC6XUVTB",
+  "plan": [
+   "d736146c0d07e8b4b4883435",
+   "6c468d8dae5ab00850912345"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 8,
+  "columns": 5,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 40
+ },
+ {
+  "table": "YJQRXYUM",
+  "plan": [
+   "355b2d49a786513a52ec163f",
+   "41028a7f4ed6b5ad7f3d3771"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 8,
+  "columns": 2,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 16
+ },
+ {
+  "table": "JAXMWMJF",
+  "plan": [
+   "0fbe800d9fae25ab8e3e2f4a",
+   "3dee75f77ec631b72f29fb5f"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 5,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 15
+ },
+ {
+  "table": "A2MTSCHR",
+  "plan": [
+   "19ea005b030e2629f6016703",
+   "c72a730429b7057c5d55b94b"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 6,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 18
+ },
+ {
+  "table": "RRAZFVVQ",
+  "plan": [
+   "a4bb3705e6cf1255ce8bf273",
+   "ade78fee3bf21b0447a1c2a2"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 12,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 36
+ },
+ {
+  "table": "CFYXP2Z3",
+  "plan": [
+   "7a4fd0dd9cc1d157dc680f75",
+   "5f06d94fc56ba9557e9fa686"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 8,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 32
+ },
+ {
+  "table": "GJJOLVC5",
+  "plan": [
+   "7ce0c79b8a0aa2a800c8c82f",
+   "708470cedc8d4a27b48e3a0c"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 4,
+  "columns": 9,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 36
+ },
+ {
+  "table": "2YBACKQI",
+  "plan": [
+   "2f0259798622456a32dec5b0",
+   "ad285ddef40125cbf563d21a"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 6,
+  "columns": 5,
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
+  "cea": 30
+ },
+ {
+  "table": "KXQP2LB7",
+  "plan": [
+   "689eb86ad60728b30b7bb890",
+   "9b61e63a15479d4082a5756e"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 4,
+  "columns": 8,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 32
+ },
+ {
+  "table": "5IQLJEVO",
+  "plan": [
+   "f50d395d8e386826bb8badbd",
+   "44b3989e2edbc8b463b3d1b3"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 10,
+  "columns": 2,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 20
+ },
+ {
+  "table": "ATXGUMYS",
+  "plan": [
+   "1cc091f80233a78f04828a9c",
+   "0b1e1796297c0265a6bf5ab0"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 10,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 30
+ },
+ {
+  "table": "JZYQMWQT",
+  "plan": [
+   "49f01b63ff6502dca5b8ea83",
+   "af38b429d543b04a0cd7ea91"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 15,
+  "columns": 2,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 30
+ },
+ {
+  "table": "779NGEZV",
+  "plan": [
+   "f4df90c2c44e0a29508fc6e5",
+   "8b10814d9e462343eb87d52a"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 8,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 24
+ },
+ {
+  "table": "2ZJ00KTD",
+  "plan": [
+   "92cc38085ce5ffc5fb00b002",
+   "e922baa65811c3dfc8fed549"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 8,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 24
+ },
+ {
+  "table": "MUBWX2DG",
+  "plan": [
+   "13dda5e5596d95bde33f77e3",
+   "3ebb98576e0d8537fd0a7753"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 10,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 30
+ },
+ {
+  "table": "0WAGU1TJ",
+  "plan": [
+   "cf9129718d08a23ccbce8c86",
+   "ccf24022980950b01429bc39"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 7,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 21
+ },
+ {
+  "table": "IOGN4OUW",
+  "plan": [
+   "2d28a1ad0ac702d94e4c0c4e",
+   "da4fac0c470bcd296d986fcd"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 3,
+  "columns": 9,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 27
+ },
+ {
+  "table": "SHUIYJDH",
+  "plan": [
+   "cecdc185b6b1654d32d52fa1",
+   "7ea345093ad4f2bc095cc2ea"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 4,
+  "columns": 2,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 8
+ },
+ {
+  "table": "UPRLYN9R",
+  "plan": [
+   "a000ef2edc4a937e31332871",
+   "53ac46afcafd430740391bdb"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 12,
+  "columns": 2,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 24
+ },
+ {
+  "table": "T17MC2U3",
+  "plan": [
+   "5a973c73289d3eb8ffa53685",
+   "642430c92d8560e12b1576c2"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 5,
+  "columns": 9,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 45
+ },
+ {
+  "table": "45UXCYSJ",
+  "plan": [
+   "6b383cfac24cc51ccb5fd67e",
+   "0175edc80e38c96e2fad1fbd"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 5,
+  "columns": 3,
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
+  "cea": 15
+ },
+ {
+  "table": "R1EJXDKL",
+  "plan": [
+   "e95c1eedfb705130e97b0347",
+   "76b16fe8efa9e601b61ae3cf"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 9,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 27
+ },
+ {
+  "table": "EG8QABRV",
+  "plan": [
+   "71eb56854784e7d4baed7fe6",
+   "e1a7f8017f6af9591358fd46"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 7,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 28
+ },
+ {
+  "table": "BFNTYZZN",
+  "plan": [
+   "ecc444cb458bf41403658b18",
+   "cc33073ad1daaad43896a6ef"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 10,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 30
+ },
+ {
+  "table": "AAMVNRES",
+  "plan": [
+   "540028b3974375d97d50a1a5",
+   "568a38bb34769bce1d03f920"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 5,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 15
+ },
+ {
+  "table": "YYUKVF1D",
+  "plan": [
+   "8f7c4634df9d703f20ce2dbc",
+   "55836135d89d831400cc3bfc"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 9,
+  "columns": 5,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 45
+ },
+ {
+  "table": "PGY2H566",
+  "plan": [
+   "7bd9af99da0ab5f76d05a950",
+   "0dc3f33e10794e4bc589363c"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 11,
+  "columns": 7,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 77
+ },
+ {
+  "table": "KUX2CQDJ",
+  "plan": [
+   "24bd8d5c0f959dd687d22488",
+   "9eba789682efa244142762a7"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 5,
+  "columns": 2,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 10
+ },
+ {
+  "table": "ZHNHJAUF",
+  "plan": [
+   "9f47fd05ff66cad89bc9b9be",
+   "9a7347ed5ed8f07a7cda9930"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 10,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 40
+ },
+ {
+  "table": "VCCCMNWU",
+  "plan": [
+   "f14f24ec37f5b6478df53a7c",
+   "efe20fc7c9dbfe18879ba3e4"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 8,
+  "columns": 4,
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
+  "cea": 32
+ },
+ {
+  "table": "I5EHZLYR",
+  "plan": [
+   "f1c3ee998af9b85ca5b83329",
+   "3f0577de5ebac019dd4f7731"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 3,
+  "columns": 15,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 45
+ },
+ {
+  "table": "QOXB0MIW",
+  "plan": [
+   "4478f1037ca24e972d83e9e3",
+   "0aaeb336871e33fc6fb53e3a"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 18,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 72
+ },
+ {
+  "table": "HV7HJSZJ",
+  "plan": [
+   "fa61992f26caea14517946b5",
+   "a10f137b2875dd3b0db66bcf"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 5,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 20
+ },
+ {
+  "table": "AV9JAA8A",
+  "plan": [
+   "67dcd1ffecd27352f87b495f",
+   "a665528befef0ddeb5c28d84"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 6,
+  "columns": 5,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 30
+ },
+ {
+  "table": "7UBHWXJ8",
+  "plan": [
+   "bfa7656a8e55a66bae73e87f",
+   "913648429067763db5f5f95d"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 5,
+  "columns": 8,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 40
+ },
+ {
+  "table": "ADJV1C79",
+  "plan": [
+   "4d3d981feb4cff10047fbe84",
+   "e4f5cabdf6be420ca9e58614"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 5,
+  "columns": 9,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 45
+ },
+ {
+  "table": "ZZYJ58D9",
+  "plan": [
+   "32df319829bf16f9f158151f",
+   "6cab1c9fbe1e9c90da21b34d"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 28,
+  "columns": 2,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 56
+ },
+ {
+  "table": "8X6SQK4D",
+  "plan": [
+   "e6306c5d4b97971121084456",
+   "b31f4f92b4e7dd5908f97c13"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 11,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 44
+ },
+ {
+  "table": "ZTWJXXFM",
+  "plan": [
+   "4a666d9bf07d8abec7c4b2ea",
+   "1b202278618512a79947eab0"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 4,
+  "columns": 5,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 20
+ },
+ {
+  "table": "CTDW8TQF",
+  "plan": [
+   "d87aa68eb6373cc373213c1b",
+   "13c282b3ba1d3e95c8ae0f04"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 17,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 68
+ },
+ {
+  "table": "HSJBBMEA",
+  "plan": [
+   "fe17b3d07df5b5284713fa3d",
+   "11eda72579e69f8a9979cb54"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 4,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 12
+ },
+ {
+  "table": "FANUHV2H",
+  "plan": [
+   "11b6df282280287e80376092",
+   "385c994fb6b0d9db57a33ca1"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 11,
+  "columns": 5,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 55
+ },
+ {
+  "table": "BEJJOVDM",
+  "plan": [
+   "f10e6d8ebe3bf28b0cbecd66",
+   "8f1b4abfc1a13b38e9cad18d"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 8,
+  "columns": 4,
+  "corrections": 2,
+  "by_task": {
+   "cea": 2
+  },
+  "cea": 32
+ },
+ {
+  "table": "8PORTHKO",
+  "plan": [
+   "96e5724b6b85d977039f0383",
+   "5570b574d15e3f95b0d24c2e"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 6,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 24
+ },
+ {
+  "table": "QTEGS731",
+  "plan": [
+   "93f8eb9d763555ad73a13e65",
+   "5f100304928522b68402c4b2"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 6,
+  "columns": 3,
+  "corrections": 5,
+  "by_task": {
+   "cea": 5
+  },
+  "cea": 18
+ },
+ {
+  "table": "DCRSBQDU",
+  "plan": [
+   "51a704d6bce7d8412b3a64d4",
+   "7255f5837f01d4fe2cf6be3a"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 4,
+  "columns": 7,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 28
+ },
+ {
+  "table": "FKASODTV",
+  "plan": [
+   "2ac1fc135bf2263d4331946c",
+   "faa9fd5c39682026ca6de1c2"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 3,
+  "columns": 5,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 15
+ },
+ {
+  "table": "MHSWNC9S",
+  "plan": [
+   "f3b6149f0ec19acaca1d83b2",
+   "bb39c66267143fe569145fae"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 5,
+  "columns": 6,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 30
+ },
+ {
+  "table": "PRMFYWR4",
+  "plan": [
+   "5e076fc6c80fcecb9dd716d8",
+   "472ce0c482576afabd071ff8"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 9,
+  "columns": 3,
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
+  "cea": 27
+ },
+ {
+  "table": "DFGFVGNW",
+  "plan": [
+   "1f8fdfda20c9bb788e3620b4",
+   "0e829bf708308d452212345a"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 12,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 48
+ },
+ {
+  "table": "E0SNOM2N",
+  "plan": [
+   "71976ae119e00c9291fdcfe4",
+   "713d1e43cb8aae7956a4f9df"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 12,
+  "columns": 2,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 24
+ },
+ {
+  "table": "CYIWH9GL",
+  "plan": [
+   "17390488b022f9ddf96d14bb",
+   "cf749fbb2b72d4ebcddc6306"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 9,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 27
+ },
+ {
+  "table": "ZYQNI1HO",
+  "plan": [
+   "f02ff3210e528a803ba00429",
+   "4752391b41bb6581d93f4dfa"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 4,
+  "columns": 5,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 20
+ },
+ {
+  "table": "WFBHHNTD",
+  "plan": [
+   "67be2e4159b0e8bc3d817a43",
+   "39549a7dbf0a01196c4bbaf3"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 7,
+  "columns": 5,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 35
+ },
+ {
+  "table": "QDHIZDGC",
+  "plan": [
+   "df27ec9d963456fd296f7247",
+   "b9c73dbf901005cc67ed4a5f"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 16,
+  "columns": 6,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 96
+ },
+ {
+  "table": "UWSYLM19",
+  "plan": [
+   "d29bd190609368016a449f93",
+   "eba663fac3874661eb6c3745"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 16,
+  "columns": 2,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 32
+ },
+ {
+  "table": "DNPEZAHJ",
+  "plan": [
+   "96210da9a49091ec3b4759c3",
+   "fb193043db22e090a389376e"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 9,
+  "columns": 6,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 54
+ },
+ {
+  "table": "UVSG58JF",
+  "plan": [
+   "2d2439d7201c5d9ae7312c1c",
+   "1c042314d37a07ba5177ed69"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 10,
+  "columns": 2,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 20
+ },
+ {
+  "table": "OEDEVOMF",
+  "plan": [
+   "192ad9b2805c8f25c4f3fce4",
+   "e9426908c030645669a7997a"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 6,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 18
+ },
+ {
+  "table": "UHEPXSB4",
+  "plan": [
+   "19132ac6c3819cfb9a085648",
+   "dafb576cb0d7a67edd757203"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 9,
+  "columns": 4,
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
+  "cea": 36
+ },
+ {
+  "table": "481OWDY2",
+  "plan": [
+   "b36620e33e5bac74a2c09b6f",
+   "a8cf284d1056f1e209633ed9"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 5,
+  "columns": 15,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 75
+ },
+ {
+  "table": "CANMOT8A",
+  "plan": [
+   "985fc524cc90485f6a0706e8",
+   "0935bc5dec3fea03ea65f1ad"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 6,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 24
+ },
+ {
+  "table": "IILVEYB8",
+  "plan": [
+   "42ff83c41b6919f6c757ac92",
+   "1015ab961954836951148cd6"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 21,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 63
+ },
+ {
+  "table": "HWGQLABT",
+  "plan": [
+   "dc8b7539c3de613cb65cb025",
+   "767dfecac0358fe29ca3e589"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 6,
+  "columns": 13,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 78
+ },
+ {
+  "table": "ORPAT6MJ",
+  "plan": [
+   "ce56520b7b53608087c25e2b",
+   "eb57d5f9dea92a220b0d566c"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 12,
+  "columns": 2,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 24
+ },
+ {
+  "table": "2CRGYTHQ",
+  "plan": [
+   "81f02ce1e61d05a23f0f52b7",
+   "be6b47b0bc06d1bd4f26c40e"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 13,
+  "columns": 2,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 26
+ },
+ {
+  "table": "PSNHMY7C",
+  "plan": [
+   "e05d07283992308c9730a914",
+   "bb616a5d3230df1bfde4da8f"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 9,
+  "columns": 2,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 18
+ },
+ {
+  "table": "9QXUT37H",
+  "plan": [
+   "665cb60fdf86625b5b84e468",
+   "dc9223ff5e165bf87fafa0e8"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 9,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 36
+ },
+ {
+  "table": "XJZPGE8R",
+  "plan": [
+   "bcbd23851c971969b9c81343",
+   "d519bead11159f90e9bc3bca"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 25,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 100
+ },
+ {
+  "table": "G5JKS5IG",
+  "plan": [
+   "4e5e11df833eff060af9b63f",
+   "cf5c5fbf023b5faa4fa9cce5"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 14,
+  "columns": 7,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 98
+ },
+ {
+  "table": "OMPBGVVP",
+  "plan": [
+   "3bc50787d1a5657c0aae0d98",
+   "4b31a0bc01a7370ca8668efb"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 6,
+  "columns": 12,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 72
+ },
+ {
+  "table": "MRJNVAYM",
+  "plan": [
+   "097935f776b9993c20e193ab",
+   "56b89fb8e49e8bb00d9aef1f"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 6,
+  "columns": 5,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 30
+ },
+ {
+  "table": "UDKOPR5H",
+  "plan": [
+   "7029fef8dcaa90d62006f841",
+   "e976c581c3550f0ce6d12976",
+   "659d8550c17a695fee06bf06"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 4,
+  "columns": 7,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 28
+ },
+ {
+  "table": "98MAYKIR",
+  "plan": [
+   "a66821bf6691a946bc6ebc32",
+   "3d6cef034a985a7c2083e30f"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 14,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 42
+ },
+ {
+  "table": "SJYE9AM7",
+  "plan": [
+   "3b6b160fe6ea81ff26e735c2",
+   "ca247645fad40b2527ec2e8f"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 12,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 48
+ },
+ {
+  "table": "YLXFXSTI",
+  "plan": [
+   "278b3b5c968e37756980e5e4",
+   "cd343968610c90ecc7d5f047"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 7,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 21
+ },
+ {
+  "table": "VH0FYZ1U",
+  "plan": [
+   "270153bf9932b933ec19c752",
+   "d9bed253ede074dab715abd1"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 10,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 30
+ },
+ {
+  "table": "FQODSBBE",
+  "plan": [
+   "c4e942d86f1455270d8afc26",
+   "8bd16bbd8951d3cccd679d60"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 9,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 27
+ },
+ {
+  "table": "THMNQPGA",
+  "plan": [
+   "5bcb93e98d7419285606d1d5",
+   "551b9e2a038d3ac32efb24f1"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 7,
+  "columns": 5,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 35
+ },
+ {
+  "table": "7Q3M9ZQI",
+  "plan": [
+   "e87a0729d9e837e648b408cd",
+   "abd5a0d46adb5e2cccde8670"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 5,
+  "columns": 1,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 5
+ },
+ {
+  "table": "1EOR8HAY",
+  "plan": [
+   "633d47d9f6f184f820685209",
+   "a4ddc85ea5308f5197a8c97f"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 14,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 42
+ },
+ {
+  "table": "P6QT6PCC",
+  "plan": [
+   "b92790e5b49430b834bf780b",
+   "38f9bc43a06877ec0e0977d4"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 10,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 40
+ },
+ {
+  "table": "QYEUZJV4",
+  "plan": [
+   "509a4ecd713d3de83621fb8d",
+   "7732274c332106f884944669"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 10,
+  "columns": 7,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 70
+ },
+ {
+  "table": "FSHTUYG8",
+  "plan": [
+   "7e2fda3359f1946072a2d35d",
+   "f5ebd9b07d804b28d4684357"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 15,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 60
+ },
+ {
+  "table": "A7GKPS0D",
+  "plan": [
+   "f4954be525c93aa409be7da1",
+   "375c9d6437f139342f64ce84"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 10,
+  "columns": 5,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 50
+ },
+ {
+  "table": "GOAXFFMB",
+  "plan": [
+   "11234cc684106bb1fd1c17fa",
+   "dcf3da1900215f1520a2e5bc"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 18,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 72
+ },
+ {
+  "table": "PUJYGWZ5",
+  "plan": [
+   "83869d50e27b6e4ad246aae4",
+   "f446c72b9d763a619ff3ba05"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 13,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 39
+ },
+ {
+  "table": "EIC9JB1C",
+  "plan": [
+   "6b0cad6df236aa2696a695a0",
+   "06ac569be5149fbb790054b9"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 3,
+  "columns": 8,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 24
+ },
+ {
+  "table": "BL0JDX9K",
+  "plan": [
+   "ad5f227a021af58b8abf89fd",
+   "821dc127bbca463add9deb9c"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 5,
+  "columns": 12,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 60
+ },
+ {
+  "table": "URISXXMJ",
+  "plan": [
+   "c578887ce7dce810d37e1c9d",
+   "f1d95f60312f64f52bb1c872"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 7,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 28
+ },
+ {
+  "table": "HIMBID2E",
+  "plan": [
+   "b82423e8392f82db33421ac6",
+   "798964dc776ccebbee733825"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 24,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 96
+ },
+ {
+  "table": "2WC2ENX6",
+  "plan": [
+   "86ace5bb73a18d664843b273",
+   "878199425aec7e967688b852"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 7,
+  "columns": 5,
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
+  "cea": 35
+ },
+ {
+  "table": "FJGDILWB",
+  "plan": [
+   "e3eab4328c8caf765d899d04",
+   "368f9d35aff718deb05d1431"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 19,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 57
+ },
+ {
+  "table": "JCPWCAQV",
+  "plan": [
+   "8ebef4ec8c25609de2f075b7",
+   "9d4013dd6fdcf873c548a541"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 8,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 32
+ },
+ {
+  "table": "ARX6U2QZ",
+  "plan": [
+   "43ce66e339ae6598a003a0f7",
+   "0e806c456918433a3b4fa3b2"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 13,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 39
+ },
+ {
+  "table": "NH5WEESJ",
+  "plan": [
+   "9190e3996e09fcdd6ac9537d",
+   "8edd2146a664f379c2872f7b"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 9,
+  "columns": 8,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 72
+ },
+ {
+  "table": "UUNVILTF",
+  "plan": [
+   "296b3cbb6fb69dfb62c02665",
+   "f91a2f50452d97b6aaa17c8d"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 16,
+  "columns": 3,
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
+  "cea": 48
+ },
+ {
+  "table": "9S4D2MLW",
+  "plan": [
+   "145e04b2420bd3d8e9a53e8c",
+   "c3dc951c8bd9ffb88f50e923"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 14,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 56
+ },
+ {
+  "table": "QD53T0ZH",
+  "plan": [
+   "dbf39ddb73d0395520b3949a",
+   "daad9c9424ff753a4b36bdfe"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 8,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 24
+ },
+ {
+  "table": "UVXFYWLK",
+  "plan": [
+   "f8f129964b1b28e801cf933a",
+   "507b4718241947c79d2c0dc8"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 4,
+  "columns": 7,
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
+  "cea": 28
+ },
+ {
+  "table": "HMR8R9WJ",
+  "plan": [
+   "8d31ca7dfe3146d292bbb5e7",
+   "be2243091d7a7bf6d8f566fe"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 8,
+  "columns": 5,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 40
+ },
+ {
+  "table": "FDDN3SQK",
+  "plan": [
+   "7f286dc735e05f502efa1cde",
+   "78f430c7bce8144036260965"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 7,
+  "columns": 15,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 105
+ },
+ {
+  "table": "QXA9KJZY",
+  "plan": [
+   "5115adb7e250566bc0185a16",
+   "c2c56cb90b08774c5783e880"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 11,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 33
+ },
+ {
+  "table": "QZ0PUDSH",
+  "plan": [
+   "8d26b4021c97c19bd85daa82",
+   "dd6a40c7774b28bc26c89db3"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 6,
+  "columns": 10,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 60
+ },
+ {
+  "table": "YO1TH30H",
+  "plan": [
+   "c7c770b8c34147b598f582d8",
+   "04b1a486e45d4ae6f4c9b668"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 13,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 39
+ },
+ {
+  "table": "SZRAM3DA",
+  "plan": [
+   "dacb9443878761cb8f95c245",
+   "ff2a20c9e0154e3a0415b67d"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 10,
+  "columns": 5,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 50
+ },
+ {
+  "table": "XXLYA5VJ",
+  "plan": [
+   "4f069ac4da561ffbb3197986",
+   "c0178ad050b0b63413cb215a"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 9,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 27
+ },
+ {
+  "table": "PTXSUO6Y",
+  "plan": [
+   "27dcb8706c03ea9b98b1e84d",
+   "496ba43b2c1caa63029930c2"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 9,
+  "columns": 5,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 45
+ },
+ {
+  "table": "UYHVRRCB",
+  "plan": [
+   "fd62ce7dd6afb30c2fede8d3",
+   "aa9b993db47d9871ab27b43e"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 19,
+  "columns": 2,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 38
+ },
+ {
+  "table": "IQZ8LCFE",
+  "plan": [
+   "3ba12694eea26d3ca286dfa2",
+   "ec0f2e2d872bcee5c5306143"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 38,
+  "columns": 1,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 38
+ },
+ {
+  "table": "HKT3L0ST",
+  "plan": [
+   "9772a00a7289300922e93aa0",
+   "f13cec8521f42c7698efbb47"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 18,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 54
+ },
+ {
+  "table": "M6HKQN76",
+  "plan": [
+   "ac2fcc819f4ed192e63f6c82",
+   "d5a1f4b063fbef0ae2b67ea8"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 24,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 72
+ },
+ {
+  "table": "0RNHOIC7",
+  "plan": [
+   "eaebb8379532b163670b4b67",
+   "64b6fbf628f3a5f5768dd62c"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 11,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 44
+ },
+ {
+  "table": "TKFDXOLJ",
+  "plan": [
+   "c2be74fa9bff840b76382df9",
+   "d4d59c0f74828a152d5c5b69"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 4,
+  "columns": 5,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 20
+ },
+ {
+  "table": "KTCNPGCX",
+  "plan": [
+   "872eed1b90efde7797eee58a",
+   "1061e0af49b1de23d2588ee8"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 25,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 75
+ },
+ {
+  "table": "ZU7ENRAZ",
+  "plan": [
+   "b3e533aac8bf5577f07806fb",
+   "6c70fa39080904feb09574cc"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 31,
+  "columns": 6,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 186
+ },
+ {
+  "table": "KZ447TRI",
+  "plan": [
+   "3e74aa4aa0f049d441355962",
+   "58ed7e84fd3e0e21a75b0c8e"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 8,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 24
+ },
+ {
+  "table": "TTN0NNMU",
+  "plan": [
+   "0bfa3e3433d887d4bcf5ffd0",
+   "2cfb577a270af92937248baf"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 7,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 21
+ },
+ {
+  "table": "YLJKY59I",
+  "plan": [
+   "26c376c986e91b55ca4d0a18",
+   "ade81d8394d5496eb46b6114"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 3,
+  "columns": 9,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 27
+ },
+ {
+  "table": "PRO4L2LK",
+  "plan": [
+   "46bca09f992165a62c0f84f3",
+   "3aa950cfd4a9e2f5026bfddf"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 4,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 12
+ },
+ {
+  "table": "UHUZLW4Z",
+  "plan": [
+   "a9ca2520a023bb56857ce69a",
+   "e4ec6fc7eb97950b9c9ae100",
+   "2c107b8fc9a51fdf76cd94c3"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 12,
+  "columns": 5,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 60
+ },
+ {
+  "table": "YFVVV5KO",
+  "plan": [
+   "ba46e6ca9c20397c86014e14",
+   "dcceca88950b37aadf200505"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 7,
+  "columns": 5,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 35
+ },
+ {
+  "table": "MI28LL0K",
+  "plan": [
+   "5a917294df7c8f3cdfd0619a",
+   "d4b52a774f17e12d7c046348"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 8,
+  "columns": 6,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 48
+ },
+ {
+  "table": "MFIAECZ3",
+  "plan": [
+   "d5de580d52e067462ab9f2fe",
+   "d5e022072addc793c04e2e55"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 5,
+  "columns": 11,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 55
+ },
+ {
+  "table": "284XHMQK",
+  "plan": [
+   "ff7bc047fb60cfc4f2c857c7",
+   "dbc1554139e947dd0abe849d"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 11,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 44
+ },
+ {
+  "table": "UXF8ZXMG",
+  "plan": [
+   "45ccc19968ecefb864829efc",
+   "f8403efa377ad21f2ce9ad1b"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 13,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 52
+ },
+ {
+  "table": "0ZNFD490",
+  "plan": [
+   "6cb7755e9dbb27e966c633da",
+   "176bf556197591011d291b2f"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 18,
+  "columns": 3,
+  "corrections": 3,
+  "by_task": {
+   "cea": 3
+  },
+  "cea": 54
+ },
+ {
+  "table": "KWOZFVET",
+  "plan": [
+   "ae1f844aafbc8e2fbf9376f4",
+   "f7f5fb3e28a4996713b75d4c"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 12,
+  "columns": 5,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 60
+ },
+ {
+  "table": "SEYVXP1B",
+  "plan": [
+   "3f09929c8b3d147fad952f5c",
+   "703205f24ea6150da31b7af3"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 8,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 32
+ },
+ {
+  "table": "FFWKK9RN",
+  "plan": [
+   "8873a9971da95105ef84a5cb",
+   "c2770803dd013d23748372c2"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 20,
+  "columns": 7,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 140
+ },
+ {
+  "table": "DZ7LSIDU",
+  "plan": [
+   "5c6aa311cbe59ea4820cae3c",
+   "32feedf09d9e0e3c73b084cc"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 20,
+  "columns": 5,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 100
+ },
+ {
+  "table": "4VRUZUK4",
+  "plan": [
+   "9bf52c695ec74184a35852ca",
+   "3ea611eee5ea76ef27d0ffce"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 11,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 44
+ },
+ {
+  "table": "B3OFLPQV",
+  "plan": [
+   "9407075749a502090a989e5f",
+   "cb8ada48ffa76fb6901a08df"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 16,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 64
+ },
+ {
+  "table": "PP2QK0SG",
+  "plan": [
+   "bb49f6f83f9431bee9dd0102",
+   "edbcd1ec01be19817992ae3b"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 14,
+  "columns": 4,
+  "corrections": 2,
+  "by_task": {
+   "cea": 2
+  },
+  "cea": 56
+ },
+ {
+  "table": "X1Q4TMKC",
+  "plan": [
+   "fe0bb9bf764b5f97471e7796",
+   "7534ec274cbbefcb1edf72f7"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 10,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 40
+ },
+ {
+  "table": "07M245JB",
+  "plan": [
+   "2919bc8dc73cc5609091d67e",
+   "25e28f4262930c2139b6e408"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 8,
+  "columns": 5,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 40
+ },
+ {
+  "table": "LLFPVDE3",
+  "plan": [
+   "c02ef67f15909e9d552aaa35",
+   "34ad6119a3a4a7f706961bb1"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 13,
+  "columns": 6,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 78
+ },
+ {
+  "table": "ZYM4EOQQ",
+  "plan": [
+   "612a63df1d136d2aa8134c47",
+   "88b7696042f2859e6584b9cd"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 19,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 76
+ },
+ {
+  "table": "QCJMP4FZ",
+  "plan": [
+   "48fc386bae923bb9921eb2c8",
+   "ebcae01a13a14273af7ab866"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 19,
+  "columns": 3,
+  "corrections": 2,
+  "by_task": {
+   "cea": 2
+  },
+  "cea": 57
+ },
+ {
+  "table": "WMBZN4SU",
+  "plan": [
+   "8d24ec19d25ff4eb7bb0b683",
+   "8c5966555571fed9a7069b93"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 12,
+  "columns": 5,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 60
+ },
+ {
+  "table": "BF9FU79A",
+  "plan": [
+   "8ecb70f487b868da14dbae7d",
+   "e1204b050b14e47b9364b479"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 5,
+  "columns": 10,
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
+  "cea": 50
+ },
+ {
+  "table": "6KUPEGWT",
+  "plan": [
+   "c3e711c85c1b77848ea65d20",
+   "51692273b2ad969a97e5dae1"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 16,
+  "columns": 2,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 32
+ },
+ {
+  "table": "VOOIPRTL",
+  "plan": [
+   "54447a3043e5f87c103a9a70",
+   "1f50409f6d2c5ff81a50d51d"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 15,
+  "columns": 9,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 135
+ },
+ {
+  "table": "C3ABTWQO",
+  "plan": [
+   "b881dfffccde473a30628e5e",
+   "59f4e6d6c4d45082aebcc07f"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 9,
+  "columns": 7,
+  "corrections": 4,
+  "by_task": {
+   "cea": 4
+  },
+  "cea": 63
+ },
+ {
+  "table": "VHYEAJPL",
+  "plan": [
+   "b6b91ed673aaf0531b5ec69a",
+   "d6f8be59d3ad69adfe7993d1"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 19,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 57
+ },
+ {
+  "table": "ZHCPR7EM",
+  "plan": [
+   "09adf8731d114df350f9718c",
+   "22c4bce057f1586538e04103"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 14,
+  "columns": 6,
+  "corrections": 2,
+  "by_task": {
+   "cea": 2
+  },
+  "cea": 84
+ },
+ {
+  "table": "U61RWAZV",
+  "plan": [
+   "c7baa91145aaa9e8df3c4065",
+   "850e50104eb54295bce9c423"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 18,
+  "columns": 3,
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
+  "cea": 54
+ },
+ {
+  "table": "HXYSEGMI",
+  "plan": [
+   "197edcfa1214837577475279",
+   "5af97fa4ddb0e5901446bef7"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 9,
+  "columns": 21,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 189
+ },
+ {
+  "table": "9YDPUFKK",
+  "plan": [
+   "1fc543c0f7d8c04627c373c8",
+   "1626e892062b1f155a480c28"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 11,
+  "columns": 6,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 66
+ },
+ {
+  "table": "5YUGAXM1",
+  "plan": [
+   "32caa537ff829ea9753825e5",
+   "9d583cb3ff1b2f3925987e22"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 17,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 68
+ },
+ {
+  "table": "OSJBQAOV",
+  "plan": [
+   "5d41c3b39c7bfac12fda244c",
+   "05664b3791e1a347288862c0"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 4,
+  "columns": 6,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 24
+ },
+ {
+  "table": "ELLA7WBR",
+  "plan": [
+   "753d14a92c38643dbf4727dd",
+   "2445e4757a178dd11f4fed79"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 22,
+  "columns": 2,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 44
+ },
+ {
+  "table": "IQUZIZZD",
+  "plan": [
+   "fab40b071de6d7fb3cdca17b",
+   "cfeb4bc415c096a97a3f47de"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 57,
+  "columns": 1,
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
+  "cea": 57
+ },
+ {
+  "table": "87WVV9PV",
+  "plan": [
+   "ac67b35e2234dc789a4ac214",
+   "e271e5785496003c8fb1f929"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 26,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 104
+ },
+ {
+  "table": "JEYWE034",
+  "plan": [
+   "de2bbe777ffedff65e41b77b",
+   "b8d7d1128c6667d630ea6344"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 7,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 28
+ },
+ {
+  "table": "GVBDFBXD",
+  "plan": [
+   "e3e46f037a7cd59ace3ce428",
+   "8adb704fe6d3d8e57d1ed17c"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 18,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 72
+ },
+ {
+  "table": "ZELG6A09",
+  "plan": [
+   "11253b5dd71962a27a84fece",
+   "b511e18370ec357688e972e6"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 5,
+  "columns": 7,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 35
+ },
+ {
+  "table": "GMKURENW",
+  "plan": [
+   "3320ada3aaab77ff6d8c79e5",
+   "04f0272ac536e7f5d02b9148"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 17,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 68
+ },
+ {
+  "table": "DJTIFGWM",
+  "plan": [
+   "3c07c90f305d257bb09b3733",
+   "2b00dfd45ed6905338a0ece7"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 16,
+  "columns": 4,
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
+  "cea": 64
+ },
+ {
+  "table": "T8RK3OCX",
+  "plan": [
+   "e0fa6994108bfb5d51645b65",
+   "8de9d2218fbf8d7e4d4c89e2"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 9,
+  "columns": 7,
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
+  "cea": 63
+ },
+ {
+  "table": "V3Y8QRWB",
+  "plan": [
+   "5185877de969c90d1b5cef89",
+   "e372018eff41b38f9adfceca"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 14,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 56
+ },
+ {
+  "table": "ZMWEPP5I",
+  "plan": [
+   "237e82ec59add8567e3623bc",
+   "8c9550aa0d27c6fa09ccec45"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 21,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 63
+ },
+ {
+  "table": "Y1JBL38P",
+  "plan": [
+   "619ae75813e5428f3a8ac5ca",
+   "efaa237bcc1ed537cb435321"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 14,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 56
+ },
+ {
+  "table": "QAJRVLVY",
+  "plan": [
+   "6e40696730b3fa4ae143c4c2",
+   "2023415d614368d6787ec952"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 12,
+  "columns": 13,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 156
+ },
+ {
+  "table": "D0HR8TLJ",
+  "plan": [
+   "d657cd81dec081ff50fc4277",
+   "73d97d8304b3cc508edc8171"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 24,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 96
+ },
+ {
+  "table": "VXHS3RJ9",
+  "plan": [
+   "2207384b8e6577873c3d66ff",
+   "f54ea10144f4e19012f59d94"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 15,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 60
+ },
+ {
+  "table": "GCKXC3DB",
+  "plan": [
+   "4c3060034d7db28e4f05c2da",
+   "46d274b640b3fcbfa0b6a239"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 20,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 80
+ },
+ {
+  "table": "TWMVQLSG",
+  "plan": [
+   "47714d483c890aeeadb944b9",
+   "ae3a54c6fa7dca80643937f8",
+   "0fb659b04a7ca28591dde830"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 15,
+  "columns": 6,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 90
+ },
+ {
+  "table": "UGIQUFN7",
+  "plan": [
+   "d8a53dad04da6161a32683c3",
+   "1cc95f2500acdf738126babe"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 15,
+  "columns": 2,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 30
+ },
+ {
+  "table": "JSLM7N1Y",
+  "plan": [
+   "287b1002958be6b38e472d44",
+   "1224176ccf4d5f646f92c449"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 11,
+  "columns": 6,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 66
+ },
+ {
+  "table": "UNZQNK4L",
+  "plan": [
+   "69cc112a2c1ad4a8e52e1d78",
+   "1a4732895d585619093efec9"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 14,
+  "columns": 5,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 70
+ },
+ {
+  "table": "YNH9F3TO",
+  "plan": [
+   "4066b38e049339943b3b7c74",
+   "18ac0ce9be3d18e4ebc35463"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 22,
+  "columns": 2,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 44
+ },
+ {
+  "table": "A5VBMTHB",
+  "plan": [
+   "3da31b0bf502b2b7a7405030",
+   "840270704c80c451b74ef190"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 18,
+  "columns": 5,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 90
+ },
+ {
+  "table": "RVO7RNZN",
+  "plan": [
+   "e9aec83cf1cb14897e297f66",
+   "c6edee9405275c23f9e6b7c9"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 38,
+  "columns": 2,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 76
+ },
+ {
+  "table": "V1ZNUJ6T",
+  "plan": [
+   "750407e61d3053404fa33d8b",
+   "22653670153500d219adbac9"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 20,
+  "columns": 7,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 140
+ },
+ {
+  "table": "AGFLNT5Y",
+  "plan": [
+   "6c2c928943a3cbbeacce3007",
+   "3bb4d9abd00352e19785a104"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 19,
+  "columns": 5,
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
+  "cea": 95
+ },
+ {
+  "table": "JLQU1NVB",
+  "plan": [
+   "d5ca4954afa7f7bcf088c042",
+   "b1d2a46cab4a91a43d4832a5"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 22,
+  "columns": 5,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 110
+ },
+ {
+  "table": "0VLKYLK2",
+  "plan": [
+   "1632d6781ae54ee5ba8007ad",
+   "93e1c106bb32a3f659891de2"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 12,
+  "columns": 7,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 84
+ },
+ {
+  "table": "LM0OQROK",
+  "plan": [
+   "b467536f2b56f7184670e21f",
+   "d760a4ec98e85481dd2bb58f"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 15,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 60
+ },
+ {
+  "table": "0V27TM88",
+  "plan": [
+   "4e8b286c80d979b05a30bad8",
+   "351e3fc56769566c7140dbee"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 17,
+  "columns": 4,
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
+  "cea": 68
+ },
+ {
+  "table": "DHEVRYNU",
+  "plan": [
+   "45cbfefa433bccaee7816909",
+   "1eac11c4537414c04042c4d5"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 16,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 48
+ },
+ {
+  "table": "INXUM48H",
+  "plan": [
+   "0d7645ee0f830e553343c615",
+   "dd01a8a57cefc24d93267c18"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 19,
+  "columns": 5,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 95
+ },
+ {
+  "table": "ZVRFR6AI",
+  "plan": [
+   "313f52755a32e011953fc393",
+   "2c89fc65364cdc3ed473dc83"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 27,
+  "columns": 4,
+  "corrections": 3,
+  "by_task": {
+   "cea": 3
+  },
+  "cea": 108
+ },
+ {
+  "table": "ISIKDBBY",
+  "plan": [
+   "fe9a0ef901b599ff1c058278",
+   "e70278abea4f4e04f596ed21"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 18,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 72
+ },
+ {
+  "table": "VGONPBLZ",
+  "plan": [
+   "9687cf21f24186b5fc59ffdf",
+   "5292fd26d5a142b65f97ce36"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 13,
+  "columns": 8,
+  "corrections": 2,
+  "by_task": {
+   "cea": 2
+  },
+  "cea": 104
+ },
+ {
+  "table": "CLLMTE2D",
+  "plan": [
+   "2699a8c2ec73d2548939d48c",
+   "0b15ea92c01dcd586fc85cae"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 31,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 93
+ },
+ {
+  "table": "HWMBQDFN",
+  "plan": [
+   "d63b789384ea9d5c6d509fab",
+   "acbcf8ec97e23d26484393d2"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 22,
+  "columns": 11,
+  "corrections": 4,
+  "by_task": {
+   "cea": 4
+  },
+  "cea": 242
+ },
+ {
+  "table": "NSINGLO2",
+  "plan": [
+   "ac7f97fe57361a23dcdee665",
+   "e01343c78c78ff018fe6473d"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 20,
+  "columns": 6,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 120
+ },
+ {
+  "table": "NKLVIZW3",
+  "plan": [
+   "8fa2632405258d81ccf82956",
+   "67a00c23785c6b2821cde516"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 24,
+  "columns": 6,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 144
+ },
+ {
+  "table": "AVHY2PHS",
+  "plan": [
+   "da0824e3ac9ca791436a36cf",
+   "8813f66cb8ce0af4ba83a44e"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 30,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 120
+ },
+ {
+  "table": "XS6GTXGM",
+  "plan": [
+   "70d8d7a378b2ca002926f730",
+   "4ed7b022311a523a3fbf74ba"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 30,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 120
+ },
+ {
+  "table": "W3YCLAQZ",
+  "plan": [
+   "dc1a0f51dc0e03f29c494790",
+   "b7fd7b42f665b8c3cc35c8fb"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 23,
+  "columns": 10,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 230
+ },
+ {
+  "table": "A9IMHSDT",
+  "plan": [
+   "2bb9ffa9fd3b4f4868aaaf75",
+   "53fd3dd06d729762a9f578e3"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 29,
+  "columns": 4,
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
+  "cea": 116
+ },
+ {
+  "table": "YANV8KQN",
+  "plan": [
+   "efc1bd09a61ea7ca6ac7f374",
+   "a408ec888f9ff42fab78a4f8"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 33,
+  "columns": 10,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 330
+ },
+ {
+  "table": "WFMTAUUH",
+  "plan": [
+   "38a713768f50aa157912e114",
+   "e296a9ae24604d2c1dce577e"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 33,
+  "columns": 10,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 330
+ },
+ {
+  "table": "NHHNTTUC",
+  "plan": [
+   "60e4b7453227deedfa29361c",
+   "3fa977300f80ae3c3724863e"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 20,
+  "columns": 4,
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
+  "cea": 80
+ },
+ {
+  "table": "WU00QUOX",
+  "plan": [
+   "4d05fb3b0520ebc4b9b67b91",
+   "11fd69e87fa42141ef4dfb87"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 20,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 80
+ },
+ {
+  "table": "FZS3CW1K",
+  "plan": [
+   "a71a6a3aec2bd8054a835e73",
+   "5125910030967d2b40655f54"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 29,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 87
+ },
+ {
+  "table": "XBHVXTTT",
+  "plan": [
+   "bb83f1c4359232dfb4e317a4",
+   "1aad2697b497bc926a67e800",
+   "480f4f59821ca695587c2167"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 18,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 72
+ },
+ {
+  "table": "ZVCKKTCE",
+  "plan": [
+   "8f25f96afe5392c81f0981e5",
+   "bd2fa70a2c1d9c9c6a56bebb"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 14,
+  "columns": 9,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 126
+ },
+ {
+  "table": "UABSWWTH",
+  "plan": [
+   "e5a75c1b5289dcd0e5412eb6",
+   "1b9179a0cd2f2c54fac6f8ee"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 3,
+  "columns": 8,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 24
+ },
+ {
+  "table": "UAEJBZWD",
+  "plan": [
+   "1999f38680da9fd27474b174",
+   "b932dee6384a615d237fe4f8"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 13,
+  "columns": 8,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 104
+ },
+ {
+  "table": "ZD6WGA7C",
+  "plan": [
+   "7dbcdfba5a9cdd1eb6ccb923",
+   "b1c9383968190e2d92784d51"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 4,
+  "columns": 7,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 28
+ },
+ {
+  "table": "JO6UKDKZ",
+  "plan": [
+   "6ff1f5532519c599a963ef0d",
+   "891ef6e28c94c2f0608d10d0"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 17,
+  "columns": 13,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 221
+ },
+ {
+  "table": "SNZDKZMM",
+  "plan": [
+   "e52933c19616101298857511",
+   "cd905c3f825059be651034bd"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 7,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 28
+ },
+ {
+  "table": "AEUPFLNB",
+  "plan": [
+   "51e47549f28a47ba439d36a1",
+   "d85255026061aa702390f1d0"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 22,
+  "columns": 7,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 154
+ },
+ {
+  "table": "N7XYD3MK",
+  "plan": [
+   "a6006d35168429487b4dd02c",
+   "44e150b1b6586511af69b3fd"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 20,
+  "columns": 7,
+  "corrections": 4,
+  "by_task": {
+   "cea": 4
+  },
+  "cea": 140
+ },
+ {
+  "table": "AWXHSMIT",
+  "plan": [
+   "1b208857be829ae52ed0e1e3",
+   "8b9bdc486dcf55b2c56b5439"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 18,
+  "columns": 17,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 306
+ },
+ {
+  "table": "ABIACAJ7",
+  "plan": [
+   "6f8a0eb325e987c133d66118",
+   "42ea14e78c1d7d9486469c93"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 53,
+  "columns": 5,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 265
+ },
+ {
+  "table": "HAVRB69A",
+  "plan": [
+   "0d44dad49d0adcb340a41888",
+   "3e4ee0bbd98507e3efb7d5f1"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 17,
+  "columns": 6,
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
+  "cea": 102
+ },
+ {
+  "table": "VIF9G1WV",
+  "plan": [
+   "650fc5054d7460d7c2a1524b",
+   "c5a2a3773d4153c9c838c8ae"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 19,
+  "columns": 6,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 114
+ },
+ {
+  "table": "FWM64EDD",
+  "plan": [
+   "aa2718b8c6606d661f9536bf",
+   "62987543e1c1ca8d63f8f637"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 20,
+  "columns": 10,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 200
+ },
+ {
+  "table": "XKDWIMOX",
+  "plan": [
+   "584ead13112b64773ff58f9d",
+   "bf39a0e5f48f93afa9c51bb3"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 19,
+  "columns": 9,
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
+  "cea": 171
+ },
+ {
+  "table": "VUS4MP6H",
+  "plan": [
+   "27a4e1de31437876dc2ffa11",
+   "42e431157f15f11893f568b7"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 36,
+  "columns": 3,
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
+  "cea": 108
+ },
+ {
+  "table": "QBK0LSHQ",
+  "plan": [
+   "ff8f1123d1e4414dbf92bf62",
+   "d0b0cabda5e250bd0ba42ac8"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 59,
+  "columns": 2,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 118
+ },
+ {
+  "table": "CVSKM06D",
+  "plan": [
+   "36147aba574799a0ff10e3fb",
+   "31b0d0d57a3c89a082785c6c"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 28,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 112
+ },
+ {
+  "table": "8UFFBYJE",
+  "plan": [
+   "81690d0ca1c282d2aa3956e6",
+   "5cb2ea7d5d9ada5ce2bc06d7"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 22,
+  "columns": 4,
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
+  "cea": 88
+ },
+ {
+  "table": "PAD3X5HY",
+  "plan": [
+   "c710783a9617a3e4203c417c",
+   "e53d4b03ee9019882e7d0d9c"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 23,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 92
+ },
+ {
+  "table": "4OLVABGR",
+  "plan": [
+   "f4d321865dde3d35b0741b7d",
+   "a6c471bace59cd707e2ef131"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 21,
+  "columns": 4,
+  "corrections": 4,
+  "by_task": {
+   "cea": 4
+  },
+  "cea": 84
+ },
+ {
+  "table": "WB4LOCVN",
+  "plan": [
+   "573a79f4addd4ddaeadab684",
+   "c76ea2d7da98475371374069"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 55,
+  "columns": 2,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 110
+ },
+ {
+  "table": "CYRPWHVS",
+  "plan": [
+   "94daf6025d6b495cf42d2d4f",
+   "bbc2146f842a09d66d71c4fe"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 33,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 132
+ },
+ {
+  "table": "XXBOGLDQ",
+  "plan": [
+   "4f62032e9c6b84cc8b278da4",
+   "0527769ebfa9c16ba1472922"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 44,
+  "columns": 4,
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
+  "cea": 176
+ },
+ {
+  "table": "GRZIM485",
+  "plan": [
+   "9c3bb25d35c4d614432a79bb",
+   "f561ebc33419251e25aaba74"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 11,
+  "columns": 15,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 165
+ },
+ {
+  "table": "JDBCVSF2",
+  "plan": [
+   "78c8fefabb245fba14d0ee81",
+   "a7c101714cc8030f8f3b6f5f"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 63,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 189
+ },
+ {
+  "table": "BLACGK7C",
+  "plan": [
+   "9f03f0834f4cc24ea3e8d18f",
+   "1e8983fe02c7f3abb24e7ca3"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 21,
+  "columns": 13,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 273
+ },
+ {
+  "table": "EEVKCOGU",
+  "plan": [
+   "83cf59535d132797ed837a19",
+   "d3bf582a944ae886728a4de9"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 22,
+  "columns": 7,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 154
+ },
+ {
+  "table": "Q3MAV0QF",
+  "plan": [
+   "7105b20a3a523d06355a37a0",
+   "d84a24140a0628377e3e5c0c",
+   "98971e564fdd78e2f9ee1397"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 17,
+  "columns": 6,
+  "corrections": 3,
+  "by_task": {
+   "cea": 3
+  },
+  "cea": 102
+ },
+ {
+  "table": "AYMGN80N",
+  "plan": [
+   "d4d301d5e3402f9a1e788b42",
+   "5ff3a1d595a73219ceb672f3"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 49,
+  "columns": 3,
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
+  "cea": 147
+ },
+ {
+  "table": "9F5JFA9R",
+  "plan": [
+   "0880e77dfe53d2dd24aa8a2c",
+   "75d7f9f1ea8c93a885176a16"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 41,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 123
+ },
+ {
+  "table": "SYE1KNG0",
+  "plan": [
+   "5397ec2cc1e9d302a7de3dfc",
+   "08bf52b54ee9140f2c84491e"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 61,
+  "columns": 3,
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
+  "cea": 183
+ },
+ {
+  "table": "GA11SYHS",
+  "plan": [
+   "e4476b7c21cb9fa8122196a6",
+   "0256749ba9bf71a9f96637eb"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 16,
+  "columns": 6,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 96
+ },
+ {
+  "table": "AUKCZYDP",
+  "plan": [
+   "7a14727bc78651c0ef5a11a6",
+   "e9e1522d14e0811e428ccc1e"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 25,
+  "columns": 5,
+  "corrections": 13,
+  "by_task": {
+   "cea": 13
+  },
+  "cea": 125
+ },
+ {
+  "table": "DSRK1KK1",
+  "plan": [
+   "4e1d6e1dfb5d6954429273fc",
+   "b9e9ca00a574bbfe252953cb"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 5,
+  "columns": 6,
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
+  "cea": 30
+ },
+ {
+  "table": "EZMNEXPH",
+  "plan": [
+   "4fe6a11ab1c84bd257b20602",
+   "3ff73e718b96c1955d9c699e"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 17,
+  "columns": 8,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 136
+ },
+ {
+  "table": "9U0A2FTC",
+  "plan": [
+   "a9a5b283536573157166eeca",
+   "f618d4770874ab47b34c0d44"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 84,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 252
+ },
+ {
+  "table": "6HNCIDKH",
+  "plan": [
+   "34f23428f838033612205a8b",
+   "55ddc702a5579a122b9e29e8"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 22,
+  "columns": 4,
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
+  "cea": 88
+ },
+ {
+  "table": "25OVUDPF",
+  "plan": [
+   "287a6f31bb6022862a2814ad",
+   "9c82277b1d88524803048aa1"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 17,
+  "columns": 6,
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
+  "cea": 102
+ },
+ {
+  "table": "CNPF5HJG",
+  "plan": [
+   "52e12928bc8d04ceff98c0c2",
+   "f0a0408300861f1e3f9f9339"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 31,
+  "columns": 3,
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
+  "cea": 93
+ },
+ {
+  "table": "TLQX8XEY",
+  "plan": [
+   "a9b858402e9402cc5009d512",
+   "6107cd1410936748a8ac221c"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 64,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 192
+ },
+ {
+  "table": "DFI6OXBI",
+  "plan": [
+   "2e7cb514a8f1c5ee549ff189",
+   "da37f10e1d284c15e4c1f2f5"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 12,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 36
+ },
+ {
+  "table": "YNEAACOM",
+  "plan": [
+   "4febb4004e9836ee4d85faf5",
+   "27a729c366203d9826b85972"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 15,
+  "columns": 5,
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
+  "cea": 75
+ },
+ {
+  "table": "FPMFAH9E",
+  "plan": [
+   "37c3d96d586c97695a417b68",
+   "b6760d2e553a9fca8710b389"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 42,
+  "columns": 5,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 210
+ },
+ {
+  "table": "3CUXEOL3",
+  "plan": [
+   "4cba93966b3587bba7658ed3",
+   "57cf1027e537b2d65f4573cb"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 40,
+  "columns": 5,
+  "corrections": 4,
+  "by_task": {
+   "cea": 4
+  },
+  "cea": 200
+ },
+ {
+  "table": "SB7BFC3I",
+  "plan": [
+   "62298b7750dc82d0e0782d96",
+   "1a68d2e902006eb6751901d8"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 52,
+  "columns": 5,
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
+  "cea": 260
+ },
+ {
+  "table": "XVSJSRJ9",
+  "plan": [
+   "b42973cf26010ecc7740827c",
+   "c788b2a553ceed31c9734de0"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 19,
+  "columns": 8,
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
+  "cea": 152
+ },
+ {
+  "table": "JXCRC4RG",
+  "plan": [
+   "28eef0a2aa266fb7b4b8b0fc",
+   "33b7420686a251a2cb998d8c"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 30,
+  "columns": 7,
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
+  "cea": 210
+ },
+ {
+  "table": "FTSLKFKK",
+  "plan": [
+   "9f9b82ae1404e6d7f3d9e774",
+   "59b157d845db87ef44f0686e"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 25,
+  "columns": 10,
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
+  "cea": 250
+ },
+ {
+  "table": "8JL84VQ4",
+  "plan": [
+   "12333cd38288cd8351d46d3c",
+   "73c6f51b91e991274bda45f7"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 47,
+  "columns": 5,
+  "corrections": 2,
+  "by_task": {
+   "cea": 2
+  },
+  "cea": 235
+ },
+ {
+  "table": "VPKXHAEE",
+  "plan": [
+   "2dd9bf2a31851da207d7bb05",
+   "4f1e5c422a2163c2c3004e74"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 30,
+  "columns": 15,
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
+  "cea": 450
+ },
+ {
+  "table": "PBUF3SZH",
+  "plan": [
+   "e556939dbec85ab1fa7da64e",
+   "cbab4d0a4a627e9db02e998b"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 53,
+  "columns": 3,
+  "corrections": 5,
+  "by_task": {
+   "cea": 5
+  },
+  "cea": 159
+ },
+ {
+  "table": "JB23G0MB",
+  "plan": [
+   "f3f7792f1d57c97edb38b813",
+   "213f9a3b636399678f25cfcf"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 52,
+  "columns": 5,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 260
+ },
+ {
+  "table": "KIPVHPNR",
+  "plan": [
+   "014931d66ccf3ded39d6a058",
+   "85b265c2b1162a793b4ae500"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 102,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 306
+ },
+ {
+  "table": "K9S7ZJI6",
+  "plan": [
+   "a3df601b109bf74a1f9ebd84",
+   "135f35cf697a7ce86318e983"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 36,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 144
+ },
+ {
+  "table": "HGKEBLVU",
+  "plan": [
+   "81d5a49749859c4f341c24d7",
+   "9a423eadac71226c224bdbc6"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 101,
+  "columns": 16,
+  "corrections": 16,
+  "by_task": {
+   "cea": 16
+  },
+  "cea": 1616
+ },
+ {
+  "table": "0IPOZMNW",
+  "plan": [
+   "a9fa84471aa2c61dc4655a34",
+   "9b761910ab9c7a9117980741"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 48,
+  "columns": 6,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 288
+ },
+ {
+  "table": "5WGIQRNW",
+  "plan": [
+   "6dedf83326b0ec8c7ed0b20d",
+   "1a36d3a6c81529220877cd80"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 56,
+  "columns": 5,
+  "corrections": 2,
+  "by_task": {
+   "cea": 2
+  },
+  "cea": 280
+ },
+ {
+  "table": "HNCGD0WZ",
+  "plan": [
+   "ab55c3c0ec467b39838e5b05",
+   "c511564556a4de89b4b95f65"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 78,
+  "columns": 6,
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
+  "cea": 468
+ },
+ {
+  "table": "HXUAM6DT",
+  "plan": [
+   "22e7c017ad95905048287e12",
+   "cc99e3eea6959eef1294fb8e"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 47,
+  "columns": 7,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 329
+ },
+ {
+  "table": "QJIWE8I3",
+  "plan": [
+   "b1afc400cce746742de4bc98",
+   "17b265db69847d9b824e61ab"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 206,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 824
+ },
+ {
+  "table": "I90QYBHG",
+  "plan": [
+   "8b4271a17a9d281da63b0004",
+   "98dbd799086ffdff44c52c83"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 10,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 40
+ },
+ {
+  "table": "WAAJAU2L",
+  "plan": [
+   "490eb7a44e56ad155f87ad80",
+   "e8a2b2192ac30d138634d06b"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 157,
+  "columns": 3,
+  "corrections": 6,
+  "by_task": {
+   "cea": 6
+  },
+  "cea": 471
+ },
+ {
+  "table": "HRW57RA2",
+  "plan": [
+   "f910ff732287495ab6f56ba4",
+   "9ea3444e7958c84c78bde544"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 93,
+  "columns": 6,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 558
+ },
+ {
+  "table": "XYDLQVXL",
+  "plan": [
+   "d070718a0eede81d465cdaa2",
+   "942d52050dc7a4d5e7e555bb"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 123,
+  "columns": 7,
+  "corrections": 18,
+  "by_task": {
+   "cea": 18
+  },
+  "cea": 861
+ },
+ {
+  "table": "LSPOGM2K",
+  "plan": [
+   "a39826dc3166f1148593c37a",
+   "4e4a582e71ae4d597cfce4cb"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 103,
+  "columns": 2,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 206
+ },
+ {
+  "table": "VWHFXWBT",
+  "plan": [
+   "299e68b75605495f34a4398f",
+   "be59a4cda8b0b92e51e3798d"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 362,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 1086
+ },
+ {
+  "table": "SCD3QGCH",
+  "plan": [
+   "75a6de8b71193cf2ed54c586",
+   "d380a5c46c0ae2c73b85ccf6"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 90,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 360
+ },
+ {
+  "table": "TZLZQW9L",
+  "plan": [
+   "5e2a917f9a270567197fa2d6",
+   "57b611a5d6ee547052066fc0"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 51,
+  "columns": 5,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 255
+ },
+ {
+  "table": "SBX4P6V1",
+  "plan": [
+   "a69acc9067ef19cfe3b15d81",
+   "8b9ef36debe51f71172e6711"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 63,
+  "columns": 4,
+  "corrections": 7,
+  "by_task": {
+   "cea": 7
+  },
+  "cea": 252
+ },
+ {
+  "table": "QKQWT7G2",
+  "plan": [
+   "04ff399e1ecd895d1d98fb12",
+   "c98107c1044edc906205b82c"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 46,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 184
+ },
+ {
+  "table": "3TUMDJOB",
+  "plan": [
+   "309495a2bce1ce27e24467d5",
+   "46d92f50bdf713a5f4295f41"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 23,
+  "columns": 6,
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
+  "cea": 138
+ },
+ {
+  "table": "Y4AAWU1S",
+  "plan": [
+   "60cb5eaa8c5d132c7b1c9dec",
+   "7ae433c838ee024786920874"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 77,
+  "columns": 6,
+  "corrections": 2,
+  "by_task": {
+   "cea": 2
+  },
+  "cea": 462
+ },
+ {
+  "table": "OXLJRMKI",
+  "plan": [
+   "8d77136431550bb9f20a7dfe",
+   "e267f91bdeaa1a0bd2e749a3"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 27,
+  "columns": 23,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 621
+ },
+ {
+  "table": "DF3H5MDH",
+  "plan": [
+   "68bd18c25ce32845fb1cf57e",
+   "ba0d51968574515a62839e45"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 47,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 141
+ },
+ {
+  "table": "WSURU6QD",
+  "plan": [
+   "edcd53158dec2d5af91fb30c",
+   "0f6c734c3cb12cdd78596efe"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 159,
+  "columns": 2,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 318
+ },
+ {
+  "table": "9NXUXWL3",
+  "plan": [
+   "63cb46ae45852ad473923346",
+   "128d6cb3b7aa515da10d1b30"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 42,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 126
+ },
+ {
+  "table": "BMICVZIZ",
+  "plan": [
+   "3a692b02d20a53c6539bbc40",
+   "3bca72e7a23be3d949dc639b"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 14,
+  "columns": 7,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 98
+ },
+ {
+  "table": "ST2J7VTG",
+  "plan": [
+   "5f38de9f44a6133ce702f806",
+   "4ce828a6f6124d0b412abd32"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 53,
+  "columns": 5,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 265
+ },
+ {
+  "table": "SGLWT9OH",
+  "plan": [
+   "7c112354f022b8907e399bff",
+   "91e5e5a425af71b7eeb756dd"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 77,
+  "columns": 4,
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
+  "cea": 308
+ },
+ {
+  "table": "QROGJHAU",
+  "plan": [
+   "02276ed311809c2948beda93",
+   "ec31938469c9526ee133af36"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 80,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 240
+ },
+ {
+  "table": "3XBRSVYU",
+  "plan": [
+   "93d7e26bf15151c942db3d5b",
+   "d23bae2038ac79524b8ea613"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 47,
+  "columns": 9,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 423
+ },
+ {
+  "table": "FMHJCUYK",
+  "plan": [
+   "c3075d0b7d18c524562a8e51",
+   "88bafbb6dec9232ad8c4a4f6"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 24,
+  "columns": 5,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 120
+ },
+ {
+  "table": "YXNOUUNP",
+  "plan": [
+   "10ee5ddcd8944354b12cac45",
+   "3394b43aecc214ba208f7b75"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 31,
+  "columns": 6,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 186
+ },
+ {
+  "table": "VF70BGIC",
+  "plan": [
+   "6d9952ec23c5dd0bf81c28a4",
+   "6eb57eb02e1d50455654191d"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 7,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 28
+ },
+ {
+  "table": "4OXBYOKZ",
+  "plan": [
+   "9ea69c9f19b0615e95193607",
+   "56178fb48dadbbab8361d64a"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 4,
+  "columns": 1,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 4
+ },
+ {
+  "table": "CTR2LPCZ",
+  "plan": [
+   "b02e3700891bb97356680913",
+   "9374f4ca6f9d21663317c300"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 5,
+  "columns": 2,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 10
+ },
+ {
+  "table": "EWCZXW9S",
+  "plan": [
+   "fe964eb822c6b89929d30fe0",
+   "97093ecf8cd30d7bcf7497b6"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 8,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 24
+ },
+ {
+  "table": "SSKG6YJU",
+  "plan": [
+   "e6b5b43e1303aae0f3d04fb5",
+   "e90afe27a40a7c42eefce985"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 5,
+  "columns": 2,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 10
+ },
+ {
+  "table": "ZPMGGKP4",
+  "plan": [
+   "7e520c94ec67a31bdc02082f",
+   "80a7dd1e2847394262348314"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 5,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 15
+ },
+ {
+  "table": "KGGX6M3Z",
+  "plan": [
+   "5575375fea845a35a3bde64f",
+   "dc6bd9ef13d02a3314e58995"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 13,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 39
+ },
+ {
+  "table": "BYB8GXGJ",
+  "plan": [
+   "a53222bb2fc151982b872e89",
+   "af83e214716d915fd2f56b11"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 6,
+  "columns": 2,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 12
+ },
+ {
+  "table": "5KYNK9KW",
+  "plan": [
+   "f0c1da8216f54615d5dc9c06",
+   "e7042af52474f593cffe2512"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 4,
+  "columns": 5,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 20
+ },
+ {
+  "table": "W2TOEIBJ",
+  "plan": [
+   "92d27e9f90ecd4fa3e4225a4",
+   "74c261d41761f0808b08c42f"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 8,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 24
+ },
+ {
+  "table": "ANZKKCTE",
+  "plan": [
+   "0c89149954d89cc42ff092a8",
+   "9888c4059191ada6c67935da"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 6,
+  "columns": 2,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 12
+ },
+ {
+  "table": "BRVWIUDA",
+  "plan": [
+   "cd4e61e50f7587b48f84f954",
+   "297dff10fd1b7c49f30b3fd7"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 8,
+  "columns": 2,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 16
+ },
+ {
+  "table": "WRU5I2JH",
+  "plan": [
+   "20a56bb5bb33486486575a55",
+   "ff7f13408904986b90120986"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 4,
+  "columns": 2,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 8
+ },
+ {
+  "table": "HDFBUPBT",
+  "plan": [
+   "9b91cd36a33e3d1f3e7e5b1b",
+   "00158ffff8d77c8d9b51133b"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 7,
+  "columns": 1,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 7
+ },
+ {
+  "table": "L4CJVIKJ",
+  "plan": [
+   "0a53d84f0dd6bb142588f5fe",
+   "f337bb1ae392456c589e8436"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 4,
+  "columns": 5,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 20
+ },
+ {
+  "table": "ZNGZ2ZSZ",
+  "plan": [
+   "065c377b3a17695aa45930a4",
+   "c73bd9bb8bb0bd9dfd3aa98d"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 3,
+  "columns": 2,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 6
+ },
+ {
+  "table": "NNMTGSC7",
+  "plan": [
+   "d5b13b593f365990f247230c",
+   "c7c21d4e158e6bebbd80a358",
+   "4c402f562546a0cd4441cd40"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 14,
+  "columns": 2,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 28
+ },
+ {
+  "table": "7WDH8DRF",
+  "plan": [
+   "e77979f515bc5de20cb5dcde",
+   "b35c144f0d559913a4b62920"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 4,
+  "columns": 2,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 8
+ },
+ {
+  "table": "WFIIIRMG",
+  "plan": [
+   "fab3c8daf1e80bc387f789d8",
+   "d7155ca264de88c5865cb3ee"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 6,
+  "columns": 5,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 30
+ },
+ {
+  "table": "GL3MKQJA",
+  "plan": [
+   "9e3aee16bedc8077b36aadf8",
+   "a07861656c17c9377e922ddd"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 6,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 18
+ },
+ {
+  "table": "QPSQQADT",
+  "plan": [
+   "35e13fa51798b8eb23a9ecd8",
+   "c646987c92a647e3a11d6fc6"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 13,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 39
+ },
+ {
+  "table": "3ZQ8EBVL",
+  "plan": [
+   "687097e065a117f21580b1fd",
+   "b42eb8acbbeac89f62a2ab5e"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 5,
+  "columns": 7,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 35
+ },
+ {
+  "table": "FHZQSAGG",
+  "plan": [
+   "0443d25ceaefe79f24ac39f4",
+   "d7f16e3c53e584c460e44f1e"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 8,
+  "columns": 7,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 56
+ },
+ {
+  "table": "9ZZLTCS1",
+  "plan": [
+   "177a607331d4300f562b8c75",
+   "e9997c82e44d90126fa67798"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 9,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 36
+ },
+ {
+  "table": "JNK2EOUT",
+  "plan": [
+   "37b667873de5947dd549450d",
+   "5aa11264d71f2144ab8fb033"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 8,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 32
+ },
+ {
+  "table": "5TX3VNCS",
+  "plan": [
+   "7cea7f61cb382aa2a6f5ffa6",
+   "59baede3473f44e1eff95605"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 8,
+  "columns": 2,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 16
+ },
+ {
+  "table": "RWLNRMCT",
+  "plan": [
+   "fcb63636427ed99a5a8d3502",
+   "e3787016b25531dbe23dd76a"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 16,
+  "columns": 2,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 32
+ },
+ {
+  "table": "YQWCQRNJ",
+  "plan": [
+   "c21c1c63e80511053e3a8df0",
+   "ba9e25eaaf9d9c8a4e512170"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 7,
+  "columns": 8,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 56
+ },
+ {
+  "table": "UFUSEMUC",
+  "plan": [
+   "334095c89cf69441656fee47",
+   "6e712cff1b38026369273367"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 8,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 24
+ },
+ {
+  "table": "FGJ6RSL8",
+  "plan": [
+   "661304ee3014d03c60629a21",
+   "e3d33626dab5139eac644926"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 4,
+  "columns": 5,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 20
+ },
+ {
+  "table": "XLJK1F7P",
+  "plan": [
+   "7ab6a640d3af25813c6c40ea",
+   "af013d2e5ad5ed72c032477f"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 9,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 27
+ },
+ {
+  "table": "CGXR7AGI",
+  "plan": [
+   "5ee053ef7da9112f0df24e2f",
+   "f17d47113f72250665ae621a"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 9,
+  "columns": 2,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 18
+ },
+ {
+  "table": "GQGZA4ZN",
+  "plan": [
+   "7bf27eb71afec7b49cdfb2fd",
+   "1221247483f776cdc20e0356"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 11,
+  "columns": 5,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 55
+ },
+ {
+  "table": "EWEMCR9S",
+  "plan": [
+   "e7d0ea80a1fdb2591cc314b6",
+   "b843c2cc228caf120e04bb05"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 9,
+  "columns": 2,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 18
+ },
+ {
+  "table": "1GSMXZ6H",
+  "plan": [
+   "b7d5812939db5cd9cd62f7e4",
+   "6474b356c09627a165401dac"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 5,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 20
+ },
+ {
+  "table": "O0JZ7U6D",
+  "plan": [
+   "2cdfe56c4b99a124161d83b6",
+   "ca69cd9e90997f15be537861"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 3,
+  "columns": 7,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 21
+ },
+ {
+  "table": "YRZ3LINE",
+  "plan": [
+   "a5a285495d77b4f5cad6b4a6",
+   "68000ceaf0a33af5a08b7f26"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 7,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 28
+ },
+ {
+  "table": "NLO5S1TY",
+  "plan": [
+   "df0735067c8e59176d3a6f58",
+   "ef8011cd23d588d5aa2f8457"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 10,
+  "columns": 7,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 70
+ },
+ {
+  "table": "BETYZLOJ",
+  "plan": [
+   "d2ca1ad92f14b25cc302787a",
+   "3757c9baeaf1eb9174ac2a8f"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 5,
+  "columns": 7,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 35
+ },
+ {
+  "table": "KUQATED9",
+  "plan": [
+   "c7e2695ffbda6600c8223d0d",
+   "c0d000a5faa2ae6e30d6417d"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 6,
+  "columns": 5,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 30
+ },
+ {
+  "table": "VL978E28",
+  "plan": [
+   "feab4fa7a4b4229aa2262a58",
+   "29728a266c44f316e9a46f9d"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 4,
+  "columns": 9,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 36
+ },
+ {
+  "table": "VZPKIKJN",
+  "plan": [
+   "9455d7aede8377daaa083219",
+   "755bb902e8f894ec3e51b186"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 9,
+  "columns": 5,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 45
+ },
+ {
+  "table": "ELJSOQD6",
+  "plan": [
+   "1e25e5248b0e71da3aaad2ea",
+   "250702f841202477955a1357"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 16,
+  "columns": 2,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 32
+ },
+ {
+  "table": "5OIIONWX",
+  "plan": [
+   "b662e41604d5b91d5c6a02f4",
+   "b3e2f4a2f1e95a7289e091c1"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 18,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 72
+ },
+ {
+  "table": "EKTETVFB",
+  "plan": [
+   "bd97ed5164c6009d288e3ebd",
+   "4ff8ff94db501d5651c8cec9"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 5,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 20
+ },
+ {
+  "table": "PJFZEAHK",
+  "plan": [
+   "1c7befd4262e2b589d060f8c",
+   "b45a0092870591f13d04d34e"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 11,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 44
+ },
+ {
+  "table": "AOYHAV3F",
+  "plan": [
+   "5d2f4f6534fd4fd97e1990ed",
+   "d1faf23a497410d1054cc014"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 9,
+  "columns": 4,
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
+  "cea": 36
+ },
+ {
+  "table": "LYD69EVK",
+  "plan": [
+   "6df2363e8fd0287f9e3c315c",
+   "a783073da072e5af7268ab6c"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 6,
+  "columns": 9,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 54
+ },
+ {
+  "table": "C3GZRZVB",
+  "plan": [
+   "1fe64adbb7717f09c4200cec",
+   "803b32307738d792a4848322"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 4,
+  "columns": 5,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 20
+ },
+ {
+  "table": "YXDYVHV9",
+  "plan": [
+   "efc367fb54f457e1b11008ce",
+   "c0ad0b05517352820e0c4e98"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 4,
+  "columns": 7,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 28
+ },
+ {
+  "table": "QELRVVFQ",
+  "plan": [
+   "3c4f2c12d65f161f77a45622",
+   "788f693a0e9ece9619ae14d9"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 12,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 48
+ },
+ {
+  "table": "XVJPFJRN",
+  "plan": [
+   "7918bc30855ad0d7796ace2b",
+   "c319cd0fe42b7921bebad131"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 6,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 18
+ },
+ {
+  "table": "FKYIKD0O",
+  "plan": [
+   "bbe65ef5d58c7f8805c9ea1a",
+   "656201d8fafbd7161ccbd523"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 11,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 33
+ },
+ {
+  "table": "3CDATONA",
+  "plan": [
+   "c003e0303552d6556b07048a",
+   "e95c91265f9f865926e46565"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 7,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 21
+ },
+ {
+  "table": "9LXXJL9J",
+  "plan": [
+   "f72f94f75dd68d435b8461b4",
+   "3e0b82c317961e24b12a2ffe"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 12,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 48
+ },
+ {
+  "table": "ZJHSWL5H",
+  "plan": [
+   "54374aa338733924872409cb",
+   "af04ef1fc7324db3972d46e4"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 4,
+  "columns": 6,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 24
+ },
+ {
+  "table": "MRAANTUH",
+  "plan": [
+   "80a86519a8a214bcd94f3da2",
+   "90393d40fd6539dbc8131f66"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 8,
+  "columns": 5,
+  "corrections": 3,
+  "by_task": {
+   "cea": 3
+  },
+  "cea": 40
+ },
+ {
+  "table": "ZXBJL6D8",
+  "plan": [
+   "3e51d801409bc5e4dee79879",
+   "b6bd54b1a203327c765c49c8"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 6,
+  "columns": 7,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 42
+ },
+ {
+  "table": "RGPNFHTA",
+  "plan": [
+   "5894ad456a92e8327a41b0a3",
+   "f62521527451d5104eda0ff2"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 8,
+  "columns": 9,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 72
+ },
+ {
+  "table": "WTPGDRB4",
+  "plan": [
+   "a3a6b57b65dbc43cea0f68ef",
+   "1b6f68d2ce76d56f206459f6"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 5,
+  "columns": 10,
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
+  "cea": 50
+ },
+ {
+  "table": "UKHHS4WO",
+  "plan": [
+   "47c9d575fb9b148cd30f4f12",
+   "339e41d3dce7ddabb9289518"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 11,
+  "columns": 2,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 22
+ },
+ {
+  "table": "F5U068D3",
+  "plan": [
+   "6127a9b338764e5085af6b98",
+   "d8ec2f088016b2cb47b627fa"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 6,
+  "columns": 2,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 12
+ },
+ {
+  "table": "JOWGB8WR",
+  "plan": [
+   "ca1940935d4ad16971d15bf9",
+   "c51953bb048d2815a1435c06"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 8,
+  "columns": 5,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 40
+ },
+ {
+  "table": "0UK9EKWK",
+  "plan": [
+   "13c0e72011f890a5911f73ef",
+   "4187666a264f2934401c2e70"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 6,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 24
+ },
+ {
+  "table": "RCV7RIKJ",
+  "plan": [
+   "5dcf6eadfb7fd4c748b869fe",
+   "daeac0962af4053469b5a76f"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 6,
+  "columns": 5,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 30
+ },
+ {
+  "table": "08I6NXBE",
+  "plan": [
+   "88667de0514d43df28737606",
+   "5c0ff1c99a3f2332a4894e99"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 4,
+  "columns": 5,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 20
+ },
+ {
+  "table": "37XXXFKT",
+  "plan": [
+   "67b9054f3928255d5fdb6504",
+   "f5b488b6ab0beb683fa92549"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 16,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 48
+ },
+ {
+  "table": "T5RYCNF4",
+  "plan": [
+   "0eee11ee1292b05aea0dc146",
+   "c322f59ac53cfebced3eb2fb"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 4,
+  "columns": 16,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 64
+ },
+ {
+  "table": "OTO3561J",
+  "plan": [
+   "05978b9e6e39f33da63c5d70",
+   "f406e09da32f703b59376371"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 10,
+  "columns": 2,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 20
+ },
+ {
+  "table": "IW5O7RJ9",
+  "plan": [
+   "e39bf48ff1ec7f628908b9d1",
+   "14b140d3cc32a94ee53763a0"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 11,
+  "columns": 4,
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
+  "cea": 44
+ },
+ {
+  "table": "0LGW6GQZ",
+  "plan": [
+   "5c85c2af543d8f501d1d48d8",
+   "10ad0d9659e18ac175325828"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 8,
+  "columns": 5,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 40
+ },
+ {
+  "table": "QIJIRDBL",
+  "plan": [
+   "e7fc7b6771539a50313ef22a",
+   "aa94352eed37131c39ba72b9"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 4,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 12
+ },
+ {
+  "table": "OKRMWNP2",
+  "plan": [
+   "9d477a3837e39622fe4f2031",
+   "90068304f09b27e9b7b918a8"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 17,
+  "columns": 2,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 34
+ },
+ {
+  "table": "3Q8EWEKI",
+  "plan": [
+   "106cdb918fe08bc2c591d897",
+   "b5acea318fa5763765bbca1b"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 10,
+  "columns": 5,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 50
+ },
+ {
+  "table": "OKTUTX8R",
+  "plan": [
+   "d2678db3a3441d8a300ab3e8",
+   "61a9bc61b3e322d8fad883a7"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 7,
+  "columns": 6,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 42
+ },
+ {
+  "table": "PGEMEMMR",
+  "plan": [
+   "e9500cd3caf535bea2cdd4a0",
+   "232d04e1fa0536a462681b9a"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 21,
+  "columns": 2,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 42
+ },
+ {
+  "table": "YFW7TU9N",
+  "plan": [
+   "c21055add6c870315eabdc44",
+   "0c25f21e00957ab5430ae651"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 10,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 40
+ },
+ {
+  "table": "ECLFO136",
+  "plan": [
+   "e477ff9ad126238764088c1a",
+   "e16b09ec0167f8a435eb823b"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 16,
+  "columns": 6,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 96
+ },
+ {
+  "table": "KBSQU4ID",
+  "plan": [
+   "61202d21d3cc50096ca81ca6",
+   "44570f2af26b3d7afed1fd81"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 18,
+  "columns": 7,
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
+  "cea": 126
+ },
+ {
+  "table": "1LEXGSF7",
+  "plan": [
+   "8d5ade1a545dde2e7d911090",
+   "afe15328a79a3d55dd1ff387"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 5,
+  "columns": 25,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 125
+ },
+ {
+  "table": "L1IFQA30",
+  "plan": [
+   "d8977ae69f16a25eb73b613d",
+   "09a23364b4efaff902164bf7"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 5,
+  "columns": 6,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 30
+ },
+ {
+  "table": "WHAUA18U",
+  "plan": [
+   "ec3c6923b1097af35cc98d6b",
+   "da0de1960307a98760f6bf87"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 6,
+  "columns": 12,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 72
+ },
+ {
+  "table": "FEGMBLMB",
+  "plan": [
+   "654b1ca4755f212308550f67",
+   "dde1b20994ca9333ebf587b0"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 12,
+  "columns": 7,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 84
+ },
+ {
+  "table": "WMXJTPUX",
+  "plan": [
+   "5f21e95ed2547f2af6fceaed",
+   "0e827971f27b2314b5fb0f98"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 16,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 64
+ },
+ {
+  "table": "WQUPOVYP",
+  "plan": [
+   "6661961d9ec046a491439564",
+   "a9658d6f90268388deb756d7"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 16,
+  "columns": 5,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 80
+ },
+ {
+  "table": "EI7MAUL1",
+  "plan": [
+   "1dbccb3d54dac0dea37c13d1",
+   "37787f8ceb46f2a0e011a176"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 19,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 57
+ },
+ {
+  "table": "YTWA0M7E",
+  "plan": [
+   "9350a82cdd744e58f3954053",
+   "7c84ead85fae993e369d18c4"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 4,
+  "columns": 14,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 56
+ },
+ {
+  "table": "H1NRNBNT",
+  "plan": [
+   "7f80802e3b70b491da045fbc",
+   "064a57340a7ed93dcb59e213"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 14,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 42
+ },
+ {
+  "table": "J0E9RHHO",
+  "plan": [
+   "c4001f7f1003d842b01e8a0e",
+   "88d18b0e8944e497217e6f1f"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 8,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 24
+ },
+ {
+  "table": "UVQV89I2",
+  "plan": [
+   "d9954dc9c52b9bf3083efad4",
+   "768b2d8459dab93130672642"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 8,
+  "columns": 3,
+  "corrections": 3,
+  "by_task": {
+   "cea": 3
+  },
+  "cea": 24
+ },
+ {
+  "table": "BPCFI2TK",
+  "plan": [
+   "36636160b1ec2e890a28a2f1",
+   "b962fe6bb323407b7abac972"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 4,
+  "columns": 5,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 20
+ },
+ {
+  "table": "KI0VVGWQ",
+  "plan": [
+   "d74ce8f589ee884742137813",
+   "2d37074f049ae6f2bb1db066"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 16,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 48
+ },
+ {
+  "table": "3IBSVEE1",
+  "plan": [
+   "07aec3468ee0927a67a3c164",
+   "cc42f4cbb83e30517dc77518"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 13,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 39
+ },
+ {
+  "table": "3LX1NAYL",
+  "plan": [
+   "3b31bd3dbc8809734a232947",
+   "63f97d4ed07df12612f1d23d"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 13,
+  "columns": 5,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 65
+ },
+ {
+  "table": "SR1QSRIK",
+  "plan": [
+   "9e604e06186d2e42c724f390",
+   "876b4484c90e7cee9d2a1378"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 10,
+  "columns": 17,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 170
+ },
+ {
+  "table": "RWPPMINX",
+  "plan": [
+   "e20f15f2be8d41bb15a9a96f",
+   "0895b675d6a18b90efce2d34"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 8,
+  "columns": 2,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 16
+ },
+ {
+  "table": "YYSXDYDB",
+  "plan": [
+   "c1d315dbd004611177456cf7",
+   "ce0c1db6dfcb3c2a1dab19cb"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 9,
+  "columns": 4,
+  "corrections": 2,
+  "by_task": {
+   "cea": 2
+  },
+  "cea": 36
+ },
+ {
+  "table": "DBBZHORL",
+  "plan": [
+   "786584d24fe54c38bbad818d",
+   "825939eb6abc44f20a3071d9"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 12,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 48
+ },
+ {
+  "table": "5DXI9QAB",
+  "plan": [
+   "b13923eb30c35a7867f6daf7",
+   "1c1d1a2f4c70722e3056d81f"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 22,
+  "columns": 2,
+  "corrections": 3,
+  "by_task": {
+   "cea": 3
+  },
+  "cea": 44
+ },
+ {
+  "table": "HVS8SWNS",
+  "plan": [
+   "b53fd525fe2211580cdc3cf2",
+   "de6dedab3746014cbe15c1e9"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 21,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 63
+ },
+ {
+  "table": "RRNGGDUO",
+  "plan": [
+   "1c4ce5850da12fd63142d8ae",
+   "3d2df7aa3ec457c70d792d22"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 13,
+  "columns": 11,
+  "corrections": 4,
+  "by_task": {
+   "cea": 4
+  },
+  "cea": 143
+ },
+ {
+  "table": "VEHMWW83",
+  "plan": [
+   "98ab26c41ad54d5589bd4c51",
+   "917075fcaf439ae58fe2ef4f"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 10,
+  "columns": 13,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 130
+ },
+ {
+  "table": "NAXPEEU3",
+  "plan": [
+   "4cb3bb12e2390bb885cc1d2b",
+   "026ea7b2d079aacd210487d0"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 9,
+  "columns": 13,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 117
+ },
+ {
+  "table": "OJXJAT2Z",
+  "plan": [
+   "7d2a1c5558db14813ec4ace5",
+   "27fe1c4d916081519b646d4a"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 16,
+  "columns": 7,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 112
+ },
+ {
+  "table": "QNZOHNDU",
+  "plan": [
+   "210ef3fa972cfd79c4493588",
+   "ed37b3e7600ef873c7e720b6"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 10,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 40
+ },
+ {
+  "table": "S9KGW9LJ",
+  "plan": [
+   "1f6169b62a2fb51a795a27f0",
+   "acf8b1dafeb25fb87233a3ac"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 16,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 48
+ },
+ {
+  "table": "LMVV3AH0",
+  "plan": [
+   "4bd7124c809455912affc92d",
+   "dee07b946b3fda927489ebf4",
+   "e789a7eadd6b41fae4d62bf7"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 15,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 60
+ },
+ {
+  "table": "KQH8U8RR",
+  "plan": [
+   "06c3ec465294284c6f647ff9",
+   "839f042c20f73a0bae63875a"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 4,
+  "columns": 4,
+  "corrections": 4,
+  "by_task": {
+   "cea": 4
+  },
+  "cea": 16
+ },
+ {
+  "table": "AGZBDSDC",
+  "plan": [
+   "cf4d9f04603c0df158872e8b",
+   "f2448d029b60ea372cd3f77e"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 32,
+  "columns": 3,
+  "corrections": 2,
+  "by_task": {
+   "cea": 2
+  },
+  "cea": 96
+ },
+ {
+  "table": "KKHSXVHA",
+  "plan": [
+   "8ab9777c257724084c079c61",
+   "a7198681c6994a874a5b95eb"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 24,
+  "columns": 6,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 144
+ },
+ {
+  "table": "QRNNHQSJ",
+  "plan": [
+   "129d6fdedb2454c22beed0fa",
+   "3883ddc5406b3d1907a28123"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 42,
+  "columns": 2,
+  "corrections": 7,
+  "by_task": {
+   "cea": 7
+  },
+  "cea": 84
+ },
+ {
+  "table": "QKS9R05V",
+  "plan": [
+   "025570a8d4ed03c7d8fb2665",
+   "aef47bb38e6fb9b1ec33b19a"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 31,
+  "columns": 6,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 186
+ },
+ {
+  "table": "XPMHIJCI",
+  "plan": [
+   "073786655b3f257d71b51680",
+   "8dd1826793e29a3efedf07fe"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 17,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 68
+ },
+ {
+  "table": "LGDCDSUU",
+  "plan": [
+   "87be33a1d8eaf6486e6867af",
+   "d40faa4ea885d74ffd675131"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 10,
+  "columns": 8,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 80
+ },
+ {
+  "table": "FYRRSJR7",
+  "plan": [
+   "df1ab459cac337e1a349efd4",
+   "fe938956ab7a0e7e66509dcd"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 8,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 32
+ },
+ {
+  "table": "COF9DCH3",
+  "plan": [
+   "112d9a5abcb6a2bdb015c8f8",
+   "8feea3b72fe9a11fdd2972d8"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 14,
+  "columns": 6,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 84
+ },
+ {
+  "table": "L3WJA9AO",
+  "plan": [
+   "3f85602fec352f2c8aa0ae71",
+   "b566157c89c98eb37997b9cb"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 14,
+  "columns": 5,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 70
+ },
+ {
+  "table": "VFB7VFLH",
+  "plan": [
+   "40c4f22448094a941ce6ad24",
+   "35983d455828bbcb67f90fba"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 14,
+  "columns": 6,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 84
+ },
+ {
+  "table": "FJPKIGUP",
+  "plan": [
+   "9a02919f4484f6b39bbc3a27",
+   "5192682ea779a9299a4f52d7"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 33,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 99
+ },
+ {
+  "table": "FZZX5RKD",
+  "plan": [
+   "fa3b0ef1768c336afd23ac1d",
+   "5ae7c882b45a8a4d0abf6abf"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 20,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 80
+ },
+ {
+  "table": "0TR6GUQB",
+  "plan": [
+   "0b46cc0c052899af8c5e19ec",
+   "bde089fe43400e3f1891d55e"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 13,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 52
+ },
+ {
+  "table": "GQWUYKC8",
+  "plan": [
+   "75913d93261df5456ecfaa50",
+   "7f195a318b7a0a5c06e80bad"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 10,
+  "columns": 6,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 60
+ },
+ {
+  "table": "MY16S2MP",
+  "plan": [
+   "ac1e248f1a3b519c76ac3371",
+   "cc2975731eef4ee696cb1c79"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 15,
+  "columns": 13,
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
+  "cea": 195
+ },
+ {
+  "table": "HXTOVYDV",
+  "plan": [
+   "8eb821f5b0fdd44521b8ab85",
+   "84f1a9677eca20f7c625e5f1"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 28,
+  "columns": 3,
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
+  "cea": 84
+ },
+ {
+  "table": "OUSRLRD0",
+  "plan": [
+   "7440ecfed97add38d776d275",
+   "2903d116e2617a4406f30d9f"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 18,
+  "columns": 11,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 198
+ },
+ {
+  "table": "PBZF5OHU",
+  "plan": [
+   "bfcf300da6865701dda9b971",
+   "634773e69bd2d24d2f748e18"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 13,
+  "columns": 5,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 65
+ },
+ {
+  "table": "084828FD",
+  "plan": [
+   "e2fb7fa7fb297edadae1c298",
+   "861d08492584e16055b74be5"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 11,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 44
+ },
+ {
+  "table": "QVC5C1ER",
+  "plan": [
+   "0056de3332e83f5683454fcf",
+   "83090a48d9bcc07af03564d5"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 48,
+  "columns": 2,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 96
+ },
+ {
+  "table": "JR5F3UQA",
+  "plan": [
+   "8dcd4c8d4f451af31ef46336",
+   "1c2c3c2209f151de13299c12"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 21,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 84
+ },
+ {
+  "table": "ZGNPIGCP",
+  "plan": [
+   "07d9c9b764c5bd20844bd418",
+   "d9f996d94950986a32e88de0"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 27,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 108
+ },
+ {
+  "table": "DFMUWFVR",
+  "plan": [
+   "42615c293526c5ef155a8b6f",
+   "c9b30b24b0b66712bb5294b2"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 36,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 108
+ },
+ {
+  "table": "VBE6MFAU",
+  "plan": [
+   "aae4a919c800bb61391f53d3",
+   "ca409dde5941e2de42b309f6"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 13,
+  "columns": 6,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 78
+ },
+ {
+  "table": "8RCUWEB4",
+  "plan": [
+   "ab6299745bf6146cdd6b649b",
+   "742e218e4d30ea65dac13fbc"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 17,
+  "columns": 7,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 119
+ },
+ {
+  "table": "ZQUYWYRS",
+  "plan": [
+   "8584b9a7f756e3ed2b3625a3",
+   "cea31d1dd84874b7474d271d"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 16,
+  "columns": 15,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 240
+ },
+ {
+  "table": "RAPYU4MY",
+  "plan": [
+   "f289ed4b2d0a6883986d1ce4",
+   "8c366ed9c9fe4bfd99ddc26c"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 22,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 88
+ },
+ {
+  "table": "KKF4YBQY",
+  "plan": [
+   "98ca44fe328cb54a4ee78461",
+   "527b27c2e9e48fe1444f4f95"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 19,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 76
+ },
+ {
+  "table": "XKMIGQHJ",
+  "plan": [
+   "a6fffd121d7b43d1f4d49f24",
+   "e4f9df2f6645fb91e13bcc3d"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 43,
+  "columns": 5,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 215
+ },
+ {
+  "table": "0CFZQXJQ",
+  "plan": [
+   "974ebddf6e3d817d31a2dfcc",
+   "9dba0e32c8308731e8371bf4"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 10,
+  "columns": 4,
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
+  "cea": 40
+ },
+ {
+  "table": "CWBLNH6X",
+  "plan": [
+   "833dc622d7043d87322086fd",
+   "e165aae528123b296c2dbede"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 7,
+  "columns": 5,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 35
+ },
+ {
+  "table": "PNANZE98",
+  "plan": [
+   "bfc10a71973cac5bbc2c1355",
+   "1372c8d366233090f4d59d45"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 51,
+  "columns": 5,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 255
+ },
+ {
+  "table": "R08NHFHH",
+  "plan": [
+   "178fb6939ba7b09766738241",
+   "003280e793201d69c4548068"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 32,
+  "columns": 4,
+  "corrections": 4,
+  "by_task": {
+   "cea": 4
+  },
+  "cea": 128
+ },
+ {
+  "table": "1NVJHX5U",
+  "plan": [
+   "66a4aed2250cfc87dab562d9",
+   "51ebf267a3d7d8e90582d85f"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 18,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 72
+ },
+ {
+  "table": "TSYZ3VS8",
+  "plan": [
+   "ca4f64caf41a21e68132f2c1",
+   "0b9fd62026d14c4ec3485418"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 33,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 99
+ },
+ {
+  "table": "IU4ZCAKT",
+  "plan": [
+   "87b45491dfa1bd49fa4f3e4b",
+   "32e826837288f64923d44c39"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 20,
+  "columns": 9,
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
+  "cea": 180
+ },
+ {
+  "table": "JJLSXZTT",
+  "plan": [
+   "eb3f7f8f1b0da3be4a714ccf",
+   "150019aa5315cf22f1535718"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 51,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 153
+ },
+ {
+  "table": "5ZMJKMDS",
+  "plan": [
+   "7b83805d95911693a0e41609",
+   "ce847b4393939705c7a2888e"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 27,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 108
+ },
+ {
+  "table": "BUQBTFMV",
+  "plan": [
+   "46303873354e496f0d9846ea",
+   "4a3a134f80b3ee738c6244f7"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 20,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 60
+ },
+ {
+  "table": "KGWIPPF9",
+  "plan": [
+   "290b08dc859c99889712839f",
+   "5ad70f234714b7463050c866"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 34,
+  "columns": 4,
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
+  "cea": 136
+ },
+ {
+  "table": "38XUJYRP",
+  "plan": [
+   "b3d0ae40b2fe3d6411453bcf",
+   "c89df8092a40c1167f4718b4"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 52,
+  "columns": 4,
+  "corrections": 11,
+  "by_task": {
+   "cea": 11
+  },
+  "cea": 208
+ },
+ {
+  "table": "NVCSJU8R",
+  "plan": [
+   "dc21f9bcde54090e09395814",
+   "9f9ab55d650447a037ddac71"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 20,
+  "columns": 9,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 180
+ },
+ {
+  "table": "BOWK0JHB",
+  "plan": [
+   "9fa6a6fcb4eb0fdbb13258a4",
+   "f5470b907fe31daded1b99e2"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 20,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 80
+ },
+ {
+  "table": "PFHGUGYB",
+  "plan": [
+   "4e15eed02ff7a4285d81d78f",
+   "4d6087490f45a9e79f73ddb6"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 38,
+  "columns": 7,
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
+  "cea": 266
+ },
+ {
+  "table": "AIHBQMXR",
+  "plan": [
+   "9795fde0404555bd5a8602c8",
+   "bee2c943c118cf94994ea697"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 31,
+  "columns": 6,
+  "corrections": 5,
+  "by_task": {
+   "cea": 5
+  },
+  "cea": 186
+ },
+ {
+  "table": "L2S1GXYV",
+  "plan": [
+   "dae612f5507e073a9edb911c",
+   "81917f165537bd331d069a34"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 10,
+  "columns": 7,
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
+  "cea": 70
+ },
+ {
+  "table": "GHQKGDMS",
+  "plan": [
+   "0120bfad9e2b637124edd916",
+   "3ce8106ee373c152add1f79a"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 38,
+  "columns": 8,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 304
+ },
+ {
+  "table": "VY3BGGB4",
+  "plan": [
+   "afdcb258454d5bedf3503e9e",
+   "4ed7319cb14c556c5d303928"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 23,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 92
+ },
+ {
+  "table": "1CZLH3GT",
+  "plan": [
+   "578747389250f022ef0a2fc5",
+   "7fadaa18cd37f4c02dd6ceb0"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 41,
+  "columns": 7,
+  "corrections": 2,
+  "by_task": {
+   "cea": 2
+  },
+  "cea": 287
+ },
+ {
+  "table": "DVGSQWX3",
+  "plan": [
+   "91469d512afb3772dc45c436",
+   "6be9feee05cfa64c9eeca275"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 32,
+  "columns": 7,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 224
+ },
+ {
+  "table": "RLPQZ5AH",
+  "plan": [
+   "14bba5b790749a5b09066d07",
+   "dae9af0db4dcf03d61eeb470"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 69,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 276
+ },
+ {
+  "table": "HH6KDCYS",
+  "plan": [
+   "1349b903f7ffd3793217b21c",
+   "41e2b16d29d5d80e4ef328ae"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 58,
+  "columns": 4,
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
+  "cea": 232
+ },
+ {
+  "table": "XZ6B0FUB",
+  "plan": [
+   "34d74f662dfe7c260cf6c5e0",
+   "0d6d1ad039972ebbf739fe08"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 19,
+  "columns": 2,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 38
+ },
+ {
+  "table": "GD5776X4",
+  "plan": [
+   "c532ff9fa87c04e3ddaf916c",
+   "f7796e6b0e48c774b8d89f4e"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 65,
+  "columns": 3,
+  "corrections": 2,
+  "by_task": {
+   "cea": 2
+  },
+  "cea": 195
+ },
+ {
+  "table": "EAAU4CZJ",
+  "plan": [
+   "1fe76044d2056d3ca2bd1231",
+   "361387f9bf098a86c7d53d04"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 500,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 1500
+ },
+ {
+  "table": "GEDUSQT2",
+  "plan": [
+   "514080ae37699a0ad95385db",
+   "2abd73ff84b9acca8b88fa8e"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 29,
+  "columns": 7,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 203
+ },
+ {
+  "table": "NFBMR8H5",
+  "plan": [
+   "978290f5117dab5e449ff670",
+   "9b981d28b704a722d38b2d85"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 109,
+  "columns": 4,
+  "corrections": 7,
+  "by_task": {
+   "cea": 7
+  },
+  "cea": 436
+ },
+ {
+  "table": "RV1LDKXA",
+  "plan": [
+   "706aa105394ab1a973a970ab",
+   "046467e3ef41a283ef531f46"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 13,
+  "columns": 2,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 26
+ },
+ {
+  "table": "VVXMUEAW",
+  "plan": [
+   "ba5a7c8cad84872de8cf6471",
+   "135d056849a7f089397eeabc"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 44,
+  "columns": 12,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 528
+ },
+ {
+  "table": "IKOZIIYU",
+  "plan": [
+   "877b4a757f4c43e9519215bf",
+   "6fc60c3e517039ddc13ec216"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 999,
+  "columns": 6,
+  "corrections": 4,
+  "by_task": {
+   "cea": 4
+  },
+  "cea": 5994
+ },
+ {
+  "table": "GNJOTAT8",
+  "plan": [
+   "0cb838baef9b02bb7de045a3",
+   "2040e5bee0b0982a02984b83"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 47,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 188
+ },
+ {
+  "table": "BKBHKPAI",
+  "plan": [
+   "fbe23045b19f7b4bd63eb2bc",
+   "be6f3799c2e3c7fd3256f6f3"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 63,
+  "columns": 7,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 441
+ },
+ {
+  "table": "XRBCKAAZ",
+  "plan": [
+   "62c9be8e4a1752fa54c694e1",
+   "61b72ccec7a979f0053ba6cf"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 53,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 159
+ },
+ {
+  "table": "ETA0JBWF",
+  "plan": [
+   "ff4adde9840178bb68e1ebf5",
+   "84320a391949a42f03aaad51"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 76,
+  "columns": 10,
+  "corrections": 3,
+  "by_task": {
+   "cea": 3
+  },
+  "cea": 760
+ },
+ {
+  "table": "YQ7B4VZF",
+  "plan": [
+   "8f570ca74cbba0d86409a2d2",
+   "5a0a833254b2916b6cf404b1"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 157,
+  "columns": 5,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 785
+ },
+ {
+  "table": "AASOU6PE",
+  "plan": [
+   "78e15ca8eef6dd6158b489bf",
+   "604e75177077c0be20e3e46f"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 56,
+  "columns": 4,
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
+  "cea": 224
+ },
+ {
+  "table": "BXN59RBF",
+  "plan": [
+   "ca197e780b10a699f11b1c01",
+   "1d69421e95cecaf9537895a2"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 145,
+  "columns": 4,
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
+  "cea": 580
+ },
+ {
+  "table": "DH6O0FDG",
+  "plan": [
+   "5607d4c5c8454724bcecd99b",
+   "912b5215a907317774af143e"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 53,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 212
+ },
+ {
+  "table": "Y7RKX3NM",
+  "plan": [
+   "95509c47c8286127333d8ab9",
+   "8c3c512ba0e52e0b62d4b911"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 76,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 228
+ },
+ {
+  "table": "ZTVUIA4I",
+  "plan": [
+   "877f4eaf322faf5a9b04c952",
+   "53b025130ec2a0762c068a8a"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 61,
+  "columns": 6,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 366
+ },
+ {
+  "table": "9GHDCO2U",
+  "plan": [
+   "51babd5aa6bdb1ca46ed04df",
+   "fc54def20d3a7cf3b0cde64a"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 67,
+  "columns": 5,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 335
+ },
+ {
+  "table": "IRQ9Y6RW",
+  "plan": [
+   "ba8fad429bb7b0afd1cb5d8b",
+   "cb7d3ba2b8bd027049f270f5"
+  ],
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 37,
+  "columns": 6,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 222
+ }
 ]

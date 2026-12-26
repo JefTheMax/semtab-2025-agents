@@ -1,128 +1,137 @@
-import hashlib
+"""Оркестратор не читает эталонных ответов. Публикуются полные и первичные аннотации."""
+
+import csv
 import json
 import time
-from collections import defaultdict
+from collections import Counter, defaultdict
 from pathlib import Path
 
-from src.agents.annotator import plan
-from src.agents.reviewer import audit, resolve_weakness, revise
+from src.agents import schema, secu
+from src.agents.annotator import Session
 from src.export import export
-from src.tasks.cea import column_profile, rank, weakness
-from src.tasks.cpa import relation
-from src.tasks.cta import classify
+from src.preprocessing import fix_spelling, spelling_dictionary
+from src.tasks.cve import CVEIndex
 from src.tools.search import Index
 from src.tools.sparql import LocalGraph
-from src.usage import summarize
 
 
 def tables(track):
-    for path in sorted((Path("data/prepared") / track).glob("*.json")):
-        yield json.loads(path.read_text("utf8"))
+    if track == "secu_test":
+        from scripts.secu_test import inputs
+
+        yield from inputs()
+        return
+    folder = Path("data/prepared")
+    if track == "mammotab":
+        with open("data/mammotab_sample.csv") as fp:
+            paths = [
+                folder / "stratified" / (row["table"] + ".json")
+                for row in csv.DictReader(fp)
+            ]
+    else:
+        paths = sorted((folder / track).glob("*.json"))
+    for p in paths:
+        yield json.loads(p.read_text("utf8"))
 
 
-def plans(model, track):
-    folder = Path("results/cache") / track
-    folder.mkdir(parents=True, exist_ok=True)
-    for table in tables(track):
-        dest = folder / (table["name"] + ".json")
-        if dest.exists():
-            continue
-        result = plan(model, table)
-        dest.write_text(json.dumps(result), encoding="utf8")
-        print(track, table["name"], result["action"], flush=True)
-
-
-def annotate(model, track):
+def annotate(model, track, fresh=True):
     start = time.monotonic()
-    index = Index(
-        LocalGraph(
-            model.cfg["graphs"]["wikidata" if track == "mammotab" else "sepses"]
-        ),
-        track,
+    session = Session(model, track, fresh)
+    graph = LocalGraph(
+        model.cfg["graphs"]["wikidata" if track == "mammotab" else "sepses"]
     )
-    output = defaultdict(list)
-    usage = []
-    log = []
+    index = Index(graph, track)
     targets = defaultdict(list)
-    if track == "secu_table":
-        for name, col, row in json.loads(Path("data/targets/cea.json").read_text()):
-            targets[name].append((int(row) - 1, int(col)))
-    for table in tables(track):
-        name = table["name"]
-        folder = Path("results/cache") / track
-        decision = json.loads((folder / (name + ".json")).read_text())
-        usage.append(decision)
-        tool = decision["action"]
-        rows, headers = table["rows"], table["headers"]
-        file = name + ".csv"
-        items = []
-        sample = None
-        if track == "secu_table":
-            for i, j in targets[name]:
-                row = rows[i]
-                first, match, code = weakness(index, headers, row, tool)
-                items.append((i, j, first, match, code))
-                if first and (not sample or (match and match != code)):
-                    sample = (" | ".join(row)[:110], first)
-            for j, h in enumerate(headers):
-                cls = classify(h, index)
-                if cls[0]:
-                    output["cta"].append([file, j, *cls])
-                if j:
-                    rel = relation(h, index)
-                    if rel[0]:
-                        output["cpa"].append([file, 0, j, *rel])
+    if track != "mammotab":
+        ontology = schema.Ontology(graph)
+        if track == "secu_test":
+            cve = CVEIndex(LocalGraph("graphs/sepses/cve"))
+            dictionary = spelling_dictionary()
         else:
-            profile = column_profile(index, rows)
-            for i, row in enumerate(rows):
-                for j, text in enumerate(row):
-                    context = " ".join(row[:j] + row[j + 1 :])[:180]
-                    first = rank(index, text, context, tool, classes=profile.get(j))
-                    items.append((i, j, text, context, first))
-                    if first[0] != "NIL" and not sample:
-                        sample = (" | ".join(row), first[0])
-        review_file = folder / (name + ".review.json")
-        # Если изменился кандидат, пересмотр старого решения обязателен.
-        evidence = [sample, index.items[sample[1]]] if sample else rows[0]
-        provenance = json.dumps(
-            [model.cfg, model.prompts["reviewer"], evidence], sort_keys=True
-        )
-        signature = hashlib.sha256(provenance.encode()).hexdigest()
-        review = json.loads(review_file.read_text()) if review_file.exists() else {}
-        if review.get("signature") != signature:
-            review = (
-                audit(model, index, sample)
-                if sample
-                else model.choose(
-                    "reviewer", "No exact link. Row: " + " | ".join(rows[0])[:120], "AR"
-                )
+            for name, col, row in json.loads(Path("data/targets/cea.json").read_text()):
+                targets[name].append((int(row) - 1, int(col)))
+    logs = []
+    tasks = ["cea"] if track == "mammotab" else ["cea", "cta", "cpa"]
+    result = {task: [] for task in tasks}
+    initial = {task: [] for task in tasks}
+    for t in tables(track):
+        name = session.table = t["name"]
+        pos = len(session.trace)
+        before = defaultdict(list)
+        out = defaultdict(list)
+        cleaned = 0
+        if track == "mammotab":
+            from src.agents.mammo import annotate_cells
+
+            plan = annotate_cells(session, index, t, out, before)
+            family = "Wikidata"
+        else:
+            family = (
+                "CVE"
+                if "Votes" in t["headers"]
+                or any(r and r[0].startswith("CVE-") for r in t["rows"][:5])
+                else "CWE"
             )
-            review["signature"] = signature
-            review_file.write_text(json.dumps(review))
-        usage.append(review)
-        mode = review["action"]
-        changed = 0
-        for i, j, a, b, c in items:
-            if track == "mammotab":
-                q, label = revise(index, a, b, tool, c, mode, profile.get(j))
-                changed += q != c[0]
-            else:
-                q = resolve_weakness(a, b, c, mode)
-                changed += q != a
-                if not q:
-                    continue
-                label = q.split("/")[-1] + " applicable platform"
-            output["cea"].append([file, i, j, q, label])
-        log.append(dict(table=name, tool=tool, review=mode, corrections=changed))
-        print(name, tool, mode, changed, flush=True)
-    for task, records in output.items():
-        export(Path("results") / track, task, records)
-    summary = summarize(usage)
-    summary.update(
+            if track == "secu_test":
+                cleaned = fix_spelling(t, dictionary)
+            coords = (
+                targets[name]
+                if track == "secu_table"
+                else enumerate([0] * len(t["rows"]))
+            )
+            plan = secu.annotate(
+                session,
+                t,
+                cve if family == "CVE" else index,
+                ontology,
+                family,
+                coords,
+                out,
+                before,
+            )
+            schema.annotate(session, ontology, t, family, out, before)
+        for task in tasks:
+            result[task].extend([name + ".csv", *r] for r in out[task])
+            if track != "secu_test":
+                initial[task].extend([name + ".csv", *r] for r in before[task])
+        changes = Counter(
+            r["task"] for r in session.trace[pos:] if r["before"] != r["after"]
+        )
+        logs.append(
+            dict(
+                table=name,
+                plan=plan,
+                cleaned=cleaned,
+                family=family,
+                rows=len(t["rows"]),
+                columns=len(t["headers"]),
+                corrections=sum(changes.values()),
+                by_task=changes,
+                **{k: len(out[k]) for k in tasks},
+            )
+        )
+        if len(logs) % 25 == 0 or len(logs) < 3:
+            print(
+                track,
+                len(logs),
+                "queries",
+                len(session.calls),
+                "seconds",
+                round(time.monotonic() - start, 2),
+                flush=True,
+            )
+    assert len(logs) == {"mammotab": 500, "secu_table": 76, "secu_test": 1478}[track]
+    for task in tasks:
+        export(session.folder, task, result[task])
+        if track != "secu_test":
+            export(session.folder / "before", task, initial[task])
+    (session.folder / "decisions.json").write_text(json.dumps(logs, indent=1))
+    stats = session.save()
+    stats.update(
         model=model.cfg["model"],
-        tables=len(log),
-        corrections=sum(x["corrections"] for x in log),
-        stage_seconds=time.monotonic() - start,
+        tables=len(logs),
+        corrections=sum(r["corrections"] for r in logs),
+        elapsed_seconds=time.monotonic() - start,
     )
-    Path(f"results/{track}/decisions.json").write_text(json.dumps(log, indent=2))
-    return summary
+    (session.folder / "usage.json").write_text(json.dumps(stats, indent=2))
+    return stats

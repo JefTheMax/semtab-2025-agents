@@ -2,7 +2,6 @@
 
 import argparse
 import json
-import time
 from pathlib import Path
 
 import yaml
@@ -11,7 +10,7 @@ from scripts.start_model import running
 from scripts.verify import verify_history
 from src.llm import Model
 from src.offline import local_only
-from src.orchestrator import annotate, plans
+from src.orchestrator import annotate
 
 
 def experiment(args):
@@ -26,18 +25,7 @@ def experiment(args):
     with running():
         model = Model(cfg)
         for track in tracks:
-            if track == "secu_test":
-                from scripts.secu_test import run
-
-                run(model, args.fresh)
-                continue
-            started = time.monotonic()
-            if args.fresh:
-                for file in (Path("results/cache") / track).glob("*.json"):
-                    file.unlink()
-            plans(model, track)
-            data[track] = annotate(model, track)
-            data[track]["elapsed_seconds"] = round(time.monotonic() - started, 3)
+            data[track] = annotate(model, track, args.fresh)
             temp = stats.with_suffix(".tmp")
             temp.write_text(json.dumps(data, indent=2))
             temp.replace(stats)

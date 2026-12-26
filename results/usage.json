@@ -1,26 +1,44 @@
 {
   "secu_table": {
-    "input": 16935,
-    "output": 304,
-    "seconds": 53.33900000085123,
-    "tokens": 17239,
-    "calls": 152,
+    "input": 39407,
+    "output": 656,
+    "seconds": 110.24699999880977,
+    "tokens": 40063,
+    "calls": 328,
+    "reuse": 16118,
+    "cache_hits": 0,
+    "reviews": 5066,
     "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
     "tables": 76,
-    "corrections": 2436,
-    "stage_seconds": 26.703999999910593,
-    "elapsed_seconds": 54.438
+    "corrections": 2798,
+    "elapsed_seconds": 112.64100000006147
   },
   "mammotab": {
-    "input": 105493,
-    "output": 2000,
-    "seconds": 285.3220000024885,
-    "tokens": 107493,
-    "calls": 1000,
+    "input": 231066,
+    "output": 3868,
+    "seconds": 660.466999999946,
+    "tokens": 234934,
+    "calls": 1934,
+    "reuse": 4055,
+    "cache_hits": 0,
+    "reviews": 2490,
     "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
     "tables": 500,
-    "corrections": 98,
-    "stage_seconds": 149.73499999986961,
-    "elapsed_seconds": 149.797
+    "corrections": 233,
+    "elapsed_seconds": 666.5159999998286
+  },
+  "secu_test": {
+    "input": 65708,
+    "output": 1112,
+    "seconds": 205.03300000098534,
+    "tokens": 66820,
+    "calls": 556,
+    "reuse": 139227,
+    "cache_hits": 0,
+    "reviews": 42040,
+    "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+    "tables": 1478,
+    "corrections": 24255,
+    "elapsed_seconds": 229.78099999995902
   }
 }

@@ -13,7 +13,7 @@ import requests
 
 def titles():
     count = collections.Counter()
-    for f in sorted(Path("data/prepared/mammotab").glob("*.json")):
+    for f in sorted(Path("data/prepared/stratified").glob("*.json")):
         for row in json.loads(f.read_text("utf8"))["rows"]:
             for s in row:
                 if (

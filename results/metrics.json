@@ -1,16 +1,16 @@
 {
   "mammotab_cea": {
-    "correct": 13725,
-    "submitted": 19110,
-    "targets": 19110,
-    "precision": 0.7182103610675039,
-    "recall": 0.7182103610675039,
-    "f1": 0.7182103610675038,
+    "correct": 7718,
+    "submitted": 12649,
+    "targets": 12649,
+    "precision": 0.6101668116056606,
+    "recall": 0.6101668116056606,
+    "f1": 0.6101668116056606,
     "tables": 500,
-    "raw_gold": 19110,
+    "raw_gold": 12649,
     "duplicates": 0,
-    "unscored": 49005,
-    "predictions": 68115
+    "unscored": 44031,
+    "predictions": 56680
   },
   "secu_table_cea": {
     "correct": 7961,

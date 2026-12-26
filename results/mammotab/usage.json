@@ -1,0 +1,14 @@
+{
+  "input": 231066,
+  "output": 3868,
+  "seconds": 660.466999999946,
+  "tokens": 234934,
+  "calls": 1934,
+  "reuse": 4055,
+  "cache_hits": 0,
+  "reviews": 2490,
+  "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+  "tables": 500,
+  "corrections": 233,
+  "elapsed_seconds": 666.5159999998286
+}

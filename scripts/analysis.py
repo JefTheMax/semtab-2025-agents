@@ -62,12 +62,15 @@ def analyze():
                 for r in csv.DictReader(f)
                 if r["status"] == "ok" and not int(r["disambiguation"])
             }
+    misses = Counter()
     for name, i, j, expected in gold:
         actual = answers[name, i, j]
         total[name] += 1
         hits[name] += expected == actual
         nils[name] += expected == "NIL"
         if expected != actual:
+            if actual == "NIL":
+                misses["outside_index" if expected not in good else "in_index"] += 1
             errors[
                 "false_link"
                 if expected == "NIL"
@@ -84,6 +87,7 @@ def analyze():
         secu_test=extra,
         mammotab=dict(
             errors=errors,
+            false_nil_detail=misses,
             largest=largest,
             largest_nils=nils[largest],
             largest_targets=total[largest],

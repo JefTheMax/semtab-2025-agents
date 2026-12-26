@@ -52,15 +52,20 @@ def sepses(folder):
                 Quad(platform, N(LABEL), L(code + " applicable platform")),
             ]
         )
+    from scripts.taxonomy import extend
+
+    extend(graph, root)
     return graph
 
 
 if __name__ == "__main__":
+    from scripts.cve_index import registry
     from scripts.snapshot import build
 
     paths = yaml.safe_load(Path("config/settings.yaml").read_text())["graphs"]
     if len(sys.argv) == 1 or "sepses" in sys.argv:
         folder = Path(paths["sepses"])
+        registry()
         graph = sepses(folder)
         if not bool(graph.query("ASK { ?s ?p ?o }")):
             raise ValueError("empty graph")

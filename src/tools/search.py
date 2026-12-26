@@ -68,9 +68,12 @@ class Index:
         if not key:
             return []
         result = [(q, 100) for q in set(self.names.get(key, []))]
-        if not result and approx and len(key) >= 5:
+        if (not result or not self.by_code) and approx and len(key) >= 5:
             for s, score, _ in process.extract(
                 key, self.buckets[key[:2]], scorer=fuzz.ratio, limit=3, score_cutoff=84
             ):
                 result.extend((q, score) for q in self.names[s])
-        return sorted(result)
+        unique = {}
+        for q, score in result:
+            unique[q] = max(score, unique.get(q, 0))
+        return sorted(unique.items())

@@ -87,16 +87,22 @@ def check_sample():
     import statistics
 
     selected = {r["table"] for r in csv.DictReader(open("data/mammotab_sample.csv"))}
+    expected = json.loads(Path("data/strata.json").read_text())
     sizes = []
     sample = []
     with open(RAW / "index.csv") as f:
         for path, offset, packed, raw, crc in csv.reader(f):
             if "/tables/" in path and path.endswith(".csv"):
                 sizes.append(int(raw))
+                if path[-12:-4] in expected:
+                    if expected.pop(path[-12:-4])[-1] != int(raw):
+                        raise ValueError(path)
                 if path[-12:-4] in selected:
                     sample.append(int(raw))
             if path.endswith("CEA_mammotab_gt.csv"):
                 gtstart, total, checksum = int(offset), int(packed), int(crc)
+    if expected:
+        raise ValueError("Missing table sizes")
     span = 8 * 1024**2
     # Длина заголовка определяется из ZIP, чтение диапазона ограничено данной записью.
     header = partial(gtstart, gtstart + 32767)

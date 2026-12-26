@@ -29,7 +29,7 @@ def column_profile(index, rows):
     return profiles
 
 
-def rank(index, text, context, tool, approx=False, classes=None):
+def ranked(index, text, context, tool, approx=False, classes=None):
     candidates = index.search(text, approx)
 
     def score(pair):
@@ -63,10 +63,18 @@ def rank(index, text, context, tool, approx=False, classes=None):
             + year * 7
         )
 
+    return sorted(
+        ((q, sim, round(score((q, sim)), 2)) for q, sim in candidates),
+        key=lambda x: (-x[2], x[0]),
+    )
+
+
+def rank(index, text, context, tool, approx=False, classes=None):
+    candidates = ranked(index, text, context, tool, approx, classes)
     if not candidates:
         return ("NIL", "", 0)
-    q, confidence = max(candidates, key=score)
-    return q, index.items[q][0], confidence
+    q, sim, _ = candidates[0]
+    return q, index.items[q][0], sim
 
 
 def weakness(index, headers, row, tool):

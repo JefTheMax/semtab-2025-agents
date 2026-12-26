@@ -22,7 +22,7 @@ class Data(unittest.TestCase):
         self.assertEqual({int(r["offset"]) for r in rows}, set(windows(2025)))
 
     def test_isolation(self):
-        for track, n in [("mammotab", 500), ("secu_table", 76)]:
+        for track, n in [("stratified", 500), ("secu_table", 76)]:
             files = list(Path("data/prepared", track).glob("*.json"))
             self.assertEqual(len(files), n)
             for f in files:

@@ -66,6 +66,12 @@ def inputs():
             "graphs/sepses/cve/local.nq",
             "data/raw/secu_table/secutable.zip",
             "data/mammotab_sample.csv",
+            "data/strata.json",
+            "data/pilot_sample.csv",
+            "graphs/sepses/cve/ids.txt",
+            "graphs/sepses/CWE.ttl",
+            "graphs/sepses/CWE-2019.ttl",
+            "graphs/sepses/cve/CVE.ttl",
             "results/history/wikidata-20240720.jsonl.gz",
         )
     ]
@@ -74,7 +80,8 @@ def inputs():
         "runtime",
         "data/ground_truth",
         "data/targets",
-        "data/prepared",
+        "data/prepared/stratified",
+        "data/prepared/secu_table",
         "offline/wheels",
     ):
         paths.extend(sorted(p for p in Path(base).rglob("*") if p.is_file()))

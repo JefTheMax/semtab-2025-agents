@@ -16,7 +16,18 @@ class Experiment(unittest.TestCase):
     def test_every_cell(self):
         with open("results/mammotab/cea.csv", encoding="utf8", newline="") as f:
             rows = list(csv.DictReader(f))
-        self.assertEqual(len(rows), 68115)
+        from src.orchestrator import tables
+
+        expected = {
+            (t["name"] + ".csv", i, j)
+            for t in tables("mammotab")
+            for i, row in enumerate(t["rows"])
+            for j in range(len(row))
+        }
+        self.assertEqual(len(rows), len(expected))
+        self.assertEqual(
+            {(r["table"], int(r["row"]), int(r["column"])) for r in rows}, expected
+        )
         self.assertEqual(len({r["table"] for r in rows}), 500)
         self.assertTrue(
             all(
