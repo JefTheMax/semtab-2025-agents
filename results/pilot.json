@@ -1,0 +1,37 @@
+{
+  "initial": {
+    "input": 15763,
+    "output": 304,
+    "seconds": 45.462000000989065,
+    "tokens": 16067,
+    "calls": 152,
+    "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+    "tables": 76,
+    "corrections": 2246,
+    "stage_seconds": 31.094000000040978
+  },
+  "before_word_normalization": {
+    "input": 17005,
+    "output": 304,
+    "seconds": 51.1289999994915,
+    "tokens": 17309,
+    "calls": 152,
+    "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+    "tables": 76,
+    "corrections": 2313,
+    "stage_seconds": 25.5,
+    "cea": {
+      "correct": 7841,
+      "submitted": 8663,
+      "targets": 8922,
+      "precision": 0.9051137019508253,
+      "recall": 0.8788388253754763,
+      "f1": 0.8917827694057435,
+      "tables": 76,
+      "raw_gold": 8922,
+      "duplicates": 0,
+      "unscored": 0,
+      "predictions": 8663
+    }
+  }
+}

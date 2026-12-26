@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+.ruff_cache/
+graphs/
+data/raw/
+data/ground_truth/
+data/targets/
+data/prepared/
+results/cache/
+*.log
+~$*
+*.gguf
+report/*.pdf

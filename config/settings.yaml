@@ -1,0 +1,8 @@
+seed: 2025
+sample_size: 500
+model: qwen2.5-1.5b-instruct-q4_k_m.gguf
+endpoint: http://127.0.0.1:18091/v1/chat/completions
+max_retries: 2
+graphs:
+  wikidata: graphs/wikidata
+  sepses: graphs/sepses

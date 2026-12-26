@@ -1,0 +1,5 @@
+pyoxigraph==0.5.14
+PyYAML==6.0.4
+RapidFuzz==4.0.1
+requests==2.34.2
+python-docx==1.2.0
