@@ -9,13 +9,13 @@ from pathlib import Path
 from src.agents import schema, secu
 from src.agents.annotator import Session
 from src.export import export
-from src.preprocessing import fix_spelling, spelling_dictionary
+from src.preprocessing import clean_record, spelling_dictionary
 from src.tasks.cve import CVEIndex
 from src.tools.search import Index
 from src.tools.sparql import LocalGraph
 
 
-def tables(track):
+def tables(track, raw=False):
     if track == "secu_test":
         from scripts.secu_test import inputs
 
@@ -25,18 +25,22 @@ def tables(track):
     if track == "mammotab":
         with open("data/mammotab_sample.csv") as fp:
             paths = [
-                folder / "stratified" / (row["table"] + ".json")
+                folder / "population" / (row["table"] + ".json")
                 for row in csv.DictReader(fp)
             ]
     else:
-        paths = sorted((folder / track).glob("*.json"))
+        paths = sorted((folder / ("raw_secu" if raw else track)).glob("*.json"))
     for p in paths:
         yield json.loads(p.read_text("utf8"))
 
 
-def annotate(model, track, fresh=True):
+def annotate(model, track, fresh=True, raw=False, isolated=False):
     start = time.monotonic()
-    session = Session(model, track, fresh)
+    session = Session(
+        model,
+        "mammotab/blind" if isolated else track if not raw else "secu_table/uncleaned",
+        fresh,
+    )
     graph = LocalGraph(
         model.cfg["graphs"]["wikidata" if track == "mammotab" else "sepses"]
     )
@@ -50,11 +54,12 @@ def annotate(model, track, fresh=True):
         else:
             for name, col, row in json.loads(Path("data/targets/cea.json").read_text()):
                 targets[name].append((int(row) - 1, int(col)))
+    cleaning = Counter()
     logs = []
     tasks = ["cea"] if track == "mammotab" else ["cea", "cta", "cpa"]
     result = {task: [] for task in tasks}
     initial = {task: [] for task in tasks}
-    for t in tables(track):
+    for t in tables(track, raw):
         name = session.table = t["name"]
         pos = len(session.trace)
         before = defaultdict(list)
@@ -63,7 +68,7 @@ def annotate(model, track, fresh=True):
         if track == "mammotab":
             from src.agents.mammo import annotate_cells
 
-            plan = annotate_cells(session, index, t, out, before)
+            plan = annotate_cells(session, index, t, out, before, isolated)
             family = "Wikidata"
         else:
             family = (
@@ -73,7 +78,9 @@ def annotate(model, track, fresh=True):
                 else "CWE"
             )
             if track == "secu_test":
-                cleaned = fix_spelling(t, dictionary)
+                detail = clean_record(t, dictionary)
+                cleaned = sum(detail.values())
+                cleaning.update(detail)
             coords = (
                 targets[name]
                 if track == "secu_table"
@@ -101,6 +108,7 @@ def annotate(model, track, fresh=True):
             dict(
                 table=name,
                 plan=plan,
+                columns_inferred=getattr(session, "column_plans", {}),
                 cleaned=cleaned,
                 family=family,
                 rows=len(t["rows"]),
@@ -126,6 +134,10 @@ def annotate(model, track, fresh=True):
         if track != "secu_test":
             export(session.folder / "before", task, initial[task])
     (session.folder / "decisions.json").write_text(json.dumps(logs, indent=1))
+    if cleaning:
+        (session.folder / "preprocessing.json").write_text(
+            json.dumps(cleaning, indent=2)
+        )
     stats = session.save()
     stats.update(
         model=model.cfg["model"],

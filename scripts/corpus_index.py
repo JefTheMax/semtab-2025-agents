@@ -87,7 +87,9 @@ def check_sample():
     import statistics
 
     selected = {r["table"] for r in csv.DictReader(open("data/mammotab_sample.csv"))}
-    expected = json.loads(Path("data/strata.json").read_text())
+    expected = {
+        r["table"]: int(r["size"]) for r in csv.DictReader(open("data/population.csv"))
+    }
     sizes = []
     sample = []
     with open(RAW / "index.csv") as f:
@@ -95,10 +97,12 @@ def check_sample():
             if "/tables/" in path and path.endswith(".csv"):
                 sizes.append(int(raw))
                 if path[-12:-4] in expected:
-                    if expected.pop(path[-12:-4])[-1] != int(raw):
+                    if expected.pop(path[-12:-4]) != int(raw):
                         raise ValueError(path)
                 if path[-12:-4] in selected:
                     sample.append(int(raw))
+            if path.endswith("CEA_mammotab_target.csv"):
+                request = int(offset), int(packed), int(crc)
             if path.endswith("CEA_mammotab_gt.csv"):
                 gtstart, total, checksum = int(offset), int(packed), int(crc)
     if expected:
@@ -134,17 +138,40 @@ def check_sample():
                     chosen[t, int(r), int(c)] = q.split("/")[-1]
     if crc != checksum or not z.eof or tail:
         raise ValueError("GT integrity")
-    src = json.loads(Path("data/ground_truth/mammotab/cea.json").read_text())
-    ref = {(t, i, j): q for t, i, j, q in src}
     labels = {k: v for k, v in chosen.items() if v != "UNKNOWN"}
+    output = Path("data/ground_truth/mammotab/cea.json")
+    output.parent.mkdir(parents=True, exist_ok=True)
+    output.write_text(json.dumps([[*k, v] for k, v in sorted(labels.items())]))
+    # Берём координаты из отдельной записи оригинального ZIP, без чтения ответов.
+    gtstart, total, checksum = request
+    header = partial(gtstart, gtstart + 32767)
+    start = gtstart + 30 + sum(struct.unpack_from("<HH", header, 26))
+    z = zlib.decompressobj(-15)
+    tail = b""
+    crc = 0
+    targets = set()
+    with ThreadPoolExecutor(2) as pool:
+        for block in pool.map(part, range(start, start + total, span)):
+            unpacked = z.decompress(block)
+            crc = zlib.crc32(unpacked, crc)
+            lines = (tail + unpacked).split(b"\n")
+            tail = lines.pop()
+            for line in lines:
+                if line[:8] in selected_bytes:
+                    t, r, c = line.strip().decode().split(",")
+                    targets.add((t, int(r), int(c)))
+    if crc != checksum or not z.eof or tail:
+        raise ValueError("Target integrity")
+    target_file = Path("data/targets/mammotab.json")
+    target_file.parent.mkdir(exist_ok=True, parents=True)
+    target_file.write_text(json.dumps(sorted(targets)))
     print(
-        "Official gt",
-        len(chosen),
+        "Official coordinate sets",
+        len(targets),
         len(labels),
-        len(ref),
-        sum(ref.get(k) != v for k, v in labels.items()),
+        len(chosen),
+        len(labels.keys() - targets),
     )
-    print([(k, v, ref.get(k)) for k, v in labels.items() if ref.get(k) != v][:4])
     bins = statistics.quantiles(sizes, n=10)
 
     def stats(data):
@@ -165,9 +192,10 @@ def check_sample():
         sample_gt=collections.Counter(
             v if v in ("NIL", "UNKNOWN") else "QID" for v in chosen.values()
         ),
-        missing_from_json=len(labels.keys() - ref.keys()),
-        extra_in_json=len(ref.keys() - labels.keys()),
-        conflicting=sum(ref[k] != labels[k] for k in labels.keys() & ref.keys()),
+        request_count=len(targets),
+        missing_targets=len(labels.keys() - targets),
+        extra_targets=len(targets - labels.keys()),
+        unknown_requested=len(targets & (chosen.keys() - labels.keys())),
     )
     Path("results/sampling.json").write_text(json.dumps(info, indent=2))
     (RAW / "official.json").write_text(json.dumps([[*k, v] for k, v in labels.items()]))

@@ -53,10 +53,15 @@ class Session:
         for _ in range(2):
             action = self.ask(role, state, options)
             if action not in available:
+                if action == "V" and role == "reviewer":
+                    return self.ask(role, state, choices())
                 return action
             answer = tool(action)
             state += "\n" + available.pop(action) + " -> " + answer
-            options = choices() | (available if len(available) == 2 else {})
+            self.observation = state
+            options = (
+                {"V": "decide using evidence"} if role == "reviewer" else choices()
+            ) | (available if len(available) == 2 else {})
         return self.ask(role, state, choices())
 
     def record(self, task, coords, before, after, reason, steps, **evidence):

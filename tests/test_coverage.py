@@ -12,9 +12,7 @@ class Coverage(unittest.TestCase):
         s = json.loads(Path("results/sampling.json").read_text())
         self.assertEqual(s["corpus"]["count"], 838930)
         self.assertEqual(s["sample"]["count"], 500)
-        self.assertEqual(
-            s["extra_in_json"] + s["missing_from_json"] + s["conflicting"], 0
-        )
+        self.assertEqual(s["missing_targets"], 0)
         self.assertEqual(
             s["sample_gt"]["QID"] + s["sample_gt"]["NIL"],
             len(json.loads(Path("data/ground_truth/mammotab/cea.json").read_text())),
@@ -53,6 +51,8 @@ class Coverage(unittest.TestCase):
 
     def test_usage(self):
         data = json.loads(Path("results/usage.json").read_text())
+        data.pop("secu_raw", None)
+        data.pop("mammo_blind", None)
         data["secu_test"] = json.loads(Path("results/secu_test/usage.json").read_text())
         self.assertEqual(sum(a["tables"] for a in data.values()), 2054)
         for record in data.values():

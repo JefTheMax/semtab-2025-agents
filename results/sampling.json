@@ -18,8 +18,8 @@
   },
   "sample": {
     "count": 500,
-    "median": 624.0,
-    "mean": 1506.858,
+    "median": 627.0,
+    "mean": 1505.012,
     "deciles": [
       50,
       50,
@@ -50,11 +50,12 @@
     "NIL": 4802463
   },
   "sample_gt": {
-    "UNKNOWN": 8257,
-    "QID": 10399,
-    "NIL": 2250
+    "QID": 11319,
+    "NIL": 1858,
+    "UNKNOWN": 7984
   },
-  "missing_from_json": 0,
-  "extra_in_json": 0,
-  "conflicting": 0
+  "request_count": 21161,
+  "missing_targets": 0,
+  "extra_targets": 7984,
+  "unknown_requested": 7984
 }

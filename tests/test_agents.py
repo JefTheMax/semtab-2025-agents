@@ -73,7 +73,7 @@ class Agents(unittest.TestCase):
                 self.assertTrue(all(calls[k]["role"] == role for k in steps))
                 self.assertIn(calls[steps[0]]["action"], "LSP")
                 self.assertIn(" -> ", calls[steps[-1]]["message"])
-                self.assertNotIn(calls[steps[-1]]["action"], "LSP")
+                self.assertNotIn(calls[steps[-1]]["action"], "LSPV")
 
             for table in json.loads((folder / "decisions.json").read_text()):
                 check(table["plan"], "annotator")
@@ -81,8 +81,16 @@ class Agents(unittest.TestCase):
             tasks = set()
             with (folder / "reviews.jsonl").open(encoding="utf8") as f:
                 for r in map(json.loads, f):
-                    check(r["steps"], "reviewer")
-                    if "proposal_steps" in r:
+                    if r["verified"]:
+                        check(r["steps"], "reviewer")
+                        self.assertIn(r["repeat"], calls)
+                        self.assertGreaterEqual(len(r["order"]), 2)
+                        if not r["stable"] and "tie_break" not in r:
+                            self.assertEqual(r["before"], r["after"])
+                    else:
+                        self.assertFalse(r["steps"])
+                        self.assertFalse(r["alternatives"])
+                    if r.get("proposal_steps"):
                         check(r["proposal_steps"], "annotator")
                     changes += r["before"] != r["after"]
                     tasks.add(r["task"])
@@ -98,6 +106,11 @@ class Agents(unittest.TestCase):
             extra = {r["table"] for r in csv.DictReader(f) if r["split"] == "holdout"}
         self.assertEqual(len(extra), 180)
         self.assertFalse(extra & pilot)
+        with open("data/previous.csv") as f:
+            previous = {r["table"] for r in csv.DictReader(f)}
+        with open("data/population.csv") as f:
+            current = {r["table"] for r in csv.DictReader(f)}
+        self.assertFalse(current & (previous | pilot))
         self.assertEqual(
             json.loads(Path("results/sampling.json").read_text())["sample"]["deciles"],
             [50] * 10,
@@ -115,7 +128,7 @@ class Agents(unittest.TestCase):
                 f"results/{track}/submission/{task}.csv", encoding="utf8", newline=""
             ) as f:
                 self.assertEqual(
-                    len(list(csv.DictReader(f))), row["after"]["submitted"]
+                    len(list(csv.DictReader(f))), row["official_coordinates"]
                 )
         for stage in ("before", "after"):
             for key in ("targets", "correct", "submitted"):

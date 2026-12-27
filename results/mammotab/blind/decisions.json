@@ -1,0 +1,6306 @@
+[
+ {
+  "table": "0W7U5HOO",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 6,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 18
+ },
+ {
+  "table": "WTHMAJMP",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 7,
+  "columns": 2,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 14
+ },
+ {
+  "table": "EBR4SSUB",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 5,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 15
+ },
+ {
+  "table": "RDZIOUGS",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 4,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 12
+ },
+ {
+  "table": "C8SRTC8N",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 11,
+  "columns": 2,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 22
+ },
+ {
+  "table": "3W9EVPHY",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 4,
+  "columns": 7,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 28
+ },
+ {
+  "table": "REZBUSJJ",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 6,
+  "columns": 3,
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
+  "cea": 18
+ },
+ {
+  "table": "9RVAVAWC",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 7,
+  "columns": 4,
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
+  "cea": 28
+ },
+ {
+  "table": "DNW9T1DS",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 12,
+  "columns": 1,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 12
+ },
+ {
+  "table": "DTKNRMOL",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 9,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 36
+ },
+ {
+  "table": "ZK7NRMOK",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 10,
+  "columns": 1,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 10
+ },
+ {
+  "table": "1QXYTDU9",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 5,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 15
+ },
+ {
+  "table": "NRYA2BD8",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 10,
+  "columns": 1,
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
+  "cea": 10
+ },
+ {
+  "table": "7UCPOB9F",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 6,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 18
+ },
+ {
+  "table": "FBX2TFDB",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 3,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 9
+ },
+ {
+  "table": "E8VT1B2Q",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 5,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 15
+ },
+ {
+  "table": "TEJMEOIH",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 4,
+  "columns": 6,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 24
+ },
+ {
+  "table": "ZIZDWSWW",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 4,
+  "columns": 1,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 4
+ },
+ {
+  "table": "ERJTGXFW",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 4,
+  "columns": 5,
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
+  "cea": 20
+ },
+ {
+  "table": "KJJTGE0Z",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 9,
+  "columns": 1,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 9
+ },
+ {
+  "table": "GEPVGNRW",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 5,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 20
+ },
+ {
+  "table": "AMVF8NQH",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 8,
+  "columns": 2,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 16
+ },
+ {
+  "table": "0JK2LLQZ",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 3,
+  "columns": 2,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 6
+ },
+ {
+  "table": "VMTKISBL",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 8,
+  "columns": 2,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 16
+ },
+ {
+  "table": "CLQU4EDR",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 4,
+  "columns": 7,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 28
+ },
+ {
+  "table": "YM1LLDFC",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 3,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 12
+ },
+ {
+  "table": "AABN84AC",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 4,
+  "columns": 2,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 8
+ },
+ {
+  "table": "OZIO0FNP",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 3,
+  "columns": 2,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 6
+ },
+ {
+  "table": "MZITTP15",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 4,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 12
+ },
+ {
+  "table": "GLEWGPA0",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 4,
+  "columns": 1,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 4
+ },
+ {
+  "table": "FGTG1HSD",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 5,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 15
+ },
+ {
+  "table": "KQGTYD2W",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 6,
+  "columns": 1,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 6
+ },
+ {
+  "table": "O6WESNYF",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 13,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 39
+ },
+ {
+  "table": "BO9STWF8",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 8,
+  "columns": 2,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 16
+ },
+ {
+  "table": "DDC1OBBT",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 9,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 36
+ },
+ {
+  "table": "T1F1IVJ8",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 3,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 12
+ },
+ {
+  "table": "HBBA15XM",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 5,
+  "columns": 2,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 10
+ },
+ {
+  "table": "QNX0AZ3H",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 10,
+  "columns": 2,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 20
+ },
+ {
+  "table": "EXBIWQ5N",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 8,
+  "columns": 2,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 16
+ },
+ {
+  "table": "5FXS3KIK",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 3,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 12
+ },
+ {
+  "table": "JV3SCUMW",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 4,
+  "columns": 7,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 28
+ },
+ {
+  "table": "Y9FKXN6K",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 4,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 16
+ },
+ {
+  "table": "DWZOIUPE",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 6,
+  "columns": 9,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 54
+ },
+ {
+  "table": "ERZYJQE9",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 3,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 12
+ },
+ {
+  "table": "2JNXRNOH",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 6,
+  "columns": 2,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 12
+ },
+ {
+  "table": "WOHTHDPR",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 3,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 9
+ },
+ {
+  "table": "5LVISY4A",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 6,
+  "columns": 5,
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
+  "cea": 30
+ },
+ {
+  "table": "WUD2OT6Y",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 4,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 12
+ },
+ {
+  "table": "ZM2F8VAH",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 4,
+  "columns": 8,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 32
+ },
+ {
+  "table": "5JCTKEPM",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 3,
+  "columns": 1,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 3
+ },
+ {
+  "table": "6T9BIMBH",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 5,
+  "columns": 6,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 30
+ },
+ {
+  "table": "84UNAIWA",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 3,
+  "columns": 6,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 18
+ },
+ {
+  "table": "2R4JKUV6",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 7,
+  "columns": 2,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 14
+ },
+ {
+  "table": "DHH8M3LH",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 9,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 27
+ },
+ {
+  "table": "FIUULS9N",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 6,
+  "columns": 5,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 30
+ },
+ {
+  "table": "3XXBOV2U",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 10,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 30
+ },
+ {
+  "table": "EPJXK4CL",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 3,
+  "columns": 8,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 24
+ },
+ {
+  "table": "P9BIS1JF",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 12,
+  "columns": 2,
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
+  "cea": 24
+ },
+ {
+  "table": "IDRBXXJM",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 5,
+  "columns": 7,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 35
+ },
+ {
+  "table": "9PGJEDGD",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 5,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 20
+ },
+ {
+  "table": "ZBIIRNVT",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 3,
+  "columns": 8,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 24
+ },
+ {
+  "table": "T6AIXGAW",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 6,
+  "columns": 8,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 48
+ },
+ {
+  "table": "TLM5UT7M",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 15,
+  "columns": 2,
+  "corrections": 2,
+  "by_task": {
+   "cea": 2
+  },
+  "cea": 30
+ },
+ {
+  "table": "1POWEZ0T",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 8,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 24
+ },
+ {
+  "table": "QBBT7POE",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 3,
+  "columns": 6,
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
+  "cea": 18
+ },
+ {
+  "table": "FBMKVR9M",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 8,
+  "columns": 2,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 16
+ },
+ {
+  "table": "WZGLWYEJ",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 10,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 30
+ },
+ {
+  "table": "8TAHGVCW",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 4,
+  "columns": 5,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 20
+ },
+ {
+  "table": "GTEQHV5O",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 3,
+  "columns": 5,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 15
+ },
+ {
+  "table": "L9S12COH",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 10,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 40
+ },
+ {
+  "table": "UVXGJWET",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 4,
+  "columns": 5,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 20
+ },
+ {
+  "table": "22QIVVNB",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 5,
+  "columns": 7,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 35
+ },
+ {
+  "table": "C8DZQ0PL",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 9,
+  "columns": 6,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 54
+ },
+ {
+  "table": "EVWIOV4T",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 9,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 27
+ },
+ {
+  "table": "YTDQHNNT",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 4,
+  "columns": 2,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 8
+ },
+ {
+  "table": "TAMV4V8C",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 5,
+  "columns": 5,
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
+  "cea": 25
+ },
+ {
+  "table": "ZYFWTRKK",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 7,
+  "columns": 4,
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
+  "cea": 28
+ },
+ {
+  "table": "A3EPPRPA",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 6,
+  "columns": 6,
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
+  "cea": 36
+ },
+ {
+  "table": "C3KLQNJX",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 12,
+  "columns": 1,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 12
+ },
+ {
+  "table": "ROFJRLJX",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 14,
+  "columns": 2,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 28
+ },
+ {
+  "table": "IVSLUEPF",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 6,
+  "columns": 2,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 12
+ },
+ {
+  "table": "HOFRVCVR",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 5,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 20
+ },
+ {
+  "table": "ZNQAWKIC",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 5,
+  "columns": 5,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 25
+ },
+ {
+  "table": "TMAVBJRF",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 8,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 24
+ },
+ {
+  "table": "DBRZXWX2",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 6,
+  "columns": 2,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 12
+ },
+ {
+  "table": "AMPM6UDT",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 6,
+  "columns": 3,
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
+  "cea": 18
+ },
+ {
+  "table": "TCWPD5BA",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 9,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 27
+ },
+ {
+  "table": "ZBYO4ONE",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 4,
+  "columns": 8,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 32
+ },
+ {
+  "table": "NDH8CKAX",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 8,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 24
+ },
+ {
+  "table": "4D9IGOKZ",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 9,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 36
+ },
+ {
+  "table": "XIB4YFC2",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 3,
+  "columns": 5,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 15
+ },
+ {
+  "table": "TLYSXAFC",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 12,
+  "columns": 2,
+  "corrections": 3,
+  "by_task": {
+   "cea": 3
+  },
+  "cea": 24
+ },
+ {
+  "table": "QFE6OBWM",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 7,
+  "columns": 2,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 14
+ },
+ {
+  "table": "U7O3Z6K1",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 7,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 21
+ },
+ {
+  "table": "MI9FLB9S",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 6,
+  "columns": 4,
+  "corrections": 2,
+  "by_task": {
+   "cea": 2
+  },
+  "cea": 24
+ },
+ {
+  "table": "SEHRJQUI",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 8,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 32
+ },
+ {
+  "table": "2FNPGDR4",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 5,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 15
+ },
+ {
+  "table": "K81KG9YX",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 8,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 24
+ },
+ {
+  "table": "XWSWOOVW",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 5,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 20
+ },
+ {
+  "table": "J18ZAASE",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 9,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 36
+ },
+ {
+  "table": "YNCSXKHC",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 10,
+  "columns": 3,
+  "corrections": 6,
+  "by_task": {
+   "cea": 6
+  },
+  "cea": 30
+ },
+ {
+  "table": "F5HMMLVL",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 9,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 27
+ },
+ {
+  "table": "MO1OVEZW",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 8,
+  "columns": 7,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 56
+ },
+ {
+  "table": "KKKOPQ76",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 9,
+  "columns": 3,
+  "corrections": 5,
+  "by_task": {
+   "cea": 5
+  },
+  "cea": 27
+ },
+ {
+  "table": "T3MZ5FH3",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 6,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 18
+ },
+ {
+  "table": "5AFADSKN",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 5,
+  "columns": 8,
+  "corrections": 2,
+  "by_task": {
+   "cea": 2
+  },
+  "cea": 40
+ },
+ {
+  "table": "GB6RDWDN",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 9,
+  "columns": 6,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 54
+ },
+ {
+  "table": "SVXPJWWT",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 12,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 48
+ },
+ {
+  "table": "HCM6ZNY1",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 4,
+  "columns": 6,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 24
+ },
+ {
+  "table": "IBQVIEFZ",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 4,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 12
+ },
+ {
+  "table": "LXEPJBWD",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 11,
+  "columns": 4,
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
+  "cea": 44
+ },
+ {
+  "table": "X1AV7NYA",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 8,
+  "columns": 6,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 48
+ },
+ {
+  "table": "FBMMWXKY",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 10,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 30
+ },
+ {
+  "table": "FFCF4GUK",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 9,
+  "columns": 4,
+  "corrections": 2,
+  "by_task": {
+   "cea": 2
+  },
+  "cea": 36
+ },
+ {
+  "table": "NJTVQROI",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 12,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 36
+ },
+ {
+  "table": "RI8DE6HK",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 10,
+  "columns": 8,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 80
+ },
+ {
+  "table": "XTELBPZ7",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 14,
+  "columns": 1,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 14
+ },
+ {
+  "table": "UYVGLCJI",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 7,
+  "columns": 8,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 56
+ },
+ {
+  "table": "YJFAQUWP",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 10,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 30
+ },
+ {
+  "table": "H5I23W0O",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 12,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 36
+ },
+ {
+  "table": "PEI3QCVX",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 7,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 28
+ },
+ {
+  "table": "20LF4FWR",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 4,
+  "columns": 7,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 28
+ },
+ {
+  "table": "7PPOOHEK",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 11,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 33
+ },
+ {
+  "table": "HHALFFRO",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 7,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 28
+ },
+ {
+  "table": "QDJPC2QL",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 4,
+  "columns": 6,
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
+  "cea": 24
+ },
+ {
+  "table": "FQ3CIZ8U",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 9,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 27
+ },
+ {
+  "table": "AMA3WEBB",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 11,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 44
+ },
+ {
+  "table": "JIJNHQNE",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 12,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 48
+ },
+ {
+  "table": "GE5ORJPN",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 5,
+  "columns": 10,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 50
+ },
+ {
+  "table": "KQXNIGTT",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 7,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 28
+ },
+ {
+  "table": "WMPAOK3T",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 5,
+  "columns": 10,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 50
+ },
+ {
+  "table": "WQBSDIGP",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 6,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 24
+ },
+ {
+  "table": "87UUJPY2",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 14,
+  "columns": 3,
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
+  "cea": 42
+ },
+ {
+  "table": "3QSIUZRA",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 6,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 24
+ },
+ {
+  "table": "LYHYFV21",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 4,
+  "columns": 14,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 56
+ },
+ {
+  "table": "TTR4QOQF",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 6,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 24
+ },
+ {
+  "table": "YIKJDJWS",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 10,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 40
+ },
+ {
+  "table": "CMSLB59V",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 10,
+  "columns": 7,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 70
+ },
+ {
+  "table": "L7FYON25",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 7,
+  "columns": 5,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 35
+ },
+ {
+  "table": "NSJCWDZU",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 7,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 28
+ },
+ {
+  "table": "ORJPSU6F",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 10,
+  "columns": 4,
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
+  "cea": 40
+ },
+ {
+  "table": "FBXGNMN2",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 11,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 33
+ },
+ {
+  "table": "V5OICSST",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 16,
+  "columns": 2,
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
+  "cea": 32
+ },
+ {
+  "table": "SVASJ9MS",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 8,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 32
+ },
+ {
+  "table": "KQVSUVE8",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 6,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 18
+ },
+ {
+  "table": "Y0RNKM7C",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 7,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 28
+ },
+ {
+  "table": "ZZN7YWIC",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 16,
+  "columns": 2,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 32
+ },
+ {
+  "table": "1ZNKXF7F",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 10,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 30
+ },
+ {
+  "table": "HQLPBDIZ",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 6,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 24
+ },
+ {
+  "table": "9KVJ2D4B",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 8,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 24
+ },
+ {
+  "table": "DYU2VPKN",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 4,
+  "columns": 5,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 20
+ },
+ {
+  "table": "ZKMALJXY",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 10,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 30
+ },
+ {
+  "table": "YVWPQLQA",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 12,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 48
+ },
+ {
+  "table": "LBQCUXVF",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 11,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 33
+ },
+ {
+  "table": "N12JZRUJ",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 9,
+  "columns": 4,
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
+  "cea": 36
+ },
+ {
+  "table": "6BOYF2LC",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 12,
+  "columns": 9,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 108
+ },
+ {
+  "table": "H6QYRWD9",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 14,
+  "columns": 2,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 28
+ },
+ {
+  "table": "SGZ35BVA",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 13,
+  "columns": 3,
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
+  "cea": 39
+ },
+ {
+  "table": "L1TUKX0M",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 4,
+  "columns": 6,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 24
+ },
+ {
+  "table": "6DBEAAHQ",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 6,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 24
+ },
+ {
+  "table": "QE2E9NFO",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 13,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 52
+ },
+ {
+  "table": "XXL796D0",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 10,
+  "columns": 6,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 60
+ },
+ {
+  "table": "DJQEFEGN",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 13,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 39
+ },
+ {
+  "table": "Y5WGEGEG",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 7,
+  "columns": 11,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 77
+ },
+ {
+  "table": "PMK1UDVR",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 10,
+  "columns": 7,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 70
+ },
+ {
+  "table": "TGGEL0XN",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 10,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 40
+ },
+ {
+  "table": "WCVWCHP0",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 20,
+  "columns": 2,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 40
+ },
+ {
+  "table": "PURPBWEW",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 26,
+  "columns": 1,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 26
+ },
+ {
+  "table": "HFCLO68V",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 5,
+  "columns": 6,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 30
+ },
+ {
+  "table": "3JUAPP5Y",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 17,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 51
+ },
+ {
+  "table": "YZK4D0UR",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 11,
+  "columns": 5,
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
+  "cea": 55
+ },
+ {
+  "table": "SSYB3UHZ",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 8,
+  "columns": 5,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 40
+ },
+ {
+  "table": "OBGNTKPJ",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 9,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 36
+ },
+ {
+  "table": "ZFUDEAM8",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 12,
+  "columns": 7,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 84
+ },
+ {
+  "table": "QBZP2SRL",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 7,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 21
+ },
+ {
+  "table": "BGKACMQ4",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 10,
+  "columns": 5,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 50
+ },
+ {
+  "table": "AGKBBPK6",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 10,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 30
+ },
+ {
+  "table": "MBSR2II1",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 10,
+  "columns": 3,
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
+  "cea": 30
+ },
+ {
+  "table": "AKV9BOPK",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 11,
+  "columns": 10,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 110
+ },
+ {
+  "table": "4JW8GO0K",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 15,
+  "columns": 6,
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
+  "cea": 90
+ },
+ {
+  "table": "2PFHB0JN",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 10,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 40
+ },
+ {
+  "table": "PTKJOQDM",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 8,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 32
+ },
+ {
+  "table": "FNA9RELR",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 10,
+  "columns": 7,
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
+  "cea": 70
+ },
+ {
+  "table": "1GUOKWHZ",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 10,
+  "columns": 5,
+  "corrections": 2,
+  "by_task": {
+   "cea": 2
+  },
+  "cea": 50
+ },
+ {
+  "table": "8EO5E5AT",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 4,
+  "columns": 6,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 24
+ },
+ {
+  "table": "JEH3WYVB",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 9,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 27
+ },
+ {
+  "table": "SUZXP8JN",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 14,
+  "columns": 3,
+  "corrections": 3,
+  "by_task": {
+   "cea": 3
+  },
+  "cea": 42
+ },
+ {
+  "table": "EQLM2EJL",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 10,
+  "columns": 6,
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
+  "cea": 60
+ },
+ {
+  "table": "1IAYTISQ",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 11,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 33
+ },
+ {
+  "table": "CCWFGNMO",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 4,
+  "columns": 6,
+  "corrections": 2,
+  "by_task": {
+   "cea": 2
+  },
+  "cea": 24
+ },
+ {
+  "table": "0XGWUS4N",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 10,
+  "columns": 3,
+  "corrections": 2,
+  "by_task": {
+   "cea": 2
+  },
+  "cea": 30
+ },
+ {
+  "table": "OBRS2W35",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 20,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 80
+ },
+ {
+  "table": "RLMG6OJJ",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 15,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 45
+ },
+ {
+  "table": "QGCTEX6I",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 9,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 36
+ },
+ {
+  "table": "UHUQHYDL",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 11,
+  "columns": 5,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 55
+ },
+ {
+  "table": "H78EZRFH",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 5,
+  "columns": 6,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 30
+ },
+ {
+  "table": "X5EUGEWM",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 11,
+  "columns": 5,
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
+  "cea": 55
+ },
+ {
+  "table": "56NH4X9I",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 21,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 63
+ },
+ {
+  "table": "QBMUNJIP",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 5,
+  "columns": 13,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 65
+ },
+ {
+  "table": "IQR1PUFK",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 6,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 24
+ },
+ {
+  "table": "P2LYFOYG",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 9,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 36
+ },
+ {
+  "table": "ASWLQ4C4",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 11,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 44
+ },
+ {
+  "table": "O6OWGI8Z",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 19,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 57
+ },
+ {
+  "table": "8LVD3ASF",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 8,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 24
+ },
+ {
+  "table": "FCKRMPC1",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 7,
+  "columns": 5,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 35
+ },
+ {
+  "table": "QNATFKEX",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 7,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 28
+ },
+ {
+  "table": "15VTZHPH",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 19,
+  "columns": 7,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 133
+ },
+ {
+  "table": "RIWCHCSD",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 10,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 40
+ },
+ {
+  "table": "U95JMWEA",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 9,
+  "columns": 4,
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
+  "cea": 36
+ },
+ {
+  "table": "JDVAZXKZ",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 10,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 40
+ },
+ {
+  "table": "3V0ZIGZP",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 11,
+  "columns": 5,
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
+  "cea": 55
+ },
+ {
+  "table": "YZ9SUKEE",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 12,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 48
+ },
+ {
+  "table": "CGOPVIDK",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 11,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 44
+ },
+ {
+  "table": "WRO1N09M",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 10,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 40
+ },
+ {
+  "table": "WMYG9RV9",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 8,
+  "columns": 4,
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
+  "cea": 32
+ },
+ {
+  "table": "GS88JPN1",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 10,
+  "columns": 14,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 140
+ },
+ {
+  "table": "LFKLUGTJ",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 12,
+  "columns": 5,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 60
+ },
+ {
+  "table": "PFRVMLL2",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 5,
+  "columns": 10,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 50
+ },
+ {
+  "table": "YBUPKQPI",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 12,
+  "columns": 7,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 84
+ },
+ {
+  "table": "44RF4FZO",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 10,
+  "columns": 3,
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
+  "cea": 30
+ },
+ {
+  "table": "SX2TQA8W",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 5,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 20
+ },
+ {
+  "table": "F4VBURZK",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 19,
+  "columns": 5,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 95
+ },
+ {
+  "table": "RSSQLBXN",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 9,
+  "columns": 10,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 90
+ },
+ {
+  "table": "ODLKFMHM",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 5,
+  "columns": 15,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 75
+ },
+ {
+  "table": "HASG4PTF",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 17,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 51
+ },
+ {
+  "table": "ELNVKYBG",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 10,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 40
+ },
+ {
+  "table": "FHYQSB00",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 26,
+  "columns": 2,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 52
+ },
+ {
+  "table": "XLPTTRFR",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 16,
+  "columns": 6,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 96
+ },
+ {
+  "table": "EYPAVEMA",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 30,
+  "columns": 6,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 180
+ },
+ {
+  "table": "XRPK40RF",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 14,
+  "columns": 9,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 126
+ },
+ {
+  "table": "FZEVFIAE",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 19,
+  "columns": 3,
+  "corrections": 2,
+  "by_task": {
+   "cea": 2
+  },
+  "cea": 57
+ },
+ {
+  "table": "PEQMIOMJ",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 8,
+  "columns": 5,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 40
+ },
+ {
+  "table": "TDCZI6SD",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 9,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 36
+ },
+ {
+  "table": "QQQWBZVM",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 16,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 48
+ },
+ {
+  "table": "PV4RBVCK",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 6,
+  "columns": 8,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 48
+ },
+ {
+  "table": "52VPBMJE",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 5,
+  "columns": 7,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 35
+ },
+ {
+  "table": "AHHTB8K1",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 9,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 36
+ },
+ {
+  "table": "MBSOH6J7",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 12,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 36
+ },
+ {
+  "table": "HLK7Z9NM",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 18,
+  "columns": 3,
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
+  "cea": 54
+ },
+ {
+  "table": "R24VGQME",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 22,
+  "columns": 2,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 44
+ },
+ {
+  "table": "NBQYA281",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 13,
+  "columns": 5,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 65
+ },
+ {
+  "table": "TNVJOARZ",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 11,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 44
+ },
+ {
+  "table": "ABICWZWD",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 26,
+  "columns": 3,
+  "corrections": 2,
+  "by_task": {
+   "cea": 2
+  },
+  "cea": 78
+ },
+ {
+  "table": "X2IVXAR6",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 5,
+  "columns": 6,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 30
+ },
+ {
+  "table": "8FRVEWFQ",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 15,
+  "columns": 5,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 75
+ },
+ {
+  "table": "IDVOCKWJ",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 19,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 76
+ },
+ {
+  "table": "DTOXD9QF",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 10,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 40
+ },
+ {
+  "table": "4JODFZRB",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 11,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 33
+ },
+ {
+  "table": "K7V5SEUY",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 13,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 39
+ },
+ {
+  "table": "AI90GDFX",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 8,
+  "columns": 5,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 40
+ },
+ {
+  "table": "KRXHUPXA",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 5,
+  "columns": 9,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 45
+ },
+ {
+  "table": "VW48SKPA",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 8,
+  "columns": 6,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 48
+ },
+ {
+  "table": "ILMVE6YH",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 13,
+  "columns": 4,
+  "corrections": 3,
+  "by_task": {
+   "cea": 3
+  },
+  "cea": 52
+ },
+ {
+  "table": "DYE2AQP3",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 16,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 64
+ },
+ {
+  "table": "GXUGK9B3",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 10,
+  "columns": 6,
+  "corrections": 4,
+  "by_task": {
+   "cea": 4
+  },
+  "cea": 60
+ },
+ {
+  "table": "CWTZSS64",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 22,
+  "columns": 3,
+  "corrections": 7,
+  "by_task": {
+   "cea": 7
+  },
+  "cea": 66
+ },
+ {
+  "table": "OAPPVQ1Q",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 15,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 60
+ },
+ {
+  "table": "ZYYHVMJU",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 10,
+  "columns": 13,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 130
+ },
+ {
+  "table": "ZFPHZ3VQ",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 9,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 36
+ },
+ {
+  "table": "KPH4RODH",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 5,
+  "columns": 15,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 75
+ },
+ {
+  "table": "5CKQGMQV",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 19,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 76
+ },
+ {
+  "table": "E7QXTQRZ",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 19,
+  "columns": 3,
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
+  "cea": 57
+ },
+ {
+  "table": "Z2IAJ2CZ",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 15,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 60
+ },
+ {
+  "table": "O2TH8LBK",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 18,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 54
+ },
+ {
+  "table": "CG8U7ZZJ",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 5,
+  "columns": 14,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 70
+ },
+ {
+  "table": "YFUJWGJO",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 17,
+  "columns": 3,
+  "corrections": 4,
+  "by_task": {
+   "cea": 4
+  },
+  "cea": 51
+ },
+ {
+  "table": "D0LCEC69",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 27,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 81
+ },
+ {
+  "table": "OB7BMNNG",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 5,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 20
+ },
+ {
+  "table": "6ZGVTK0W",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 12,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 36
+ },
+ {
+  "table": "BJAPLGRL",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 15,
+  "columns": 2,
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
+  "cea": 30
+ },
+ {
+  "table": "G57C10JH",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 7,
+  "columns": 8,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 56
+ },
+ {
+  "table": "X0MSXD58",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 21,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 63
+ },
+ {
+  "table": "M2WQJKVK",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 7,
+  "columns": 6,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 42
+ },
+ {
+  "table": "ZM2ZVMV7",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 11,
+  "columns": 12,
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
+  "cea": 132
+ },
+ {
+  "table": "2I415NQF",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 17,
+  "columns": 4,
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
+  "cea": 68
+ },
+ {
+  "table": "CHN4BZCN",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 22,
+  "columns": 8,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 176
+ },
+ {
+  "table": "YX6YPKMJ",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 4,
+  "columns": 8,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 32
+ },
+ {
+  "table": "SXOWCEKJ",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 10,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 30
+ },
+ {
+  "table": "UTUPXLBG",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 7,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 28
+ },
+ {
+  "table": "057ILMXZ",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 18,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 72
+ },
+ {
+  "table": "WKGL9LVP",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 14,
+  "columns": 4,
+  "corrections": 7,
+  "by_task": {
+   "cea": 7
+  },
+  "cea": 56
+ },
+ {
+  "table": "O8S3RPKN",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 9,
+  "columns": 5,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 45
+ },
+ {
+  "table": "OWPSRLQM",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 15,
+  "columns": 5,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 75
+ },
+ {
+  "table": "QJXP8BHA",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 4,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 12
+ },
+ {
+  "table": "8L1LZXQU",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 8,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 32
+ },
+ {
+  "table": "FWSBE9T7",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 29,
+  "columns": 2,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 58
+ },
+ {
+  "table": "OD2DGENP",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 10,
+  "columns": 6,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 60
+ },
+ {
+  "table": "PPXJENLV",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 19,
+  "columns": 3,
+  "corrections": 4,
+  "by_task": {
+   "cea": 4
+  },
+  "cea": 57
+ },
+ {
+  "table": "HLA4SVY1",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 3,
+  "columns": 6,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 18
+ },
+ {
+  "table": "0EB6O3MR",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 11,
+  "columns": 8,
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
+  "cea": 88
+ },
+ {
+  "table": "5PDDAFUG",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 7,
+  "columns": 6,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 42
+ },
+ {
+  "table": "AXUXSBGC",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 12,
+  "columns": 4,
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
+  "cea": 48
+ },
+ {
+  "table": "YBDDYD9H",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 13,
+  "columns": 11,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 143
+ },
+ {
+  "table": "LRH0EVLA",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 20,
+  "columns": 5,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 100
+ },
+ {
+  "table": "OBGLPKAJ",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 10,
+  "columns": 7,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 70
+ },
+ {
+  "table": "HFILR7RH",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 18,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 72
+ },
+ {
+  "table": "XPKURA4N",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 9,
+  "columns": 5,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 45
+ },
+ {
+  "table": "BKXPCHDJ",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 26,
+  "columns": 3,
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
+  "cea": 78
+ },
+ {
+  "table": "AAZKWJ4Y",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 14,
+  "columns": 10,
+  "corrections": 2,
+  "by_task": {
+   "cea": 2
+  },
+  "cea": 140
+ },
+ {
+  "table": "MTWZZ9T8",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 8,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 24
+ },
+ {
+  "table": "YJHZIF5N",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 8,
+  "columns": 10,
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
+  "cea": 80
+ },
+ {
+  "table": "YQ8DMG4V",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 7,
+  "columns": 16,
+  "corrections": 4,
+  "by_task": {
+   "cea": 4
+  },
+  "cea": 112
+ },
+ {
+  "table": "WRMAEEPM",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 34,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 102
+ },
+ {
+  "table": "EKDDLYFZ",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 26,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 78
+ },
+ {
+  "table": "GKLBCFUZ",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 9,
+  "columns": 7,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 63
+ },
+ {
+  "table": "KUNSNBXZ",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 26,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 78
+ },
+ {
+  "table": "GZHAOCL8",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 22,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 88
+ },
+ {
+  "table": "0GPZFWX1",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 25,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 100
+ },
+ {
+  "table": "NJ3GGZCJ",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 9,
+  "columns": 6,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 54
+ },
+ {
+  "table": "OEHDJ1EJ",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 13,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 39
+ },
+ {
+  "table": "EXQ7HWN8",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 9,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 36
+ },
+ {
+  "table": "BYWCZH8S",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 19,
+  "columns": 12,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 228
+ },
+ {
+  "table": "OSZH9XYF",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 19,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 57
+ },
+ {
+  "table": "I9XGMWAD",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 11,
+  "columns": 15,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 165
+ },
+ {
+  "table": "0V7SECBB",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 24,
+  "columns": 1,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 24
+ },
+ {
+  "table": "MIZHV9E6",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 29,
+  "columns": 4,
+  "corrections": 5,
+  "by_task": {
+   "cea": 5
+  },
+  "cea": 116
+ },
+ {
+  "table": "AP6MTW21",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 12,
+  "columns": 5,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 60
+ },
+ {
+  "table": "BYXDKXXF",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 13,
+  "columns": 11,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 143
+ },
+ {
+  "table": "DQXXMWRV",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 11,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 44
+ },
+ {
+  "table": "PNYSUCQO",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 39,
+  "columns": 4,
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
+  "cea": 156
+ },
+ {
+  "table": "77YVPTZK",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 10,
+  "columns": 6,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 60
+ },
+ {
+  "table": "LMSTQY7J",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 19,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 76
+ },
+ {
+  "table": "CV1XRZFJ",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 12,
+  "columns": 2,
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
+  "cea": 24
+ },
+ {
+  "table": "E7ZL2YUE",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 18,
+  "columns": 5,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 90
+ },
+ {
+  "table": "U1UTTWTL",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 16,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 48
+ },
+ {
+  "table": "JWHHHT4B",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 28,
+  "columns": 3,
+  "corrections": 4,
+  "by_task": {
+   "cea": 4
+  },
+  "cea": 84
+ },
+ {
+  "table": "SCVQSO5R",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 16,
+  "columns": 11,
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
+  "cea": 176
+ },
+ {
+  "table": "LJ1KZZJZ",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 13,
+  "columns": 6,
+  "corrections": 2,
+  "by_task": {
+   "cea": 2
+  },
+  "cea": 78
+ },
+ {
+  "table": "D8KAPM5L",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 20,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 80
+ },
+ {
+  "table": "DYWWZSW9",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 12,
+  "columns": 5,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 60
+ },
+ {
+  "table": "4TL2PGXE",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 15,
+  "columns": 15,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 225
+ },
+ {
+  "table": "GHP0GYQE",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 19,
+  "columns": 5,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 95
+ },
+ {
+  "table": "39ZZH4LM",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 12,
+  "columns": 13,
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
+  "cea": 156
+ },
+ {
+  "table": "WFFJ261F",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 16,
+  "columns": 8,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 128
+ },
+ {
+  "table": "LTMJIN34",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 5,
+  "columns": 9,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 45
+ },
+ {
+  "table": "YJUKZJUM",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 15,
+  "columns": 6,
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
+  "cea": 90
+ },
+ {
+  "table": "LEO248J0",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 10,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 40
+ },
+ {
+  "table": "2T7KTSAO",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 18,
+  "columns": 4,
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
+  "cea": 72
+ },
+ {
+  "table": "MVSQYN8V",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 32,
+  "columns": 5,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 160
+ },
+ {
+  "table": "RACFGJUY",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 28,
+  "columns": 5,
+  "corrections": 4,
+  "by_task": {
+   "cea": 4
+  },
+  "cea": 140
+ },
+ {
+  "table": "SDUGETWZ",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 11,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 44
+ },
+ {
+  "table": "WP7BC7QX",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 11,
+  "columns": 6,
+  "corrections": 2,
+  "by_task": {
+   "cea": 2
+  },
+  "cea": 66
+ },
+ {
+  "table": "0B4TF214",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 18,
+  "columns": 5,
+  "corrections": 2,
+  "by_task": {
+   "cea": 2
+  },
+  "cea": 90
+ },
+ {
+  "table": "79THC6FM",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 42,
+  "columns": 2,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 84
+ },
+ {
+  "table": "JKDS7JVW",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 18,
+  "columns": 5,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 90
+ },
+ {
+  "table": "81WXVIVY",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 8,
+  "columns": 8,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 64
+ },
+ {
+  "table": "XLVAQS4T",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 36,
+  "columns": 2,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 72
+ },
+ {
+  "table": "8DALDFNY",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 32,
+  "columns": 3,
+  "corrections": 2,
+  "by_task": {
+   "cea": 2
+  },
+  "cea": 96
+ },
+ {
+  "table": "A5KUVIT8",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 12,
+  "columns": 5,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 60
+ },
+ {
+  "table": "NQ5U6JPZ",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 25,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 75
+ },
+ {
+  "table": "DHFCYHVH",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 19,
+  "columns": 13,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 247
+ },
+ {
+  "table": "I9SSICJ2",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 32,
+  "columns": 5,
+  "corrections": 5,
+  "by_task": {
+   "cea": 5
+  },
+  "cea": 160
+ },
+ {
+  "table": "AZQAMBKE",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 13,
+  "columns": 6,
+  "corrections": 3,
+  "by_task": {
+   "cea": 3
+  },
+  "cea": 78
+ },
+ {
+  "table": "SKXUGIP3",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 21,
+  "columns": 13,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 273
+ },
+ {
+  "table": "KUBMDY7E",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 21,
+  "columns": 15,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 315
+ },
+ {
+  "table": "IJ8YOWHD",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 35,
+  "columns": 4,
+  "corrections": 7,
+  "by_task": {
+   "cea": 7
+  },
+  "cea": 140
+ },
+ {
+  "table": "YVVMO1IT",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 29,
+  "columns": 1,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 29
+ },
+ {
+  "table": "5RHA1LUL",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 14,
+  "columns": 7,
+  "corrections": 14,
+  "by_task": {
+   "cea": 14
+  },
+  "cea": 98
+ },
+ {
+  "table": "HLJIDWIZ",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 21,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 84
+ },
+ {
+  "table": "SEC6B86F",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 37,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 148
+ },
+ {
+  "table": "IQBAESWB",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 22,
+  "columns": 11,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 242
+ },
+ {
+  "table": "EETTLNOP",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 14,
+  "columns": 3,
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
+  "cea": 42
+ },
+ {
+  "table": "YBZLXEXI",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 15,
+  "columns": 10,
+  "corrections": 13,
+  "by_task": {
+   "cea": 13
+  },
+  "cea": 150
+ },
+ {
+  "table": "6PZR4IQI",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 56,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 168
+ },
+ {
+  "table": "UHJ4HZ0Z",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 11,
+  "columns": 12,
+  "corrections": 15,
+  "by_task": {
+   "cea": 15
+  },
+  "cea": 132
+ },
+ {
+  "table": "FMFJMDNH",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 9,
+  "columns": 19,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 171
+ },
+ {
+  "table": "EB2EPWOL",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 19,
+  "columns": 7,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 133
+ },
+ {
+  "table": "LOSVDTOH",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 30,
+  "columns": 3,
+  "corrections": 5,
+  "by_task": {
+   "cea": 5
+  },
+  "cea": 90
+ },
+ {
+  "table": "VCBRS7QG",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 19,
+  "columns": 4,
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
+  "cea": 76
+ },
+ {
+  "table": "AZTSCZX5",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 9,
+  "columns": 9,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 81
+ },
+ {
+  "table": "YYRYKNX8",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 30,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 90
+ },
+ {
+  "table": "GY5ZILCY",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 36,
+  "columns": 3,
+  "corrections": 2,
+  "by_task": {
+   "cea": 2
+  },
+  "cea": 108
+ },
+ {
+  "table": "VSYK2TSZ",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 25,
+  "columns": 13,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 325
+ },
+ {
+  "table": "OXX6QL85",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 9,
+  "columns": 5,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 45
+ },
+ {
+  "table": "N8UGI1AT",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 16,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 64
+ },
+ {
+  "table": "7FPIBHXX",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 41,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 123
+ },
+ {
+  "table": "OHN9DRHY",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 17,
+  "columns": 6,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 102
+ },
+ {
+  "table": "SRXPTBGY",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 16,
+  "columns": 6,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 96
+ },
+ {
+  "table": "N8GBAMAX",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 18,
+  "columns": 8,
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
+  "cea": 144
+ },
+ {
+  "table": "TIDB5F34",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 12,
+  "columns": 7,
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
+  "cea": 84
+ },
+ {
+  "table": "X5LC1L8B",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 28,
+  "columns": 4,
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
+  "cea": 112
+ },
+ {
+  "table": "DR3IE1CT",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 23,
+  "columns": 5,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 115
+ },
+ {
+  "table": "J5FKGWVO",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 41,
+  "columns": 4,
+  "corrections": 2,
+  "by_task": {
+   "cea": 2
+  },
+  "cea": 164
+ },
+ {
+  "table": "7JTJK41M",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 32,
+  "columns": 6,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 192
+ },
+ {
+  "table": "AED0GXKD",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 38,
+  "columns": 2,
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
+  "cea": 76
+ },
+ {
+  "table": "VVE0FCVZ",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 13,
+  "columns": 5,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 65
+ },
+ {
+  "table": "TW6PMMEM",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 36,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 108
+ },
+ {
+  "table": "VRMJRXAW",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 17,
+  "columns": 6,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 102
+ },
+ {
+  "table": "QCXJMZ3A",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 37,
+  "columns": 4,
+  "corrections": 4,
+  "by_task": {
+   "cea": 4
+  },
+  "cea": 148
+ },
+ {
+  "table": "28PL0IEZ",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 30,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 90
+ },
+ {
+  "table": "HX2BV4VE",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 64,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 192
+ },
+ {
+  "table": "EVX6MDM1",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 26,
+  "columns": 3,
+  "corrections": 3,
+  "by_task": {
+   "cea": 3
+  },
+  "cea": 78
+ },
+ {
+  "table": "E17ZPH8S",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 12,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 48
+ },
+ {
+  "table": "Q5PWPS0S",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 31,
+  "columns": 4,
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
+  "cea": 124
+ },
+ {
+  "table": "GM3LS1RY",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 7,
+  "columns": 5,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 35
+ },
+ {
+  "table": "0CGCZB6Y",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 6,
+  "columns": 15,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 90
+ },
+ {
+  "table": "XAPIWRBS",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 18,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 72
+ },
+ {
+  "table": "SNFDSIZD",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 10,
+  "columns": 9,
+  "corrections": 3,
+  "by_task": {
+   "cea": 3
+  },
+  "cea": 90
+ },
+ {
+  "table": "GGXHSHCW",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 23,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 92
+ },
+ {
+  "table": "3ETDYVFU",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 26,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 104
+ },
+ {
+  "table": "V6U5BWTU",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 20,
+  "columns": 7,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 140
+ },
+ {
+  "table": "GTP9WRDK",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 30,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 120
+ },
+ {
+  "table": "RJ7NDBAW",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 31,
+  "columns": 6,
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
+  "cea": 186
+ },
+ {
+  "table": "7L8QSMYM",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 33,
+  "columns": 5,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 165
+ },
+ {
+  "table": "MHOFY5ZW",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 11,
+  "columns": 6,
+  "corrections": 2,
+  "by_task": {
+   "cea": 2
+  },
+  "cea": 66
+ },
+ {
+  "table": "4QRQDUI3",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 29,
+  "columns": 6,
+  "corrections": 4,
+  "by_task": {
+   "cea": 4
+  },
+  "cea": 174
+ },
+ {
+  "table": "GDC1SZFM",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 30,
+  "columns": 7,
+  "corrections": 7,
+  "by_task": {
+   "cea": 7
+  },
+  "cea": 210
+ },
+ {
+  "table": "1AOBEOOC",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 27,
+  "columns": 4,
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
+  "cea": 108
+ },
+ {
+  "table": "SJEXXEWH",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 13,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 52
+ },
+ {
+  "table": "V53GTFJA",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 12,
+  "columns": 18,
+  "corrections": 7,
+  "by_task": {
+   "cea": 7
+  },
+  "cea": 216
+ },
+ {
+  "table": "3JPX5RZJ",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 42,
+  "columns": 5,
+  "corrections": 2,
+  "by_task": {
+   "cea": 2
+  },
+  "cea": 210
+ },
+ {
+  "table": "OQWUCVPZ",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 30,
+  "columns": 7,
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
+  "cea": 210
+ },
+ {
+  "table": "CY3AOZ5N",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 52,
+  "columns": 4,
+  "corrections": 3,
+  "by_task": {
+   "cea": 3
+  },
+  "cea": 208
+ },
+ {
+  "table": "BSLXCV3O",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 24,
+  "columns": 3,
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
+  "cea": 72
+ },
+ {
+  "table": "YZ01AM7S",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 68,
+  "columns": 3,
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
+  "cea": 204
+ },
+ {
+  "table": "M77MC0PV",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 59,
+  "columns": 2,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 118
+ },
+ {
+  "table": "UZXHEBVF",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 54,
+  "columns": 8,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 432
+ },
+ {
+  "table": "NDYS8RTH",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 14,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 56
+ },
+ {
+  "table": "V1XTKBWJ",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 42,
+  "columns": 4,
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
+  "cea": 168
+ },
+ {
+  "table": "VOLLKRQE",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 47,
+  "columns": 5,
+  "corrections": 3,
+  "by_task": {
+   "cea": 3
+  },
+  "cea": 235
+ },
+ {
+  "table": "HOWQMSA3",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 30,
+  "columns": 5,
+  "corrections": 6,
+  "by_task": {
+   "cea": 6
+  },
+  "cea": 150
+ },
+ {
+  "table": "GATGW4YD",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 25,
+  "columns": 3,
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
+  "cea": 75
+ },
+ {
+  "table": "AMGEAIST",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 53,
+  "columns": 3,
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
+  "cea": 159
+ },
+ {
+  "table": "NNWMAID2",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 25,
+  "columns": 9,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 225
+ },
+ {
+  "table": "9XES00SE",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 58,
+  "columns": 7,
+  "corrections": 14,
+  "by_task": {
+   "cea": 14
+  },
+  "cea": 406
+ },
+ {
+  "table": "AFNVAQ5U",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 30,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 120
+ },
+ {
+  "table": "H7DHK3ZZ",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 50,
+  "columns": 8,
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
+  "cea": 400
+ },
+ {
+  "table": "ZJNHLIBF",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 52,
+  "columns": 4,
+  "corrections": 2,
+  "by_task": {
+   "cea": 2
+  },
+  "cea": 208
+ },
+ {
+  "table": "UYZLADW7",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 40,
+  "columns": 2,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 80
+ },
+ {
+  "table": "2TLAQRKK",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 8,
+  "columns": 3,
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
+  "cea": 24
+ },
+ {
+  "table": "Q81JCYMR",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 38,
+  "columns": 2,
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
+  "cea": 76
+ },
+ {
+  "table": "DASVSAOD",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 44,
+  "columns": 3,
+  "corrections": 3,
+  "by_task": {
+   "cea": 3
+  },
+  "cea": 132
+ },
+ {
+  "table": "NPTM6C76",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 52,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 208
+ },
+ {
+  "table": "ZVLO47NM",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 28,
+  "columns": 4,
+  "corrections": 3,
+  "by_task": {
+   "cea": 3
+  },
+  "cea": 112
+ },
+ {
+  "table": "WWQZ1Z2H",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 7,
+  "columns": 16,
+  "corrections": 5,
+  "by_task": {
+   "cea": 5
+  },
+  "cea": 112
+ },
+ {
+  "table": "JHAHWCUK",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 42,
+  "columns": 5,
+  "corrections": 22,
+  "by_task": {
+   "cea": 22
+  },
+  "cea": 210
+ },
+ {
+  "table": "7RHUOYT0",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 26,
+  "columns": 5,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 130
+ },
+ {
+  "table": "VULDGTY8",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 52,
+  "columns": 7,
+  "corrections": 9,
+  "by_task": {
+   "cea": 9
+  },
+  "cea": 364
+ },
+ {
+  "table": "4EXVAAZH",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 58,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 174
+ },
+ {
+  "table": "V6CJD8KZ",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 55,
+  "columns": 5,
+  "corrections": 12,
+  "by_task": {
+   "cea": 12
+  },
+  "cea": 275
+ },
+ {
+  "table": "WNWITA2H",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 79,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 237
+ },
+ {
+  "table": "HJSTP5DV",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 39,
+  "columns": 4,
+  "corrections": 7,
+  "by_task": {
+   "cea": 7
+  },
+  "cea": 156
+ },
+ {
+  "table": "FS9RFNWN",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 7,
+  "columns": 5,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 35
+ },
+ {
+  "table": "0MFARM0D",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 27,
+  "columns": 6,
+  "corrections": 7,
+  "by_task": {
+   "cea": 7
+  },
+  "cea": 162
+ },
+ {
+  "table": "GRO236XU",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 22,
+  "columns": 6,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 132
+ },
+ {
+  "table": "IDAGQTTG",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 59,
+  "columns": 3,
+  "corrections": 2,
+  "by_task": {
+   "cea": 2
+  },
+  "cea": 177
+ },
+ {
+  "table": "QHZZJFFS",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 22,
+  "columns": 12,
+  "corrections": 2,
+  "by_task": {
+   "cea": 2
+  },
+  "cea": 264
+ },
+ {
+  "table": "SPOJ1JO0",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 40,
+  "columns": 2,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 80
+ },
+ {
+  "table": "AFPMV6QG",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 23,
+  "columns": 9,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 207
+ },
+ {
+  "table": "ZXJ9WGXF",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 34,
+  "columns": 7,
+  "corrections": 2,
+  "by_task": {
+   "cea": 2
+  },
+  "cea": 238
+ },
+ {
+  "table": "QCNJFRVD",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 21,
+  "columns": 21,
+  "corrections": 10,
+  "by_task": {
+   "cea": 10
+  },
+  "cea": 441
+ },
+ {
+  "table": "XZMEWCUD",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 22,
+  "columns": 2,
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
+  "cea": 44
+ },
+ {
+  "table": "Q0UNZ6AI",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 74,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 222
+ },
+ {
+  "table": "OU6VP2VP",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 115,
+  "columns": 4,
+  "corrections": 2,
+  "by_task": {
+   "cea": 2
+  },
+  "cea": 460
+ },
+ {
+  "table": "5UUP0PTC",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 217,
+  "columns": 9,
+  "corrections": 99,
+  "by_task": {
+   "cea": 99
+  },
+  "cea": 1953
+ },
+ {
+  "table": "UB2ZZXI0",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 55,
+  "columns": 8,
+  "corrections": 8,
+  "by_task": {
+   "cea": 8
+  },
+  "cea": 440
+ },
+ {
+  "table": "USCQPTZO",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 197,
+  "columns": 4,
+  "corrections": 35,
+  "by_task": {
+   "cea": 35
+  },
+  "cea": 788
+ },
+ {
+  "table": "KG1LWRLA",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 34,
+  "columns": 7,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 238
+ },
+ {
+  "table": "A8SLZQGC",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 56,
+  "columns": 11,
+  "corrections": 2,
+  "by_task": {
+   "cea": 2
+  },
+  "cea": 616
+ },
+ {
+  "table": "DOOPAN7X",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 21,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 84
+ },
+ {
+  "table": "57VLCI8G",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 150,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 600
+ },
+ {
+  "table": "ZX2OWQK3",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 28,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 112
+ },
+ {
+  "table": "PJQNV8AC",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 49,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 196
+ },
+ {
+  "table": "YYPATIOW",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 161,
+  "columns": 6,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 966
+ },
+ {
+  "table": "KF7SQBWN",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 123,
+  "columns": 5,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 615
+ },
+ {
+  "table": "NQ1XGYXD",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 319,
+  "columns": 9,
+  "corrections": 94,
+  "by_task": {
+   "cea": 94
+  },
+  "cea": 2871
+ },
+ {
+  "table": "SF5EUPXR",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 9,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 27
+ },
+ {
+  "table": "RQTHEGEK",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 21,
+  "columns": 11,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 231
+ },
+ {
+  "table": "E4K1PC98",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 47,
+  "columns": 6,
+  "corrections": 4,
+  "by_task": {
+   "cea": 4
+  },
+  "cea": 282
+ },
+ {
+  "table": "Y4GDQASS",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 91,
+  "columns": 4,
+  "corrections": 29,
+  "by_task": {
+   "cea": 29
+  },
+  "cea": 364
+ },
+ {
+  "table": "F5IOQ663",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 10,
+  "columns": 5,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 50
+ },
+ {
+  "table": "J42LY3P6",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 69,
+  "columns": 5,
+  "corrections": 16,
+  "by_task": {
+   "cea": 16
+  },
+  "cea": 345
+ },
+ {
+  "table": "PUKYDTCQ",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 19,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 57
+ },
+ {
+  "table": "CKHPJADW",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 184,
+  "columns": 5,
+  "corrections": 50,
+  "by_task": {
+   "cea": 50
+  },
+  "cea": 920
+ },
+ {
+  "table": "TSVYGRGI",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 58,
+  "columns": 4,
+  "corrections": 15,
+  "by_task": {
+   "cea": 15
+  },
+  "cea": 232
+ },
+ {
+  "table": "L0I9FAQC",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 53,
+  "columns": 7,
+  "corrections": 2,
+  "by_task": {
+   "cea": 2
+  },
+  "cea": 371
+ },
+ {
+  "table": "B10EAZDB",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 158,
+  "columns": 6,
+  "corrections": 17,
+  "by_task": {
+   "cea": 17
+  },
+  "cea": 948
+ },
+ {
+  "table": "ULIT8FTM",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 177,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 531
+ },
+ {
+  "table": "VPIPELWP",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 500,
+  "columns": 4,
+  "corrections": 112,
+  "by_task": {
+   "cea": 112
+  },
+  "cea": 2000
+ },
+ {
+  "table": "NQIQCPCD",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 10,
+  "columns": 6,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 60
+ },
+ {
+  "table": "FEYYJSF8",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 51,
+  "columns": 3,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 153
+ },
+ {
+  "table": "GRAIXUIJ",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 34,
+  "columns": 6,
+  "corrections": 21,
+  "by_task": {
+   "cea": 21
+  },
+  "cea": 204
+ },
+ {
+  "table": "9XD59ZJX",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 30,
+  "columns": 5,
+  "corrections": 2,
+  "by_task": {
+   "cea": 2
+  },
+  "cea": 150
+ },
+ {
+  "table": "NFMLYUGW",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 94,
+  "columns": 4,
+  "corrections": 3,
+  "by_task": {
+   "cea": 3
+  },
+  "cea": 376
+ },
+ {
+  "table": "D19HFVHC",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 166,
+  "columns": 4,
+  "corrections": 28,
+  "by_task": {
+   "cea": 28
+  },
+  "cea": 664
+ },
+ {
+  "table": "FPAVV13U",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 45,
+  "columns": 5,
+  "corrections": 4,
+  "by_task": {
+   "cea": 4
+  },
+  "cea": 225
+ },
+ {
+  "table": "ZIOWQZK6",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 75,
+  "columns": 5,
+  "corrections": 14,
+  "by_task": {
+   "cea": 14
+  },
+  "cea": 375
+ },
+ {
+  "table": "8MZEK2E8",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 56,
+  "columns": 4,
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
+  "cea": 224
+ },
+ {
+  "table": "Y1KGG6VQ",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 75,
+  "columns": 5,
+  "corrections": 5,
+  "by_task": {
+   "cea": 5
+  },
+  "cea": 375
+ },
+ {
+  "table": "BTOTFLKU",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 65,
+  "columns": 4,
+  "corrections": 5,
+  "by_task": {
+   "cea": 5
+  },
+  "cea": 260
+ },
+ {
+  "table": "W08RKMI1",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 42,
+  "columns": 5,
+  "corrections": 24,
+  "by_task": {
+   "cea": 24
+  },
+  "cea": 210
+ },
+ {
+  "table": "4SG1UAAV",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 30,
+  "columns": 8,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 240
+ },
+ {
+  "table": "FQTG3DQH",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 30,
+  "columns": 6,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 180
+ },
+ {
+  "table": "LOWEVPCH",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 182,
+  "columns": 5,
+  "corrections": 14,
+  "by_task": {
+   "cea": 14
+  },
+  "cea": 910
+ },
+ {
+  "table": "12BU4JC5",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 216,
+  "columns": 4,
+  "corrections": 29,
+  "by_task": {
+   "cea": 29
+  },
+  "cea": 864
+ },
+ {
+  "table": "ATKV5GBA",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 56,
+  "columns": 5,
+  "corrections": 5,
+  "by_task": {
+   "cea": 5
+  },
+  "cea": 280
+ },
+ {
+  "table": "KWY0QLEX",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 89,
+  "columns": 2,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 178
+ },
+ {
+  "table": "2APNG2MI",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 43,
+  "columns": 8,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 344
+ },
+ {
+  "table": "1QM3XGON",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 115,
+  "columns": 6,
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
+  "cea": 690
+ },
+ {
+  "table": "NUGIV6LN",
+  "plan": [],
+  "columns_inferred": {},
+  "cleaned": 0,
+  "family": "Wikidata",
+  "rows": 18,
+  "columns": 4,
+  "corrections": 0,
+  "by_task": {},
+  "cea": 72
+ }
+]

@@ -13,6 +13,21 @@ from src.offline import local_only
 from src.orchestrator import annotate
 
 
+def measured(model, track, fresh, **kwargs):
+    from scripts.resources import monitor
+
+    with monitor() as resources:
+        row = annotate(model, track, fresh, **kwargs)
+    row["resources"] = resources
+    folder = Path("results", track)
+    if kwargs.get("raw"):
+        folder = folder / "uncleaned"
+    if kwargs.get("isolated"):
+        folder = folder / "blind"
+    (folder / "usage.json").write_text(json.dumps(row, indent=2))
+    return row
+
+
 def experiment(args):
     cfg = yaml.safe_load(Path("config/settings.yaml").read_text())
     tracks = (
@@ -25,7 +40,18 @@ def experiment(args):
     with running():
         model = Model(cfg)
         for track in tracks:
-            data[track] = annotate(model, track, args.fresh)
+            data[track] = measured(model, track, args.fresh)
+            if track == "mammotab":
+                data["mammo_blind"] = measured(model, track, args.fresh, isolated=True)
+            if track == "secu_table":
+                data["secu_raw"] = measured(model, track, args.fresh, raw=True)
+            if track != "secu_test":
+                from scripts.controls import control
+                from scripts.submission import submit
+
+                control(track)
+                for task in ["cea"] if track == "mammotab" else ["cea", "cta", "cpa"]:
+                    submit(track, task)
             temp = stats.with_suffix(".tmp")
             temp.write_text(json.dumps(data, indent=2))
             temp.replace(stats)

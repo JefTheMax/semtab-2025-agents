@@ -5,13 +5,12 @@ import io
 import json
 import sys
 import zipfile
+from collections import Counter
 from pathlib import Path
 
 import yaml
 
-from scripts.download import records, windows
-from scripts.strata import select
-from src.preprocessing import fix_spelling, prepare, spelling_dictionary
+from src.preprocessing import clean_record, prepare, spelling_dictionary
 
 csv.field_size_limit(10000000)
 
@@ -22,52 +21,38 @@ def save(path, obj):
 
 
 def mammotab(cfg):
-    seed = cfg["seed"]
-    pool = {}
-    for start in windows(seed):
-        for name, body in records(start):
-            pool[name] = (start, body)
-    # Проверка признаков отбора относительно локальных фрагментов до жеребьёвки.
-    meta = json.loads(Path("data/strata.json").read_text())
-    if pool.keys() != meta.keys():
-        raise ValueError("Pool mismatch")
-    for name, (offset, body) in pool.items():
-        obj = json.loads(body)
-        skip = len(obj["header"])
-        text = obj["text"][skip:]
-        labels = [q for row in obj["entity"][skip:] for q in row if q]
-        if [offset, len(text), len(text[0]), len(labels), labels.count("NIL")] != meta[
-            name
-        ][:5]:
-            raise ValueError(name)
-    keys = select(seed)
-    assert len(keys) == cfg["sample_size"]
-    gt = []
-    with open("data/mammotab_sample.csv", "w", newline="") as f:
-        w = csv.writer(f)
-        w.writerow(["table", "offset", "rows", "columns", "split"])
-        for name in keys:
-            start, body = pool[name]
-            item = json.loads(body)
-            skip = len(item["header"])
-            rows = item["text"][skip:]
-            cols = len(rows[0])
-            w.writerow([name, start, len(rows), cols, keys[name]])
-            save(
-                Path("data/prepared/stratified") / (name + ".json"),
-                prepare(name, ["col" + str(i) for i in range(cols)], rows),
-            )
-            for i, row in enumerate(item["entity"][skip:]):
-                for j, q in enumerate(row):
-                    if q:
-                        gt.append([name, i, j, q])
-    print("MammoTab", len(pool), len(keys), len(gt))
-    save(Path("data/ground_truth/mammotab/cea.json"), gt)
+    import shutil
+    import statistics
+
+    from scripts.corpus_index import check_sample
+    from scripts.population import DEST, MANIFEST, download
+
+    download()
+    with MANIFEST.open() as f:
+        sample = list(csv.DictReader(f))
+    assert len(sample) == cfg["sample_size"]
+    shutil.copyfile(MANIFEST, "data/mammotab_sample.csv")
+    check_sample()
+    splits = {}
+    labels = json.loads(Path("data/ground_truth/mammotab/cea.json").read_text())
+    for split in ["development", "holdout"]:
+        group = {r["table"] for r in sample if r["split"] == split}
+        tables = [json.loads((DEST / (k + ".json")).read_text("utf8")) for k in group]
+        subset = [q for t, i, j, q in labels if t in group]
+        splits[split] = dict(
+            tables=len(group),
+            known=len(subset),
+            nil=subset.count("NIL"),
+            median_rows=statistics.median(len(t["rows"]) for t in tables),
+            median_columns=statistics.median(len(t["headers"]) for t in tables),
+        )
+    save(Path("results/splits.json"), splits)
 
 
 def secu():
     dictionary = spelling_dictionary()
     changes = {}
+    totals = Counter()
     with zipfile.ZipFile("data/raw/secu_table/secutable.zip") as z:
 
         def read(n):
@@ -79,12 +64,19 @@ def secu():
                 rows = read(n)
                 name = Path(n).stem
                 table = prepare(name, rows[0], rows[1:], True)
-                changes[name] = fix_spelling(table, dictionary)
+                save(
+                    Path("data/prepared/raw_secu") / (name + ".json"),
+                    dict(name=name, headers=rows[0], rows=rows[1:]),
+                )
+                detail = clean_record(table, dictionary)
+                changes[name] = sum(detail.values())
+                totals.update(detail)
                 save(
                     Path("data/prepared/secu_table") / (name + ".json"),
                     table,
                 )
         save(Path("results/secu_table/cleaned.json"), changes)
+        save(Path("results/secu_table/preprocessing.json"), totals)
         for task in ("cea", "cta", "cpa"):
             prefix = "secutable_v2/ground_truth/sepses/"
             filename = task + "_target_gt.csv"

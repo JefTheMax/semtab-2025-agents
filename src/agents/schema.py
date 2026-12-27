@@ -125,8 +125,7 @@ def annotate(session, ont, t, family, output, before):
                 rows = candidates(retry)
                 options = {k: f"{n} {s}" for k, (s, n, u) in zip("ABC", rows)}
                 # При отсутствии согласованного кандидата явно воздерживаемся.
-                if not rows or len(rows) > 1 or rows[0][0] < 90:
-                    options["N"] = "no compatible match"
+                options["N"] = "abstain if incompatible"
                 return options
 
             def answers(retry):
@@ -156,20 +155,22 @@ def annotate(session, ont, t, family, output, before):
                         )
                 return ", ".join(found)
 
-            initial = answers(False)[
-                session.loop("annotator", question, probe, lambda: options(False))
-            ]
-            steps = session.steps
+            if not candidates(False):
+                initial = ""
+                steps = []
+            else:
+                initial = answers(False)[
+                    session.loop("annotator", question, probe, lambda: options(False))
+                ]
+                steps = session.steps
             checking = True
-            first = initial.split("#")[-1].split("/")[-1] or "none"
+
             # Дополнительная проверка совместимости с источником, диапазоном и экземплярами.
             final = review(
                 session,
                 task,
                 coords,
                 question
-                + " proposed "
-                + first
                 + " value matches "
                 + ",".join(sorted(x.split("#")[-1] for x in support))
                 + " target class "

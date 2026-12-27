@@ -8,13 +8,40 @@ from contextlib import contextmanager
 from pathlib import Path
 
 import requests
+import yaml
+
+
+def settings():
+    return yaml.safe_load(Path("config/settings.yaml").read_text("utf8"))
 
 
 def paths():
     root = Path(__file__).resolve().parents[1]
-    return root / "runtime" / (
+    cfg = settings()
+    folder = root / "runtime"
+    if os.name == "nt" and (folder / "vulkan" / "llama-server.exe").exists():
+        folder = folder / "vulkan"
+    return folder / (
         "llama-server.exe" if os.name == "nt" else "llama-server"
-    ), root / "models/qwen2.5-1.5b-instruct-q4_k_m.gguf"
+    ), root / "models" / cfg["model"]
+
+
+def device(server):
+    import re
+
+    res = subprocess.run(
+        [str(server), "--list-devices"],
+        capture_output=True,
+        text=True,
+        errors="replace",
+        timeout=30,
+        creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0),
+    )
+    for line in (res.stdout + res.stderr).splitlines():
+        hit = re.search(r"(Vulkan[0-9]+): (.*)", line)
+        if hit and settings()["accelerator"] in hit[2]:
+            return ["--device", hit[1], "-ngl", "99", "-fa", "on"]
+    return ["-ngl", "0"]
 
 
 def command(server, model):
@@ -32,7 +59,12 @@ def command(server, model):
         "--port",
         "18091",
         "-c",
-        "4096",
+        str(settings()["context"]),
+        "-b",
+        "256",
+        "-ub",
+        "128",
+        *device(server),
         "-t",
         "6",
         "-np",

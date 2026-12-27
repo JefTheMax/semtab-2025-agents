@@ -75,6 +75,11 @@ if __name__ == "__main__":
         )
         r.raise_for_status()
         p.write_bytes(r.content)
+    # Старый пилот загружается только по явному запросу.
+    import sys
+
+    if "--pilot" not in sys.argv:
+        sys.exit(0)
     with ThreadPoolExecutor(3) as pool:
         list(
             pool.map(

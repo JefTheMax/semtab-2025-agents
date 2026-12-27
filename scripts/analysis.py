@@ -35,7 +35,7 @@ def coverage():
         unlinked=sum(map(len, gaps.values())),
         no_matches=[t["table"] for t in logs if not t["cea"]],
         no_pairs=[t["table"] for t in logs if t["columns"] == 1],
-        spelling_changes=sum(t.get("cleaned", 0) for t in logs),
+        preprocessing_changes=sum(t.get("cleaned", 0) for t in logs),
         **{task: sum(t[task] for t in logs) for task in ("cea", "cta", "cpa")},
     )
 

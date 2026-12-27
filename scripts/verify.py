@@ -22,6 +22,11 @@ def verify_history():
         raise ValueError("Повреждение снимка")
     with open(ROOT / "revisions.csv", encoding="utf8") as f:
         revisions = {r["qid"]: r for r in csv.DictReader(f)}
+    from scripts.snapshot import candidates
+
+    origins = candidates()
+    if origins != {k: r["origin"] for k, r in revisions.items()}:
+        raise ValueError("Lost provenance")
     graph = LocalGraph("graphs/wikidata")
     count = 0
     seen = set()
@@ -66,7 +71,8 @@ def inputs():
             "graphs/sepses/cve/local.nq",
             "data/raw/secu_table/secutable.zip",
             "data/mammotab_sample.csv",
-            "data/strata.json",
+            "data/population.csv",
+            "config/sources.json",
             "data/pilot_sample.csv",
             "graphs/sepses/cve/ids.txt",
             "graphs/sepses/CWE.ttl",
@@ -80,7 +86,8 @@ def inputs():
         "runtime",
         "data/ground_truth",
         "data/targets",
-        "data/prepared/stratified",
+        "data/prepared/population",
+        "data/prepared/raw_secu",
         "data/prepared/secu_table",
         "offline/wheels",
     ):
@@ -91,7 +98,9 @@ def inputs():
 def check(write=False):
     dest = Path("offline/sha256.json")
     if write:
-        if not Path("runtime/llama-server.exe").is_file():
+        from scripts.start_model import paths
+
+        if not paths()[0].is_file() or not paths()[1].is_file():
             raise FileNotFoundError("runtime/llama-server.exe")
         manifest = {p.as_posix(): digest(p) for p in inputs()}
         dest.write_text(json.dumps(manifest, indent=2))

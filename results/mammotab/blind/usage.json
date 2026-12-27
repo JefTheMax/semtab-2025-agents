@@ -1,0 +1,22 @@
+{
+  "input": 518016,
+  "output": 5846,
+  "seconds": 308.90800000191666,
+  "tokens": 523862,
+  "calls": 2923,
+  "reuse": 13497,
+  "cache_hits": 0,
+  "reviews": 4105,
+  "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+  "tables": 500,
+  "corrections": 1004,
+  "elapsed_seconds": 320.42199999978766,
+  "resources": {
+    "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU",
+    "gpu_total_mib": 6144,
+    "gpu_used_max_mib": 4345,
+    "ram_total_mib": 16002,
+    "ram_used_max_mib": 15511,
+    "samples": 64
+  }
+}

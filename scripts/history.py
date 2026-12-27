@@ -28,6 +28,18 @@ PIDS = (
     "P569",
     "P571",
     "P577",
+    "P19",
+    "P20",
+    "P69",
+    "P108",
+    "P136",
+    "P161",
+    "P175",
+    "P276",
+    "P463",
+    "P580",
+    "P582",
+    "P921",
 )
 lock = threading.Lock()
 local = threading.local()

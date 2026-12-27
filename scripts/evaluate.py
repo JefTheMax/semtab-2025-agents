@@ -4,7 +4,7 @@ import csv
 import json
 from pathlib import Path
 
-from src.export import export
+from scripts.submission import coordinates
 from src.metrics import compare, measures
 
 TRACKS = [
@@ -15,7 +15,7 @@ TRACKS = [
 ]
 
 
-def evaluate(track, task, stage="", names=None, submit=False):
+def evaluate(track, task, stage="", names=None):
     gold = []
     for name, *coords, q in json.loads(
         Path(f"data/ground_truth/{track}/{task}.json").read_text()
@@ -26,10 +26,11 @@ def evaluate(track, task, stage="", names=None, submit=False):
         if track == "secu_table" and task == "cea":
             coords = [coords[1] - 1, coords[0]]
         gold.append(((name, *coords), q))
-    targets = {key for key, q in gold}
+    targets = coordinates(track, task)
+    if {k for k, q in gold} - targets:
+        raise ValueError("Missing official targets")
     folder = Path("results") / track
     answers = []
-    selected = []
     with (folder / stage / (task + ".csv")).open(encoding="utf8", newline="") as f:
         reader = csv.reader(f)
         next(reader)
@@ -39,19 +40,32 @@ def evaluate(track, task, stage="", names=None, submit=False):
                 continue
             key = (name, *map(int, coords))
             answers.append((key, q))
-            if key in targets:
-                selected.append([filename, *key[1:], q, label])
-    if submit:
-        export(folder / "submission", task, selected)
     return compare(gold, answers)
 
 
 def experiment(track, task, names=None):
     initial, miss0 = evaluate(track, task, "before", names)
-    final, miss1 = evaluate(track, task, "", names, names is None)
+    final, miss1 = evaluate(track, task, "", names)
+    submitted, _ = evaluate(track, task, "submission", names)
+    assert all(
+        submitted[k] == final[k] for k in ["correct", "targets", "submitted", "f1"]
+    )
+    controls = {
+        mode: evaluate(track, task, mode, names)[0]
+        for mode in (
+            ["rules", "isolated", "blind"]
+            if track == "mammotab"
+            else ["rules", "uncleaned"]
+        )
+    }
     a, b = [{tuple(row[:-2]) for row in errors} for errors in [miss0, miss1]]
     return dict(
         before=initial,
+        controls=controls,
+        official_coordinates=submitted["predictions"],
+        including_unknown=measures(
+            final["correct"], submitted["predictions"], final["targets"]
+        ),
         after=final,
         fixed=len(a - b),
         regressed=len(b - a),
@@ -93,6 +107,9 @@ def main():
     from scripts.analysis import analyze
 
     analyze()
+    from scripts.audit import main as audit
+
+    audit()
 
 
 if __name__ == "__main__":

@@ -64,3 +64,87 @@ def fix_spelling(table, dictionary):
             row[column] = value
             changes += 1
     return changes
+
+
+from collections import Counter
+from functools import lru_cache
+
+
+@lru_cache(1)
+def vocab():
+    from pathlib import Path
+
+    return set(Path("graphs/sepses/cve/ids.txt").read_text().splitlines())
+
+
+def clean_record(table, dictionary):
+    """Только однозначные исправления. Не создавать коды по соседним номерам."""
+    from rapidfuzz import fuzz, process
+
+    from src.tools.search import norm
+
+    counts = Counter()
+    columns = table["headers"]
+    cve = "Votes" in columns
+    names = {}
+    if not cve:
+        for term in dictionary:
+            key = tuple(sorted(norm(term).split()))
+            names[key] = term if key not in names else None
+    categories = {
+        "Status": [
+            "Draft",
+            "Stable",
+            "Deprecated",
+            "Incomplete",
+            "Obsolete",
+            "Candidate",
+            "Entry",
+            "Reserved",
+            "Rejected",
+        ],
+        "Weakness Abstraction": ["Base", "Variant", "Class", "Pillar", "Compound"],
+    }
+    for row in table["rows"]:
+        if cve and row:
+            code = re.fullmatch(
+                r"CVE(\d{4})(\d{4,})", re.sub("[^A-Z0-9]", "", row[0].upper())
+            )
+            if code:
+                value = f"CVE-{code[1]}-{code[2]}"
+                if value != row[0] and value in vocab():
+                    row[0] = value
+                    counts["identifier"] += 1
+        for j, (h, v) in enumerate(zip(columns, row)):
+            if not v:
+                continue
+            if h in (
+                "Description",
+                "Extended Description",
+                "Name",
+                "Notes",
+                "Comments",
+            ):
+                clean_text = re.sub(
+                    r"[\u200b-\u200d\ufeff\ufffd]|[!@#$%^*?|]{3,}", "", v
+                ).strip()
+                if v != clean_text and clean_text:
+                    row[j] = v = clean_text
+                    counts["noise"] += 1
+            if h == "Name" and not cve and len(v) > 10:
+                name = names.get(tuple(sorted(norm(v).split())))
+                if name and name != v:
+                    row[j] = name
+                    counts["word_order_or_case"] += 1
+            if h in categories and len(v) >= 4 and v not in categories[h]:
+                candidates = process.extract(
+                    v.casefold(),
+                    [s.casefold() for s in categories[h]],
+                    scorer=fuzz.ratio,
+                    limit=2,
+                )
+                if candidates[0][1] >= 85 and candidates[0][1] - candidates[1][1] > 12:
+                    row[j] = categories[h][candidates[0][2]]
+                    counts["category"] += 1
+    counts["spelling"] = fix_spelling(table, dictionary)
+    return counts

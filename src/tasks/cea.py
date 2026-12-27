@@ -41,14 +41,32 @@ def ranked(index, text, context, tool, approx=False, classes=None):
         shared = {prop for prop, v in (classes or set()) if v in facts.get(prop, set())}
         related = {
             index.items[v][0].casefold()
-            for p in ("P17", "P27", "P131", "P54", "P106", "P641", "P495")
+            for p in (
+                "P17",
+                "P27",
+                "P131",
+                "P54",
+                "P106",
+                "P641",
+                "P495",
+                "P19",
+                "P20",
+                "P69",
+                "P108",
+                "P136",
+                "P161",
+                "P175",
+                "P276",
+                "P463",
+                "P921",
+            )
             for v in facts.get(p, [])
             if v in index.items
         }
         geographic = any(len(v) > 2 and v in context.casefold() for v in related)
         year = any(
             y and y in context
-            for p in ("P569", "P571", "P577")
+            for p in ("P569", "P571", "P577", "P580", "P582")
             for y in facts.get(p, [])
         )
         return (

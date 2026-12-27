@@ -19,18 +19,27 @@ def sepses(folder):
     for name, url in [
         (
             "CWE.ttl",
-            "https://raw.githubusercontent.com/sepses/cyber-kg-converter/master/src/main/resources/owl/CWE.ttl",
+            "https://raw.githubusercontent.com/sepses/cyber-kg-converter/0dc8258090f1e6bc5ea9f1c58fd0220e21e517c7/src/main/resources/owl/CWE.ttl",
         ),
         (
             "CWE-2019.ttl",
             "https://raw.githubusercontent.com/sepses/cyber-kg-converter/1bb8268da/src/main/resources/owl/CWE.ttl",
         ),
-        ("cwe.zip", "https://cwe.mitre.org/data/xml/cwec_latest.xml.zip"),
+        ("cwe.zip", "https://cwe.mitre.org/data/xml/cwec_v5.1.xml.zip"),
     ]:
         if not (folder / name).exists():
             r = requests.get(url, timeout=120)
             r.raise_for_status()
             (folder / name).write_bytes(r.content)
+    import hashlib
+    import json
+
+    pins = json.loads(Path("config/sources.json").read_text())
+    for name, sha in pins.items():
+        if name == "cwe.rml" and not (folder / name).exists():
+            continue
+        if hashlib.sha256((folder / name).read_bytes()).hexdigest() != sha:
+            raise ValueError("Source version mismatch: " + name)
     graph = Store()
     graph.load(path=folder / "CWE.ttl", format=RdfFormat.TURTLE)
     graph.load(path=folder / "CWE-2019.ttl", format=RdfFormat.TURTLE)

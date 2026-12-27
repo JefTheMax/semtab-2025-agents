@@ -77,6 +77,8 @@ def build():
                 [
                     Quad(subject, N(TYPE), N(VOCAB + "CVE")),
                     Quad(subject, N(LABEL), Literal(code)),
+                    Quad(subject, N(DCT + "identifier"), Literal(code)),
+                    Quad(subject, N(DCT + "isPartOf"), N("https://www.cve.org/")),
                 ]
             )
         graph.extend(quads)

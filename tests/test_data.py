@@ -1,9 +1,9 @@
 import csv
 import json
 import unittest
+from collections import Counter
 from pathlib import Path
 
-from scripts.download import windows
 from src.preprocessing import prepare
 
 
@@ -19,10 +19,12 @@ class Data(unittest.TestCase):
             rows = list(csv.DictReader(f))
         self.assertEqual(len(rows), 500)
         self.assertEqual(len({r["table"] for r in rows}), 500)
-        self.assertEqual({int(r["offset"]) for r in rows}, set(windows(2025)))
+        self.assertEqual(
+            Counter(int(r["decile"]) for r in rows), {i: 50 for i in range(1, 11)}
+        )
 
     def test_isolation(self):
-        for track, n in [("stratified", 500), ("secu_table", 76)]:
+        for track, n in [("population", 500), ("secu_table", 76)]:
             files = list(Path("data/prepared", track).glob("*.json"))
             self.assertEqual(len(files), n)
             for f in files:

@@ -3,38 +3,69 @@
 from src.agents.reviewer import review
 from src.tasks.cea import column_profile, ranked
 from src.tools.properties import properties
-from src.tools.sparql import LABEL, WD
+from src.tools.sparql import WD
 
 
-def strategy(session, index, rows):
-    context = " / ".join(" | ".join(v[:20] for v in row[:5])[:85] for row in rows[:2])
+def examples(rows, j):
+    selected = []
+    for i in sorted(
+        {0, len(rows) // 2, len(rows) - 1, len(rows) // 4, 3 * len(rows) // 4}
+    ):
+        row = rows[i]
+        if j < len(row) and row[j]:
+            near = [v[:16] for n, v in enumerate(row) if n != j and v]
+            selected.append((row[j], ", ".join(near[:3])))
+    return selected
+
+
+def strategy(session, index, rows, j):
+    sample = examples(rows, j)
+    context = " / ".join(
+        f"{v[:30]} beside {other}"
+        for v, other in (
+            [sample[0], sample[len(sample) // 2], sample[-1]]
+            if len(sample) > 3
+            else sample
+        )
+    )
 
     def probe(action):
-        results = []
-        for row in rows[:3]:
-            for value in row:
-                candidates = index.search(value)
-                if not candidates:
-                    continue
-                q = candidates[0][0]
-                if action == "L":
-                    fact = index.items[q][0][:24]
-                elif action == "S":
-                    hit = next(index.graph.query(f"<{WD + q}> <{LABEL}> ?name"), None)
-                    fact = hit["name"][:22] if hit else "unknown"
-                else:
-                    facts = properties(index.graph, WD + q)
-                    fact = index.items[q][1][:28] + " facts=" + str(len(facts))
-                results.append(fact)
-                if len(results) >= 3:
-                    return ", ".join(results)
-        return ", ".join(results) or "no exact match"
+        found = []
+        for v, _ in sample:
+            links = index.search(v)
+            if not links:
+                continue
+            q = links[0][0]
+            if action == "L":
+                fact = " ".join(index.items[q])[:55]
+            elif action == "S":
+                types = [
+                    r["type"].split("/")[-1]
+                    for r in index.graph.query(
+                        f"<{WD + q}> <http://www.wikidata.org/prop/direct/P31> ?type"
+                    )
+                ]
+                fact = "; ".join(
+                    sorted(
+                        index.items.get(t, ("person" if t == "Q5" else "other",))[0]
+                        for t in types
+                    )
+                )[:40]
+            else:
+                props = properties(index.graph, WD + q)
+                fact = index.items[q][1][:36] + " fields=" + str(len(props))
+            if fact:
+                found.append(fact)
+            if len(found) == 3:
+                break
+        return ", ".join(found) or "no exact evidence"
 
     choice = session.loop(
         "annotator",
-        "CEA infer topic from adjacent cells " + context,
+        "Classify the target values BEFORE beside. Neighbors follow beside. Sports players are people. "
+        + context,
         probe,
-        lambda: dict(H="people", G="places", T="sport", O="other"),
+        lambda: dict(H="people", G="places", T="sports teams", O="other"),
     )
     return dict(H="P", T="S").get(choice, choice), session.steps
 
@@ -64,18 +95,21 @@ def decide(session, index, coords, text, context, topic, classes, pool, initial)
         + ", ".join(band(r) for r in candidates)
     )
 
-    # При близких совпадениях передаём различающие названия и описания,
-    # скрывая технические идентификаторы. Порядок задаёт контекст каждой строки.
-    if len(candidates) > 1 and abs(candidates[0][2] - candidates[1][2]) < 8:
-        labels = [" ".join(index.items[q])[:54] for q, *_ in candidates]
-        prompt += (
-            " cell "
-            + text[:35]
-            + " topic "
-            + dict(P="persons", G="places", S="sports", O="general")[topic]
-            + " alternatives "
-            + " vs ".join(labels)
+    prompt += (
+        f" value={text[:40]} same row={context[:88]} column="
+        + dict(P="person", G="location", S="sports", O="general")[topic]
+    )
+
+    def describe(row):
+        q, sim, score = row
+        name, desc = index.items[q]
+        known = sorted(
+            index.items[o][0]
+            for p in ("P17", "P27", "P106", "P54", "P641", "P19", "P136")
+            for o in index.links[q].get(p, [])
+            if o in index.items
         )
+        return f"{name[:34]}, {desc[:68]}, {','.join(known[:2])[:34]} " + band(row)
 
     def probe(action):
         signals = []
@@ -97,16 +131,13 @@ def decide(session, index, coords, text, context, topic, classes, pool, initial)
                     if any(("P31", r["type"].split("/")[-1]) in classes for r in types)
                     else "type uncertain"
                 )
-        return ", ".join(signals)
+            signals[-1] = " ".join(index.items[q])[:42] + " " + signals[-1]
+        return " | ".join(signals)
 
-    options = {
-        k: "rank " + str(i + 1) + " " + band(r)
-        for i, (k, r) in enumerate(zip("AB", candidates))
-    }
+    options = {k: describe(r) for k, r in zip("AB", candidates)}
     answers = {k: r[0] for k, r in zip("AB", candidates)}
-    if initial == "NIL" or len(text.strip()) <= 2:
-        options["N"] = "NIL when weak"
-        answers["N"] = "NIL"
+    options["N"] = "no convincing match"
+    answers["N"] = "NIL"
     return review(
         session,
         "cea",
@@ -120,13 +151,23 @@ def decide(session, index, coords, text, context, topic, classes, pool, initial)
     )
 
 
-def annotate_cells(session, index, t, out, before):
+def annotate_cells(session, index, t, out, before, isolated=False):
     rows = t["rows"]
-    topic, plan = strategy(session, index, rows)
-    profile = column_profile(index, rows)
+    plans = {}
+    for j in range(max(map(len, rows))) if not isolated else ():
+        if any(j < len(row) and any(c.isalpha() for c in row[j]) for row in rows):
+            plans[j] = strategy(session, index, rows, j)
+    if not plans and not isolated:
+        plans[0] = strategy(session, index, rows, 0)
+    session.column_plans = {
+        str(k): dict(topic=v[0], steps=v[1]) for k, v in plans.items()
+    }
+    plan = next(iter(plans.values()))[1] if plans else []
+    profile = {} if isolated else column_profile(index, rows)
     for i, row in enumerate(rows):
         for j, text in enumerate(row):
-            context = " ".join(row[:j] + row[j + 1 :])[:180]
+            topic = plans.get(j, ("O", []))[0]
+            context = "" if isolated else " ".join(row[:j] + row[j + 1 :])[:180]
             classes = profile.get(j, set())
             exact = ranked(index, text, context, topic, False, classes)
             first = exact[0][0] if exact else "NIL"

@@ -7,6 +7,7 @@ from src.agents.reviewer import review
 from src.tasks.cea import weakness
 from src.tasks.cve import consistent
 from src.tools.properties import properties
+from src.tools.search import norm
 from src.tools.sparql import CWE, LABEL, TYPE
 
 
@@ -66,12 +67,49 @@ def annotate(session, t, index, ontology, family, targets, output, before):
             context = "name match" if match else "no name match"
         final = initial
         if match and match != q:
-            question = f"CEA {family} {context} exact={int(bool(q))} proposed=" + (
-                "alternative" if initial == match else "ID" if initial else "none"
+            if not is_cve:
+                hints = [
+                    norm(v[:120])
+                    for h, v in zip(t["headers"], rows[i])
+                    if h in ("Name", "Description") and v
+                ]
+
+                def supports(value):
+                    return sum(
+                        norm(text[:120]) in hints
+                        for text in index.items.get(value, ("", ""))
+                        if text
+                    )
+
+                context += f" corroborating fields for name {supports(match)} for code {supports(q)}"
+            question = (
+                f"CEA {family} {context} existing exact identifier={int(bool(q))}"
             )
 
             def retry(action):
                 result = check(index.graph, uri(match), action)
+                if not is_cve and action == "S":
+                    from scripts.taxonomy import BASE
+
+                    for candidate in [match, q]:
+                        if not candidate:
+                            continue
+                        code = candidate.split("/")[-1]
+                        source = BASE + code
+                        hits = 0
+                        for h, v in zip(t["headers"], rows[i]):
+                            if h in ("Weakness Abstraction", "Status") and v:
+                                prop = (
+                                    "abstraction"
+                                    if h == "Weakness Abstraction"
+                                    else "status"
+                                )
+                                item = next(
+                                    index.graph.query(f"<{source}> <{CWE + prop}> ?v"),
+                                    None,
+                                )
+                                hits += bool(item and item["v"].lower() == v.lower())
+                        result += f" supporting fields={hits}"
                 if is_cve and action == "S":
                     linked = next(
                         ontology.graph.query(f"<{uri(match)}> <{VOCAB}hasCWE> ?class"),
@@ -86,12 +124,13 @@ def annotate(session, t, index, ontology, family, targets, output, before):
                 )
 
             options = {
-                "A": "use confirmed normalized ID" if is_cve else "use name evidence"
+                "A": "use confirmed normalized ID"
+                if is_cve
+                else "catalog entry with matching name"
             }
             if q:
                 options["B"] = "prefer original ID"
-            elif context != "sequential":
-                options["N"] = "abstain"
+            options["N"] = "abstain if neither is supported"
             answers = {"A": uri(match), "B": uri(q), "N": ""}
             result = review(
                 session,
