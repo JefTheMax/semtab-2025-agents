@@ -93,6 +93,7 @@ def annotate(session, t, index, ontology, family, targets, output, before):
     }
     mode = session.loop("annotator", question, probe, lambda: strategies)
     plan = session.steps
+    sampled = set()
     for i, j in targets:
         q = exact[i]
         if is_cve:
@@ -105,6 +106,63 @@ def annotate(session, t, index, ontology, family, targets, output, before):
             initial, match, q = weakness(index, t["headers"], rows[i], mode)
             context = "name match" if match else "no name match"
         final = initial
+        if is_cve:
+            state = "exact" if q else "repair" if match else "no_candidate"
+            if state not in sampled:
+                sampled.add(state)
+
+                def inspect(action):
+                    return check(index.graph, uri(q or match), action)
+
+                if q:
+                    verdict = review(
+                        session,
+                        "cea",
+                        [i, j],
+                        "CEA CVE audited exact key. "
+                        + context
+                        + "; check catalog and type.",
+                        uri(q),
+                        inspect,
+                        lambda: {"A": "keep exact catalog key"},
+                        lambda: {"A": uri(q)},
+                        dict(
+                            sample=state,
+                            original=uri(q),
+                            alternatives=[uri(q)],
+                            proposal_steps=plan,
+                        ),
+                    )
+                    if not verdict and inspect("S") != "typed=1":
+                        final = None
+                    elif not verdict:
+                        session.trace[-1].update(
+                            after=uri(q), reason="exact catalog key confirmed by type"
+                        )
+                elif not match:
+                    # Нет разрешённого кандидата. Проверяющий выполняет поиск по форме ключа.
+                    def retry_key(action):
+                        candidate = index.repair(codes[i])
+                        return check(index.graph, uri(candidate), action)
+
+                    session.loop(
+                        "reviewer",
+                        "CEA CVE no local candidate after normalization. " + context,
+                        retry_key,
+                        lambda: {"N": "leave unmatched"},
+                    )
+                    session.record(
+                        "cea",
+                        [i, j],
+                        "",
+                        "",
+                        "no normalized catalog key",
+                        session.steps.copy(),
+                        sample=state,
+                        alternatives=[],
+                        verified=False,
+                    )
+
         if match and match != q:
             support = True
             independent = bool(is_cve and consistent(normalized, i, match))
@@ -170,6 +228,7 @@ def annotate(session, t, index, ontology, family, targets, output, before):
                 )
                 support = (
                     corroborated
+                    or (title_words >= 94 and row_support == 2 and len(rawname) >= 20)
                     or (ds >= 91 and row_support == 2)
                     or clean_name
                     or ds >= 96
@@ -179,6 +238,7 @@ def annotate(session, t, index, ontology, family, targets, output, before):
                 )
                 independent = (
                     corroborated
+                    or (title_words >= 94 and row_support == 2 and len(rawname) >= 20)
                     or (ds >= 95 and row_support == 2)
                     or (clean_name and (ds >= 82 or row_support >= 1))
                     or (ds >= 92 and similarity >= 86)
@@ -192,6 +252,30 @@ def annotate(session, t, index, ontology, family, targets, output, before):
                         or (clean_name and ds >= 80 and row_support >= old_support)
                     )
                 )
+                if q:
+                    old_name, old_desc = index.items[q]
+                    ot = round(
+                        max(
+                            ratio(norm(rawname), norm(old_name)),
+                            token_sort_ratio(norm(rawname), norm(old_name)),
+                        )
+                    )
+                    od = (
+                        round(ratio(norm(description[:120]), norm(old_desc[:120])))
+                        if description
+                        else 0
+                    )
+                    new = max(similarity, title_words)
+                    margin = new + ds + 10 * row_support - ot - od - 10 * old_support
+                    proof.update(key_title=ot, key_description=od, margin=margin)
+                    override = override or (
+                        margin >= 45
+                        and max(new, ds) >= 98
+                        and row_support >= old_support
+                        and row_support >= 1
+                        and max(ot, od) < 85
+                    )
+                    context += f" original title score {ot} description score {od}"
                 context += f" key metadata {old_support} title words {title_words} title similarity {similarity} description {ds} matching metadata {row_support} exact fields for alternative {supports(match)} original {supports(q)}"
                 if q:
                     context += (
@@ -267,6 +351,7 @@ def annotate(session, t, index, ontology, family, targets, output, before):
                     proposal_steps=plan,
                     strong=support,
                     signals=proof,
+                    override=override,
                     independent=independent,
                     preserve_key=bool(q and not override),
                     original=uri(q),

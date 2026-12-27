@@ -155,9 +155,9 @@
   "family": "Wikidata",
   "rows": 10,
   "columns": 1,
-  "corrections": 1,
+  "corrections": 2,
   "by_task": {
-   "cea": 1
+   "cea": 2
   },
   "cea": 10
  },
@@ -735,9 +735,9 @@
   "family": "Wikidata",
   "rows": 5,
   "columns": 4,
-  "corrections": 1,
+  "corrections": 2,
   "by_task": {
-   "cea": 1
+   "cea": 2
   },
   "cea": 20
  },
@@ -1881,8 +1881,10 @@
   "family": "Wikidata",
   "rows": 4,
   "columns": 5,
-  "corrections": 0,
-  "by_task": {},
+  "corrections": 2,
+  "by_task": {
+   "cea": 2
+  },
   "cea": 20
  },
  {
@@ -2085,9 +2087,9 @@
   "family": "Wikidata",
   "rows": 20,
   "columns": 2,
-  "corrections": 2,
+  "corrections": 3,
   "by_task": {
-   "cea": 2
+   "cea": 3
   },
   "cea": 40
  },
@@ -2575,9 +2577,9 @@
   "family": "Wikidata",
   "rows": 8,
   "columns": 3,
-  "corrections": 1,
+  "corrections": 5,
   "by_task": {
-   "cea": 1
+   "cea": 5
   },
   "cea": 24
  },
@@ -2639,9 +2641,9 @@
   "family": "Wikidata",
   "rows": 9,
   "columns": 4,
-  "corrections": 2,
+  "corrections": 3,
   "by_task": {
-   "cea": 2
+   "cea": 3
   },
   "cea": 36
  },
@@ -3371,9 +3373,9 @@
   "family": "Wikidata",
   "rows": 17,
   "columns": 3,
-  "corrections": 4,
+  "corrections": 2,
   "by_task": {
-   "cea": 4
+   "cea": 2
   },
   "cea": 51
  },
@@ -3435,9 +3437,9 @@
   "family": "Wikidata",
   "rows": 7,
   "columns": 8,
-  "corrections": 1,
+  "corrections": 3,
   "by_task": {
-   "cea": 1
+   "cea": 3
   },
   "cea": 56
  },
@@ -3823,9 +3825,9 @@
   "family": "Wikidata",
   "rows": 8,
   "columns": 10,
-  "corrections": 7,
+  "corrections": 6,
   "by_task": {
-   "cea": 7
+   "cea": 6
   },
   "cea": 80
  },
@@ -4223,9 +4225,9 @@
   "family": "Wikidata",
   "rows": 15,
   "columns": 15,
-  "corrections": 2,
+  "corrections": 4,
   "by_task": {
-   "cea": 2
+   "cea": 4
   },
   "cea": 225
  },
@@ -4289,9 +4291,9 @@
   "family": "Wikidata",
   "rows": 15,
   "columns": 6,
-  "corrections": 1,
+  "corrections": 5,
   "by_task": {
-   "cea": 1
+   "cea": 5
   },
   "cea": 90
  },
@@ -4469,8 +4471,10 @@
   "family": "Wikidata",
   "rows": 12,
   "columns": 5,
-  "corrections": 0,
-  "by_task": {},
+  "corrections": 3,
+  "by_task": {
+   "cea": 3
+  },
   "cea": 60
  },
  {
@@ -4493,10 +4497,8 @@
   "family": "Wikidata",
   "rows": 19,
   "columns": 13,
-  "corrections": 1,
-  "by_task": {
-   "cea": 1
-  },
+  "corrections": 0,
+  "by_task": {},
   "cea": 247
  },
  {
@@ -4507,9 +4509,9 @@
   "family": "Wikidata",
   "rows": 32,
   "columns": 5,
-  "corrections": 5,
+  "corrections": 6,
   "by_task": {
-   "cea": 5
+   "cea": 6
   },
   "cea": 160
  },
@@ -4547,10 +4549,8 @@
   "family": "Wikidata",
   "rows": 21,
   "columns": 15,
-  "corrections": 1,
-  "by_task": {
-   "cea": 1
-  },
+  "corrections": 0,
+  "by_task": {},
   "cea": 315
  },
  {
@@ -5299,9 +5299,9 @@
   "family": "Wikidata",
   "rows": 42,
   "columns": 5,
-  "corrections": 16,
+  "corrections": 15,
   "by_task": {
-   "cea": 16
+   "cea": 15
   },
   "cea": 210
  },
@@ -5599,8 +5599,10 @@
   "family": "Wikidata",
   "rows": 52,
   "columns": 4,
-  "corrections": 0,
-  "by_task": {},
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
   "cea": 208
  },
  {
@@ -5611,9 +5613,9 @@
   "family": "Wikidata",
   "rows": 28,
   "columns": 4,
-  "corrections": 3,
+  "corrections": 5,
   "by_task": {
-   "cea": 3
+   "cea": 5
   },
   "cea": 112
  },
@@ -5639,9 +5641,9 @@
   "family": "Wikidata",
   "rows": 42,
   "columns": 5,
-  "corrections": 9,
+  "corrections": 7,
   "by_task": {
-   "cea": 9
+   "cea": 7
   },
   "cea": 210
  },
@@ -5925,9 +5927,9 @@
   "family": "Wikidata",
   "rows": 197,
   "columns": 4,
-  "corrections": 44,
+  "corrections": 48,
   "by_task": {
-   "cea": 44
+   "cea": 48
   },
   "cea": 788
  },
@@ -6185,9 +6187,9 @@
   "family": "Wikidata",
   "rows": 53,
   "columns": 7,
-  "corrections": 3,
+  "corrections": 5,
   "by_task": {
-   "cea": 3
+   "cea": 5
   },
   "cea": 371
  },
@@ -6283,9 +6285,9 @@
   "family": "Wikidata",
   "rows": 30,
   "columns": 5,
-  "corrections": 16,
+  "corrections": 31,
   "by_task": {
-   "cea": 16
+   "cea": 31
   },
   "cea": 150
  },
@@ -6433,9 +6435,9 @@
   "family": "Wikidata",
   "rows": 182,
   "columns": 5,
-  "corrections": 26,
+  "corrections": 24,
   "by_task": {
-   "cea": 26
+   "cea": 24
   },
   "cea": 910
  },
@@ -6501,9 +6503,9 @@
   "family": "Wikidata",
   "rows": 115,
   "columns": 6,
-  "corrections": 166,
+  "corrections": 170,
   "by_task": {
-   "cea": 166
+   "cea": 170
   },
   "cea": 690
  },

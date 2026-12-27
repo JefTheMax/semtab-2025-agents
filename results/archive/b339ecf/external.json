@@ -1,0 +1,13 @@
+{
+  "correct": 35,
+  "submitted": 339,
+  "targets": 339,
+  "precision": 0.10324483775811209,
+  "recall": 0.10324483775811209,
+  "f1": 0.10324483775811209,
+  "tables": 20,
+  "raw_gold": 339,
+  "duplicates": 0,
+  "unscored": 1041,
+  "predictions": 1380
+}

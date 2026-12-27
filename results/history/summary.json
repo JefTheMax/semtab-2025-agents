@@ -1,11 +1,11 @@
 {
   "cutoff": "2024-07-20T23:59:59Z",
-  "requested": 24716,
+  "requested": 25217,
   "statuses": {
-    "ok": 24290,
+    "ok": 24790,
     "no_en_label": 77,
     "redirect": 8,
-    "no_revision_by_cutoff": 340,
+    "no_revision_by_cutoff": 341,
     "missing": 1
   },
   "included": {
@@ -20,12 +20,14 @@
     "population_alias": 402,
     "stratified_alias": 221,
     "linked": 420,
+    "context_title": 380,
+    "context_neighbor": 120,
     "variant_link": 230
   },
-  "entities": 24290,
-  "triples": 329881,
+  "entities": 24790,
+  "triples": 336695,
   "latest": "2024-07-20T23:56:23Z",
   "earliest": "2015-08-10T16:48:06Z",
-  "disambiguation": 4036,
-  "sha256": "2b32ddd260572113a390103f041dc1a04ee9f2d65c499e6dcc83ecaebab6dd8d"
+  "disambiguation": 4122,
+  "sha256": "5d777a968ea5092b32dae3a4e8970e9af156c2b1a4299342be1071375651818c"
 }

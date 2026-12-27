@@ -132,6 +132,10 @@ def annotate(session, ont, t, family, output, before):
                     return compatible(ont, u, family, inferred)
                 return ont.check(u, task, family)[0]
 
+            # Варианты одного класса не должны конкурировать в меню.
+            if task == "cta" and any(n == "ApplicablePlatform" for _, n, _ in pool):
+                pool = [r for r in pool if r[1] != "AplicablePlatform"]
+
             def candidates(retry):
                 return [
                     (s, n, u)

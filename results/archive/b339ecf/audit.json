@@ -1,0 +1,217 @@
+{
+  "mammotab": {
+    "types": {
+      "O": 964,
+      "G": 75,
+      "S": 546,
+      "P": 90
+    },
+    "cea": {
+      "examined": 21011,
+      "verified": 8004,
+      "stable": 4498,
+      "first_position": 3292,
+      "other_position": 4712,
+      "changed": 1867,
+      "graph_resolved": 0,
+      "adjudication": 0,
+      "confirmed": 0,
+      "stable_alternative": 478,
+      "stable_abstain": 51,
+      "multi_entity": 5472,
+      "empty_pool": 13007,
+      "unique_questions": 7848
+    },
+    "tool_choices": {
+      "S": 4491,
+      "L": 7541,
+      "P": 436
+    }
+  },
+  "mammotab/blind": {
+    "cea": {
+      "examined": 23000,
+      "verified": 9943,
+      "stable": 6606,
+      "first_position": 4609,
+      "other_position": 5334,
+      "changed": 1940,
+      "graph_resolved": 0,
+      "adjudication": 0,
+      "confirmed": 0,
+      "stable_alternative": 548,
+      "stable_abstain": 13,
+      "multi_entity": 5564,
+      "empty_pool": 13057,
+      "unique_questions": 4507
+    },
+    "tool_choices": {
+      "L": 1735,
+      "S": 1572,
+      "P": 118
+    }
+  },
+  "secu_table": {
+    "cta": {
+      "examined": 1353,
+      "verified": 411,
+      "stable": 373,
+      "first_position": 184,
+      "other_position": 227,
+      "changed": 140,
+      "graph_resolved": 0,
+      "adjudication": 0,
+      "confirmed": 0,
+      "stable_alternative": 0,
+      "stable_abstain": 9,
+      "multi_entity": 55,
+      "empty_pool": 942,
+      "unique_questions": 20
+    },
+    "cpa": {
+      "examined": 1277,
+      "verified": 883,
+      "stable": 608,
+      "first_position": 419,
+      "other_position": 464,
+      "changed": 228,
+      "graph_resolved": 118,
+      "adjudication": 0,
+      "confirmed": 0,
+      "stable_alternative": 0,
+      "stable_abstain": 3,
+      "multi_entity": 116,
+      "empty_pool": 394,
+      "unique_questions": 58
+    },
+    "cea": {
+      "examined": 2537,
+      "verified": 2537,
+      "stable": 2374,
+      "first_position": 1312,
+      "other_position": 1225,
+      "changed": 815,
+      "graph_resolved": 0,
+      "adjudication": 57,
+      "confirmed": 19,
+      "stable_alternative": 32,
+      "stable_abstain": 6,
+      "multi_entity": 208,
+      "unique_questions": 874
+    },
+    "tool_choices": {
+      "S": 49,
+      "L": 842,
+      "P": 18
+    }
+  },
+  "secu_table/uncleaned": {
+    "cta": {
+      "examined": 1353,
+      "verified": 411,
+      "stable": 373,
+      "first_position": 184,
+      "other_position": 227,
+      "changed": 140,
+      "graph_resolved": 0,
+      "adjudication": 0,
+      "confirmed": 0,
+      "stable_alternative": 0,
+      "stable_abstain": 9,
+      "multi_entity": 55,
+      "empty_pool": 942,
+      "unique_questions": 22
+    },
+    "cpa": {
+      "examined": 1277,
+      "verified": 883,
+      "stable": 606,
+      "first_position": 419,
+      "other_position": 464,
+      "changed": 228,
+      "graph_resolved": 118,
+      "adjudication": 0,
+      "confirmed": 0,
+      "stable_alternative": 0,
+      "stable_abstain": 3,
+      "multi_entity": 116,
+      "empty_pool": 394,
+      "unique_questions": 58
+    },
+    "cea": {
+      "examined": 2586,
+      "verified": 2586,
+      "stable": 2378,
+      "first_position": 1387,
+      "other_position": 1199,
+      "changed": 773,
+      "graph_resolved": 0,
+      "adjudication": 123,
+      "confirmed": 36,
+      "stable_alternative": 27,
+      "stable_abstain": 15,
+      "multi_entity": 143,
+      "unique_questions": 1775
+    },
+    "tool_choices": {
+      "L": 1697,
+      "S": 105,
+      "P": 24
+    }
+  },
+  "secu_test": {
+    "cea": {
+      "examined": 3297,
+      "verified": 3297,
+      "stable": 2707,
+      "first_position": 1580,
+      "other_position": 1717,
+      "changed": 1356,
+      "graph_resolved": 0,
+      "adjudication": 59,
+      "confirmed": 4,
+      "stable_alternative": 55,
+      "stable_abstain": 16,
+      "multi_entity": 1012,
+      "unique_questions": 1554
+    },
+    "cta": {
+      "examined": 11225,
+      "verified": 3233,
+      "stable": 3183,
+      "first_position": 1635,
+      "other_position": 1598,
+      "changed": 1538,
+      "graph_resolved": 0,
+      "adjudication": 0,
+      "confirmed": 0,
+      "stable_alternative": 0,
+      "stable_abstain": 0,
+      "multi_entity": 60,
+      "empty_pool": 7992,
+      "unique_questions": 28
+    },
+    "cpa": {
+      "examined": 9747,
+      "verified": 3738,
+      "stable": 3443,
+      "first_position": 1831,
+      "other_position": 1907,
+      "changed": 247,
+      "graph_resolved": 127,
+      "adjudication": 0,
+      "confirmed": 0,
+      "stable_alternative": 0,
+      "stable_abstain": 3,
+      "multi_entity": 121,
+      "empty_pool": 6009,
+      "unique_questions": 65
+    },
+    "tool_choices": {
+      "L": 1945,
+      "S": 216,
+      "P": 44
+    }
+  },
+  "mismatches": 44
+}

@@ -2,92 +2,92 @@
   "mammotab": {
     "all": {
       "targets": 13177,
-      "correct": 7132,
+      "correct": 7178,
       "nil": 1858,
-      "possible": 8688,
-      "reviewed": 2370,
-      "reviewed_false_nil": 37,
+      "possible": 8782,
+      "reviewed": 2404,
+      "reviewed_false_nil": 35,
       "tables": 500,
       "median_rows": 11.5,
       "median_columns": 4.0,
-      "f1": 0.5412461106473401,
-      "ceiling": 0.6593306518934507,
-      "macro": 0.5579551951780678
+      "f1": 0.5447370418152843,
+      "ceiling": 0.6664642938453366,
+      "macro": 0.560709370177812
     },
     "deciles": {
       "1": {
         "targets": 313,
-        "correct": 135,
+        "correct": 136,
         "nil": 9,
-        "possible": 144,
-        "reviewed": 22,
+        "possible": 145,
+        "reviewed": 26,
         "reviewed_false_nil": 0,
         "tables": 50,
         "median_rows": 5.0,
         "median_columns": 3.0,
-        "f1": 0.43130990415335463,
-        "ceiling": 0.46006389776357826,
-        "macro": 0.4644206349206349
+        "f1": 0.43450479233226835,
+        "ceiling": 0.46325878594249204,
+        "macro": 0.46575396825396825
       },
       "2": {
         "targets": 375,
         "correct": 171,
         "nil": 58,
-        "possible": 197,
-        "reviewed": 35,
+        "possible": 198,
+        "reviewed": 38,
         "reviewed_false_nil": 1,
         "tables": 50,
         "median_rows": 6.0,
         "median_columns": 4.0,
         "f1": 0.456,
-        "ceiling": 0.5253333333333333,
+        "ceiling": 0.528,
         "macro": 0.4810299422799423
       },
       "3": {
         "targets": 503,
-        "correct": 254,
+        "correct": 255,
         "nil": 57,
-        "possible": 298,
-        "reviewed": 64,
+        "possible": 299,
+        "reviewed": 68,
         "reviewed_false_nil": 2,
         "tables": 50,
         "median_rows": 8.5,
         "median_columns": 4.0,
-        "f1": 0.5049701789264414,
-        "ceiling": 0.5924453280318092,
-        "macro": 0.5731858500976148
+        "f1": 0.5069582504970179,
+        "ceiling": 0.5944333996023857,
+        "macro": 0.5756858500976147
       },
       "4": {
         "targets": 559,
         "correct": 361,
         "nil": 35,
-        "possible": 376,
-        "reviewed": 43,
+        "possible": 377,
+        "reviewed": 49,
         "reviewed_false_nil": 2,
         "tables": 50,
         "median_rows": 10.0,
         "median_columns": 4.0,
         "f1": 0.6457960644007156,
-        "ceiling": 0.6726296958855098,
+        "ceiling": 0.6744186046511628,
         "macro": 0.6423146660128084
       },
       "5": {
         "targets": 682,
-        "correct": 393,
+        "correct": 400,
         "nil": 51,
-        "possible": 428,
-        "reviewed": 83,
+        "possible": 434,
+        "reviewed": 82,
         "reviewed_false_nil": 5,
         "tables": 50,
         "median_rows": 11.0,
         "median_columns": 4.0,
-        "f1": 0.5762463343108505,
-        "ceiling": 0.6275659824046921,
-        "macro": 0.5847113204419706
+        "f1": 0.5865102639296188,
+        "ceiling": 0.6363636363636364,
+        "macro": 0.5929983574790076
       },
       "6": {
         "targets": 761,
-        "correct": 425,
+        "correct": 423,
         "nil": 77,
         "possible": 472,
         "reviewed": 63,
@@ -95,84 +95,84 @@
         "tables": 50,
         "median_rows": 12.0,
         "median_columns": 4.0,
-        "f1": 0.5584756898817346,
+        "f1": 0.5558475689881734,
         "ceiling": 0.6202365308804205,
-        "macro": 0.5718511528309614
+        "macro": 0.5702511528309615
       },
       "7": {
         "targets": 1074,
-        "correct": 591,
+        "correct": 599,
         "nil": 111,
-        "possible": 650,
-        "reviewed": 81,
-        "reviewed_false_nil": 3,
+        "possible": 660,
+        "reviewed": 89,
+        "reviewed_false_nil": 5,
         "tables": 50,
         "median_rows": 16.0,
         "median_columns": 5.0,
-        "f1": 0.5502793296089385,
-        "ceiling": 0.6052141527001862,
-        "macro": 0.5677536567707344
+        "f1": 0.5577281191806331,
+        "ceiling": 0.6145251396648045,
+        "macro": 0.5707579443095048
       },
       "8": {
         "targets": 1396,
-        "correct": 644,
+        "correct": 653,
         "nil": 69,
-        "possible": 688,
-        "reviewed": 224,
+        "possible": 707,
+        "reviewed": 229,
         "reviewed_false_nil": 4,
         "tables": 50,
         "median_rows": 21.0,
         "median_columns": 4.5,
-        "f1": 0.46131805157593125,
-        "ceiling": 0.49283667621776506,
-        "macro": 0.5001336341245033
+        "f1": 0.4677650429799427,
+        "ceiling": 0.5064469914040115,
+        "macro": 0.5068349009046129
       },
       "9": {
         "targets": 1722,
-        "correct": 1006,
+        "correct": 1015,
         "nil": 75,
-        "possible": 1137,
-        "reviewed": 238,
-        "reviewed_false_nil": 3,
+        "possible": 1155,
+        "reviewed": 245,
+        "reviewed_false_nil": 5,
         "tables": 50,
         "median_rows": 32.0,
         "median_columns": 5.0,
-        "f1": 0.5842044134727061,
-        "ceiling": 0.6602787456445993,
-        "macro": 0.5803674898267035
+        "f1": 0.5894308943089431,
+        "ceiling": 0.6707317073170732,
+        "macro": 0.5854947625539763
       },
       "10": {
         "targets": 5792,
-        "correct": 3152,
+        "correct": 3165,
         "nil": 1316,
-        "possible": 4298,
-        "reviewed": 1517,
-        "reviewed_false_nil": 13,
+        "possible": 4335,
+        "reviewed": 1515,
+        "reviewed_false_nil": 7,
         "tables": 50,
         "median_rows": 56.0,
         "median_columns": 5.0,
-        "f1": 0.5441988950276243,
-        "ceiling": 0.7420580110497238,
-        "macro": 0.6137836044748038
+        "f1": 0.5464433701657458,
+        "ceiling": 0.7484461325966851,
+        "macro": 0.6159721570557227
       }
     }
   },
   "cta": {
     "strict": {
       "correct": 345,
-      "submitted": 394,
+      "submitted": 403,
       "targets": 406,
-      "precision": 0.8756345177664975,
+      "precision": 0.8560794044665012,
       "recall": 0.8497536945812808,
-      "f1": 0.8625
+      "f1": 0.8529048207663782
     },
     "spelling_only": {
-      "correct": 389,
-      "submitted": 394,
+      "correct": 398,
+      "submitted": 403,
       "targets": 406,
-      "precision": 0.9873096446700508,
-      "recall": 0.958128078817734,
-      "f1": 0.9724999999999999
+      "precision": 0.9875930521091811,
+      "recall": 0.9802955665024631,
+      "f1": 0.9839307787391842
     },
     "mismatches": [
       {
@@ -268,8 +268,8 @@
         "column": 8,
         "header": "Applicable Platforms",
         "expected": "http://w3id.org/sepses/vocab/ref/cwe#AplicablePlatform",
-        "actual": null,
-        "equivalent": false
+        "actual": "http://w3id.org/sepses/vocab/ref/cwe#ApplicablePlatform",
+        "equivalent": true
       },
       {
         "table": "table21",
@@ -308,8 +308,8 @@
         "column": 8,
         "header": "Applicable Platforms",
         "expected": "http://w3id.org/sepses/vocab/ref/cwe#AplicablePlatform",
-        "actual": null,
-        "equivalent": false
+        "actual": "http://w3id.org/sepses/vocab/ref/cwe#ApplicablePlatform",
+        "equivalent": true
       },
       {
         "table": "table29",
@@ -332,8 +332,8 @@
         "column": 8,
         "header": "Applicable Platforms",
         "expected": "http://w3id.org/sepses/vocab/ref/cwe#AplicablePlatform",
-        "actual": null,
-        "equivalent": false
+        "actual": "http://w3id.org/sepses/vocab/ref/cwe#ApplicablePlatform",
+        "equivalent": true
       },
       {
         "table": "table32",
@@ -428,8 +428,8 @@
         "column": 8,
         "header": "Applicable Platforms",
         "expected": "http://w3id.org/sepses/vocab/ref/cwe#AplicablePlatform",
-        "actual": null,
-        "equivalent": false
+        "actual": "http://w3id.org/sepses/vocab/ref/cwe#ApplicablePlatform",
+        "equivalent": true
       },
       {
         "table": "table43",
@@ -444,8 +444,8 @@
         "column": 8,
         "header": "Applicable Platforms",
         "expected": "http://w3id.org/sepses/vocab/ref/cwe#AplicablePlatform",
-        "actual": null,
-        "equivalent": false
+        "actual": "http://w3id.org/sepses/vocab/ref/cwe#ApplicablePlatform",
+        "equivalent": true
       },
       {
         "table": "table45",
@@ -476,8 +476,8 @@
         "column": 8,
         "header": "Applicable Platforms",
         "expected": "http://w3id.org/sepses/vocab/ref/cwe#AplicablePlatform",
-        "actual": null,
-        "equivalent": false
+        "actual": "http://w3id.org/sepses/vocab/ref/cwe#ApplicablePlatform",
+        "equivalent": true
       },
       {
         "table": "table49",
@@ -540,8 +540,8 @@
         "column": 8,
         "header": "Applicable Platforms",
         "expected": "http://w3id.org/sepses/vocab/ref/cwe#AplicablePlatform",
-        "actual": null,
-        "equivalent": false
+        "actual": "http://w3id.org/sepses/vocab/ref/cwe#ApplicablePlatform",
+        "equivalent": true
       },
       {
         "table": "table70",
@@ -556,8 +556,8 @@
         "column": 8,
         "header": "Applicable Platforms",
         "expected": "http://w3id.org/sepses/vocab/ref/cwe#AplicablePlatform",
-        "actual": null,
-        "equivalent": false
+        "actual": "http://w3id.org/sepses/vocab/ref/cwe#ApplicablePlatform",
+        "equivalent": true
       },
       {
         "table": "table72",
@@ -660,8 +660,8 @@
         "column": 8,
         "header": "Applicable Platforms",
         "expected": "http://w3id.org/sepses/vocab/ref/cwe#AplicablePlatform",
-        "actual": null,
-        "equivalent": false
+        "actual": "http://w3id.org/sepses/vocab/ref/cwe#ApplicablePlatform",
+        "equivalent": true
       }
     ]
   },
@@ -669,14 +669,14 @@
     "gaps": {},
     "no_link_gaps": {},
     "compatible": {
-      "typed_pairs": 326
+      "typed_pairs": 335
     },
     "strategies": {
       "D": 29,
       "E": 47
     },
     "evidence": {
-      "key_protected": 130,
+      "key_protected": 128,
       "rechecked": 57,
       "accepted": 19,
       "correct": 14
@@ -685,7 +685,7 @@
   },
   "secu_test": {
     "gaps": {
-      "other": 23208,
+      "other": 23217,
       "reserved": 85489,
       "rejected": 916,
       "empty_key": 3852
@@ -703,9 +703,9 @@
       "E": 1193
     },
     "evidence": {
-      "key_protected": 260,
+      "key_protected": 235,
       "rechecked": 59,
-      "accepted": 4
+      "accepted": 5
     },
     "modified_cells": 380724
   }

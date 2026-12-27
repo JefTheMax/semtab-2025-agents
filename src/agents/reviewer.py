@@ -98,6 +98,25 @@ def review(session, task, coords, question, initial, probe, choices, answers, ev
     ):
         final = evidence["graph_choice"]
         reason = "single schema match confirmed by instances"
+    if (
+        evidence.get("override")
+        and evidence["signals"]["margin"] >= 45
+        and "A" in (x, y)
+        and "typed=1" in probe("S")
+    ):
+        final = values["A"]
+        reason = "catalog evidence margin and reviewer support"
+    if not agree and "typed" in evidence:
+        ranked = evidence["alternatives"]
+        best, sim, score = ranked[0]
+        if (
+            sim >= 95
+            and score >= 108
+            and (len(ranked) == 1 or score - ranked[1][2] >= 8)
+            and best in (values[x], values[y])
+        ):
+            final = best
+            reason = "context score margin after disagreement"
     if evidence.get("preserve_key"):
         final = evidence["original"]
         reason = "retain exact key without two independent contradictory fields"

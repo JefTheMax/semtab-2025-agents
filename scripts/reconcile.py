@@ -2,6 +2,7 @@
 
 import csv
 import json
+import re
 from collections import Counter
 from pathlib import Path
 
@@ -12,7 +13,7 @@ from src.metrics import compare, measures
 from src.tools.sparql import CWE, TYPE, LocalGraph
 
 
-def mapping():
+def mapping(record=False):
     rml = Path("graphs/sepses/cwe.rml").read_text("utf8")
     for term in (
         "rr:class cwe:CWE",
@@ -24,6 +25,20 @@ def mapping():
         if term not in rml:
             raise ValueError(term)
     graph = LocalGraph("graphs/sepses")
+    rules = []
+    for kind, term in sorted(set(re.findall(r"rr:(class|predicate)\s+cwe:(\w+)", rml))):
+        uri = CWE + term
+        pattern = f"?s <{TYPE}> <{uri}>" if kind == "class" else f"?s <{uri}> ?o"
+        n = sum(1 for _ in graph.query(pattern))
+        declared = any(True for _ in graph.query(f"<{uri}> <{TYPE}> ?kind"))
+        rules.append([kind, uri, int(declared), n])
+    if record:
+        with (R / "sepses_mapping.csv").open("w", newline="") as f:
+            w = csv.writer(f)
+            w.writerow(
+                ["rml_term", "uri", "declared_in_local_schema", "observed_triples"]
+            )
+            w.writerows(rules)
     out = {}
     for row in graph.query(
         f"?s <{TYPE}> <{CWE}CWE> . ?s <{CWE}hasApplicablePlatform> ?p . ?p <{TYPE}> <{CWE}ApplicablePlatform>"
@@ -41,11 +56,25 @@ def crosswalk(track, links):
     root = R / track
     families = {r["table"]: r["family"] for r in load(root / "decisions.json")}
     types = dict(answers(track, "cta"))
+    titles = {
+        r["p"]: r["title"]
+        for r in LocalGraph("graphs/sepses").query(
+            "?p <http://purl.org/dc/terms/title> ?title"
+        )
+    }
     counts = Counter()
     with (root / "subjects.csv").open("w", newline="") as f:
         writer = csv.writer(f)
         writer.writerow(
-            ["table", "row", "column", "platform_uri", "subject_uri", "subject_class"]
+            [
+                "table",
+                "row",
+                "column",
+                "platform_uri",
+                "subject_uri",
+                "subject_class",
+                "subject_title",
+            ]
         )
         for (t, i, j), q in answers(track, "cea"):
             if families[t] != "CWE":
@@ -60,7 +89,7 @@ def crosswalk(track, links):
                 if not cls
                 else "conflict"
             ] += 1
-            writer.writerow([t + ".csv", i, j, q, source, cls])
+            writer.writerow([t + ".csv", i, j, q, source, cls, titles[q]])
     return counts
 
 
@@ -121,15 +150,41 @@ def gaps():
                             if "RESERVED" in text
                             else "rejected"
                             if "REJECT" in text
-                            else rejected.get((name, i, 0), "no catalog match")
+                            else rejected.get(
+                                (name, i, 0),
+                                "missing CWE match"
+                                if "Votes" not in t["headers"]
+                                else "outside CVE index"
+                                if re.fullmatch(r"CVE-\d{4}-\d{4,}", r[0])
+                                else "invalid CVE format",
+                            )
                         )
                         w.writerow([name + ".csv", i, 0, why])
 
 
 def main():
-    links = mapping()
+    links = mapping(True)
     summary = {k: crosswalk(k, links) for k in ("secu_table", "secu_test")}
     summary["platforms"] = len(links)
+    active = {
+        r["qid"]
+        for r in csv.DictReader((R / "history/revisions.csv").read_text().splitlines())
+        if r["status"] == "ok" and r["disambiguation"] == "0"
+    }
+    labels = load("data/ground_truth/external.json")
+    summary["external"] = dict(
+        known=len(labels),
+        nil=sum(q == "NIL" for *_, q in labels),
+        covered=sum(q in active for *_, q in labels),
+    )
+    sampled = Counter()
+    tables = set()
+    with (R / "secu_test/reviews.jsonl").open() as f:
+        for row in map(json.loads, f):
+            if "sample" in row:
+                sampled[row["sample"]] += 1
+                tables.add(row["table"])
+    summary["cve_review"] = dict(sampled, tables=len(tables))
     summary["legacy_cta"] = legacy()
     gaps()
     scopes = {}

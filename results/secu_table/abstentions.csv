@@ -42,12 +42,11 @@ table19.csv,209,0,no catalog match
 table19.csv,241,0,weak match without independent evidence
 table19.csv,244,0,weak match without independent evidence
 table19.csv,307,0,no catalog match
-table19.csv,409,0,no catalog match
 table20.csv,37,0,insufficient evidence
 table20.csv,76,0,no catalog match
 table20.csv,115,0,no catalog match
 table20.csv,139,0,weak match without independent evidence
-table20.csv,169,0,no catalog match
+table20.csv,169,0,weak match without independent evidence
 table20.csv,233,0,no catalog match
 table20.csv,272,0,weak match without independent evidence
 table27.csv,104,0,no catalog match
@@ -84,11 +83,11 @@ table60.csv,84,0,no catalog match
 table60.csv,137,0,no catalog match
 table60.csv,204,0,no catalog match
 table60.csv,324,0,no catalog match
-table60.csv,336,0,no catalog match
+table60.csv,336,0,weak match without independent evidence
 table60.csv,383,0,weak match without independent evidence
 table60.csv,388,0,no catalog match
-table60.csv,493,0,no catalog match
-table60.csv,500,0,no catalog match
+table60.csv,493,0,weak match without independent evidence
+table60.csv,500,0,weak match without independent evidence
 table60.csv,523,0,weak match without independent evidence
 table60.csv,571,0,no catalog match
 table61.csv,4,0,weak match without independent evidence

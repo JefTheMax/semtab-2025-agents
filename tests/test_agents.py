@@ -92,12 +92,28 @@ class Agents(unittest.TestCase):
                             and "tie_break" not in r
                             and "strong" not in r
                             and not r.get("graph_choice")
-                            and r.get("reason") != "SPARQL type and column consensus"
+                            and r.get("reason")
+                            not in (
+                                "SPARQL type and column consensus",
+                                "context score margin after disagreement",
+                            )
                         ):
                             self.assertEqual(r["before"], r["after"])
                     else:
-                        self.assertFalse(r["steps"])
+                        if r.get("sample") == "no_candidate":
+                            check(r["steps"], "reviewer")
+                            self.assertEqual(calls[r["steps"][-1]]["action"], "N")
+                            self.assertFalse(r["after"])
+                        else:
+                            self.assertFalse(r["steps"])
                         self.assertFalse(r["alternatives"])
+                    if r["reason"] == "context score margin after disagreement":
+                        best, sim, score = r["alternatives"][0]
+                        self.assertEqual(best, r["after"])
+                        self.assertGreaterEqual(sim, 95)
+                        self.assertGreaterEqual(score, 108)
+                        if len(r["alternatives"]) > 1:
+                            self.assertGreaterEqual(score - r["alternatives"][1][2], 8)
                     if r.get("proposal_steps"):
                         check(r["proposal_steps"], "annotator")
                     changes += r["before"] != r["after"]

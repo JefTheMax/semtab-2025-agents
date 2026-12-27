@@ -2,7 +2,7 @@
   "secu_test": {
     "tables": 1478,
     "rows": 445287,
-    "unlinked": 113465,
+    "unlinked": 113474,
     "no_matches": [
       "table283",
       "table342",
@@ -14,33 +14,33 @@
       "table3"
     ],
     "preprocessing_changes": 380724,
-    "cea": 331822,
+    "cea": 331813,
     "cta": 3233,
     "cpa": 3735
   },
   "mammotab": {
     "errors": {
-      "wrong_entity": 1992,
-      "false_nil": 2968,
-      "false_link": 1085
+      "wrong_entity": 2034,
+      "false_nil": 2873,
+      "false_link": 1092
     },
     "false_nil_detail": {
-      "outside_index": 2791,
-      "in_index": 177
+      "outside_index": 2664,
+      "in_index": 209
     },
     "largest": "VPIPELWP",
     "largest_nils": 1000,
     "largest_targets": 1464,
     "other_tables": {
-      "correct": 6652,
+      "correct": 6698,
       "submitted": 11713,
       "targets": 11713,
-      "precision": 0.5679159907794757,
-      "recall": 0.5679159907794757,
-      "f1": 0.5679159907794757
+      "precision": 0.5718432510885341,
+      "recall": 0.5718432510885341,
+      "f1": 0.5718432510885341
     },
-    "macro_accuracy": 0.5579551951780678,
-    "eligible_qid_targets": 6830,
+    "macro_accuracy": 0.560709370177812,
+    "eligible_qid_targets": 6924,
     "qid_targets": 11319
   }
 }

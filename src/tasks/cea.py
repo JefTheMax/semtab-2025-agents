@@ -131,5 +131,19 @@ def weakness(index, headers, row, tool):
             and (len(best) == 1 or best[0][1] - best[1][1] >= 4)
         ):
             match = index.names[best[0][0]][0]
+    if not code and not match and hints:
+        from rapidfuzz import fuzz, process
+
+        scores = process.extract(
+            norm(hints[0]),
+            index.names.keys(),
+            scorer=fuzz.token_sort_ratio,
+            score_cutoff=85,
+            limit=2,
+        )
+        if scores and (len(scores) == 1 or scores[0][1] - scores[1][1] >= 5):
+            ids = set(index.names[scores[0][0]])
+            if len(ids) == 1:
+                match = next(iter(ids))
     first = (code or match) if tool == "D" else code
     return first, match, code

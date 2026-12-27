@@ -164,6 +164,19 @@ def extend(graph, root):
                         ),
                     )
                     put(ref, DCT + "subject", s)
+        # Нейтральные поля каталога и обратная связь с субъектом.
+        platform = N(BASE + "applicablePlatform/" + code)
+        put(platform, DCT + "isPartOf", s)
+        put(platform, DCT + "title", L(item.get("Name")))
+        for rel, tag in [
+            ("created", "Submission/Submission_Date"),
+            ("modified", "Modification/Modification_Date"),
+        ]:
+            for date in item.findall(
+                "{*}Content_History/{*}" + tag.replace("/", "/{*}")
+            ):
+                if date.text:
+                    put(s, DCT + rel, L(date.text))
         graph.extend(rows)
     body = f"?record <{VOCAB}hasCWE> ?class . ?class <{CWE}hasRelatedWeakness> ?node . ?node <{CWE}relatedCWE> ?other"
     counts = {}
@@ -176,6 +189,9 @@ def extend(graph, root):
         CWE + "hasApplicablePlatform",
         CWE + "hasCAPEC",
         CWE + "hasReference",
+        DCT + "isPartOf",
+        DCT + "created",
+        DCT + "modified",
         DCT + "identifier",
         CWE + "isRelatedWeaknessOf",
     ]:

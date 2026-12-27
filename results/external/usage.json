@@ -1,12 +1,12 @@
 {
-  "input": 91233,
-  "output": 894,
-  "seconds": 48.19400000000019,
-  "tokens": 92127,
-  "calls": 447,
+  "input": 33360,
+  "output": 314,
+  "seconds": 17.137000000002445,
+  "tokens": 33674,
+  "calls": 157,
   "reuse": 0,
-  "cache_hits": 0,
-  "reviews": 737,
-  "elapsed_seconds": 58.46899999999994,
+  "cache_hits": 336,
+  "reviews": 517,
+  "elapsed_seconds": 24.60899999999674,
   "tables": 20
 }

@@ -43,6 +43,7 @@ table15.csv,15,http://w3id.org/sepses/vocab/ref/cwe#DetectionMethod,DetectionMet
 table15.csv,16,http://w3id.org/sepses/vocab/ref/cwe#PotentialMitigation,PotentialMitigation
 table16.csv,0,http://w3id.org/sepses/vocab/ref/cwe#CWE,CWE
 table16.csv,6,http://w3id.org/sepses/vocab/ref/cwe#RelatedWeakness,RelatedWeakness
+table16.csv,8,http://w3id.org/sepses/vocab/ref/cwe#AplicablePlatform,AplicablePlatform
 table16.csv,11,http://w3id.org/sepses/vocab/ref/cwe#ModeOfIntroduction,ModeOfIntroduction
 table16.csv,14,http://w3id.org/sepses/vocab/ref/cwe#CommonConsequence,CommonConsequence
 table16.csv,15,http://w3id.org/sepses/vocab/ref/cwe#DetectionMethod,DetectionMethod
@@ -83,6 +84,7 @@ table27.csv,15,http://w3id.org/sepses/vocab/ref/cwe#DetectionMethod,DetectionMet
 table27.csv,16,http://w3id.org/sepses/vocab/ref/cwe#PotentialMitigation,PotentialMitigation
 table28.csv,0,http://w3id.org/sepses/vocab/ref/cwe#CWE,CWE
 table28.csv,6,http://w3id.org/sepses/vocab/ref/cwe#RelatedWeakness,RelatedWeakness
+table28.csv,8,http://w3id.org/sepses/vocab/ref/cwe#AplicablePlatform,AplicablePlatform
 table28.csv,11,http://w3id.org/sepses/vocab/ref/cwe#ModeOfIntroduction,ModeOfIntroduction
 table28.csv,14,http://w3id.org/sepses/vocab/ref/cwe#CommonConsequence,CommonConsequence
 table28.csv,15,http://w3id.org/sepses/vocab/ref/cwe#DetectionMethod,DetectionMethod
@@ -103,6 +105,7 @@ table30.csv,15,http://w3id.org/sepses/vocab/ref/cwe#DetectionMethod,DetectionMet
 table30.csv,16,http://w3id.org/sepses/vocab/ref/cwe#PotentialMitigation,PotentialMitigation
 table31.csv,0,http://w3id.org/sepses/vocab/ref/cwe#CWE,CWE
 table31.csv,6,http://w3id.org/sepses/vocab/ref/cwe#RelatedWeakness,RelatedWeakness
+table31.csv,8,http://w3id.org/sepses/vocab/ref/cwe#AplicablePlatform,AplicablePlatform
 table31.csv,11,http://w3id.org/sepses/vocab/ref/cwe#ModeOfIntroduction,ModeOfIntroduction
 table31.csv,14,http://w3id.org/sepses/vocab/ref/cwe#CommonConsequence,CommonConsequence
 table31.csv,15,http://w3id.org/sepses/vocab/ref/cwe#DetectionMethod,DetectionMethod
@@ -180,6 +183,7 @@ table41.csv,15,http://w3id.org/sepses/vocab/ref/cwe#DetectionMethod,DetectionMet
 table41.csv,16,http://w3id.org/sepses/vocab/ref/cwe#PotentialMitigation,PotentialMitigation
 table42.csv,0,http://w3id.org/sepses/vocab/ref/cwe#CWE,CWE
 table42.csv,6,http://w3id.org/sepses/vocab/ref/cwe#RelatedWeakness,RelatedWeakness
+table42.csv,8,http://w3id.org/sepses/vocab/ref/cwe#AplicablePlatform,AplicablePlatform
 table42.csv,11,http://w3id.org/sepses/vocab/ref/cwe#ModeOfIntroduction,ModeOfIntroduction
 table42.csv,14,http://w3id.org/sepses/vocab/ref/cwe#CommonConsequence,CommonConsequence
 table42.csv,15,http://w3id.org/sepses/vocab/ref/cwe#DetectionMethod,DetectionMethod
@@ -193,6 +197,7 @@ table43.csv,15,http://w3id.org/sepses/vocab/ref/cwe#DetectionMethod,DetectionMet
 table43.csv,16,http://w3id.org/sepses/vocab/ref/cwe#PotentialMitigation,PotentialMitigation
 table44.csv,0,http://w3id.org/sepses/vocab/ref/cwe#CWE,CWE
 table44.csv,6,http://w3id.org/sepses/vocab/ref/cwe#RelatedWeakness,RelatedWeakness
+table44.csv,8,http://w3id.org/sepses/vocab/ref/cwe#AplicablePlatform,AplicablePlatform
 table44.csv,11,http://w3id.org/sepses/vocab/ref/cwe#ModeOfIntroduction,ModeOfIntroduction
 table44.csv,14,http://w3id.org/sepses/vocab/ref/cwe#CommonConsequence,CommonConsequence
 table44.csv,15,http://w3id.org/sepses/vocab/ref/cwe#DetectionMethod,DetectionMethod
@@ -220,6 +225,7 @@ table47.csv,15,http://w3id.org/sepses/vocab/ref/cwe#DetectionMethod,DetectionMet
 table47.csv,16,http://w3id.org/sepses/vocab/ref/cwe#PotentialMitigation,PotentialMitigation
 table48.csv,0,http://w3id.org/sepses/vocab/ref/cwe#CWE,CWE
 table48.csv,6,http://w3id.org/sepses/vocab/ref/cwe#RelatedWeakness,RelatedWeakness
+table48.csv,8,http://w3id.org/sepses/vocab/ref/cwe#AplicablePlatform,AplicablePlatform
 table48.csv,11,http://w3id.org/sepses/vocab/ref/cwe#ModeOfIntroduction,ModeOfIntroduction
 table48.csv,14,http://w3id.org/sepses/vocab/ref/cwe#CommonConsequence,CommonConsequence
 table48.csv,15,http://w3id.org/sepses/vocab/ref/cwe#DetectionMethod,DetectionMethod
@@ -269,6 +275,7 @@ table54.csv,16,http://w3id.org/sepses/vocab/ref/cwe#PotentialMitigation,Potentia
 table55.csv,0,http://w3id.org/sepses/vocab/ref/cwe#CWE,CWE
 table57.csv,0,http://w3id.org/sepses/vocab/ref/cwe#CWE,CWE
 table57.csv,6,http://w3id.org/sepses/vocab/ref/cwe#RelatedWeakness,RelatedWeakness
+table57.csv,8,http://w3id.org/sepses/vocab/ref/cwe#AplicablePlatform,AplicablePlatform
 table57.csv,11,http://w3id.org/sepses/vocab/ref/cwe#ModeOfIntroduction,ModeOfIntroduction
 table57.csv,14,http://w3id.org/sepses/vocab/ref/cwe#CommonConsequence,CommonConsequence
 table57.csv,15,http://w3id.org/sepses/vocab/ref/cwe#DetectionMethod,DetectionMethod
@@ -305,6 +312,7 @@ table70.csv,15,http://w3id.org/sepses/vocab/ref/cwe#DetectionMethod,DetectionMet
 table70.csv,16,http://w3id.org/sepses/vocab/ref/cwe#PotentialMitigation,PotentialMitigation
 table71.csv,0,http://w3id.org/sepses/vocab/ref/cwe#CWE,CWE
 table71.csv,6,http://w3id.org/sepses/vocab/ref/cwe#RelatedWeakness,RelatedWeakness
+table71.csv,8,http://w3id.org/sepses/vocab/ref/cwe#AplicablePlatform,AplicablePlatform
 table71.csv,11,http://w3id.org/sepses/vocab/ref/cwe#ModeOfIntroduction,ModeOfIntroduction
 table71.csv,14,http://w3id.org/sepses/vocab/ref/cwe#CommonConsequence,CommonConsequence
 table71.csv,15,http://w3id.org/sepses/vocab/ref/cwe#DetectionMethod,DetectionMethod
@@ -396,6 +404,7 @@ table83.csv,15,http://w3id.org/sepses/vocab/ref/cwe#DetectionMethod,DetectionMet
 table83.csv,16,http://w3id.org/sepses/vocab/ref/cwe#PotentialMitigation,PotentialMitigation
 table84.csv,0,http://w3id.org/sepses/vocab/ref/cwe#CWE,CWE
 table84.csv,6,http://w3id.org/sepses/vocab/ref/cwe#RelatedWeakness,RelatedWeakness
+table84.csv,8,http://w3id.org/sepses/vocab/ref/cwe#AplicablePlatform,AplicablePlatform
 table84.csv,11,http://w3id.org/sepses/vocab/ref/cwe#ModeOfIntroduction,ModeOfIntroduction
 table84.csv,14,http://w3id.org/sepses/vocab/ref/cwe#CommonConsequence,CommonConsequence
 table84.csv,15,http://w3id.org/sepses/vocab/ref/cwe#DetectionMethod,DetectionMethod
