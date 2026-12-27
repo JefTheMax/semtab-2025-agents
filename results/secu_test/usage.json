@@ -1,22 +1,22 @@
 {
-  "input": 1495103,
-  "output": 15056,
-  "seconds": 720.607999995118,
-  "tokens": 1510159,
-  "calls": 7528,
-  "reuse": 51698,
+  "input": 1543978,
+  "output": 14970,
+  "seconds": 774.5370000053663,
+  "tokens": 1558948,
+  "calls": 7485,
+  "reuse": 51683,
   "cache_hits": 0,
   "reviews": 24269,
   "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
   "tables": 1478,
-  "corrections": 3168,
-  "elapsed_seconds": 772.8900000001304,
+  "corrections": 3141,
+  "elapsed_seconds": 827.7029999999795,
   "resources": {
     "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU",
     "gpu_total_mib": 6144,
     "gpu_used_max_mib": 4345,
     "ram_total_mib": 16002,
-    "ram_used_max_mib": 14292,
-    "samples": 152
+    "ram_used_max_mib": 14063,
+    "samples": 163
   }
 }

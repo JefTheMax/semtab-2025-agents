@@ -1,12 +1,12 @@
 {
   "mammotab_cea": {
     "before": {
-      "correct": 7001,
+      "correct": 7115,
       "submitted": 13177,
       "targets": 13177,
-      "precision": 0.5313045457994992,
-      "recall": 0.5313045457994992,
-      "f1": 0.5313045457994992,
+      "precision": 0.5399559839113607,
+      "recall": 0.5399559839113607,
+      "f1": 0.5399559839113607,
       "tables": 500,
       "raw_gold": 13177,
       "duplicates": 0,
@@ -15,12 +15,12 @@
     },
     "controls": {
       "rules": {
-        "correct": 7003,
+        "correct": 7123,
         "submitted": 13177,
         "targets": 13177,
-        "precision": 0.5314563254154967,
-        "recall": 0.5314563254154967,
-        "f1": 0.5314563254154967,
+        "precision": 0.540563102375351,
+        "recall": 0.540563102375351,
+        "f1": 0.540563102375351,
         "tables": 500,
         "raw_gold": 13177,
         "duplicates": 0,
@@ -28,12 +28,12 @@
         "predictions": 55486
       },
       "isolated": {
-        "correct": 6885,
+        "correct": 6981,
         "submitted": 13177,
         "targets": 13177,
-        "precision": 0.52250132807164,
-        "recall": 0.52250132807164,
-        "f1": 0.52250132807164,
+        "precision": 0.5297867496395234,
+        "recall": 0.5297867496395234,
+        "f1": 0.5297867496395234,
         "tables": 500,
         "raw_gold": 13177,
         "duplicates": 0,
@@ -41,12 +41,12 @@
         "predictions": 55486
       },
       "blind": {
-        "correct": 6912,
+        "correct": 6985,
         "submitted": 13177,
         "targets": 13177,
-        "precision": 0.5245503528876072,
-        "recall": 0.5245503528876072,
-        "f1": 0.5245503528876072,
+        "precision": 0.5300903088715185,
+        "recall": 0.5300903088715185,
+        "f1": 0.5300903088715185,
         "tables": 500,
         "raw_gold": 13177,
         "duplicates": 0,
@@ -56,50 +56,50 @@
     },
     "official_coordinates": 21161,
     "including_unknown": {
-      "correct": 7076,
+      "correct": 7132,
       "submitted": 21161,
       "targets": 13177,
-      "precision": 0.3343887339917773,
-      "recall": 0.536996281399408,
-      "f1": 0.412138155978799
+      "precision": 0.3370351117622041,
+      "recall": 0.5412461106473401,
+      "f1": 0.4153998485642728
     },
     "after": {
-      "correct": 7076,
+      "correct": 7132,
       "submitted": 13177,
       "targets": 13177,
-      "precision": 0.536996281399408,
-      "recall": 0.536996281399408,
-      "f1": 0.536996281399408,
+      "precision": 0.5412461106473401,
+      "recall": 0.5412461106473401,
+      "f1": 0.5412461106473401,
       "tables": 500,
       "raw_gold": 13177,
       "duplicates": 0,
       "unscored": 42309,
       "predictions": 55486
     },
-    "fixed": 102,
-    "regressed": 27,
+    "fixed": 35,
+    "regressed": 18,
     "all_rows": {
-      "correct": 7076,
+      "correct": 7132,
       "submitted": 55486,
       "targets": 13177,
-      "precision": 0.12752766463612442,
-      "recall": 0.536996281399408,
-      "f1": 0.2061080931506051
+      "precision": 0.12853692823414917,
+      "recall": 0.5412461106473401,
+      "f1": 0.20773924821228318
     }
   },
   "secu_table_cea": {
     "before": {
-      "correct": 7425,
-      "submitted": 7971,
+      "correct": 7438,
+      "submitted": 7984,
       "targets": 8922,
-      "precision": 0.931501693639443,
-      "recall": 0.832212508406187,
-      "f1": 0.8790623335109217,
+      "precision": 0.9316132264529058,
+      "recall": 0.8336695808114772,
+      "f1": 0.8799242872353011,
       "tables": 76,
       "raw_gold": 8922,
       "duplicates": 0,
       "unscored": 0,
-      "predictions": 7971
+      "predictions": 7984
     },
     "controls": {
       "rules": {
@@ -116,50 +116,50 @@
         "predictions": 8875
       },
       "uncleaned": {
-        "correct": 7797,
-        "submitted": 8601,
+        "correct": 7863,
+        "submitted": 8675,
         "targets": 8922,
-        "precision": 0.9065224973840251,
-        "recall": 0.8739071956960323,
-        "f1": 0.8899161102550933,
+        "precision": 0.9063976945244957,
+        "recall": 0.8813046402151984,
+        "f1": 0.8936750582485651,
         "tables": 76,
         "raw_gold": 8922,
         "duplicates": 0,
         "unscored": 0,
-        "predictions": 8601
+        "predictions": 8675
       }
     },
-    "official_coordinates": 8718,
+    "official_coordinates": 8752,
     "including_unknown": {
-      "correct": 7858,
-      "submitted": 8718,
+      "correct": 7892,
+      "submitted": 8752,
       "targets": 8922,
-      "precision": 0.9013535214498738,
-      "recall": 0.8807442277516252,
-      "f1": 0.8909297052154196
+      "precision": 0.9017367458866545,
+      "recall": 0.8845550325039229,
+      "f1": 0.8930632567613443
     },
     "after": {
-      "correct": 7858,
-      "submitted": 8718,
+      "correct": 7892,
+      "submitted": 8752,
       "targets": 8922,
-      "precision": 0.9013535214498738,
-      "recall": 0.8807442277516252,
-      "f1": 0.8909297052154196,
+      "precision": 0.9017367458866545,
+      "recall": 0.8845550325039229,
+      "f1": 0.8930632567613443,
       "tables": 76,
       "raw_gold": 8922,
       "duplicates": 0,
       "unscored": 0,
-      "predictions": 8718
+      "predictions": 8752
     },
-    "fixed": 445,
-    "regressed": 12,
+    "fixed": 459,
+    "regressed": 5,
     "all_rows": {
-      "correct": 7858,
-      "submitted": 8718,
+      "correct": 7892,
+      "submitted": 8752,
       "targets": 8922,
-      "precision": 0.9013535214498738,
-      "recall": 0.8807442277516252,
-      "f1": 0.8909297052154196
+      "precision": 0.9017367458866545,
+      "recall": 0.8845550325039229,
+      "f1": 0.8930632567613443
     }
   },
   "secu_table_cta": {
@@ -314,12 +314,12 @@
   },
   "development": {
     "before": {
-      "correct": 4528,
+      "correct": 4595,
       "submitted": 8733,
       "targets": 8733,
-      "precision": 0.5184930722546662,
-      "recall": 0.5184930722546662,
-      "f1": 0.5184930722546662,
+      "precision": 0.5261651208061376,
+      "recall": 0.5261651208061376,
+      "f1": 0.5261651208061376,
       "tables": 320,
       "raw_gold": 8733,
       "duplicates": 0,
@@ -328,12 +328,12 @@
     },
     "controls": {
       "rules": {
-        "correct": 4539,
+        "correct": 4611,
         "submitted": 8733,
         "targets": 8733,
-        "precision": 0.5197526623153556,
-        "recall": 0.5197526623153556,
-        "f1": 0.5197526623153556,
+        "precision": 0.527997251803504,
+        "recall": 0.527997251803504,
+        "f1": 0.527997251803504,
         "tables": 320,
         "raw_gold": 8733,
         "duplicates": 0,
@@ -341,12 +341,12 @@
         "predictions": 37918
       },
       "isolated": {
-        "correct": 4473,
+        "correct": 4529,
         "submitted": 8733,
         "targets": 8733,
-        "precision": 0.5121951219512195,
-        "recall": 0.5121951219512195,
-        "f1": 0.5121951219512195,
+        "precision": 0.5186075804420016,
+        "recall": 0.5186075804420016,
+        "f1": 0.5186075804420016,
         "tables": 320,
         "raw_gold": 8733,
         "duplicates": 0,
@@ -354,12 +354,12 @@
         "predictions": 37918
       },
       "blind": {
-        "correct": 4484,
+        "correct": 4531,
         "submitted": 8733,
         "targets": 8733,
-        "precision": 0.5134547120119088,
-        "recall": 0.5134547120119088,
-        "f1": 0.5134547120119088,
+        "precision": 0.5188365968166724,
+        "recall": 0.5188365968166724,
+        "f1": 0.5188365968166724,
         "tables": 320,
         "raw_gold": 8733,
         "duplicates": 0,
@@ -369,45 +369,45 @@
     },
     "official_coordinates": 14179,
     "including_unknown": {
-      "correct": 4604,
+      "correct": 4612,
       "submitted": 14179,
       "targets": 8733,
-      "precision": 0.32470555046195076,
-      "recall": 0.5271956944921562,
-      "f1": 0.40188547486033516
+      "precision": 0.32526976514563793,
+      "recall": 0.5281117599908394,
+      "f1": 0.4025837988826816
     },
     "after": {
-      "correct": 4604,
+      "correct": 4612,
       "submitted": 8733,
       "targets": 8733,
-      "precision": 0.5271956944921562,
-      "recall": 0.5271956944921562,
-      "f1": 0.5271956944921562,
+      "precision": 0.5281117599908394,
+      "recall": 0.5281117599908394,
+      "f1": 0.5281117599908394,
       "tables": 320,
       "raw_gold": 8733,
       "duplicates": 0,
       "unscored": 29185,
       "predictions": 37918
     },
-    "fixed": 91,
-    "regressed": 15,
+    "fixed": 27,
+    "regressed": 10,
     "all_rows": {
-      "correct": 4604,
+      "correct": 4612,
       "submitted": 37918,
       "targets": 8733,
-      "precision": 0.12141990611319163,
-      "recall": 0.5271956944921562,
-      "f1": 0.19738054918436906
+      "precision": 0.12163088770504774,
+      "recall": 0.5281117599908394,
+      "f1": 0.19772352146792138
     }
   },
   "holdout": {
     "before": {
-      "correct": 2473,
+      "correct": 2520,
       "submitted": 4444,
       "targets": 4444,
-      "precision": 0.5564806480648065,
-      "recall": 0.5564806480648065,
-      "f1": 0.5564806480648065,
+      "precision": 0.5670567056705671,
+      "recall": 0.5670567056705671,
+      "f1": 0.5670567056705671,
       "tables": 180,
       "raw_gold": 4444,
       "duplicates": 0,
@@ -416,12 +416,12 @@
     },
     "controls": {
       "rules": {
-        "correct": 2464,
+        "correct": 2512,
         "submitted": 4444,
         "targets": 4444,
-        "precision": 0.5544554455445545,
-        "recall": 0.5544554455445545,
-        "f1": 0.5544554455445545,
+        "precision": 0.5652565256525652,
+        "recall": 0.5652565256525652,
+        "f1": 0.5652565256525652,
         "tables": 180,
         "raw_gold": 4444,
         "duplicates": 0,
@@ -429,12 +429,12 @@
         "predictions": 17568
       },
       "isolated": {
-        "correct": 2412,
+        "correct": 2452,
         "submitted": 4444,
         "targets": 4444,
-        "precision": 0.5427542754275427,
-        "recall": 0.5427542754275427,
-        "f1": 0.5427542754275427,
+        "precision": 0.5517551755175517,
+        "recall": 0.5517551755175517,
+        "f1": 0.5517551755175517,
         "tables": 180,
         "raw_gold": 4444,
         "duplicates": 0,
@@ -442,12 +442,12 @@
         "predictions": 17568
       },
       "blind": {
-        "correct": 2428,
+        "correct": 2454,
         "submitted": 4444,
         "targets": 4444,
-        "precision": 0.5463546354635463,
-        "recall": 0.5463546354635463,
-        "f1": 0.5463546354635463,
+        "precision": 0.5522052205220522,
+        "recall": 0.5522052205220522,
+        "f1": 0.5522052205220522,
         "tables": 180,
         "raw_gold": 4444,
         "duplicates": 0,
@@ -457,35 +457,35 @@
     },
     "official_coordinates": 6982,
     "including_unknown": {
-      "correct": 2472,
+      "correct": 2520,
       "submitted": 6982,
       "targets": 4444,
-      "precision": 0.35405327986250357,
-      "recall": 0.5562556255625563,
-      "f1": 0.4326973569053037
+      "precision": 0.36092810083070753,
+      "recall": 0.5670567056705671,
+      "f1": 0.4410992473306494
     },
     "after": {
-      "correct": 2472,
+      "correct": 2520,
       "submitted": 4444,
       "targets": 4444,
-      "precision": 0.5562556255625563,
-      "recall": 0.5562556255625563,
-      "f1": 0.5562556255625563,
+      "precision": 0.5670567056705671,
+      "recall": 0.5670567056705671,
+      "f1": 0.5670567056705671,
       "tables": 180,
       "raw_gold": 4444,
       "duplicates": 0,
       "unscored": 13124,
       "predictions": 17568
     },
-    "fixed": 11,
-    "regressed": 12,
+    "fixed": 8,
+    "regressed": 8,
     "all_rows": {
-      "correct": 2472,
+      "correct": 2520,
       "submitted": 17568,
       "targets": 4444,
-      "precision": 0.1407103825136612,
-      "recall": 0.5562556255625563,
-      "f1": 0.224604761039433
+      "precision": 0.14344262295081966,
+      "recall": 0.5670567056705671,
+      "f1": 0.22896601853534435
     }
   }
 }

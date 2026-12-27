@@ -913,6 +913,7 @@ table19.csv,11,0,http://w3id.org/sepses/resource/cwe/applicablePlatform/CWE-88,C
 table19.csv,12,0,http://w3id.org/sepses/resource/cwe/applicablePlatform/CWE-89,CWE-89 applicable platform
 table19.csv,13,0,http://w3id.org/sepses/resource/cwe/applicablePlatform/CWE-90,CWE-90 applicable platform
 table19.csv,14,0,http://w3id.org/sepses/resource/cwe/applicablePlatform/CWE-910,CWE-910 applicable platform
+table19.csv,15,0,http://w3id.org/sepses/resource/cwe/applicablePlatform/CWE-93,CWE-93 applicable platform
 table19.csv,16,0,http://w3id.org/sepses/resource/cwe/applicablePlatform/CWE-940,CWE-940 applicable platform
 table19.csv,18,0,http://w3id.org/sepses/resource/cwe/applicablePlatform/CWE-1120,CWE-1120 applicable platform
 table19.csv,19,0,http://w3id.org/sepses/resource/cwe/applicablePlatform/CWE-115,CWE-115 applicable platform
@@ -1046,6 +1047,7 @@ table19.csv,148,0,http://w3id.org/sepses/resource/cwe/applicablePlatform/CWE-394
 table19.csv,149,0,http://w3id.org/sepses/resource/cwe/applicablePlatform/CWE-395,CWE-395 applicable platform
 table19.csv,150,0,http://w3id.org/sepses/resource/cwe/applicablePlatform/CWE-396,CWE-396 applicable platform
 table19.csv,151,0,http://w3id.org/sepses/resource/cwe/applicablePlatform/CWE-397,CWE-397 applicable platform
+table19.csv,152,0,http://w3id.org/sepses/resource/cwe/applicablePlatform/CWE-403,CWE-403 applicable platform
 table19.csv,153,0,http://w3id.org/sepses/resource/cwe/applicablePlatform/CWE-408,CWE-408 applicable platform
 table19.csv,154,0,http://w3id.org/sepses/resource/cwe/applicablePlatform/CWE-409,CWE-409 applicable platform
 table19.csv,155,0,http://w3id.org/sepses/resource/cwe/applicablePlatform/CWE-410,CWE-410 applicable platform
@@ -1055,6 +1057,7 @@ table19.csv,158,0,http://w3id.org/sepses/resource/cwe/applicablePlatform/CWE-414
 table19.csv,159,0,http://w3id.org/sepses/resource/cwe/applicablePlatform/CWE-419,CWE-419 applicable platform
 table19.csv,160,0,http://w3id.org/sepses/resource/cwe/applicablePlatform/CWE-420,CWE-420 applicable platform
 table19.csv,161,0,http://w3id.org/sepses/resource/cwe/applicablePlatform/CWE-421,CWE-421 applicable platform
+table19.csv,162,0,http://w3id.org/sepses/resource/cwe/applicablePlatform/CWE-425,CWE-425 applicable platform
 table19.csv,163,0,http://w3id.org/sepses/resource/cwe/applicablePlatform/CWE-426,CWE-426 applicable platform
 table19.csv,164,0,http://w3id.org/sepses/resource/cwe/applicablePlatform/CWE-427,CWE-427 applicable platform
 table19.csv,165,0,http://w3id.org/sepses/resource/cwe/applicablePlatform/CWE-428,CWE-428 applicable platform
@@ -1080,6 +1083,7 @@ table19.csv,184,0,http://w3id.org/sepses/resource/cwe/applicablePlatform/CWE-464
 table19.csv,185,0,http://w3id.org/sepses/resource/cwe/applicablePlatform/CWE-466,CWE-466 applicable platform
 table19.csv,186,0,http://w3id.org/sepses/resource/cwe/applicablePlatform/CWE-468,CWE-468 applicable platform
 table19.csv,187,0,http://w3id.org/sepses/resource/cwe/applicablePlatform/CWE-469,CWE-469 applicable platform
+table19.csv,188,0,http://w3id.org/sepses/resource/cwe/applicablePlatform/CWE-470,CWE-470 applicable platform
 table19.csv,189,0,http://w3id.org/sepses/resource/cwe/applicablePlatform/CWE-471,CWE-471 applicable platform
 table19.csv,190,0,http://w3id.org/sepses/resource/cwe/applicablePlatform/CWE-472,CWE-472 applicable platform
 table19.csv,191,0,http://w3id.org/sepses/resource/cwe/applicablePlatform/CWE-474,CWE-474 applicable platform
@@ -1124,6 +1128,7 @@ table19.csv,230,0,http://w3id.org/sepses/resource/cwe/applicablePlatform/CWE-584
 table19.csv,231,0,http://w3id.org/sepses/resource/cwe/applicablePlatform/CWE-585,CWE-585 applicable platform
 table19.csv,232,0,http://w3id.org/sepses/resource/cwe/applicablePlatform/CWE-587,CWE-587 applicable platform
 table19.csv,233,0,http://w3id.org/sepses/resource/cwe/applicablePlatform/CWE-600,CWE-600 applicable platform
+table19.csv,234,0,http://w3id.org/sepses/resource/cwe/applicablePlatform/CWE-601,CWE-601 applicable platform
 table19.csv,235,0,http://w3id.org/sepses/resource/cwe/applicablePlatform/CWE-603,CWE-603 applicable platform
 table19.csv,236,0,http://w3id.org/sepses/resource/cwe/applicablePlatform/CWE-605,CWE-605 applicable platform
 table19.csv,237,0,http://w3id.org/sepses/resource/cwe/applicablePlatform/CWE-606,CWE-606 applicable platform
@@ -1192,11 +1197,13 @@ table19.csv,301,0,http://w3id.org/sepses/resource/cwe/applicablePlatform/CWE-829
 table19.csv,302,0,http://w3id.org/sepses/resource/cwe/applicablePlatform/CWE-831,CWE-831 applicable platform
 table19.csv,303,0,http://w3id.org/sepses/resource/cwe/applicablePlatform/CWE-832,CWE-832 applicable platform
 table19.csv,304,0,http://w3id.org/sepses/resource/cwe/applicablePlatform/CWE-833,CWE-833 applicable platform
+table19.csv,305,0,http://w3id.org/sepses/resource/cwe/applicablePlatform/CWE-835,CWE-835 applicable platform
 table19.csv,306,0,http://w3id.org/sepses/resource/cwe/applicablePlatform/CWE-836,CWE-836 applicable platform
 table19.csv,308,0,http://w3id.org/sepses/resource/cwe/applicablePlatform/CWE-838,CWE-838 applicable platform
 table19.csv,309,0,http://w3id.org/sepses/resource/cwe/applicablePlatform/CWE-839,CWE-839 applicable platform
 table19.csv,310,0,http://w3id.org/sepses/resource/cwe/applicablePlatform/CWE-841,CWE-841 applicable platform
 table19.csv,311,0,http://w3id.org/sepses/resource/cwe/applicablePlatform/CWE-842,CWE-842 applicable platform
+table19.csv,312,0,http://w3id.org/sepses/resource/cwe/applicablePlatform/CWE-843,CWE-843 applicable platform
 table19.csv,313,0,http://w3id.org/sepses/resource/cwe/applicablePlatform/CWE-908,CWE-908 applicable platform
 table19.csv,314,0,http://w3id.org/sepses/resource/cwe/applicablePlatform/CWE-909,CWE-909 applicable platform
 table19.csv,315,0,http://w3id.org/sepses/resource/cwe/applicablePlatform/CWE-910,CWE-910 applicable platform
@@ -6742,6 +6749,7 @@ table66.csv,70,0,http://w3id.org/sepses/resource/cwe/applicablePlatform/CWE-87,C
 table66.csv,71,0,http://w3id.org/sepses/resource/cwe/applicablePlatform/CWE-88,CWE-88 applicable platform
 table66.csv,72,0,http://w3id.org/sepses/resource/cwe/applicablePlatform/CWE-89,CWE-89 applicable platform
 table66.csv,73,0,http://w3id.org/sepses/resource/cwe/applicablePlatform/CWE-90,CWE-90 applicable platform
+table66.csv,75,0,http://w3id.org/sepses/resource/cwe/applicablePlatform/CWE-93,CWE-93 applicable platform
 table66.csv,76,0,http://w3id.org/sepses/resource/cwe/applicablePlatform/CWE-94,CWE-94 applicable platform
 table66.csv,79,0,http://w3id.org/sepses/resource/cwe/applicablePlatform/CWE-97,CWE-97 applicable platform
 table66.csv,81,0,http://w3id.org/sepses/resource/cwe/applicablePlatform/CWE-102,CWE-102 applicable platform
@@ -6845,6 +6853,7 @@ table67.csv,12,0,http://w3id.org/sepses/resource/cwe/applicablePlatform/CWE-212,
 table67.csv,13,0,http://w3id.org/sepses/resource/cwe/applicablePlatform/CWE-213,CWE-213 applicable platform
 table67.csv,14,0,http://w3id.org/sepses/resource/cwe/applicablePlatform/CWE-214,CWE-214 applicable platform
 table67.csv,15,0,http://w3id.org/sepses/resource/cwe/applicablePlatform/CWE-215,CWE-215 applicable platform
+table67.csv,16,0,http://w3id.org/sepses/resource/cwe/applicablePlatform/CWE-219,CWE-219 applicable platform
 table67.csv,17,0,http://w3id.org/sepses/resource/cwe/applicablePlatform/CWE-220,CWE-220 applicable platform
 table67.csv,18,0,http://w3id.org/sepses/resource/cwe/applicablePlatform/CWE-221,CWE-221 applicable platform
 table67.csv,19,0,http://w3id.org/sepses/resource/cwe/applicablePlatform/CWE-222,CWE-222 applicable platform
@@ -7151,8 +7160,10 @@ table68.csv,160,0,http://w3id.org/sepses/resource/cwe/applicablePlatform/CWE-593
 table69.csv,0,0,http://w3id.org/sepses/resource/cwe/applicablePlatform/CWE-594,CWE-594 applicable platform
 table69.csv,1,0,http://w3id.org/sepses/resource/cwe/applicablePlatform/CWE-595,CWE-595 applicable platform
 table69.csv,2,0,http://w3id.org/sepses/resource/cwe/applicablePlatform/CWE-597,CWE-597 applicable platform
+table69.csv,3,0,http://w3id.org/sepses/resource/cwe/applicablePlatform/CWE-598,CWE-598 applicable platform
 table69.csv,4,0,http://w3id.org/sepses/resource/cwe/applicablePlatform/CWE-599,CWE-599 applicable platform
 table69.csv,5,0,http://w3id.org/sepses/resource/cwe/applicablePlatform/CWE-600,CWE-600 applicable platform
+table69.csv,6,0,http://w3id.org/sepses/resource/cwe/applicablePlatform/CWE-601,CWE-601 applicable platform
 table69.csv,7,0,http://w3id.org/sepses/resource/cwe/applicablePlatform/CWE-602,CWE-602 applicable platform
 table69.csv,8,0,http://w3id.org/sepses/resource/cwe/applicablePlatform/CWE-603,CWE-603 applicable platform
 table69.csv,9,0,http://w3id.org/sepses/resource/cwe/applicablePlatform/CWE-605,CWE-605 applicable platform
@@ -7242,6 +7253,8 @@ table69.csv,95,0,http://w3id.org/sepses/resource/cwe/applicablePlatform/CWE-754,
 table69.csv,96,0,http://w3id.org/sepses/resource/cwe/applicablePlatform/CWE-755,CWE-755 applicable platform
 table69.csv,97,0,http://w3id.org/sepses/resource/cwe/applicablePlatform/CWE-756,CWE-756 applicable platform
 table69.csv,98,0,http://w3id.org/sepses/resource/cwe/applicablePlatform/CWE-757,CWE-757 applicable platform
+table69.csv,100,0,http://w3id.org/sepses/resource/cwe/applicablePlatform/CWE-759,CWE-759 applicable platform
+table69.csv,101,0,http://w3id.org/sepses/resource/cwe/applicablePlatform/CWE-760,CWE-760 applicable platform
 table69.csv,102,0,http://w3id.org/sepses/resource/cwe/applicablePlatform/CWE-761,CWE-761 applicable platform
 table69.csv,103,0,http://w3id.org/sepses/resource/cwe/applicablePlatform/CWE-762,CWE-762 applicable platform
 table69.csv,104,0,http://w3id.org/sepses/resource/cwe/applicablePlatform/CWE-763,CWE-763 applicable platform

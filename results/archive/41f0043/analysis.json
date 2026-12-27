@@ -1,0 +1,46 @@
+{
+  "secu_test": {
+    "tables": 1478,
+    "rows": 445287,
+    "unlinked": 113507,
+    "no_matches": [
+      "table283",
+      "table342",
+      "table476",
+      "table477"
+    ],
+    "no_pairs": [
+      "table10",
+      "table3"
+    ],
+    "preprocessing_changes": 380724,
+    "cea": 331780,
+    "cta": 3233,
+    "cpa": 3735
+  },
+  "mammotab": {
+    "errors": {
+      "wrong_entity": 1918,
+      "false_nil": 3210,
+      "false_link": 973
+    },
+    "false_nil_detail": {
+      "outside_index": 3050,
+      "in_index": 160
+    },
+    "largest": "VPIPELWP",
+    "largest_nils": 1000,
+    "largest_targets": 1464,
+    "other_tables": {
+      "correct": 6532,
+      "submitted": 11713,
+      "targets": 11713,
+      "precision": 0.5576709638862802,
+      "recall": 0.5576709638862802,
+      "f1": 0.5576709638862802
+    },
+    "macro_accuracy": 0.5477964662680701,
+    "eligible_qid_targets": 6626,
+    "qid_targets": 11319
+  }
+}

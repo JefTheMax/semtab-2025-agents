@@ -15,7 +15,8 @@ ARCHIVE = Path("../SemTab-Windows-x64.zip")
 def members():
     yield from json.loads(Path("offline/sha256.json").read_text())
     yield "offline/sha256.json"
-    # Данные очистки восстанавливаются из исходных таблиц при необходимости.
+    for path in sorted(Path("data/cleaning").glob("*/*.json")):
+        yield path.as_posix()
     yield "data/strata.json"
     for folder, exts in {
         "scripts": (".py",),

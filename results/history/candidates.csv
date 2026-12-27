@@ -3,9 +3,11 @@ Q100,initial
 Q1000,population_related
 Q10000,variant_alias
 Q1000166,population_title
+Q100026,text_alias
 Q10006,variant_title
 Q100138685,population_title
 Q100149709,initial
+Q100154367,text_alias
 Q1001810,population_title
 Q1001914,population_title
 Q100235323,population_title
@@ -23,6 +25,7 @@ Q1003695,population_title
 Q1003707,variant_title
 Q1004236,initial
 Q1004257,population_title
+Q100443061,text_alias
 Q100443746,stratified_title
 Q100448011,population_alias
 Q100453113,population_title
@@ -50,6 +53,7 @@ Q100795875,population_title
 Q100797809,alternative:Q108698026
 Q1008,population_related
 Q100802185,variant_alias
+Q100806298,text_alias
 Q1008121,initial
 Q100816056,stratified_title
 Q100838902,alternative:Q224054
@@ -57,6 +61,7 @@ Q100871017,stratified_title
 Q100882075,alternative:Q15948311
 Q1008955,population_title
 Q1009,initial
+Q100924355,text_alias
 Q100924563,variant_alias
 Q100924565,variant_alias
 Q1009324,alternative:Q204739
@@ -80,6 +85,8 @@ Q101199090,population_alias
 Q101229345,initial
 Q101232509,population_title
 Q101235414,initial
+Q101244429,text_alias
+Q101244527,text_alias
 Q101245143,initial
 Q1012481,population_title
 Q10125,initial
@@ -111,6 +118,7 @@ Q1018173,initial
 Q1018711,initial
 Q1018874,population_title
 Q1019,population_title
+Q1019220,text_alias
 Q101948176,alternative:Q900722
 Q1019658,alternative:Q1216973
 Q101971567,alternative:Q255073
@@ -127,6 +135,7 @@ Q102090,population_title
 Q1020939,initial
 Q102113,population_alias
 Q102127891,population_title
+Q102144152,text_alias
 Q102172,variant_title
 Q102187736,alternative:Q1327178
 Q1022,initial
@@ -138,20 +147,25 @@ Q102236425,alternative:Q15948311
 Q10225,initial
 Q1022513,population_title
 Q1022574,stratified_title
+Q102264113,text_alias
 Q102265909,population_title
+Q102267418,text_alias
 Q1022741,initial
 Q1022872,population_title
 Q102287309,alternative:Q1869532
+Q1022919,text_alias
 Q102291947,alternative:Q11775508
 Q1022953,population_title
 Q1022976,population_title
 Q10230,population_title
 Q102300997,initial
 Q102302517,population_title
+Q102304161,text_alias
 Q102304858,initial
 Q1023161,initial
 Q102349530,stratified_title
 Q1023649,population_title
+Q102365194,text_alias
 Q1023682,population_title
 Q1023688,stratified_title
 Q1023912,population_title
@@ -162,6 +176,8 @@ Q102407348,population_title
 Q102413343,alternative:Q1271252
 Q102413935,alternative:Q1270913
 Q1024256,initial
+Q102427,text_alias
+Q102431073,text_alias
 Q1024338,variant_title
 Q1024426,population_title
 Q1024786,initial
@@ -178,6 +194,7 @@ Q102551,initial
 Q1025587,initial
 Q102569891,population_title
 Q1025916,initial
+Q1025947,text_alias
 Q1026040,initial
 Q102605,alternative:Q5422375
 Q1026127,stratified_title
@@ -218,6 +235,7 @@ Q1031200,population_title
 Q1032,population_title
 Q10321093,stratified_title
 Q10323074,stratified_title
+Q1032473,text_alias
 Q1032686,initial
 Q1033,initial
 Q1033252,initial
@@ -277,9 +295,12 @@ Q1040379,stratified_title
 Q1040426,stratified_title
 Q10405144,stratified_title
 Q1040537,stratified_title
+Q104057038,text_alias
+Q10406243,text_alias
 Q1040929,initial
 Q1041,initial
 Q104107413,population_title
+Q104117226,text_alias
 Q104117392,population_title
 Q1041282,population_title
 Q104146,population_title
@@ -287,6 +308,7 @@ Q104146224,variant_alias
 Q104151473,population_title
 Q104177332,population_title
 Q104181816,population_title
+Q104197221,text_alias
 Q1042,population_related
 Q104213567,linked
 Q104213801,initial
@@ -304,6 +326,7 @@ Q104375491,population_title
 Q10437559,initial
 Q104403914,alternative:Q1205710
 Q10441,alternative:Q105751
+Q104412521,text_alias
 Q104414706,initial
 Q10442137,initial
 Q10443185,initial
@@ -324,6 +347,7 @@ Q104603903,variant_alias
 Q104630823,alternative:Q1640841
 Q104636940,population_title
 Q1046445,stratified_title
+Q104649828,text_alias
 Q10467391,population_title
 Q104680,initial
 Q104682253,initial
@@ -335,12 +359,14 @@ Q104705,initial
 Q1047060,initial
 Q1047250,initial
 Q1047452,initial
+Q1047535,text_alias
 Q10475813,initial
 Q104764395,initial
 Q1047829,variant_alias
 Q10478747,initial
 Q104791,initial
 Q104804155,population_title
+Q104821250,text_alias
 Q104840262,population_title
 Q104841031,stratified_title
 Q104841592,initial
@@ -349,9 +375,12 @@ Q104842789,initial
 Q104842926,initial
 Q104843397,stratified_title
 Q104845333,initial
+Q104846701,text_alias
 Q104849452,variant_title
 Q104850975,initial
 Q104851350,stratified_title
+Q104852282,text_alias
+Q104853257,text_alias
 Q104856413,population_title
 Q104857449,initial
 Q104858115,population_title
@@ -373,6 +402,7 @@ Q1049,population_title
 Q104901792,initial
 Q104905,stratified_title
 Q104907462,population_title
+Q1049208,text_alias
 Q1049404,initial
 Q1049601,variant_title
 Q1049706,population_title
@@ -393,7 +423,9 @@ Q1050880,initial
 Q1050885,alternative:Q1050880
 Q10509,variant_title
 Q10509017,alternative:Q6846384
+Q105090751,text_alias
 Q1050963,stratified_title
+Q10509982,text_alias
 Q105100115,population_title
 Q1051013,initial
 Q1051032,population_title
@@ -418,6 +450,7 @@ Q1052807,initial
 Q105298014,population_title
 Q105303121,alternative:Q226850
 Q105313,population_related
+Q105334556,text_alias
 Q105337103,alternative:Q1701675
 Q105356655,population_title
 Q1053574,population_title
@@ -433,6 +466,7 @@ Q10542,initial
 Q105446236,alternative:Q227482
 Q1054574,variant_link
 Q105460,stratified_title
+Q105470831,text_alias
 Q105478758,population_title
 Q1054886,stratified_title
 Q1054923,variant_link
@@ -470,6 +504,7 @@ Q105709145,population_title
 Q1057418,population_title
 Q105751,initial
 Q105752027,variant_title
+Q105764136,text_alias
 Q1057802,alternative:Q286874
 Q105793021,initial
 Q105799969,initial
@@ -479,6 +514,7 @@ Q105819959,variant_alias
 Q105842361,alternative:Q120199008
 Q105844,initial
 Q105846799,alternative:Q1555439
+Q10585,text_alias
 Q1058501,population_title
 Q105861,initial
 Q1058692,population_title
@@ -487,6 +523,8 @@ Q1058800,population_title
 Q105906090,alternative:Q412390
 Q105907125,population_title
 Q1059081,population_title
+Q1059114,text_alias
+Q1059430,text_alias
 Q105946706,alternative:Q10858025
 Q1059534,variant_title
 Q105960323,population_title
@@ -510,6 +548,7 @@ Q1061197,population_related
 Q1061243,population_title
 Q106128041,alternative:Q109243622
 Q106157028,variant_title
+Q1061757,text_alias
 Q106193,variant_title
 Q106205950,population_title
 Q106221,stratified_title
@@ -549,6 +588,7 @@ Q106481,initial
 Q106481412,variant_title
 Q10648236,initial
 Q1065,variant_link
+Q106501426,text_alias
 Q1065055,stratified_title
 Q1065061,initial
 Q1065091,stratified_title
@@ -580,6 +620,7 @@ Q106627447,initial
 Q1066280,initial
 Q106629298,population_title
 Q1066412,population_title
+Q1066427,text_alias
 Q106656151,initial
 Q106669,population_title
 Q1066738,initial
@@ -591,9 +632,11 @@ Q106687230,population_title
 Q106691187,population_title
 Q1066984,linked
 Q106709,population_title
+Q106713919,text_alias
 Q106726642,stratified_title
 Q10673707,population_title
 Q10674180,population_title
+Q1067496,text_alias
 Q106751,initial
 Q1067700,initial
 Q106775,population_title
@@ -620,6 +663,7 @@ Q1068974,initial
 Q10690,population_title
 Q106907022,initial
 Q1069091,initial
+Q106917276,text_alias
 Q106919963,population_title
 Q106922,initial
 Q10694573,linked
@@ -637,6 +681,7 @@ Q107101920,population_title
 Q107104310,population_title
 Q107110,initial
 Q107112269,stratified_title
+Q107116068,text_alias
 Q107120970,population_title
 Q107121251,population_title
 Q1071336,population_title
@@ -645,6 +690,7 @@ Q1071364,initial
 Q107143812,population_title
 Q107158111,stratified_title
 Q1071675,population_title
+Q107167893,text_alias
 Q1071691,linked
 Q107172017,population_title
 Q107174592,population_title
@@ -667,9 +713,13 @@ Q107222252,population_title
 Q107233136,population_title
 Q107254092,alternative:Q228975
 Q107265931,population_title
+Q107267362,text_alias
 Q107269422,population_title
+Q107270304,text_alias
 Q107288618,population_title
+Q107290632,text_alias
 Q10729326,stratified_title
+Q107293413,text_alias
 Q107301243,population_title
 Q107314598,variant_title
 Q107324490,population_title
@@ -777,9 +827,14 @@ Q1080358,initial
 Q10804277,population_alias
 Q108050931,alternative:Q283341
 Q108052114,population_title
+Q108053273,text_alias
+Q108057141,text_alias
 Q1080800,initial
+Q108098773,text_alias
 Q108101767,population_title
 Q108102559,initial
+Q108127739,text_alias
+Q108127750,text_alias
 Q108141364,population_title
 Q1081491,initial
 Q1081589,initial
@@ -802,6 +857,7 @@ Q10833314,linked
 Q108336424,initial
 Q108342815,initial
 Q108350921,alternative:Q1701675
+Q108377010,text_alias
 Q1083872,population_title
 Q108391363,population_title
 Q108398604,variant_alias
@@ -829,11 +885,13 @@ Q10850427,initial
 Q10850517,initial
 Q10850731,initial
 Q10850803,initial
+Q108511859,text_alias
 Q1085159,population_alias
 Q108525464,initial
 Q108536925,population_title
 Q10853853,stratified_title
 Q108542053,initial
+Q10854366,text_alias
 Q10854650,initial
 Q10854651,stratified_title
 Q10854813,population_title
@@ -848,6 +906,7 @@ Q10860637,population_title
 Q10861063,stratified_title
 Q10861192,initial
 Q108613104,initial
+Q108626,text_alias
 Q108628759,initial
 Q108634332,initial
 Q1086345,stratified_title
@@ -866,6 +925,7 @@ Q1087067,population_title
 Q108708849,population_title
 Q108709960,population_title
 Q10871364,linked
+Q108716760,text_alias
 Q10873124,variant_link
 Q108749264,population_title
 Q108749267,population_title
@@ -883,6 +943,7 @@ Q10879940,alternative:Q10879938
 Q10879953,alternative:Q124317407
 Q1088,population_title
 Q108803566,alternative:Q108613104
+Q108805520,text_alias
 Q108809469,alternative:Q108634332
 Q108809576,stratified_title
 Q108816955,population_title
@@ -924,12 +985,20 @@ Q1091168,alternative:Q405902
 Q109130,population_title
 Q10914185,variant_title
 Q10914376,initial
+Q10915231,text_alias
+Q10915233,text_alias
+Q10915234,text_alias
+Q10915265,text_alias
 Q109171020,variant_alias
+Q10917783,text_alias
 Q1092,stratified_title
 Q1092230,variant_title
 Q1092305,population_title
 Q10923091,stratified_title
+Q10923250,text_alias
+Q10923256,text_alias
 Q109236757,stratified_title
+Q109236945,text_alias
 Q109243622,initial
 Q109252425,population_title
 Q109255884,variant_alias
@@ -947,6 +1016,9 @@ Q1093425,initial
 Q109342942,alternative:Q76836885
 Q1093432,alternative:Q5297213
 Q109357576,initial
+Q109358942,text_alias
+Q109358949,text_alias
+Q109361673,text_alias
 Q109380932,stratified_alias
 Q1093829,linked
 Q1093845,population_title
@@ -955,6 +1027,7 @@ Q10939646,alternative:Q122199145
 Q109402,variant_alias
 Q109408441,population_title
 Q109409657,stratified_title
+Q1094113,text_alias
 Q1094266,initial
 Q109426781,population_title
 Q1094446,initial
@@ -967,6 +1040,8 @@ Q1094961,initial
 Q10949994,variant_title
 Q109500027,population_title
 Q109500884,alternative:Q11775920
+Q109503,text_alias
+Q109504827,text_alias
 Q1095058,variant_alias
 Q109507802,initial
 Q10951563,population_title
@@ -1029,8 +1104,10 @@ Q109974246,initial
 Q109974427,population_alias
 Q109975486,stratified_title
 Q110,initial
+Q110006739,text_alias
 Q110011008,initial
 Q11002,population_title
+Q110026880,text_alias
 Q11003143,initial
 Q110033001,variant_alias
 Q1100403,population_title
@@ -1047,6 +1124,8 @@ Q11015,variant_link
 Q1101597,initial
 Q1101832,initial
 Q110189053,stratified_title
+Q110209441,text_alias
+Q110210498,text_alias
 Q110244733,stratified_title
 Q1102565,initial
 Q110264153,initial
@@ -1067,6 +1146,7 @@ Q110351807,initial
 Q110389809,variant_title
 Q110400668,variant_alias
 Q11041329,population_title
+Q110423449,text_alias
 Q110453141,initial
 Q1104740,initial
 Q110490101,stratified_title
@@ -1087,6 +1167,8 @@ Q110560686,initial
 Q110562117,population_related
 Q110568395,stratified_alias
 Q110573807,alternative:Q183385
+Q110574310,text_alias
+Q110583159,text_alias
 Q1105832,initial
 Q11059,stratified_title
 Q110612577,initial
@@ -1119,6 +1201,7 @@ Q1107962,population_title
 Q11082378,population_title
 Q11082552,variant_title
 Q110827530,alternative:Q11783886
+Q110834543,text_alias
 Q1108383,initial
 Q110843,initial
 Q110876482,population_title
@@ -1154,6 +1237,7 @@ Q11111401,population_alias
 Q111124821,population_title
 Q1111261,initial
 Q111137637,initial
+Q111153196,text_alias
 Q1111640,initial
 Q111169689,stratified_title
 Q111169801,alternative:Q111772161
@@ -1162,6 +1246,9 @@ Q111173802,alternative:Q360983
 Q11118657,population_title
 Q111204859,stratified_alias
 Q11121603,population_title
+Q111228208,text_alias
+Q111229409,text_alias
+Q1112381,text_alias
 Q1112498,population_title
 Q11125,initial
 Q111263432,variant_title
@@ -1183,9 +1270,11 @@ Q1114448,population_title
 Q1114461,linked
 Q1114592,initial
 Q1114600,initial
+Q111463985,text_alias
 Q111474526,stratified_title
 Q111487669,population_title
 Q11149,population_alias
+Q1114951,text_alias
 Q111507605,initial
 Q111511839,stratified_title
 Q111513022,stratified_title
@@ -1196,6 +1285,7 @@ Q111524161,initial
 Q111534026,stratified_title
 Q111537270,population_title
 Q111538841,population_title
+Q111539511,text_alias
 Q1115575,linked
 Q111572,population_title
 Q1115796,initial
@@ -1236,6 +1326,7 @@ Q111911535,population_title
 Q111912616,population_title
 Q1119151,initial
 Q1119157,initial
+Q111918105,text_alias
 Q11192,stratified_title
 Q111936723,initial
 Q11194,initial
@@ -1247,6 +1338,7 @@ Q11195536,alternative:Q16997
 Q111961855,population_title
 Q111963389,population_title
 Q111973041,initial
+Q111975873,text_alias
 Q111995678,population_title
 Q112004246,population_title
 Q11204,initial
@@ -1267,6 +1359,7 @@ Q112124607,population_title
 Q11212512,initial
 Q112130596,alternative:Q107921088
 Q112131812,population_title
+Q112132081,text_alias
 Q1121335,initial
 Q112134602,initial
 Q112136164,variant_alias
@@ -1276,6 +1369,7 @@ Q112158198,alternative:Q16872519
 Q1121588,initial
 Q112165659,variant_alias
 Q1121708,population_title
+Q112194059,text_alias
 Q11220194,population_title
 Q112210843,initial
 Q112225620,population_title
@@ -1297,6 +1391,7 @@ Q11243624,stratified_title
 Q11245,initial
 Q112453196,alternative:Q105046193
 Q112455073,initial
+Q112455387,text_alias
 Q112458994,variant_alias
 Q112470989,variant_alias
 Q112471268,alternative:Q113341024
@@ -1305,6 +1400,8 @@ Q112480391,initial
 Q11250158,population_title
 Q112513408,alternative:Q1555439
 Q112528,initial
+Q112534615,text_alias
+Q112536247,text_alias
 Q112538,initial
 Q11253982,initial
 Q1125615,stratified_title
@@ -1319,6 +1416,7 @@ Q1126102,variant_title
 Q1126148,initial
 Q112624823,initial
 Q112629151,stratified_title
+Q112632077,text_alias
 Q1126383,population_title
 Q112639913,stratified_title
 Q112646285,stratified_title
@@ -1373,6 +1471,7 @@ Q11301574,alternative:Q293213
 Q1130275,linked
 Q11303721,linked
 Q113046247,initial
+Q1130570,text_alias
 Q113070745,initial
 Q113077258,stratified_title
 Q1130891,population_title
@@ -1393,6 +1492,7 @@ Q11318148,population_title
 Q113192035,alternative:Q1551715
 Q113201573,population_title
 Q11321242,initial
+Q1132213,text_alias
 Q1132346,initial
 Q1132439,population_title
 Q1132569,initial
@@ -1440,6 +1540,7 @@ Q113485322,initial
 Q11348916,variant_alias
 Q113489728,linked
 Q113496182,population_title
+Q113496227,text_alias
 Q113501802,population_title
 Q113502239,alternative:Q1436729
 Q11350682,stratified_title
@@ -1450,6 +1551,7 @@ Q113576163,initial
 Q1135764,initial
 Q113579364,initial
 Q1135823,population_title
+Q11358261,text_alias
 Q11360899,initial
 Q1136182,alternative:Q139776
 Q1136194,linked
@@ -1461,15 +1563,18 @@ Q113641997,population_title
 Q1136455,population_title
 Q113652179,alternative:Q10879938
 Q11366,variant_link
+Q113667011,text_alias
 Q113669524,stratified_alias
 Q113680812,population_title
 Q113681835,alternative:Q1207743
+Q113687081,text_alias
 Q1136890,stratified_title
 Q1137,initial
 Q113719508,alternative:Q116743031
 Q1137312,stratified_title
 Q11374825,initial
 Q11376,initial
+Q113766467,text_alias
 Q1137784,initial
 Q11379,population_title
 Q1138077,stratified_title
@@ -1483,6 +1588,7 @@ Q1138547,stratified_title
 Q1138552,population_title
 Q1138559,population_title
 Q1138605,population_title
+Q113861911,text_alias
 Q1138628,stratified_title
 Q11387,stratified_title
 Q1138853,population_title
@@ -1490,6 +1596,7 @@ Q113903761,population_title
 Q113905748,alternative:Q15948578
 Q1139292,initial
 Q1139337,initial
+Q1139533,text_alias
 Q113954231,population_title
 Q1139717,initial
 Q11399,variant_link
@@ -1529,27 +1636,41 @@ Q1143358,stratified_title
 Q114358150,initial
 Q1143912,initial
 Q114397581,initial
+Q114408401,text_alias
 Q114414276,initial
 Q114419141,variant_alias
 Q1144284,initial
 Q114433453,variant_title
 Q1144372,alternative:Q224351
+Q114441565,text_alias
 Q1144488,population_title
 Q1144508,population_title
 Q114464205,population_alias
 Q114466,population_alias
 Q1144661,variant_alias
 Q114469,population_title
+Q114481854,text_alias
+Q114489240,text_alias
 Q11449290,initial
 Q114496982,population_related
 Q11449745,population_title
 Q114499565,stratified_title
 Q1145,variant_title
+Q114501214,text_alias
 Q114503757,variant_alias
+Q114504956,text_alias
 Q114505192,initial
+Q114509372,text_alias
+Q114515041,text_alias
+Q114517832,text_alias
+Q114523155,text_alias
+Q114524085,text_alias
+Q114526505,text_alias
 Q1145308,stratified_title
 Q114531447,alternative:Q111137637
+Q114538987,text_alias
 Q114540294,alternative:Q16877986
+Q114541424,text_alias
 Q114545357,alternative:Q102304858
 Q114549583,population_alias
 Q114566551,initial
@@ -1565,6 +1686,7 @@ Q1146563,stratified_title
 Q114667995,population_title
 Q1146685,stratified_title
 Q114668557,stratified_alias
+Q114672758,text_alias
 Q1147071,variant_alias
 Q11472,variant_alias
 Q114749,initial
@@ -1579,6 +1701,8 @@ Q115,population_title
 Q1150127,linked
 Q1150494,initial
 Q115058856,alternative:Q397088
+Q11505987,text_alias
+Q11506126,text_alias
 Q115061390,population_title
 Q115088817,alternative:Q7302330
 Q115110279,variant_alias
@@ -1586,6 +1710,7 @@ Q1151182,stratified_title
 Q1151314,initial
 Q11513337,linked
 Q1151347,initial
+Q115138275,text_alias
 Q11514315,population_related
 Q115156621,population_title
 Q115158387,alternative:Q224054
@@ -1598,6 +1723,7 @@ Q1152184,variant_link
 Q11522561,population_title
 Q115248160,initial
 Q115251564,population_title
+Q115255640,text_alias
 Q115262224,alternative:Q242713
 Q1152685,stratified_title
 Q11527108,initial
@@ -1607,6 +1733,8 @@ Q1152997,population_title
 Q1153015,initial
 Q1153087,population_title
 Q1153176,initial
+Q115322733,text_alias
+Q115322738,text_alias
 Q1153241,initial
 Q1153257,stratified_title
 Q1153505,population_title
@@ -1631,8 +1759,10 @@ Q115576126,initial
 Q1156,initial
 Q1156113,initial
 Q115617896,population_title
+Q1156179,text_alias
 Q11562046,population_title
 Q115624081,initial
+Q115625807,text_alias
 Q1156437,initial
 Q11564376,variant_alias
 Q1156554,population_title
@@ -1669,6 +1799,7 @@ Q1158446,alternative:Q217465
 Q1158544,initial
 Q115863609,initial
 Q1158651,initial
+Q115867250,text_alias
 Q1158760,population_title
 Q115878559,initial
 Q1158848,variant_title
@@ -1679,18 +1810,21 @@ Q115898186,population_title
 Q115899523,alternative:Q3700497
 Q1159,variant_title
 Q1159055,initial
+Q115908062,text_alias
 Q115922993,initial
 Q1159231,initial
 Q1159233,initial
 Q115924354,population_title
 Q115930073,alternative:Q116037013
 Q1159408,population_title
+Q11595308,text_alias
 Q1159539,initial
 Q1159541,stratified_title
 Q115959691,initial
 Q1159628,variant_title
 Q1159645,initial
 Q11598,initial
+Q1160143,text_alias
 Q1160268,stratified_title
 Q116037013,initial
 Q116042200,population_alias
@@ -1710,6 +1844,7 @@ Q116188995,initial
 Q1162,initial
 Q116204300,variant_alias
 Q116214064,initial
+Q116214287,text_alias
 Q116227715,population_title
 Q11624378,initial
 Q116245005,population_title
@@ -1806,6 +1941,7 @@ Q116845,population_title
 Q11685,stratified_title
 Q116867226,stratified_title
 Q11686814,population_title
+Q1168742,text_alias
 Q116884305,population_title
 Q116894056,population_title
 Q116901807,population_title
@@ -1841,6 +1977,7 @@ Q117085,population_title
 Q11708666,population_title
 Q1171,initial
 Q117100642,alternative:Q1677043
+Q11710778,text_alias
 Q1171097,population_title
 Q11711826,stratified_title
 Q117125,initial
@@ -1937,6 +2074,7 @@ Q1178,population_title
 Q11780003,population_title
 Q117813912,initial
 Q1178166,initial
+Q11783047,text_alias
 Q117831092,population_title
 Q11783886,initial
 Q117842596,initial
@@ -1973,6 +2111,7 @@ Q118140063,initial
 Q118142541,stratified_title
 Q11815,variant_title
 Q1181543,initial
+Q118154450,text_alias
 Q1181556,population_title
 Q11816,variant_title
 Q11817,variant_title
@@ -2065,6 +2204,7 @@ Q118903271,initial
 Q1189047,initial
 Q118906438,population_title
 Q11891,variant_title
+Q118926341,text_alias
 Q1189284,stratified_title
 Q118947144,initial
 Q11895326,population_title
@@ -2073,6 +2213,7 @@ Q118959631,alternative:Q11527108
 Q11896,variant_title
 Q1189648,initial
 Q1189735,initial
+Q11898145,text_alias
 Q118997386,population_title
 Q1189982,alternative:Q1180906
 Q1189986,population_title
@@ -2099,6 +2240,7 @@ Q1191401,alternative:Q298895
 Q119140923,stratified_alias
 Q119149530,alternative:Q117715918
 Q1191537,population_title
+Q119161,text_alias
 Q1191614,initial
 Q1191661,initial
 Q11920,variant_alias
@@ -2127,11 +2269,14 @@ Q119538963,variant_alias
 Q1195552,initial
 Q119555886,variant_alias
 Q1195578,variant_alias
+Q119560643,text_alias
+Q119561373,text_alias
 Q119565582,initial
 Q11956901,initial
 Q11956924,initial
 Q11958434,initial
 Q11959979,initial
+Q1196009,text_alias
 Q1196074,stratified_alias
 Q1196120,initial
 Q119628028,initial
@@ -2155,6 +2300,7 @@ Q11982740,initial
 Q11983367,initial
 Q11983371,initial
 Q119842704,variant_alias
+Q119860270,text_alias
 Q1198774,population_title
 Q1198808,stratified_title
 Q1198860,population_title
@@ -2203,6 +2349,7 @@ Q120310128,initial
 Q1203896,population_title
 Q1204,initial
 Q120400569,stratified_title
+Q12043578,text_alias
 Q120450695,population_title
 Q12049324,stratified_title
 Q120499154,initial
@@ -2226,16 +2373,20 @@ Q1206112,stratified_title
 Q12061524,alternative:Q6797329
 Q1206164,population_title
 Q1206331,initial
+Q120661265,text_alias
 Q1206658,population_title
 Q120670367,population_title
 Q1206712,population_title
+Q120689579,text_alias
 Q1207,initial
 Q120703834,variant_title
 Q1207104,initial
 Q1207169,population_title
+Q1207386,text_alias
 Q1207400,initial
 Q120745,variant_title
 Q1207585,population_title
+Q120766,text_alias
 Q1207743,initial
 Q1207799,stratified_title
 Q12078,stratified_title
@@ -2285,6 +2436,8 @@ Q121254,initial
 Q121255115,variant_alias
 Q12125826,initial
 Q12127272,population_title
+Q121299448,text_alias
+Q121315037,text_alias
 Q1213389,initial
 Q121354076,population_title
 Q1213744,population_title
@@ -2367,6 +2520,8 @@ Q122222280,population_title
 Q122237741,initial
 Q12225,initial
 Q122263,variant_title
+Q122265518,text_alias
+Q1223,text_alias
 Q122309803,alternative:Q400506
 Q1223303,initial
 Q122346535,stratified_title
@@ -2380,6 +2535,7 @@ Q122405951,initial
 Q1224140,initial
 Q12241622,stratified_title
 Q12241857,stratified_title
+Q122459311,text_alias
 Q12248956,initial
 Q12251220,initial
 Q12253,alternative:Q1464012
@@ -2389,12 +2545,14 @@ Q1225716,population_title
 Q122602987,stratified_alias
 Q1226236,population_title
 Q12263496,population_title
+Q122683107,text_alias
 Q1226940,initial
 Q1227,initial
 Q122709261,population_alias
 Q12273766,population_title
 Q122741,stratified_title
 Q12276473,population_title
+Q122767217,text_alias
 Q1227687,initial
 Q1227781,initial
 Q122783823,stratified_alias
@@ -2409,6 +2567,7 @@ Q122891345,initial
 Q1228965,variant_alias
 Q122904017,stratified_title
 Q1229098,population_title
+Q122915278,text_alias
 Q122928552,population_title
 Q122932297,initial
 Q122950,population_title
@@ -2430,6 +2589,7 @@ Q1231089,initial
 Q123110427,stratified_title
 Q12312,variant_title
 Q12312797,initial
+Q123166703,text_alias
 Q123170351,stratified_title
 Q12317648,initial
 Q1231961,initial
@@ -2454,6 +2614,7 @@ Q123331036,variant_alias
 Q1233442,population_title
 Q12335325,initial
 Q12336088,initial
+Q123369517,text_alias
 Q12337357,initial
 Q1233862,population_title
 Q12339615,initial
@@ -2486,13 +2647,23 @@ Q12369333,linked
 Q12369652,initial
 Q123700623,variant_alias
 Q123709,population_title
+Q123735017,text_alias
+Q123737340,text_alias
+Q123737341,text_alias
+Q123737344,text_alias
+Q123737507,text_alias
 Q123739174,population_title
+Q123740462,text_alias
+Q123740463,text_alias
 Q123743036,initial
+Q123744962,text_alias
+Q123746920,text_alias
 Q12374823,stratified_title
 Q123749030,stratified_alias
 Q12377274,population_title
 Q123803,population_title
 Q1238180,stratified_title
+Q12382802,text_alias
 Q123829,variant_title
 Q1238298,population_title
 Q123888487,alternative:Q109507802
@@ -2537,6 +2708,7 @@ Q124284955,population_title
 Q1242876,initial
 Q124317407,initial
 Q124324014,initial
+Q124324315,text_alias
 Q124361424,population_title
 Q124371773,initial
 Q1243822,initial
@@ -2626,6 +2798,7 @@ Q125251420,population_title
 Q125252792,population_title
 Q12527244,initial
 Q125274859,variant_alias
+Q125292234,text_alias
 Q1253,population_title
 Q125308981,population_title
 Q1253366,population_title
@@ -2644,6 +2817,7 @@ Q125503966,stratified_title
 Q1255117,population_title
 Q125516288,initial
 Q125522799,initial
+Q125536015,text_alias
 Q1255603,initial
 Q125584,variant_title
 Q1255860,initial
@@ -2660,9 +2834,12 @@ Q125750472,variant_title
 Q125771595,variant_alias
 Q125780379,variant_alias
 Q125805299,population_alias
+Q12580800,text_alias
+Q125811183,text_alias
 Q1258484,population_title
 Q12585,linked
 Q125858197,initial
+Q125863293,text_alias
 Q12586353,population_title
 Q1258715,population_title
 Q1258737,population_title
@@ -2692,6 +2869,8 @@ Q1260228,stratified_title
 Q1260400,initial
 Q12604111,initial
 Q1260524,population_alias
+Q12606,text_alias
+Q126089672,text_alias
 Q1260902,stratified_title
 Q12609987,population_title
 Q1261,initial
@@ -2709,6 +2888,7 @@ Q126162545,population_title
 Q126164762,initial
 Q126167,initial
 Q126186531,variant_alias
+Q126187162,text_alias
 Q1261883,stratified_title
 Q12619444,initial
 Q1262014,stratified_title
@@ -2719,6 +2899,7 @@ Q1262380,population_title
 Q1262511,stratified_title
 Q1262651,stratified_title
 Q1262766,stratified_title
+Q12628823,text_alias
 Q12633975,population_alias
 Q1263508,stratified_title
 Q1263568,population_title
@@ -2860,6 +3041,7 @@ Q1280206,population_title
 Q128037,initial
 Q12805843,population_title
 Q128069,population_title
+Q12808193,text_alias
 Q128107550,initial
 Q128109,population_title
 Q12811068,initial
@@ -2867,6 +3049,7 @@ Q128115,variant_link
 Q128147,initial
 Q128148,initial
 Q1281618,linked
+Q128167640,text_alias
 Q128187,initial
 Q1282330,population_title
 Q1282459,population_title
@@ -2897,6 +3080,7 @@ Q12875294,stratified_title
 Q128758,variant_link
 Q128764882,initial
 Q1287940,variant_alias
+Q128798779,text_alias
 Q1288568,population_related
 Q128886618,population_alias
 Q128896,population_alias
@@ -2913,6 +3097,8 @@ Q1290248,population_title
 Q12902712,population_title
 Q129072,initial
 Q1290798,population_title
+Q129091746,text_alias
+Q129093804,text_alias
 Q12909644,population_related
 Q1290977,initial
 Q1291179,variant_title
@@ -2944,6 +3130,8 @@ Q12963066,population_title
 Q12964198,population_title
 Q129653,initial
 Q12965649,initial
+Q12966050,text_alias
+Q12966059,text_alias
 Q129680,population_title
 Q12969487,initial
 Q1297,initial
@@ -2966,13 +3154,17 @@ Q129918269,initial
 Q12994,variant_title
 Q1299515,variant_title
 Q129981965,population_title
+Q130026031,text_alias
 Q13003630,population_title
 Q13010139,initial
+Q130142009,text_alias
 Q1301711,stratified_title
 Q13018007,initial
 Q130191,variant_title
+Q130214109,text_alias
 Q130221039,population_alias
 Q130232,variant_link
+Q130247867,text_alias
 Q130264999,population_alias
 Q13026856,initial
 Q130271288,population_alias
@@ -2984,6 +3176,7 @@ Q130309964,stratified_title
 Q130321,initial
 Q13034249,stratified_title
 Q13035631,stratified_title
+Q130369335,text_alias
 Q130377,initial
 Q13041363,population_title
 Q1304435,initial
@@ -3001,6 +3194,7 @@ Q130642638,alternative:Q6058160
 Q13065756,initial
 Q13066133,population_title
 Q13066135,population_title
+Q1306766,text_alias
 Q130723861,stratified_title
 Q1307268,initial
 Q130734142,stratified_title
@@ -3012,6 +3206,7 @@ Q130768,initial
 Q13076996,population_title
 Q13077264,initial
 Q130775408,stratified_title
+Q130777531,text_alias
 Q1308,initial
 Q13080411,population_title
 Q130815635,alternative:Q1077662
@@ -3026,6 +3221,7 @@ Q130901985,stratified_title
 Q1309498,initial
 Q130968724,stratified_title
 Q13099207,initial
+Q131001968,text_alias
 Q131008394,alternative:Q109767274
 Q131009468,alternative:Q115465977
 Q131018,population_title
@@ -3037,6 +3233,8 @@ Q13108060,initial
 Q1310869,initial
 Q1311,initial
 Q13110275,initial
+Q13110318,text_alias
+Q131105282,text_alias
 Q13111073,population_alias
 Q13111154,population_title
 Q13111408,population_alias
@@ -3054,9 +3252,11 @@ Q1312,alternative:Q19304
 Q131201,population_title
 Q131206,stratified_title
 Q13124,variant_title
+Q131242304,text_alias
 Q1312427,initial
 Q131243,initial
 Q131252,variant_link
+Q13125957,text_alias
 Q131265648,initial
 Q131272,variant_link
 Q131285,initial
@@ -3069,6 +3269,7 @@ Q131316913,initial
 Q131319960,initial
 Q13132140,initial
 Q131324291,stratified_title
+Q131335,text_alias
 Q131339,variant_alias
 Q131340898,initial
 Q131347,variant_alias
@@ -3096,8 +3297,10 @@ Q1314657,initial
 Q131471,variant_link
 Q1314872,initial
 Q131512,variant_link
+Q131520,text_alias
 Q131524,linked
 Q131541670,alternative:Q248610
+Q131541774,text_alias
 Q131550430,alternative:Q405902
 Q131565379,initial
 Q1315911,population_title
@@ -3135,6 +3338,7 @@ Q1321,variant_alias
 Q1321035,population_title
 Q13211494,population_title
 Q1321250,stratified_title
+Q132142429,text_alias
 Q1321565,stratified_title
 Q132159040,stratified_alias
 Q132174430,initial
@@ -3170,6 +3374,7 @@ Q1325589,initial
 Q132567407,initial
 Q13258171,variant_title
 Q1326126,initial
+Q132641967,text_alias
 Q1326522,initial
 Q13266,initial
 Q13267,variant_alias
@@ -3202,6 +3407,8 @@ Q1329600,variant_title
 Q13298,initial
 Q1329835,initial
 Q13300,variant_title
+Q1330468,text_alias
+Q1330479,text_alias
 Q133073,initial
 Q1330938,population_title
 Q133116,alternative:Q1033394
@@ -3214,6 +3421,8 @@ Q1332457,initial
 Q133267929,initial
 Q133279,variant_alias
 Q133280241,variant_alias
+Q133305925,text_alias
+Q133306019,text_alias
 Q133313,population_title
 Q133315,initial
 Q133346,stratified_title
@@ -3242,6 +3451,7 @@ Q133626735,alternative:Q111772161
 Q13365229,population_title
 Q1336560,population_title
 Q1336750,variant_title
+Q13368710,text_alias
 Q13371,initial
 Q1337155,initial
 Q13372,initial
@@ -3258,6 +3468,7 @@ Q13382608,linked
 Q13382715,stratified_title
 Q133835421,alternative:Q43302693
 Q13384290,population_title
+Q1338466,text_alias
 Q133850063,population_title
 Q13386,initial
 Q1338623,population_title
@@ -3265,6 +3476,7 @@ Q133870684,population_title
 Q1338802,variant_title
 Q13389,variant_alias
 Q1338969,stratified_title
+Q133898,text_alias
 Q1339,variant_title
 Q13391671,alternative:Q29054
 Q1339340,initial
@@ -3298,6 +3510,7 @@ Q1342155,initial
 Q13422032,initial
 Q1342371,population_title
 Q134241,initial
+Q13424556,text_alias
 Q134255,population_title
 Q1342576,initial
 Q13426199,linked
@@ -3323,6 +3536,7 @@ Q134441024,stratified_title
 Q134471,alternative:Q169527
 Q1344870,population_title
 Q1344912,initial
+Q134497713,text_alias
 Q1345,initial
 Q13450283,population_title
 Q1345044,population_title
@@ -3370,6 +3584,7 @@ Q134990822,alternative:Q1218038
 Q1349936,population_title
 Q135021372,population_alias
 Q135035687,stratified_alias
+Q135042107,text_alias
 Q135042935,alternative:Q1994189
 Q135049735,variant_alias
 Q135050207,alternative:Q7302728
@@ -3380,6 +3595,7 @@ Q135076706,stratified_alias
 Q135078868,alternative:Q230648
 Q135079600,alternative:Q3988615
 Q1350885,initial
+Q135092556,text_alias
 Q135095749,initial
 Q1351061,initial
 Q1351167,variant_title
@@ -3388,6 +3604,7 @@ Q1351282,population_related
 Q13512858,initial
 Q13516675,initial
 Q1351715,population_title
+Q135181291,text_alias
 Q1351821,initial
 Q1351884,initial
 Q1352,initial
@@ -3462,8 +3679,10 @@ Q13590494,initial
 Q135909940,stratified_alias
 Q13591,initial
 Q135933728,population_alias
+Q135991778,text_alias
 Q135995816,initial
 Q136002135,initial
+Q136039698,text_alias
 Q1360466,population_title
 Q1361,population_title
 Q1361081,population_title
@@ -3491,15 +3710,18 @@ Q136423430,stratified_title
 Q136445,population_title
 Q136446283,population_title
 Q136446353,stratified_title
+Q136448932,text_alias
 Q1364575,variant_title
 Q13646,population_title
 Q1364617,population_title
 Q136488577,initial
 Q136498656,initial
 Q13650869,population_title
+Q136513597,text_alias
 Q13654183,alternative:Q122199145
 Q1365657,initial
 Q1365723,initial
+Q136593659,text_alias
 Q1366112,variant_link
 Q136620218,alternative:Q16237148
 Q136621602,alternative:Q5422375
@@ -3512,6 +3734,7 @@ Q136684727,variant_alias
 Q1366888,population_alias
 Q136688878,initial
 Q1367078,initial
+Q136715781,text_alias
 Q136721539,initial
 Q136733933,population_title
 Q1367360,population_title
@@ -3536,12 +3759,17 @@ Q1370420,initial
 Q1371,initial
 Q137104761,stratified_title
 Q1371567,initial
+Q137166499,text_alias
 Q1371819,initial
 Q1371832,population_title
 Q1371925,variant_title
 Q1372577,initial
 Q137271461,stratified_title
+Q137289084,text_alias
+Q137302122,text_alias
+Q137322372,text_alias
 Q1373237,population_title
+Q137334541,text_alias
 Q13733466,initial
 Q1373591,stratified_title
 Q1373712,population_title
@@ -3551,6 +3779,7 @@ Q1374131,population_title
 Q13742178,population_title
 Q137426325,initial
 Q1374309,initial
+Q137473262,text_alias
 Q1374755,population_title
 Q1375037,population_title
 Q1375434,initial
@@ -3571,9 +3800,11 @@ Q137653783,population_title
 Q1376559,alternative:Q1040929
 Q1376695,population_title
 Q13767,initial
+Q1376855,text_alias
 Q137691184,initial
 Q1377013,population_title
 Q137717010,alternative:Q6453261
+Q137739159,text_alias
 Q1377704,population_title
 Q1377739,stratified_title
 Q137773933,population_title
@@ -3588,11 +3819,13 @@ Q137869010,stratified_title
 Q1378770,population_title
 Q137885096,population_title
 Q13789,initial
+Q137894864,text_alias
 Q13792,initial
 Q137925695,variant_alias
 Q13794,initial
 Q1379428,initial
 Q1379559,initial
+Q1379757,text_alias
 Q138005,initial
 Q138021647,alternative:Q16882935
 Q1380304,stratified_title
@@ -3606,6 +3839,7 @@ Q13822229,population_title
 Q1382825,population_title
 Q138307565,stratified_title
 Q138311,population_title
+Q138327154,text_alias
 Q138338,population_title
 Q1383545,population_title
 Q1383571,population_title
@@ -3631,6 +3865,7 @@ Q1386740,population_title
 Q1387,population_title
 Q13871,variant_title
 Q1387173,population_title
+Q138717655,text_alias
 Q1387184,initial
 Q13877,initial
 Q138775434,initial
@@ -3647,6 +3882,7 @@ Q13881,initial
 Q13882,initial
 Q1388236,initial
 Q1388252,initial
+Q138828864,text_alias
 Q138828887,stratified_title
 Q138829174,variant_title
 Q13883551,initial
@@ -3658,6 +3894,7 @@ Q13891,initial
 Q13891091,initial
 Q1389505,stratified_title
 Q1389899,initial
+Q1390522,text_alias
 Q139053098,stratified_alias
 Q139053100,stratified_alias
 Q1390886,variant_title
@@ -3681,12 +3918,14 @@ Q13931,population_title
 Q1393119,initial
 Q1393151,population_title
 Q139319,linked
+Q139326638,text_alias
 Q1393935,population_title
 Q1393977,population_title
 Q139473,initial
 Q139488373,variant_alias
 Q1394887,population_title
 Q13951161,alternative:Q45313084
+Q139517288,text_alias
 Q1395229,initial
 Q1395430,initial
 Q13955,variant_title
@@ -3694,10 +3933,13 @@ Q139559758,population_alias
 Q1395624,population_title
 Q13957974,stratified_title
 Q139582084,alternative:Q7775730
+Q139611600,text_alias
+Q139669658,text_alias
 Q139687407,population_alias
 Q1396990,initial
 Q1397,population_title
 Q1397122,population_title
+Q139717624,text_alias
 Q13974,initial
 Q139762358,initial
 Q139772815,alternative:Q6120474
@@ -3743,6 +3985,7 @@ Q140299056,population_title
 Q1403053,initial
 Q140320416,stratified_title
 Q1403210,population_title
+Q140356894,text_alias
 Q140381095,alternative:Q100332951
 Q140404315,alternative:Q6917462
 Q140408975,stratified_title
@@ -3750,8 +3993,11 @@ Q140412,population_title
 Q14041613,stratified_alias
 Q140436078,stratified_title
 Q140436079,stratified_title
+Q140436982,text_alias
+Q140442002,text_alias
 Q140497,population_title
 Q140501206,alternative:Q16089127
+Q140529564,text_alias
 Q140546149,stratified_alias
 Q1405947,linked
 Q140606528,variant_title
@@ -3770,12 +4016,15 @@ Q1410,initial
 Q141022,initial
 Q141069004,stratified_title
 Q1410905,initial
+Q141104721,text_alias
 Q1411222,initial
 Q1411223,initial
+Q141155456,text_alias
 Q1411762,population_title
 Q1412,variant_alias
 Q1412045,initial
 Q14121137,stratified_title
+Q141237279,text_alias
 Q141302314,initial
 Q141302316,initial
 Q141304783,population_title
@@ -3792,6 +4041,7 @@ Q141455155,initial
 Q141457100,population_title
 Q1414572,initial
 Q1414657,population_title
+Q141466394,text_alias
 Q141488878,initial
 Q141491747,initial
 Q141492187,initial
@@ -3799,9 +4049,12 @@ Q1415,initial
 Q1415002,initial
 Q1415090,variant_link
 Q1415155,population_title
+Q141531165,text_alias
 Q141547950,stratified_alias
+Q141560858,text_alias
 Q1415698,initial
 Q141596030,initial
+Q1416059,text_alias
 Q141634112,population_title
 Q141642684,stratified_title
 Q141678113,variant_alias
@@ -3810,6 +4063,7 @@ Q14171368,population_title
 Q141724177,population_title
 Q141756629,population_title
 Q141758873,alternative:Q1994189
+Q141760037,text_alias
 Q1417724,population_title
 Q14181916,population_title
 Q1418326,initial
@@ -3840,6 +4094,7 @@ Q1422806,population_title
 Q142289,alternative:Q189009
 Q1422929,population_related
 Q142303228,variant_alias
+Q142313575,text_alias
 Q1423248,initial
 Q1423269,initial
 Q1423385,population_title
@@ -3854,11 +4109,13 @@ Q142393584,initial
 Q1423945,initial
 Q142432231,stratified_title
 Q142472,initial
+Q1424767,text_alias
 Q1424968,stratified_title
 Q1425405,population_title
 Q1425428,initial
 Q142555,variant_link
 Q1425560,population_title
+Q142587878,text_alias
 Q1426,initial
 Q1426004,initial
 Q1426069,population_title
@@ -3867,10 +4124,13 @@ Q1426318,population_title
 Q1426663,population_title
 Q142666623,population_title
 Q1426678,initial
+Q142693770,text_alias
+Q142694882,text_alias
 Q1427216,population_title
 Q1428,alternative:Q4962
 Q1428170,initial
 Q1428380,population_title
+Q142838966,text_alias
 Q1428436,initial
 Q1428715,stratified_title
 Q1428818,stratified_title
@@ -3883,6 +4143,8 @@ Q1429763,initial
 Q143,variant_title
 Q1430032,alternative:Q16877986
 Q1430054,initial
+Q143018188,text_alias
+Q143018701,text_alias
 Q1430350,population_title
 Q1430369,variant_title
 Q1430985,variant_title
@@ -3982,6 +4244,7 @@ Q1458021,alternative:Q420991
 Q1458755,alternative:Q1555439
 Q14593421,population_title
 Q14594091,variant_title
+Q14594717,text_alias
 Q146,initial
 Q1460017,population_title
 Q1460033,initial
@@ -4037,6 +4300,7 @@ Q147089,initial
 Q14708979,initial
 Q14709065,initial
 Q14709868,population_title
+Q14714500,text_alias
 Q14716908,population_title
 Q1471717,initial
 Q1472315,initial
@@ -4046,6 +4310,7 @@ Q147296,initial
 Q1473,initial
 Q1473167,variant_alias
 Q1473381,initial
+Q1473461,text_alias
 Q1473808,population_title
 Q1473900,initial
 Q1474531,variant_title
@@ -4155,6 +4420,7 @@ Q15072823,initial
 Q1507300,initial
 Q15073208,stratified_alias
 Q15073856,variant_alias
+Q15074546,text_alias
 Q15075,initial
 Q15077007,population_related
 Q15077646,initial
@@ -4193,6 +4459,7 @@ Q15148032,stratified_title
 Q151521,population_title
 Q151529,initial
 Q151533,population_title
+Q1515410,text_alias
 Q15156238,initial
 Q1515869,stratified_alias
 Q15160673,population_title
@@ -4332,6 +4599,7 @@ Q1545980,variant_title
 Q1546,initial
 Q1546270,population_related
 Q1546341,initial
+Q15464553,text_alias
 Q15469849,initial
 Q1547672,population_title
 Q1547735,linked
@@ -4387,6 +4655,7 @@ Q1557036,population_title
 Q15574,variant_link
 Q1557935,initial
 Q1558,initial
+Q155899,text_alias
 Q155915,initial
 Q1559612,population_title
 Q155965,initial
@@ -4453,11 +4722,13 @@ Q15695798,population_title
 Q1569760,population_title
 Q156990,population_title
 Q1569987,population_title
+Q1570105,text_alias
 Q1570194,variant_title
 Q1570209,population_title
 Q157065,initial
 Q15706574,alternative:Q424410
 Q1570942,initial
+Q15710325,text_alias
 Q15710455,population_title
 Q15710938,population_title
 Q15711055,initial
@@ -4471,6 +4742,7 @@ Q15713521,initial
 Q157148,population_title
 Q1571652,initial
 Q1571660,initial
+Q157205,text_alias
 Q1572519,population_title
 Q1572564,population_title
 Q15727021,stratified_title
@@ -4497,6 +4769,7 @@ Q157443,variant_link
 Q1574487,population_title
 Q1574638,stratified_alias
 Q1574689,population_title
+Q1574963,text_alias
 Q1575230,population_title
 Q15752348,population_alias
 Q1575833,population_title
@@ -4538,6 +4811,8 @@ Q15840002,initial
 Q15840037,population_title
 Q15841030,population_title
 Q15842652,initial
+Q1584284,text_alias
+Q1584299,text_alias
 Q15847978,population_title
 Q1585055,stratified_title
 Q15851150,population_title
@@ -4565,8 +4840,10 @@ Q1589449,initial
 Q1589518,initial
 Q158952,population_title
 Q15895270,stratified_alias
+Q15895622,text_alias
 Q158957,population_title
 Q1589941,initial
+Q15899800,text_alias
 Q159,initial
 Q15900159,initial
 Q1590076,initial
@@ -4633,6 +4910,7 @@ Q15998801,population_title
 Q16,initial
 Q160003,initial
 Q16000530,initial
+Q16000859,text_alias
 Q16002108,population_title
 Q16002935,population_alias
 Q16004431,linked
@@ -4655,6 +4933,7 @@ Q16017458,population_title
 Q16019282,population_title
 Q16019536,population_title
 Q16022520,alternative:Q349094
+Q16024126,text_alias
 Q16028580,population_title
 Q16029080,initial
 Q1603,initial
@@ -4682,11 +4961,14 @@ Q1606399,population_title
 Q160642,population_title
 Q16065304,alternative:Q1699402
 Q16066032,population_title
+Q16067306,text_alias
 Q160695,initial
 Q16070640,population_title
+Q1607142,text_alias
 Q16072655,initial
 Q160772,initial
 Q1607826,variant_link
+Q16078759,text_alias
 Q16081369,population_title
 Q1608252,initial
 Q160835,population_title
@@ -4710,6 +4992,7 @@ Q16106700,stratified_title
 Q16106831,initial
 Q16107028,population_title
 Q16107200,population_title
+Q16110967,text_alias
 Q16112843,population_alias
 Q16115179,stratified_title
 Q1612,initial
@@ -4719,6 +5002,7 @@ Q1612729,initial
 Q1612838,initial
 Q1613183,initial
 Q161341,variant_alias
+Q16134947,text_alias
 Q161351,stratified_alias
 Q16135414,population_title
 Q16135579,population_title
@@ -4795,8 +5079,10 @@ Q16203171,population_title
 Q16204080,alternative:Q16257219
 Q16204764,stratified_title
 Q16204963,initial
+Q162066,text_alias
 Q16206671,alternative:Q1128586
 Q16208471,variant_title
+Q16208659,text_alias
 Q1620995,stratified_title
 Q162100,stratified_title
 Q16210183,variant_alias
@@ -4833,6 +5119,7 @@ Q16225203,alternative:Q1640841
 Q162255,initial
 Q1622565,initial
 Q16225761,variant_title
+Q16228343,text_alias
 Q16228805,variant_title
 Q16229056,population_title
 Q16229206,population_title
@@ -4929,6 +5216,7 @@ Q1631393,population_title
 Q1631750,variant_title
 Q16319146,initial
 Q16320330,initial
+Q1632228,text_alias
 Q16323196,initial
 Q16323364,initial
 Q16324063,initial
@@ -4936,6 +5224,7 @@ Q16325288,initial
 Q16325332,initial
 Q163286,population_title
 Q163329,initial
+Q16334391,text_alias
 Q16336174,initial
 Q1633788,initial
 Q1634265,variant_title
@@ -5008,6 +5297,7 @@ Q164621,initial
 Q16462366,population_title
 Q16462564,population_title
 Q164646,initial
+Q1647026,text_alias
 Q16473,population_title
 Q164731,initial
 Q164761,initial
@@ -5080,6 +5370,7 @@ Q166193,population_title
 Q16619364,population_title
 Q166196,variant_link
 Q166197,initial
+Q16621471,text_alias
 Q1662207,initial
 Q166233,population_title
 Q166262,stratified_title
@@ -5116,7 +5407,9 @@ Q1667373,population_title
 Q1667388,initial
 Q1667619,population_title
 Q16677923,population_title
+Q16678543,text_alias
 Q166788,population_title
+Q166792,text_alias
 Q16679276,stratified_title
 Q16679997,stratified_title
 Q1668036,stratified_title
@@ -5137,6 +5430,9 @@ Q16714657,population_title
 Q167150,stratified_title
 Q1671879,initial
 Q167253,initial
+Q16726270,text_alias
+Q16726272,text_alias
+Q16726274,text_alias
 Q16727732,stratified_title
 Q16728517,initial
 Q16728806,population_title
@@ -5147,6 +5443,7 @@ Q16732785,population_title
 Q16733544,alternative:Q1551715
 Q16733709,population_title
 Q16735146,population_title
+Q16735206,text_alias
 Q1673670,initial
 Q16738919,population_title
 Q1673902,initial
@@ -5158,6 +5455,7 @@ Q167447,initial
 Q16745229,alternative:Q6846384
 Q16746539,variant_title
 Q16746563,variant_title
+Q1674855,text_alias
 Q167520,initial
 Q167541,initial
 Q1675550,initial
@@ -5217,10 +5515,12 @@ Q168225,initial
 Q16822517,population_title
 Q16822868,stratified_title
 Q16827312,population_title
+Q1682809,text_alias
 Q16832141,population_title
 Q16832268,population_title
 Q16833381,variant_alias
 Q1683456,initial
+Q16835386,text_alias
 Q1683613,initial
 Q16836185,population_title
 Q16836317,stratified_title
@@ -5231,6 +5531,8 @@ Q168432,stratified_title
 Q16844376,population_title
 Q168446,variant_title
 Q16844931,population_title
+Q16847348,text_alias
+Q16847352,text_alias
 Q1685064,variant_title
 Q168515,initial
 Q16851585,variant_alias
@@ -5239,6 +5541,7 @@ Q16854042,initial
 Q16857352,population_title
 Q168579,initial
 Q16858293,alternative:Q111810475
+Q16860023,text_alias
 Q16860303,population_title
 Q16860412,variant_alias
 Q1686279,population_title
@@ -5320,6 +5623,7 @@ Q16886857,initial
 Q16886970,population_title
 Q16887080,initial
 Q1689207,initial
+Q16893072,text_alias
 Q1689345,stratified_title
 Q16895470,population_title
 Q16900043,variant_alias
@@ -5353,13 +5657,16 @@ Q16929393,initial
 Q16929805,population_title
 Q169303,population_title
 Q16930908,population_title
+Q16932348,text_alias
 Q16933460,population_title
 Q16934105,stratified_title
+Q16934215,text_alias
 Q16935557,population_title
 Q16938473,population_title
 Q16938806,stratified_alias
 Q16938867,stratified_title
 Q16939936,initial
+Q16940126,text_alias
 Q169410,stratified_title
 Q16941640,initial
 Q16942082,initial
@@ -5369,6 +5676,7 @@ Q16947120,population_title
 Q16948040,population_title
 Q16949128,stratified_title
 Q16950158,alternative:Q1218038
+Q16951339,text_alias
 Q169514,variant_alias
 Q16952400,variant_title
 Q169527,initial
@@ -5422,6 +5730,7 @@ Q16996454,stratified_title
 Q16996593,stratified_title
 Q16997,initial
 Q16997032,stratified_title
+Q16997944,text_alias
 Q16998142,population_title
 Q169985,initial
 Q16998934,initial
@@ -5444,6 +5753,7 @@ Q17010185,alternative:Q7303272
 Q17010289,population_title
 Q170115,initial
 Q17011804,stratified_title
+Q17011957,text_alias
 Q17012250,alternative:Q6797329
 Q17014223,population_title
 Q17014390,alternative:Q6058160
@@ -5553,6 +5863,7 @@ Q17101067,population_title
 Q17102181,population_title
 Q17102522,stratified_title
 Q17102875,initial
+Q17102942,text_alias
 Q171031,initial
 Q1710357,population_title
 Q171038,initial
@@ -5649,6 +5960,7 @@ Q1723907,initial
 Q1724428,linked
 Q172579,linked
 Q1726,initial
+Q17264651,text_alias
 Q1726614,linked
 Q1726833,linked
 Q172729,initial
@@ -5736,6 +6048,8 @@ Q174096,initial
 Q1741,initial
 Q17411685,stratified_title
 Q174158,variant_alias
+Q17415878,text_alias
+Q17415916,text_alias
 Q17418386,population_title
 Q174193,linked
 Q17422,population_title
@@ -5761,6 +6075,7 @@ Q1747711,population_title
 Q174782,linked
 Q1747845,population_title
 Q1748,initial
+Q17481146,text_alias
 Q1748229,population_title
 Q17484081,variant_alias
 Q174843,population_title
@@ -5785,9 +6100,11 @@ Q174989,variant_alias
 Q17500520,population_title
 Q17501913,population_title
 Q17502401,stratified_title
+Q17509070,text_alias
 Q17509315,initial
 Q17509897,initial
 Q17510216,stratified_title
+Q1751045,text_alias
 Q175125,initial
 Q17514151,initial
 Q1751502,alternative:Q2182761
@@ -5807,6 +6124,7 @@ Q1753527,variant_alias
 Q1753811,population_title
 Q1753950,initial
 Q1754,initial
+Q17541320,text_alias
 Q1754274,alternative:Q358500
 Q17543917,stratified_title
 Q17544268,population_title
@@ -5838,6 +6156,7 @@ Q1757908,initial
 Q17580011,stratified_title
 Q1758025,population_title
 Q1758336,initial
+Q17584170,text_alias
 Q175850,population_title
 Q17587679,initial
 Q1759309,population_title
@@ -5907,6 +6226,7 @@ Q1776624,initial
 Q177678,population_title
 Q177689,variant_alias
 Q177763,initial
+Q1777694,text_alias
 Q1778168,initial
 Q1778363,initial
 Q177837,variant_alias
@@ -5940,6 +6260,8 @@ Q1784,initial
 Q178403,population_title
 Q1784043,population_title
 Q1784333,initial
+Q17847698,text_alias
+Q17847703,text_alias
 Q1784829,alternative:Q15880548
 Q178521,variant_title
 Q178528,variant_alias
@@ -5949,7 +6271,9 @@ Q178588,stratified_title
 Q17862013,alternative:Q255073
 Q178626,stratified_title
 Q178628,initial
+Q1787152,text_alias
 Q178776,stratified_title
+Q17878971,text_alias
 Q1787940,alternative:Q1208859
 Q178795,population_title
 Q1788070,population_title
@@ -5975,6 +6299,7 @@ Q179248,variant_alias
 Q179263,population_title
 Q179275,initial
 Q1793131,alternative:Q89426292
+Q17932123,text_alias
 Q179325,stratified_title
 Q179359,initial
 Q179364,initial
@@ -5994,7 +6319,9 @@ Q179687,linked
 Q1797344,population_alias
 Q1797349,population_alias
 Q1797944,population_title
+Q17982982,text_alias
 Q179830,initial
+Q17983048,text_alias
 Q179835,population_title
 Q17984549,population_title
 Q1798457,initial
@@ -6030,6 +6357,7 @@ Q18029644,initial
 Q18031085,initial
 Q1803157,population_title
 Q180382,population_title
+Q180420,text_alias
 Q18042461,initial
 Q18043802,initial
 Q180445,variant_alias
@@ -6037,6 +6365,7 @@ Q180453,stratified_title
 Q1804779,variant_alias
 Q180482,initial
 Q180488,initial
+Q1805243,text_alias
 Q1805288,variant_title
 Q180560,population_title
 Q18057751,population_alias
@@ -6063,6 +6392,9 @@ Q18098779,population_title
 Q181014,initial
 Q181036,initial
 Q181102,population_title
+Q18110536,text_alias
+Q18110540,text_alias
+Q18110543,text_alias
 Q18112281,population_title
 Q18112966,alternative:Q2127343
 Q18113562,variant_alias
@@ -6141,6 +6473,7 @@ Q18199024,variant_link
 Q182,initial
 Q182015,variant_link
 Q18202596,initial
+Q182027,text_alias
 Q182037,initial
 Q182055,alternative:Q6528904
 Q18206315,population_title
@@ -6158,6 +6491,7 @@ Q1821312,initial
 Q18214708,initial
 Q18215876,population_title
 Q18216771,linked
+Q1821963,text_alias
 Q1822128,stratified_title
 Q1822160,population_title
 Q18222239,initial
@@ -6250,6 +6584,7 @@ Q18386593,initial
 Q18386757,initial
 Q18386853,initial
 Q18388693,population_title
+Q18388809,text_alias
 Q18388869,initial
 Q18389,initial
 Q18389209,population_title
@@ -6315,6 +6650,8 @@ Q185079,initial
 Q18508906,initial
 Q18511725,linked
 Q185125,population_title
+Q18515,text_alias
+Q18515457,text_alias
 Q18517638,initial
 Q1851900,population_title
 Q18519128,variant_alias
@@ -6394,10 +6731,12 @@ Q186237,population_title
 Q18627427,initial
 Q18629142,population_title
 Q1863,stratified_title
+Q18630960,text_alias
 Q18631570,population_title
 Q18632014,initial
 Q186360,initial
 Q18636645,initial
+Q18636695,text_alias
 Q18639164,stratified_title
 Q186394,stratified_title
 Q18640998,population_title
@@ -6422,6 +6761,7 @@ Q18669118,stratified_title
 Q1867,initial
 Q186702,population_title
 Q18670232,population_title
+Q18670975,text_alias
 Q18675883,stratified_alias
 Q1867622,variant_title
 Q18684335,initial
@@ -6437,6 +6777,7 @@ Q18699475,initial
 Q18703062,population_title
 Q18703104,population_title
 Q1870327,population_title
+Q18708766,text_alias
 Q18708897,alternative:Q797763
 Q18710252,alternative:Q1270770
 Q18711,variant_link
@@ -6460,6 +6801,7 @@ Q1874074,initial
 Q18741,variant_link
 Q1874214,alternative:Q1270492
 Q187436,population_title
+Q18744,text_alias
 Q18744720,initial
 Q18745000,population_title
 Q18747,variant_link
@@ -6548,6 +6890,7 @@ Q18888691,stratified_title
 Q18888694,stratified_title
 Q18888696,stratified_title
 Q18891465,initial
+Q1889194,text_alias
 Q188947,population_title
 Q188953,population_title
 Q1889587,population_title
@@ -6606,6 +6949,7 @@ Q189987,initial
 Q189994,initial
 Q1900,linked
 Q190007,initial
+Q190021,text_alias
 Q1900277,population_title
 Q1900312,population_title
 Q1900458,initial
@@ -6666,6 +7010,7 @@ Q1913234,population_title
 Q191346,population_title
 Q1914220,stratified_title
 Q1914312,variant_alias
+Q1914332,text_alias
 Q1914636,stratified_alias
 Q191477,population_title
 Q191594,initial
@@ -6697,6 +7042,8 @@ Q1923032,population_alias
 Q1923573,initial
 Q192431,linked
 Q192468,population_title
+Q19248917,text_alias
+Q19249151,text_alias
 Q192520,initial
 Q1925363,population_title
 Q192550,initial
@@ -6716,10 +7063,12 @@ Q192747,stratified_title
 Q192762,population_title
 Q192775,population_title
 Q192807,variant_title
+Q192818,text_alias
 Q19281805,initial
 Q19284238,population_title
 Q1928465,population_title
 Q19286705,stratified_title
+Q192873,text_alias
 Q192890,stratified_title
 Q1929004,stratified_title
 Q1929135,stratified_title
@@ -6736,6 +7085,7 @@ Q1930439,initial
 Q19305,initial
 Q19307,population_title
 Q193071,stratified_title
+Q193074,text_alias
 Q1930798,initial
 Q193105,initial
 Q1931313,initial
@@ -6795,6 +7145,7 @@ Q193815,population_title
 Q19384,stratified_title
 Q193840,initial
 Q193965,initial
+Q19398099,text_alias
 Q19399,initial
 Q1940034,variant_title
 Q1940084,population_alias
@@ -6810,6 +7161,7 @@ Q1941436,stratified_title
 Q194172,population_title
 Q194195,variant_alias
 Q1942006,initial
+Q1942272,text_alias
 Q1942437,initial
 Q194281,stratified_title
 Q194369,stratified_title
@@ -6819,6 +7171,7 @@ Q1944455,initial
 Q1944685,initial
 Q1946237,population_title
 Q1946391,population_title
+Q19467,text_alias
 Q1946702,initial
 Q1946743,population_alias
 Q19470,variant_link
@@ -6829,6 +7182,7 @@ Q1947441,population_title
 Q19476049,initial
 Q1948,initial
 Q194808,initial
+Q19481,text_alias
 Q19490,linked
 Q1949027,stratified_title
 Q1949286,population_title
@@ -6836,6 +7190,7 @@ Q19498,stratified_alias
 Q195,initial
 Q19500,linked
 Q1950506,population_title
+Q1950887,text_alias
 Q19509201,variant_link
 Q19509449,initial
 Q19509544,initial
@@ -6880,12 +7235,15 @@ Q19573503,initial
 Q19577304,alternative:Q1292720
 Q19577718,population_title
 Q19577829,stratified_title
+Q19578,text_alias
+Q19580,text_alias
 Q19589,linked
 Q19590955,initial
 Q19592298,initial
 Q19593,variant_link
 Q195959,population_title
 Q19597,variant_link
+Q19598,text_alias
 Q19599460,stratified_title
 Q19602378,population_title
 Q19604,linked
@@ -6925,6 +7283,7 @@ Q19668271,initial
 Q19668734,initial
 Q1966875,population_title
 Q19680180,population_title
+Q19683,text_alias
 Q1968379,variant_alias
 Q1968771,population_title
 Q19689,population_title
@@ -6941,12 +7300,14 @@ Q197491,variant_alias
 Q19751419,alternative:Q1035101
 Q1975217,variant_alias
 Q19752304,alternative:Q226094
+Q1975280,text_alias
 Q1975485,variant_alias
 Q1975746,population_title
 Q19757758,initial
 Q197589,initial
 Q19759058,alternative:Q16801077
 Q19760783,population_title
+Q19764629,text_alias
 Q1976531,population_title
 Q19767716,population_title
 Q19768368,population_title
@@ -6964,6 +7325,7 @@ Q198,initial
 Q19800847,variant_title
 Q19801116,alternative:Q1704104
 Q19801728,stratified_title
+Q19801816,text_alias
 Q1980595,variant_title
 Q19810113,initial
 Q19810283,alternative:Q218202
@@ -6985,9 +7347,12 @@ Q19828518,stratified_title
 Q19829176,initial
 Q19829405,stratified_title
 Q19829492,population_title
+Q198298,text_alias
+Q19830062,text_alias
 Q1983062,variant_title
 Q19831811,alternative:Q231734
 Q1983620,population_title
+Q19838043,text_alias
 Q19838179,alternative:Q233839
 Q19839019,population_title
 Q19839376,initial
@@ -7012,11 +7377,13 @@ Q1986856,initial
 Q1986984,initial
 Q19872180,alternative:Q4492684
 Q19872853,alternative:Q226850
+Q19873404,text_alias
 Q19873568,population_title
 Q19873792,initial
 Q19874164,alternative:Q248004
 Q19874754,population_title
 Q19877770,population_title
+Q19878585,text_alias
 Q19879144,population_title
 Q19879419,population_title
 Q19879674,population_title
@@ -7056,6 +7423,7 @@ Q19929533,initial
 Q19929749,stratified_title
 Q1993087,initial
 Q1994189,initial
+Q19942394,text_alias
 Q1994871,population_title
 Q19952464,population_alias
 Q1995422,population_title
@@ -7105,6 +7473,7 @@ Q2000697,initial
 Q200092,variant_link
 Q2001138,initial
 Q20012252,population_alias
+Q2001231,text_alias
 Q2001301,initial
 Q200180,variant_alias
 Q2001885,population_title
@@ -7121,13 +7490,16 @@ Q2003,stratified_title
 Q2003053,population_title
 Q200309,population_title
 Q200323,variant_alias
+Q20035793,text_alias
 Q2003684,initial
 Q200386,variant_alias
 Q2004098,population_title
 Q200410,population_title
 Q200464,linked
+Q20047912,text_alias
 Q2004887,stratified_title
 Q200520,initial
+Q20052529,text_alias
 Q2005314,population_title
 Q200539,initial
 Q20054355,population_alias
@@ -7161,6 +7533,7 @@ Q20090663,stratified_title
 Q20095717,initial
 Q201006,variant_link
 Q201026,population_title
+Q20106081,text_alias
 Q201101,initial
 Q201111,variant_alias
 Q20111572,population_title
@@ -7168,6 +7541,7 @@ Q20111625,population_title
 Q20111693,population_title
 Q201127,initial
 Q2011540,initial
+Q20120086,text_alias
 Q20126265,population_title
 Q20127310,stratified_title
 Q201279,population_title
@@ -7213,13 +7587,16 @@ Q20203559,initial
 Q20203671,variant_alias
 Q2020802,initial
 Q202088,stratified_alias
+Q202093,text_alias
 Q202138,initial
 Q202141,initial
 Q2021487,stratified_alias
 Q202150,variant_title
 Q2021531,stratified_title
 Q2022113,initial
+Q2022236,text_alias
 Q202243,population_title
+Q202282,text_alias
 Q2023,stratified_title
 Q2023204,population_title
 Q202329,stratified_title
@@ -7250,6 +7627,7 @@ Q202866,linked
 Q202867,population_title
 Q2028731,alternative:Q766625
 Q2028841,population_title
+Q202902,text_alias
 Q202907,initial
 Q2029239,variant_alias
 Q202930,initial
@@ -7260,6 +7638,7 @@ Q20306589,population_title
 Q2030717,initial
 Q203073,initial
 Q2030793,stratified_title
+Q20313303,text_alias
 Q2031616,population_title
 Q2031836,variant_alias
 Q2031858,initial
@@ -7269,6 +7648,7 @@ Q203349,population_title
 Q203363,initial
 Q203384,stratified_title
 Q203396,population_related
+Q2034147,text_alias
 Q2034240,population_title
 Q2034269,stratified_title
 Q203488,variant_alias
@@ -7319,6 +7699,7 @@ Q2046028,stratified_title
 Q204623,stratified_title
 Q204627,stratified_title
 Q204632,population_related
+Q20466304,text_alias
 Q2046814,population_title
 Q20470140,alternative:Q366909
 Q2047030,stratified_title
@@ -7366,6 +7747,7 @@ Q2056928,population_title
 Q2056942,initial
 Q20569665,variant_title
 Q205707,population_title
+Q205786,text_alias
 Q2058853,stratified_title
 Q205892,population_alias
 Q205893,initial
@@ -7402,6 +7784,7 @@ Q20644056,initial
 Q20644794,variant_alias
 Q20648875,variant_alias
 Q20649238,initial
+Q20650498,text_alias
 Q2065437,population_title
 Q2065551,population_title
 Q20657645,population_title
@@ -7410,6 +7793,7 @@ Q2066092,stratified_title
 Q2066131,linked
 Q2066392,population_title
 Q206659,initial
+Q20666548,text_alias
 Q2066790,population_title
 Q2066991,population_title
 Q2067034,initial
@@ -7420,6 +7804,7 @@ Q206763,population_related
 Q20676333,initial
 Q206766,initial
 Q2068178,population_title
+Q20682633,text_alias
 Q20683861,population_title
 Q20683914,stratified_title
 Q20684378,stratified_title
@@ -7449,6 +7834,7 @@ Q20702,population_title
 Q20702835,population_title
 Q207063,initial
 Q207084,initial
+Q20708465,text_alias
 Q20708830,alternative:Q230635
 Q20709072,stratified_title
 Q2071029,initial
@@ -7547,8 +7933,10 @@ Q2082,variant_alias
 Q2082327,initial
 Q20824348,stratified_alias
 Q2082499,variant_alias
+Q20826362,text_alias
 Q208271,variant_title
 Q20827148,variant_alias
+Q20827580,text_alias
 Q20827633,alternative:Q224740
 Q208279,population_alias
 Q20828788,stratified_title
@@ -7586,6 +7974,7 @@ Q2088898,alternative:Q1553947
 Q20890408,initial
 Q208912,population_title
 Q208913,stratified_title
+Q20892753,text_alias
 Q208957,initial
 Q2089646,stratified_title
 Q2089669,population_title
@@ -7604,6 +7993,7 @@ Q209050,variant_alias
 Q2090688,initial
 Q209080,population_title
 Q209096,stratified_title
+Q2091094,text_alias
 Q209126,initial
 Q209131,population_title
 Q209142,population_title
@@ -7636,6 +8026,7 @@ Q209636,population_title
 Q209640,stratified_title
 Q209663,initial
 Q2096723,population_title
+Q2096853,text_alias
 Q20968624,initial
 Q2096977,initial
 Q20973111,initial
@@ -7653,6 +8044,7 @@ Q20985303,population_title
 Q20986481,alternative:Q172729
 Q209868,stratified_title
 Q20987254,stratified_title
+Q20988612,text_alias
 Q20988983,alternative:Q16784546
 Q20989075,alternative:Q179404
 Q20989091,alternative:Q135872
@@ -7686,6 +8078,7 @@ Q21010853,variant_link
 Q21010866,initial
 Q21013864,initial
 Q210146,initial
+Q210170,text_alias
 Q210183,population_title
 Q210259,population_title
 Q2102772,initial
@@ -7713,6 +8106,7 @@ Q210707,population_alias
 Q2107156,population_title
 Q21071674,stratified_title
 Q21074392,alternative:Q2227838
+Q21075716,text_alias
 Q210768,variant_link
 Q2107955,population_alias
 Q21079571,initial
@@ -7784,6 +8178,7 @@ Q212,initial
 Q21203,initial
 Q21207243,initial
 Q2120884,initial
+Q212101,text_alias
 Q2121056,population_title
 Q212128,stratified_title
 Q2121324,initial
@@ -7826,6 +8221,7 @@ Q213153,initial
 Q2131566,initial
 Q213181,population_title
 Q21319,population_title
+Q21328813,text_alias
 Q213346,population_title
 Q213361,stratified_title
 Q21337350,population_title
@@ -7892,12 +8288,15 @@ Q21452033,initial
 Q214524,initial
 Q21453294,initial
 Q21454197,initial
+Q21454460,text_alias
 Q21455919,alternative:Q1284795
 Q2145744,variant_alias
 Q214582,variant_title
 Q214617,initial
 Q21463452,population_title
 Q2146774,population_title
+Q21470926,text_alias
+Q21472048,text_alias
 Q214723,population_title
 Q21475316,initial
 Q21475435,variant_title
@@ -7926,6 +8325,8 @@ Q214948,initial
 Q215,initial
 Q2150,initial
 Q21501079,initial
+Q21502663,text_alias
+Q21503175,text_alias
 Q215040,variant_alias
 Q21505003,variant_alias
 Q21506604,variant_alias
@@ -7972,6 +8373,7 @@ Q215813,stratified_title
 Q2158370,population_title
 Q2158538,initial
 Q2158697,initial
+Q2159002,text_alias
 Q2159024,initial
 Q21590660,alternative:Q248180
 Q215934,population_title
@@ -8047,6 +8449,7 @@ Q217488,initial
 Q217492,initial
 Q217502,initial
 Q21750212,initial
+Q2175155,text_alias
 Q21755497,population_title
 Q2175775,population_title
 Q217599,initial
@@ -8101,6 +8504,7 @@ Q218287,initial
 Q218292,variant_title
 Q218304,stratified_title
 Q218336,initial
+Q2183365,text_alias
 Q218523,population_title
 Q218555,stratified_alias
 Q2185567,population_title
@@ -8186,6 +8590,7 @@ Q22,initial
 Q220,initial
 Q2200392,initial
 Q22004457,initial
+Q22004624,text_alias
 Q22004635,initial
 Q22005640,initial
 Q22006969,initial
@@ -8200,6 +8605,7 @@ Q22031509,stratified_title
 Q22031608,stratified_title
 Q220367,population_title
 Q22048,initial
+Q2204848,text_alias
 Q220621,initial
 Q220665,initial
 Q2207370,stratified_title
@@ -8209,12 +8615,14 @@ Q22079467,population_title
 Q22079933,population_title
 Q22080291,initial
 Q22080817,initial
+Q22082684,text_alias
 Q2208731,population_title
 Q22087910,initial
 Q22096183,initial
 Q22096520,initial
 Q22097832,variant_alias
 Q2209856,variant_alias
+Q22099322,text_alias
 Q221,linked
 Q22101190,initial
 Q22106,variant_alias
@@ -8256,7 +8664,9 @@ Q22277854,population_title
 Q22278091,initial
 Q2227838,initial
 Q22279184,population_title
+Q22279748,text_alias
 Q22279845,initial
+Q222810,text_alias
 Q222878,initial
 Q2228906,population_title
 Q2229754,population_title
@@ -8285,6 +8695,7 @@ Q223507,variant_title
 Q223511,stratified_title
 Q223522,variant_title
 Q223527,population_title
+Q22354925,text_alias
 Q2235493,population_title
 Q223596,initial
 Q2236090,population_title
@@ -8292,6 +8703,8 @@ Q223610,population_title
 Q223620,linked
 Q2236264,population_title
 Q2236424,initial
+Q223727,text_alias
+Q223728,text_alias
 Q223766,initial
 Q223779,population_title
 Q223811,initial
@@ -8370,6 +8783,7 @@ Q224498,population_title
 Q2245825,population_title
 Q224584,initial
 Q224592,stratified_title
+Q224597,text_alias
 Q224603,initial
 Q224648,initial
 Q224669,population_title
@@ -8431,6 +8845,7 @@ Q2254113,initial
 Q225422,population_title
 Q225455,variant_title
 Q225468,population_title
+Q22554337,text_alias
 Q225544,stratified_title
 Q225549,population_title
 Q2255552,population_title
@@ -8451,6 +8866,7 @@ Q225802,initial
 Q225804,initial
 Q225807,population_title
 Q225810,initial
+Q2258322,text_alias
 Q225874,initial
 Q2258938,initial
 Q2259451,linked
@@ -8501,6 +8917,16 @@ Q22656,population_title
 Q226585,initial
 Q22662362,population_title
 Q226628,initial
+Q22663576,text_alias
+Q22663848,text_alias
+Q22663912,text_alias
+Q22664022,text_alias
+Q22664043,text_alias
+Q22664114,text_alias
+Q22664185,text_alias
+Q22664406,text_alias
+Q22664413,text_alias
+Q22664422,text_alias
 Q226647,initial
 Q2266503,variant_title
 Q226664,population_title
@@ -8670,6 +9096,7 @@ Q229375,stratified_title
 Q229429,stratified_title
 Q2294440,variant_title
 Q2294446,initial
+Q22946059,text_alias
 Q229481,population_title
 Q229498,initial
 Q2295056,initial
@@ -8731,6 +9158,7 @@ Q23043464,initial
 Q23043550,initial
 Q230445,population_title
 Q230448,population_title
+Q23045905,text_alias
 Q2304651,variant_title
 Q230468,initial
 Q2304909,stratified_title
@@ -8810,6 +9238,7 @@ Q23143,stratified_title
 Q2314527,variant_title
 Q231459,initial
 Q231462,population_title
+Q2314797,text_alias
 Q23148,stratified_title
 Q2314929,alternative:Q16257219
 Q231497,initial
@@ -8818,10 +9247,12 @@ Q23157,initial
 Q23159,stratified_title
 Q23165,stratified_title
 Q23169,initial
+Q2316955,text_alias
 Q2317040,population_title
 Q231734,initial
 Q231765,initial
 Q231766,initial
+Q2317717,text_alias
 Q23183,stratified_title
 Q231840,initial
 Q2318414,population_title
@@ -8840,6 +9271,7 @@ Q2320,initial
 Q2320097,population_title
 Q2320164,stratified_title
 Q2320197,population_title
+Q23210521,text_alias
 Q232106,population_title
 Q2321381,variant_title
 Q232157,stratified_title
@@ -8853,6 +9285,7 @@ Q23229,initial
 Q2323517,initial
 Q23240,stratified_title
 Q232409,initial
+Q232411,text_alias
 Q23241842,stratified_alias
 Q232424,initial
 Q232434,initial
@@ -8866,6 +9299,7 @@ Q2325125,initial
 Q232523,initial
 Q2325459,population_title
 Q232560,stratified_title
+Q232595,text_alias
 Q2326583,alternative:Q224931
 Q232736,population_title
 Q232743,variant_title
@@ -8971,6 +9405,7 @@ Q2346348,population_title
 Q234695,initial
 Q234697,population_title
 Q234740,population_title
+Q234779,text_alias
 Q2347888,initial
 Q234789,initial
 Q234813,population_title
@@ -9012,6 +9447,7 @@ Q23542682,stratified_title
 Q23543,population_title
 Q2354316,stratified_title
 Q2354447,initial
+Q235466,text_alias
 Q2354905,initial
 Q23553374,stratified_alias
 Q23556,initial
@@ -9021,6 +9457,9 @@ Q2355787,initial
 Q23564,initial
 Q235656,initial
 Q23572,stratified_title
+Q235735,text_alias
+Q235743,text_alias
+Q235749,text_alias
 Q235783,initial
 Q23580027,population_title
 Q23580666,initial
@@ -9044,9 +9483,11 @@ Q2360566,population_title
 Q2360717,population_title
 Q2362,stratified_title
 Q23626174,population_alias
+Q2362719,text_alias
 Q236278,population_title
 Q23628,population_title
 Q2363,stratified_title
+Q236322,text_alias
 Q23633,initial
 Q23635,population_title
 Q236376,variant_alias
@@ -9054,6 +9495,7 @@ Q23637896,initial
 Q23642167,initial
 Q2364449,alternative:Q347130
 Q2364715,stratified_title
+Q236498,text_alias
 Q23653,variant_link
 Q23658550,population_title
 Q23658928,population_title
@@ -9065,6 +9507,8 @@ Q236662,population_title
 Q23669135,population_title
 Q23670,stratified_title
 Q236727,variant_title
+Q236732,text_alias
+Q236764,text_alias
 Q23678982,initial
 Q23678986,initial
 Q23680080,population_title
@@ -9073,7 +9517,9 @@ Q23685,variant_title
 Q2369865,initial
 Q237,initial
 Q237027,variant_alias
+Q237113,text_alias
 Q2371676,population_title
+Q237186,text_alias
 Q23722,initial
 Q23727507,initial
 Q2372965,initial
@@ -9140,15 +9586,20 @@ Q23888026,initial
 Q23889076,initial
 Q23889318,initial
 Q23890131,initial
+Q23890829,text_alias
+Q23890868,text_alias
 Q23891,population_title
 Q23893158,population_title
 Q23895149,stratified_alias
 Q2390,initial
+Q2390009,text_alias
 Q23902199,population_title
 Q23904902,population_title
 Q2390537,initial
+Q2391,text_alias
 Q239100,initial
 Q239143,population_title
+Q23917371,text_alias
 Q2392365,stratified_title
 Q239243,population_title
 Q239311,population_title
@@ -9164,6 +9615,7 @@ Q2395345,population_title
 Q239537,stratified_title
 Q239623,population_title
 Q239697,population_title
+Q2397,text_alias
 Q2397030,variant_alias
 Q239782,stratified_title
 Q2398311,stratified_title
@@ -9171,7 +9623,13 @@ Q239870,alternative:Q106922
 Q2399,stratified_title
 Q239924,population_title
 Q23993949,population_title
+Q23994849,text_alias
+Q23994850,text_alias
+Q23994851,text_alias
+Q23994853,text_alias
 Q23994856,population_title
+Q23994859,text_alias
+Q23994861,text_alias
 Q239988,population_title
 Q2399896,stratified_title
 Q23999933,initial
@@ -9194,6 +9652,7 @@ Q2403104,population_title
 Q2403187,population_title
 Q24034320,variant_alias
 Q2403433,initial
+Q24034388,text_alias
 Q240358,population_title
 Q24037335,initial
 Q2403850,population_title
@@ -9220,11 +9679,13 @@ Q24078960,initial
 Q2408077,population_title
 Q24082489,initial
 Q24083121,population_title
+Q24083470,text_alias
 Q24085259,stratified_title
 Q240859,population_title
 Q240871,population_title
 Q240878,initial
 Q24088311,variant_alias
+Q24090587,text_alias
 Q240914,initial
 Q2409201,initial
 Q2409501,population_title
@@ -9270,11 +9731,13 @@ Q24211070,initial
 Q24211279,initial
 Q24211282,population_title
 Q24211294,population_title
+Q242141,text_alias
 Q2421934,population_title
 Q2422,initial
 Q242218,population_title
 Q2423,stratified_title
 Q24234798,population_title
+Q242349,text_alias
 Q24238356,alternative:Q400506
 Q2423987,population_title
 Q2424,initial
@@ -9314,18 +9777,23 @@ Q242841,variant_title
 Q24287374,population_title
 Q24287413,population_title
 Q24288412,population_title
+Q242919,text_alias
+Q24292621,text_alias
 Q242992,population_title
 Q243124,stratified_title
 Q243160,population_title
+Q243261,text_alias
 Q2433,initial
 Q243327,variant_title
 Q2434090,stratified_title
 Q24345171,population_title
+Q2434616,text_alias
 Q243467,alternative:Q439809
 Q2434839,initial
 Q243499,population_title
 Q2435,initial
 Q24350,population_title
+Q2435309,text_alias
 Q243553,variant_title
 Q24361,initial
 Q243610,linked
@@ -9339,6 +9807,7 @@ Q2438487,stratified_title
 Q2438494,population_title
 Q2439000,stratified_title
 Q243909,population_title
+Q24391822,text_alias
 Q24397385,alternative:Q99838759
 Q243979,population_title
 Q243983,population_title
@@ -9356,6 +9825,7 @@ Q2443384,population_title
 Q24451480,population_title
 Q24452,initial
 Q24452173,initial
+Q24454786,text_alias
 Q2446294,linked
 Q2446893,stratified_title
 Q2447000,population_title
@@ -9388,8 +9858,10 @@ Q24525704,initial
 Q2452712,population_title
 Q2452720,population_title
 Q2453087,population_title
+Q245309,text_alias
 Q245371,population_title
 Q24553364,initial
+Q2455341,text_alias
 Q2456214,population_title
 Q2457,stratified_title
 Q24572132,population_title
@@ -9403,6 +9875,7 @@ Q2460,initial
 Q2460024,initial
 Q246064,initial
 Q2460910,initial
+Q2461,text_alias
 Q246142,population_title
 Q246174,initial
 Q2461947,population_title
@@ -9451,6 +9924,7 @@ Q2472136,population_title
 Q247239,variant_title
 Q24725640,stratified_title
 Q2472587,initial
+Q24726474,text_alias
 Q247297,initial
 Q247326,initial
 Q247345,population_title
@@ -9494,6 +9968,7 @@ Q24832237,initial
 Q24834490,initial
 Q2483541,initial
 Q24840633,variant_alias
+Q24841829,text_alias
 Q248433,initial
 Q2484376,variant_link
 Q24847680,initial
@@ -9527,6 +10002,7 @@ Q24902199,stratified_title
 Q24902211,stratified_title
 Q24902213,stratified_title
 Q2490358,linked
+Q24905099,text_alias
 Q2490520,population_title
 Q24905341,initial
 Q24907715,stratified_title
@@ -9538,6 +10014,7 @@ Q24912193,variant_alias
 Q2491952,population_title
 Q24925,population_title
 Q2492971,population_title
+Q24930957,text_alias
 Q24931168,initial
 Q2494,population_title
 Q2494094,alternative:Q774365
@@ -9565,9 +10042,11 @@ Q24965077,population_title
 Q249655,initial
 Q24976,variant_alias
 Q2498045,alternative:Q1037944
+Q249808,text_alias
 Q2498113,population_title
 Q249814,initial
 Q2499228,initial
+Q24993216,text_alias
 Q24993407,initial
 Q2499454,initial
 Q249947,stratified_title
@@ -9590,9 +10069,11 @@ Q2503300,population_title
 Q2503650,initial
 Q25037020,initial
 Q25039530,initial
+Q25040574,text_alias
 Q2504068,population_title
 Q25043,population_title
 Q2504771,population_title
+Q2505,text_alias
 Q25055445,initial
 Q25056063,population_title
 Q25066565,population_title
@@ -9657,6 +10138,7 @@ Q252012,initial
 Q252019,initial
 Q2520272,stratified_title
 Q2520428,stratified_title
+Q25205436,text_alias
 Q25209352,alternative:Q420230
 Q25212010,stratified_title
 Q25212388,initial
@@ -9697,6 +10179,7 @@ Q252980,alternative:Q396128
 Q2529905,population_title
 Q25301,initial
 Q25302530,population_title
+Q2530270,text_alias
 Q253030,linked
 Q25303441,population_title
 Q25305,initial
@@ -9730,6 +10213,7 @@ Q25393235,alternative:Q1723907
 Q25393678,variant_title
 Q253948,initial
 Q25395,variant_link
+Q25396996,text_alias
 Q2539818,population_title
 Q2540045,variant_title
 Q25401676,stratified_title
@@ -9857,6 +10341,7 @@ Q256958,stratified_title
 Q257033,initial
 Q2570643,population_title
 Q2570689,population_title
+Q25707368,text_alias
 Q257117,initial
 Q25713065,population_title
 Q2571383,alternative:Q224740
@@ -9890,6 +10375,7 @@ Q258,initial
 Q258030,initial
 Q2581,stratified_title
 Q25818816,population_title
+Q258196,text_alias
 Q258290,variant_title
 Q2582903,population_title
 Q2583112,variant_alias
@@ -9916,11 +10402,13 @@ Q259056,stratified_title
 Q25915757,initial
 Q25915891,stratified_title
 Q259240,initial
+Q25924051,text_alias
 Q259279,stratified_title
 Q25936115,initial
 Q2594001,population_title
 Q259438,stratified_title
 Q259505,stratified_title
+Q2595556,text_alias
 Q2595905,initial
 Q2597483,stratified_title
 Q259776,alternative:Q1329835
@@ -9947,6 +10435,7 @@ Q2602203,variant_alias
 Q2602485,initial
 Q2602502,initial
 Q2602932,population_title
+Q260304,text_alias
 Q26038,initial
 Q26040,population_title
 Q260405,alternative:Q1038103
@@ -9979,6 +10468,7 @@ Q2617448,population_title
 Q26175,stratified_title
 Q2617506,population_title
 Q261784,population_title
+Q2618,text_alias
 Q2618161,variant_title
 Q26182481,population_title
 Q261851,population_title
@@ -10008,6 +10498,7 @@ Q2623360,population_title
 Q26235033,population_title
 Q26235811,stratified_title
 Q26236510,stratified_title
+Q2624,text_alias
 Q2624175,population_title
 Q26250891,initial
 Q26251275,population_title
@@ -10045,8 +10536,10 @@ Q2634,initial
 Q26345,population_title
 Q2634990,initial
 Q263626,initial
+Q263639,text_alias
 Q2636511,stratified_title
 Q2636969,population_title
+Q26370107,text_alias
 Q26371,population_title
 Q2637233,initial
 Q2637541,population_title
@@ -10085,15 +10578,18 @@ Q26520275,initial
 Q2652440,population_title
 Q26533,population_title
 Q265332,variant_alias
+Q26553,text_alias
 Q2656,initial
 Q26563,initial
 Q2656692,initial
 Q265680,population_title
 Q2657090,alternative:Q16089127
+Q26573374,text_alias
 Q26574,initial
 Q2657718,variant_alias
 Q2658216,alternative:Q225712
 Q2658942,population_title
+Q2659,text_alias
 Q2659309,population_title
 Q2659311,population_title
 Q2659351,population_title
@@ -10110,11 +10606,14 @@ Q2664075,population_title
 Q26643,variant_title
 Q2664419,initial
 Q2664695,population_title
+Q2665,text_alias
 Q26650,initial
 Q2665553,initial
 Q266573,alternative:Q218202
 Q2665945,initial
+Q2666377,text_alias
 Q2666572,population_title
+Q2668,text_alias
 Q266822,stratified_title
 Q26684425,initial
 Q2668516,population_title
@@ -10122,6 +10621,7 @@ Q2669,stratified_title
 Q2669320,population_title
 Q2669433,stratified_alias
 Q26698156,population_title
+Q2670027,text_alias
 Q2670096,population_title
 Q26701499,initial
 Q26702650,population_title
@@ -10137,12 +10637,14 @@ Q267262,population_title
 Q26727256,initial
 Q2673090,population_title
 Q267369,population_title
+Q2674211,text_alias
 Q267542,population_title
 Q26754455,population_title
 Q267677,initial
 Q26772254,initial
 Q26777232,variant_title
 Q267786,initial
+Q2678344,text_alias
 Q267903,initial
 Q2679156,population_title
 Q26793,initial
@@ -10151,10 +10653,12 @@ Q267941,population_title
 Q2679797,population_title
 Q267988,population_title
 Q268000,population_title
+Q2680036,text_alias
 Q268024,population_title
 Q2680383,variant_alias
 Q2681113,population_title
 Q268146,population_title
+Q268200,text_alias
 Q268208,variant_link
 Q26821227,population_title
 Q26821253,initial
@@ -10170,12 +10674,14 @@ Q2683803,population_title
 Q26838231,initial
 Q268436,stratified_title
 Q268464,population_title
+Q26847124,text_alias
 Q2686,population_title
 Q2686437,population_title
 Q26866040,variant_title
 Q2687,population_title
 Q2687113,population_title
 Q26876,initial
+Q268776,text_alias
 Q26878770,initial
 Q268816,stratified_title
 Q2688215,population_title
@@ -10230,6 +10736,7 @@ Q2700969,population_title
 Q2701,population_title
 Q270102,linked
 Q270141,variant_title
+Q2701659,text_alias
 Q2701696,initial
 Q2701976,stratified_title
 Q270212,initial
@@ -10238,10 +10745,15 @@ Q27022679,stratified_alias
 Q2702458,initial
 Q2702538,initial
 Q27031271,population_title
+Q270313,text_alias
+Q270336,text_alias
+Q270351,text_alias
+Q27038737,text_alias
 Q270388,initial
 Q2703910,initial
 Q2704,initial
 Q270460,initial
+Q2705015,text_alias
 Q270532,population_title
 Q2705675,initial
 Q2706008,population_title
@@ -10264,6 +10776,7 @@ Q27089575,stratified_title
 Q270948,stratified_alias
 Q27095174,stratified_title
 Q2709893,population_title
+Q270995,text_alias
 Q2710123,stratified_title
 Q2710598,population_title
 Q27113998,initial
@@ -10309,6 +10822,7 @@ Q27229771,initial
 Q27230530,initial
 Q27230532,initial
 Q27230534,initial
+Q272342,text_alias
 Q2723734,initial
 Q2723942,population_title
 Q2724380,population_title
@@ -10355,14 +10869,17 @@ Q273546,population_title
 Q273593,variant_link
 Q2736,linked
 Q2736542,population_title
+Q2738054,text_alias
 Q273833,initial
 Q2738864,variant_title
+Q2739023,text_alias
 Q2739165,initial
 Q2739593,alternative:Q230112
 Q2740018,alternative:Q231766
 Q2740096,stratified_title
 Q27401,initial
 Q2740308,stratified_title
+Q274096,text_alias
 Q274167,stratified_title
 Q2741713,stratified_title
 Q2741737,variant_alias
@@ -10386,12 +10903,14 @@ Q27479,linked
 Q2748708,population_related
 Q2749,population_alias
 Q2749052,initial
+Q2749084,text_alias
 Q2749670,initial
 Q27505559,initial
 Q27506545,initial
 Q2750829,initial
 Q2751089,stratified_title
 Q27510962,stratified_title
+Q2751828,text_alias
 Q2752321,population_title
 Q2752780,initial
 Q275290,variant_title
@@ -10420,6 +10939,7 @@ Q2759198,initial
 Q275934,initial
 Q27595354,initial
 Q27596,initial
+Q27597449,text_alias
 Q275982,population_title
 Q2759969,initial
 Q276,initial
@@ -10431,7 +10951,10 @@ Q276170,population_title
 Q27629632,stratified_title
 Q276372,initial
 Q276425,initial
+Q276430,text_alias
+Q276437,text_alias
 Q276445,initial
+Q276448,text_alias
 Q276481,population_title
 Q27654038,stratified_title
 Q27656390,initial
@@ -10454,6 +10977,7 @@ Q276990,population_title
 Q2770,initial
 Q277066,population_title
 Q27711,population_title
+Q27714911,text_alias
 Q2771499,variant_title
 Q2771862,variant_title
 Q27733854,stratified_title
@@ -10472,6 +10996,7 @@ Q27758143,initial
 Q2776537,population_alias
 Q27765745,initial
 Q2777792,initial
+Q2778,text_alias
 Q277802,population_title
 Q27787175,population_title
 Q27787182,population_title
@@ -10553,6 +11078,7 @@ Q2794956,population_title
 Q279498,initial
 Q279505,initial
 Q279522,initial
+Q27952528,text_alias
 Q27954912,alternative:Q2499454
 Q2796032,stratified_title
 Q27961808,stratified_title
@@ -10624,6 +11150,7 @@ Q28127265,population_title
 Q28129709,initial
 Q28130217,population_title
 Q281303,population_title
+Q28133536,text_alias
 Q28135282,population_title
 Q28136357,initial
 Q28137037,population_title
@@ -10644,6 +11171,7 @@ Q2817361,population_title
 Q281863,population_title
 Q281874,initial
 Q281911,population_title
+Q281939,text_alias
 Q28194,stratified_title
 Q282,initial
 Q2820046,initial
@@ -10675,7 +11203,10 @@ Q282878,initial
 Q28288,population_title
 Q2828968,population_title
 Q2829063,initial
+Q2829394,text_alias
 Q2829451,stratified_title
+Q2829589,text_alias
+Q2830306,text_alias
 Q2830476,stratified_title
 Q2830702,population_title
 Q28310143,population_title
@@ -10683,23 +11214,29 @@ Q283125,variant_title
 Q2831765,population_title
 Q28319,population_title
 Q283341,initial
+Q2833437,text_alias
 Q283348,variant_title
 Q28336620,initial
+Q28337569,text_alias
 Q2835666,stratified_title
 Q2835671,stratified_title
+Q283586,text_alias
 Q2837029,population_title
 Q28375134,alternative:Q3274929
 Q2838,initial
 Q283816,population_title
 Q28389,linked
+Q28397863,text_alias
 Q2839880,population_title
 Q283997,initial
+Q2840342,text_alias
 Q28403922,initial
 Q284050,population_title
 Q28406882,population_title
 Q28408116,initial
 Q2841,initial
 Q2841014,alternative:Q113012
+Q2841403,text_alias
 Q28418,population_alias
 Q2842009,population_title
 Q2842604,variant_alias
@@ -10733,6 +11270,7 @@ Q2847287,initial
 Q2847329,initial
 Q2847373,stratified_alias
 Q28474622,population_title
+Q2847740,text_alias
 Q2847761,initial
 Q2848281,stratified_title
 Q2848329,initial
@@ -10743,6 +11281,7 @@ Q28493,initial
 Q2849435,stratified_title
 Q28498279,initial
 Q2849850,stratified_title
+Q2849996,text_alias
 Q2850226,initial
 Q2850425,initial
 Q2850590,initial
@@ -10769,6 +11308,8 @@ Q2857384,population_title
 Q285769,stratified_title
 Q2857822,population_title
 Q285790,variant_alias
+Q2858075,text_alias
+Q2858076,text_alias
 Q2858081,initial
 Q285871,initial
 Q2859000,population_title
@@ -10777,6 +11318,7 @@ Q28597591,initial
 Q2860953,population_title
 Q286185,initial
 Q2862089,initial
+Q2863229,text_alias
 Q28640,linked
 Q2864290,stratified_title
 Q28648803,population_title
@@ -10797,7 +11339,9 @@ Q2868672,initial
 Q286874,initial
 Q28688911,initial
 Q286981,initial
+Q28698315,text_alias
 Q28698435,alternative:Q5004001
+Q2869908,text_alias
 Q287,initial
 Q2870433,initial
 Q28704620,population_alias
@@ -10808,6 +11352,10 @@ Q28726274,initial
 Q28726684,variant_alias
 Q28729,variant_title
 Q28735212,initial
+Q2874582,text_alias
+Q2874585,text_alias
+Q2874588,text_alias
+Q2874590,text_alias
 Q2875233,population_title
 Q28753446,initial
 Q28754,population_title
@@ -10860,6 +11408,7 @@ Q28842095,population_title
 Q28844093,population_title
 Q2884709,alternative:Q423767
 Q28853696,stratified_title
+Q28855064,text_alias
 Q2885699,population_title
 Q28859394,stratified_title
 Q28859641,initial
@@ -10888,24 +11437,30 @@ Q2891374,stratified_title
 Q2891406,population_title
 Q289147,initial
 Q2891933,initial
+Q28920100,text_alias
 Q28924907,initial
 Q2892707,initial
 Q2893,stratified_title
 Q2893290,stratified_title
+Q28934274,text_alias
 Q28935419,population_title
 Q28935471,initial
+Q2893617,text_alias
 Q289365,stratified_title
 Q28938164,population_title
 Q289398,population_title
 Q2894,initial
 Q28940268,stratified_title
+Q2894092,text_alias
 Q2894198,alternative:Q815236
 Q28944801,variant_alias
 Q289451,initial
 Q28952116,population_title
+Q2895559,text_alias
 Q289582,stratified_title
 Q2896307,initial
 Q2896514,population_title
+Q28965809,text_alias
 Q2896622,initial
 Q28966303,population_title
 Q2896705,population_title
@@ -10955,12 +11510,14 @@ Q29033728,variant_title
 Q290406,initial
 Q290416,population_title
 Q29043168,initial
+Q29043873,text_alias
 Q2904491,stratified_title
 Q290466,initial
 Q2904849,population_title
 Q29049648,population_title
 Q29049913,stratified_title
 Q29051575,stratified_title
+Q29051576,text_alias
 Q2905238,population_title
 Q29054,initial
 Q290540,population_title
@@ -11070,6 +11627,7 @@ Q2937662,initial
 Q2937677,initial
 Q2938060,population_title
 Q2938067,population_title
+Q29392787,text_alias
 Q29393979,initial
 Q2939464,initial
 Q2939621,initial
@@ -11105,6 +11663,7 @@ Q294925,stratified_title
 Q294989,population_title
 Q2950,initial
 Q295001,stratified_title
+Q29501827,text_alias
 Q295047,initial
 Q29507,variant_alias
 Q29508224,initial
@@ -11186,6 +11745,7 @@ Q29641,initial
 Q29641372,variant_title
 Q29643,variant_title
 Q296462,initial
+Q2964710,text_alias
 Q2964713,population_title
 Q296474,initial
 Q296478,initial
@@ -11209,6 +11769,7 @@ Q296703,initial
 Q296905,initial
 Q296923,initial
 Q296934,population_title
+Q29694288,text_alias
 Q296998,variant_title
 Q297050,population_title
 Q297069,population_title
@@ -11241,6 +11802,7 @@ Q297749,population_title
 Q297753,initial
 Q297795,variant_title
 Q2978131,population_title
+Q29787644,text_alias
 Q2979,initial
 Q2979078,initial
 Q297929,population_title
@@ -11250,6 +11812,7 @@ Q297975,initial
 Q29797712,population_title
 Q2979908,population_title
 Q298,initial
+Q29804135,text_alias
 Q2980546,initial
 Q2980780,initial
 Q2981342,initial
@@ -11286,6 +11849,7 @@ Q2988681,variant_alias
 Q298895,initial
 Q298999,population_title
 Q299000,initial
+Q2990593,text_alias
 Q299075,initial
 Q29908714,population_title
 Q29912971,population_title
@@ -11346,6 +11910,7 @@ Q30089194,initial
 Q30090460,initial
 Q300920,stratified_title
 Q30092776,variant_alias
+Q30096291,text_alias
 Q30098118,initial
 Q30101192,population_title
 Q30101223,initial
@@ -11357,12 +11922,15 @@ Q30115984,stratified_title
 Q30116066,variant_alias
 Q30117064,stratified_title
 Q30118878,alternative:Q230112
+Q30119692,text_alias
+Q3012141,text_alias
 Q30122772,alternative:Q109507802
 Q30125451,stratified_alias
 Q3012553,initial
 Q30126492,stratified_title
 Q30126643,population_title
 Q3012746,variant_title
+Q301281,text_alias
 Q3013,population_title
 Q301332,population_title
 Q30140895,initial
@@ -11402,6 +11970,7 @@ Q30247011,alternative:Q443426
 Q30248320,stratified_title
 Q3025527,variant_alias
 Q3025584,population_title
+Q3025780,text_alias
 Q3025882,population_alias
 Q3026208,initial
 Q3026411,stratified_title
@@ -11438,6 +12007,7 @@ Q30339298,stratified_title
 Q30343212,stratified_title
 Q30348579,stratified_title
 Q3035744,initial
+Q303577,text_alias
 Q3035819,population_title
 Q303673,population_title
 Q3037,initial
@@ -11452,6 +12022,7 @@ Q3041792,population_alias
 Q3041937,initial
 Q3042195,stratified_title
 Q3042391,population_title
+Q3042527,text_alias
 Q3042556,initial
 Q304278,population_alias
 Q304306,initial
@@ -11550,6 +12121,7 @@ Q30708728,population_title
 Q30709480,stratified_title
 Q3071,variant_link
 Q3072828,initial
+Q30728476,text_alias
 Q3073531,population_title
 Q3074173,population_title
 Q3075533,initial
@@ -11574,6 +12146,7 @@ Q3088202,population_title
 Q3088741,population_title
 Q3088809,population_title
 Q3089153,population_title
+Q3089503,text_alias
 Q308966,variant_link
 Q308984,population_title
 Q3090074,initial
@@ -11613,10 +12186,12 @@ Q310349,initial
 Q3103558,stratified_title
 Q3104059,stratified_title
 Q310408,stratified_title
+Q310448,text_alias
 Q310450,population_title
 Q31057,population_title
 Q310620,initial
 Q3106429,population_title
+Q3106542,text_alias
 Q3106698,population_title
 Q3107218,initial
 Q3107595,initial
@@ -11627,7 +12202,9 @@ Q3108499,population_title
 Q3108729,population_title
 Q3108740,alternative:Q1038103
 Q3108800,population_title
+Q3108845,text_alias
 Q3108914,stratified_title
+Q3108935,text_alias
 Q3109029,initial
 Q31094,initial
 Q310949,initial
@@ -11640,6 +12217,7 @@ Q3110,initial
 Q3110602,population_title
 Q311061,initial
 Q3110924,alternative:Q16319146
+Q3111159,text_alias
 Q31113,variant_title
 Q311219,stratified_title
 Q3112371,population_title
@@ -11653,6 +12231,7 @@ Q311374,population_title
 Q3114,initial
 Q3114036,population_title
 Q311440,initial
+Q311450,text_alias
 Q3115782,initial
 Q3116199,population_title
 Q3116225,stratified_title
@@ -11660,10 +12239,12 @@ Q31164,initial
 Q3116624,initial
 Q311697,initial
 Q31173397,population_title
+Q311804,text_alias
 Q31188538,stratified_title
 Q31188805,initial
 Q31190322,initial
 Q31192319,population_title
+Q31193,text_alias
 Q311940,initial
 Q311951,alternative:Q11253982
 Q3120087,initial
@@ -11685,6 +12266,7 @@ Q3125184,initial
 Q312545,initial
 Q312551,population_title
 Q3125951,population_title
+Q3125972,text_alias
 Q3125978,initial
 Q3126128,population_title
 Q3126420,population_title
@@ -11695,6 +12277,7 @@ Q3126791,variant_title
 Q312690,initial
 Q31271045,initial
 Q312717,initial
+Q31275158,text_alias
 Q312759,population_title
 Q3127815,variant_title
 Q3129174,population_title
@@ -11732,6 +12315,7 @@ Q3136608,population_title
 Q3136734,initial
 Q3136751,initial
 Q313691,population_title
+Q313740,text_alias
 Q3137424,initial
 Q313758,initial
 Q313761,initial
@@ -11752,6 +12336,7 @@ Q3141084,initial
 Q3141598,variant_title
 Q3142,initial
 Q3142169,population_title
+Q3142297,text_alias
 Q3142316,initial
 Q314259,initial
 Q3142604,initial
@@ -11843,6 +12428,7 @@ Q3180062,population_title
 Q3180204,stratified_title
 Q3180236,initial
 Q3180457,stratified_title
+Q31805187,text_alias
 Q3180551,stratified_title
 Q3180668,population_title
 Q3180821,initial
@@ -11874,6 +12460,9 @@ Q31869923,variant_alias
 Q3187220,population_title
 Q3187462,population_title
 Q3188,population_title
+Q3188275,text_alias
+Q3188277,text_alias
+Q3188278,text_alias
 Q318851,variant_title
 Q3189106,population_title
 Q3189114,initial
@@ -11899,6 +12488,7 @@ Q3193355,population_title
 Q319346,initial
 Q319396,stratified_title
 Q3195228,initial
+Q319647,text_alias
 Q3196786,initial
 Q319739,initial
 Q3198042,population_title
@@ -11915,6 +12505,7 @@ Q320318,population_title
 Q3203275,stratified_title
 Q320331,initial
 Q320384,population_title
+Q32038808,text_alias
 Q3204124,initial
 Q320484,variant_alias
 Q3205253,population_title
@@ -11952,10 +12543,12 @@ Q3222002,initial
 Q3224,initial
 Q3224418,stratified_title
 Q3224583,initial
+Q3224750,text_alias
 Q3225484,population_title
 Q3226525,initial
 Q322663,population_title
 Q32271221,initial
+Q3228854,text_alias
 Q322898,population_title
 Q3229159,variant_alias
 Q3229367,alternative:Q1395229
@@ -11987,6 +12580,7 @@ Q3240531,population_title
 Q324082,initial
 Q3241052,stratified_title
 Q324121,initial
+Q3241303,text_alias
 Q3241969,initial
 Q3242451,population_title
 Q3243012,population_title
@@ -12003,6 +12597,7 @@ Q3246355,population_title
 Q3246627,population_title
 Q3246744,alternative:Q218260
 Q3246797,population_title
+Q32472,text_alias
 Q324757,stratified_title
 Q324867,initial
 Q32488,initial
@@ -12015,6 +12610,8 @@ Q3250324,stratified_title
 Q3252,initial
 Q32522,initial
 Q325412,population_title
+Q3255476,text_alias
+Q3255762,text_alias
 Q3256600,stratified_title
 Q3256697,variant_title
 Q3257637,population_title
@@ -12061,12 +12658,15 @@ Q3276528,stratified_title
 Q3276625,population_title
 Q3276952,variant_title
 Q3277379,stratified_title
+Q3278000,text_alias
 Q3280262,population_title
 Q32816,initial
 Q3282513,population_title
 Q328253,stratified_title
 Q3282637,linked
 Q32830515,initial
+Q3283080,text_alias
+Q328369,text_alias
 Q3283787,alternative:Q1206083
 Q3283829,population_title
 Q3283971,population_title
@@ -12075,6 +12675,7 @@ Q32840,initial
 Q3284115,population_title
 Q3284192,initial
 Q3284371,population_title
+Q3284375,text_alias
 Q3284889,initial
 Q3286027,population_title
 Q3286391,initial
@@ -12191,11 +12792,13 @@ Q3327535,variant_title
 Q3327686,population_title
 Q33281,variant_title
 Q33284,variant_alias
+Q33285942,text_alias
 Q33296,linked
 Q33297,initial
 Q332980,initial
 Q3330220,variant_alias
 Q3331507,initial
+Q333269,text_alias
 Q3334108,population_title
 Q333415,stratified_title
 Q33342,population_title
@@ -12370,6 +12973,7 @@ Q33999,initial
 Q34,initial
 Q340,initial
 Q3400273,stratified_alias
+Q3400491,text_alias
 Q34006,alternative:Q227856
 Q34007837,stratified_title
 Q3400833,stratified_title
@@ -12409,6 +13013,7 @@ Q341275,initial
 Q341306,initial
 Q3413611,stratified_title
 Q3413989,stratified_title
+Q3413990,text_alias
 Q341456,population_title
 Q341484,initial
 Q341488,initial
@@ -12468,6 +13073,7 @@ Q34279,variant_alias
 Q342888,initial
 Q3428968,population_title
 Q342935,stratified_title
+Q342947,text_alias
 Q34296,variant_title
 Q342963,initial
 Q3429916,initial
@@ -12591,6 +13197,7 @@ Q3471163,population_title
 Q34713,initial
 Q347130,initial
 Q347171,variant_title
+Q34717149,text_alias
 Q3471929,initial
 Q3472324,population_title
 Q347234,population_title
@@ -12673,6 +13280,7 @@ Q349178,population_title
 Q3492268,population_title
 Q3492415,initial
 Q3492524,population_title
+Q3492850,text_alias
 Q349316,population_title
 Q34932,initial
 Q34937366,stratified_title
@@ -12698,6 +13306,7 @@ Q349607,population_title
 Q3496192,population_title
 Q3496293,variant_title
 Q349642,initial
+Q3496461,text_alias
 Q349657,initial
 Q349685,population_title
 Q3496862,stratified_title
@@ -12760,6 +13369,7 @@ Q351800,variant_title
 Q3518184,population_alias
 Q351834,population_title
 Q351839,stratified_title
+Q35184,text_alias
 Q3518575,initial
 Q3518888,variant_title
 Q351962,population_title
@@ -12797,6 +13407,8 @@ Q3530594,initial
 Q3531900,initial
 Q35332,population_title
 Q353333,initial
+Q353375,text_alias
+Q3534434,text_alias
 Q353506,population_title
 Q353589,initial
 Q353639,initial
@@ -12820,6 +13432,7 @@ Q3543468,stratified_title
 Q3543607,variant_title
 Q354378,initial
 Q3544088,population_title
+Q3544474,text_alias
 Q354455,population_title
 Q354464,initial
 Q354490,initial
@@ -12867,6 +13480,7 @@ Q3562971,initial
 Q356303,population_title
 Q3563719,population_title
 Q356420,population_title
+Q3564616,text_alias
 Q35648,variant_title
 Q356481,stratified_title
 Q3564947,initial
@@ -12919,6 +13533,7 @@ Q357677,initial
 Q3577037,initial
 Q357723,population_title
 Q357727,population_title
+Q3577535,text_alias
 Q357828,initial
 Q3579048,initial
 Q35794,initial
@@ -12926,6 +13541,7 @@ Q357978,population_title
 Q358023,stratified_title
 Q358054,population_title
 Q358105,population_title
+Q35812856,text_alias
 Q358192,initial
 Q3582801,alternative:Q12619444
 Q358307,initial
@@ -12940,7 +13556,9 @@ Q358581,population_title
 Q3585957,initial
 Q358628,initial
 Q358638,initial
+Q3586487,text_alias
 Q358682,initial
+Q3587196,text_alias
 Q35876,variant_alias
 Q3587869,initial
 Q3587911,population_title
@@ -13006,9 +13624,11 @@ Q360940,population_title
 Q360983,initial
 Q361075,population_title
 Q3611086,initial
+Q3611725,text_alias
 Q361190,population_title
 Q3612275,population_title
 Q3612365,initial
+Q3613155,text_alias
 Q3614089,population_title
 Q3614200,population_title
 Q361567,initial
@@ -13055,6 +13675,7 @@ Q3631475,population_title
 Q3631478,variant_alias
 Q3631750,population_title
 Q363244,initial
+Q3632675,text_alias
 Q36330171,population_alias
 Q3633492,variant_title
 Q363355,stratified_title
@@ -13071,10 +13692,12 @@ Q363669,population_title
 Q363683,initial
 Q363746,population_title
 Q36386,population_title
+Q3638843,text_alias
 Q36388992,population_title
 Q36389,initial
 Q363893,initial
 Q363897,initial
+Q3639016,text_alias
 Q3639242,population_title
 Q3639263,initial
 Q363946,population_title
@@ -13092,6 +13715,7 @@ Q3641662,initial
 Q364183,initial
 Q364211,initial
 Q364234,initial
+Q3643258,text_alias
 Q364337,initial
 Q3643467,initial
 Q3643485,initial
@@ -13222,6 +13846,7 @@ Q370345,population_title
 Q37038632,population_title
 Q370391,stratified_title
 Q37039552,alternative:Q255073
+Q370418,text_alias
 Q37043478,initial
 Q3704360,population_title
 Q370509,population_title
@@ -13283,6 +13908,7 @@ Q37263229,population_alias
 Q37275019,alternative:Q395237
 Q37279050,population_title
 Q37283709,variant_alias
+Q3729304,text_alias
 Q37300343,stratified_alias
 Q373052,population_title
 Q37312,population_title
@@ -13412,6 +14038,7 @@ Q3792154,initial
 Q379414,population_title
 Q379425,variant_title
 Q379453,initial
+Q3795303,text_alias
 Q3795708,initial
 Q37961616,initial
 Q3798,initial
@@ -13492,6 +14119,7 @@ Q383158,population_title
 Q3831671,alternative:Q338074
 Q383173,variant_alias
 Q383232,initial
+Q383263,text_alias
 Q383401,stratified_title
 Q383434,initial
 Q3834677,initial
@@ -13523,6 +14151,7 @@ Q38454530,initial
 Q38454815,population_title
 Q384593,linked
 Q3846,initial
+Q3846690,text_alias
 Q384687,initial
 Q3847080,population_title
 Q3847346,initial
@@ -13530,6 +14159,7 @@ Q384805,population_title
 Q384905,stratified_title
 Q385,initial
 Q385059,variant_alias
+Q385065,text_alias
 Q385074,initial
 Q38511,population_title
 Q3851194,initial
@@ -13900,6 +14530,7 @@ Q401549,population_title
 Q401629,stratified_title
 Q4016799,initial
 Q401709,population_title
+Q4017355,text_alias
 Q401740,stratified_title
 Q401749,population_title
 Q40176,initial
@@ -13948,6 +14579,7 @@ Q402827,stratified_title
 Q40285,population_title
 Q402889,stratified_title
 Q402912,population_title
+Q402930,text_alias
 Q40296,initial
 Q402970,initial
 Q403,initial
@@ -14012,6 +14644,7 @@ Q405452,initial
 Q4054670,variant_title
 Q405469,population_title
 Q40552335,population_alias
+Q4056065,text_alias
 Q405653,stratified_title
 Q405718,initial
 Q40572,variant_title
@@ -14019,10 +14652,12 @@ Q405738,stratified_title
 Q405775,population_title
 Q4058606,initial
 Q405902,initial
+Q4059200,text_alias
 Q405998,stratified_title
 Q406,initial
 Q40601,initial
 Q406049,stratified_title
+Q40609,text_alias
 Q406182,initial
 Q406192,initial
 Q4062277,population_title
@@ -14185,6 +14820,7 @@ Q4127424,population_title
 Q4128,initial
 Q41284,population_title
 Q412887,population_title
+Q41289520,text_alias
 Q412905,stratified_title
 Q41298,population_related
 Q4130082,variant_title
@@ -14431,6 +15067,7 @@ Q42302125,population_title
 Q42304011,stratified_title
 Q42304024,stratified_title
 Q42306292,population_title
+Q42307523,text_alias
 Q42308,initial
 Q423090,variant_title
 Q423116,population_title
@@ -14506,6 +15143,7 @@ Q42715817,initial
 Q42722,initial
 Q4273082,initial
 Q42744322,linked
+Q427487,text_alias
 Q4274898,population_title
 Q427505,population_title
 Q42753774,initial
@@ -14513,6 +15151,9 @@ Q4276471,population_title
 Q42766076,stratified_alias
 Q42771,variant_title
 Q427715,variant_alias
+Q4277167,text_alias
+Q4277170,text_alias
+Q4277171,text_alias
 Q42775,initial
 Q42787384,population_title
 Q4278761,initial
@@ -14535,6 +15176,7 @@ Q428757,variant_alias
 Q42882363,stratified_title
 Q428843,initial
 Q42887016,initial
+Q42887901,text_alias
 Q42891,initial
 Q429013,initial
 Q4290276,variant_alias
@@ -14542,6 +15184,7 @@ Q42903176,variant_title
 Q42904520,stratified_title
 Q42904594,stratified_title
 Q42904645,stratified_title
+Q42906243,text_alias
 Q42906333,alternative:Q414425
 Q42909,initial
 Q42930,population_title
@@ -14559,10 +15202,12 @@ Q4300261,population_title
 Q430107,population_title
 Q430166,population_title
 Q43024,initial
+Q430265,text_alias
 Q43027840,population_title
 Q430464,initial
 Q43056076,population_title
 Q4305814,population_title
+Q4305887,text_alias
 Q43069841,stratified_title
 Q43070,population_title
 Q430714,initial
@@ -14600,6 +15245,7 @@ Q43287,linked
 Q43292,initial
 Q432924,initial
 Q4330072,population_alias
+Q43301830,text_alias
 Q43302693,initial
 Q43302752,population_title
 Q43303,population_title
@@ -14645,6 +15291,7 @@ Q435149,initial
 Q4354268,alternative:Q109319822
 Q4354448,population_related
 Q435470,variant_title
+Q4355009,text_alias
 Q4355519,stratified_title
 Q4355619,population_title
 Q4355736,initial
@@ -14693,6 +15340,7 @@ Q4388331,stratified_title
 Q438866,population_title
 Q438997,initial
 Q439015,initial
+Q439049,text_alias
 Q439174,initial
 Q4391998,initial
 Q4392946,initial
@@ -14738,6 +15386,7 @@ Q441377,stratified_title
 Q441501,initial
 Q441519,population_title
 Q441578,population_title
+Q44160302,text_alias
 Q441631,variant_title
 Q4416778,population_title
 Q44168,population_title
@@ -14786,6 +15435,7 @@ Q445167,initial
 Q445257,population_title
 Q445327,stratified_title
 Q44539,initial
+Q4455428,text_alias
 Q445595,initial
 Q445602,initial
 Q4456164,population_title
@@ -14850,6 +15500,7 @@ Q449380,initial
 Q449433,initial
 Q449495,initial
 Q449496,population_title
+Q4495548,text_alias
 Q449670,population_title
 Q449736,population_title
 Q44980,population_title
@@ -14858,6 +15509,7 @@ Q4498974,linked
 Q45,initial
 Q4500139,initial
 Q4500455,alternative:Q407851
+Q450071,text_alias
 Q450100,population_title
 Q450104,population_title
 Q45012,variant_title
@@ -14909,6 +15561,8 @@ Q452553,initial
 Q45257359,initial
 Q452585,initial
 Q452682,population_title
+Q4527157,text_alias
+Q4527158,text_alias
 Q452747,population_title
 Q452823,population_title
 Q4529,population_title
@@ -15015,6 +15669,7 @@ Q45797,population_title
 Q457981,stratified_title
 Q458,linked
 Q4580104,initial
+Q458418,text_alias
 Q458430,initial
 Q458470,population_title
 Q458550,population_title
@@ -15050,11 +15705,14 @@ Q460427,initial
 Q4605,initial
 Q4605091,population_title
 Q460719,initial
+Q46075,text_alias
 Q460925,stratified_title
 Q460976,initial
+Q4610191,text_alias
 Q4610556,linked
 Q4611891,population_related
 Q4614,initial
+Q4614579,text_alias
 Q461558,initial
 Q461595,variant_link
 Q4616401,initial
@@ -15198,6 +15856,7 @@ Q465478,stratified_title
 Q465594,initial
 Q465610,variant_title
 Q4656112,population_title
+Q4656113,text_alias
 Q465613,population_related
 Q4656183,stratified_title
 Q4656475,initial
@@ -15212,6 +15871,7 @@ Q465899,population_title
 Q465979,population_title
 Q4659998,population_title
 Q4660008,stratified_title
+Q4660131,text_alias
 Q4660511,stratified_title
 Q4661119,initial
 Q4661135,population_title
@@ -15219,7 +15879,9 @@ Q4661300,initial
 Q466133,population_title
 Q4661636,initial
 Q4661658,initial
+Q4661883,text_alias
 Q466190,population_title
+Q466206,text_alias
 Q4662448,population_title
 Q466245,alternative:Q11770676
 Q4662469,variant_alias
@@ -15272,6 +15934,7 @@ Q4681792,linked
 Q4681983,variant_title
 Q468339,initial
 Q4683420,population_title
+Q4683874,text_alias
 Q468429,initial
 Q468436,initial
 Q46845259,initial
@@ -15291,6 +15954,8 @@ Q4691653,initial
 Q4692,initial
 Q46941978,stratified_alias
 Q4694888,population_title
+Q4694889,text_alias
+Q4694890,text_alias
 Q4695431,population_title
 Q46961,population_title
 Q4696121,variant_alias
@@ -15303,6 +15968,7 @@ Q4699589,alternative:Q169527
 Q4699620,initial
 Q469980,stratified_title
 Q4699899,stratified_title
+Q4700078,text_alias
 Q47002,alternative:Q246519
 Q470066,population_title
 Q470097,initial
@@ -15312,6 +15978,7 @@ Q47015708,initial
 Q47016112,initial
 Q47016114,initial
 Q47018901,linked
+Q4702383,text_alias
 Q47028879,initial
 Q47034,population_title
 Q47035155,variant_alias
@@ -15319,6 +15986,7 @@ Q4703534,stratified_title
 Q47035463,initial
 Q4703737,variant_title
 Q470380,initial
+Q4703813,text_alias
 Q47041,population_title
 Q4704110,population_title
 Q4704152,variant_title
@@ -15330,15 +15998,23 @@ Q4706304,variant_title
 Q47064,linked
 Q47067210,population_title
 Q4706771,alternative:Q108698026
+Q4706848,text_alias
 Q47071,population_title
+Q47073028,text_alias
+Q4707329,text_alias
 Q4707438,population_title
 Q4707587,population_title
 Q470762,population_title
 Q47076718,initial
 Q4707749,initial
+Q4707805,text_alias
 Q4708034,stratified_title
 Q4708103,initial
 Q4708706,initial
+Q47087596,text_alias
+Q47087597,text_alias
+Q47087599,text_alias
+Q47087610,text_alias
 Q47088527,initial
 Q4708875,alternative:Q449380
 Q470898,initial
@@ -15351,18 +16027,24 @@ Q470950,population_title
 Q471010,population_title
 Q4710774,initial
 Q4710961,initial
+Q47122997,text_alias
+Q4712551,text_alias
 Q471294,initial
+Q4713362,text_alias
+Q4713365,text_alias
 Q4713760,initial
 Q471377,initial
 Q4713883,initial
 Q4714048,population_title
 Q4714331,initial
 Q47150325,linked
+Q4715652,text_alias
 Q47162960,alternative:Q296703
 Q47164937,initial
 Q4716585,population_title
 Q47169321,initial
 Q4717007,population_title
+Q4717008,text_alias
 Q4717351,stratified_title
 Q4717792,initial
 Q4718031,variant_title
@@ -15376,6 +16058,7 @@ Q4719601,alternative:Q115922993
 Q472,initial
 Q47200338,initial
 Q472035,population_title
+Q4720903,text_alias
 Q472128,population_title
 Q4721350,initial
 Q4721745,initial
@@ -15430,6 +16113,7 @@ Q4743488,population_title
 Q47443726,population_related
 Q4745214,initial
 Q4745353,initial
+Q47458519,text_alias
 Q47459509,initial
 Q474605,initial
 Q47461344,linked
@@ -15496,6 +16180,8 @@ Q4761866,stratified_title
 Q47623279,population_title
 Q4762412,initial
 Q4762455,initial
+Q4762966,text_alias
+Q4762967,text_alias
 Q4763017,stratified_title
 Q4764138,population_title
 Q47651,population_title
@@ -15516,6 +16202,7 @@ Q4768258,variant_title
 Q476836,population_title
 Q476840,population_title
 Q4768872,population_title
+Q4768875,text_alias
 Q47688956,population_title
 Q4769080,population_title
 Q4770923,alternative:Q1241906
@@ -15526,6 +16213,7 @@ Q477232,initial
 Q4772372,initial
 Q477248,initial
 Q477265,initial
+Q4773211,text_alias
 Q4773677,initial
 Q4773904,initial
 Q4773911,population_title
@@ -15544,6 +16232,9 @@ Q4780774,initial
 Q4780983,population_title
 Q47817,stratified_title
 Q478180,alternative:Q113012
+Q4781931,text_alias
+Q4781946,text_alias
+Q4781960,text_alias
 Q478218,stratified_title
 Q478225,population_title
 Q4783148,population_title
@@ -15593,6 +16284,8 @@ Q4805956,initial
 Q4806043,initial
 Q4806224,stratified_title
 Q4806339,initial
+Q4806558,text_alias
+Q48067190,text_alias
 Q4807554,initial
 Q4808401,initial
 Q4810625,initial
@@ -15603,14 +16296,21 @@ Q4812367,initial
 Q4814829,population_title
 Q4814842,population_title
 Q48159,initial
+Q4815989,text_alias
+Q4816270,text_alias
+Q4816274,text_alias
 Q481794,initial
 Q481809,population_title
 Q4818196,stratified_title
 Q4818888,population_title
 Q48200561,initial
 Q48204,variant_alias
+Q4820585,text_alias
+Q4820586,text_alias
 Q48214,stratified_title
 Q482154,initial
+Q4821956,text_alias
+Q4821961,text_alias
 Q4822213,variant_alias
 Q482406,initial
 Q482436,population_title
@@ -15665,6 +16365,7 @@ Q483815,stratified_title
 Q483846,stratified_title
 Q4838875,initial
 Q483904,stratified_title
+Q48390551,text_alias
 Q483915,alternative:Q218202
 Q483985,population_title
 Q4839910,initial
@@ -15704,6 +16405,7 @@ Q4852786,population_title
 Q485363,stratified_title
 Q4853732,variant_link
 Q4854055,initial
+Q485528,text_alias
 Q485568,initial
 Q4855899,stratified_title
 Q48569833,initial
@@ -15720,9 +16422,13 @@ Q4859848,initial
 Q4860068,initial
 Q4860288,population_title
 Q486079,initial
+Q48612002,text_alias
 Q486306,population_title
 Q4863836,alternative:Q231935
 Q4864080,population_title
+Q4864101,text_alias
+Q4864132,text_alias
+Q4864298,text_alias
 Q48643,initial
 Q4864305,population_title
 Q4864415,population_title
@@ -15748,6 +16454,7 @@ Q4872246,variant_title
 Q48723575,population_title
 Q48724065,alternative:Q124480491
 Q48724691,initial
+Q48725425,text_alias
 Q4872615,initial
 Q4872807,population_title
 Q48741129,population_title
@@ -15756,6 +16463,7 @@ Q48744320,population_title
 Q48745388,initial
 Q487526,population_title
 Q487556,variant_link
+Q4875794,text_alias
 Q48758,stratified_title
 Q48758953,initial
 Q48762949,stratified_alias
@@ -15772,16 +16480,23 @@ Q48770563,stratified_title
 Q48772074,population_title
 Q4877283,population_title
 Q4877588,population_title
+Q4877589,text_alias
+Q4877591,text_alias
 Q4877677,population_title
 Q48777,stratified_title
 Q4877822,initial
+Q4878027,text_alias
 Q48782621,population_title
 Q4878472,population_title
 Q487901,initial
 Q48799265,alternative:Q7370973
 Q487999,population_title
 Q48800372,stratified_alias
+Q48800726,text_alias
 Q48810121,population_title
+Q4881477,text_alias
+Q4881479,text_alias
+Q4881480,text_alias
 Q4881622,stratified_title
 Q488200,stratified_title
 Q488205,linked
@@ -15805,11 +16520,13 @@ Q4886,initial
 Q4886038,initial
 Q48861543,initial
 Q4886342,initial
+Q4886479,text_alias
 Q4886751,initial
 Q488676,alternative:Q12619444
 Q488717,initial
 Q4887262,stratified_title
 Q488841,initial
+Q4888470,text_alias
 Q4888797,population_title
 Q48891,initial
 Q4890346,variant_alias
@@ -15849,7 +16566,10 @@ Q4902413,population_title
 Q4904917,initial
 Q4905436,initial
 Q4905623,variant_alias
+Q4905641,text_alias
+Q4905642,text_alias
 Q4905901,initial
+Q4906301,text_alias
 Q490638,population_title
 Q4906518,variant_alias
 Q4906589,initial
@@ -15861,6 +16581,7 @@ Q490838,variant_title
 Q4908648,population_title
 Q4908732,initial
 Q49088,initial
+Q49099208,text_alias
 Q491,population_alias
 Q4910018,population_title
 Q4910155,initial
@@ -15884,6 +16605,7 @@ Q491222,population_title
 Q49123,variant_link
 Q4912374,population_title
 Q4912508,population_title
+Q491252,text_alias
 Q4912843,population_title
 Q491310,initial
 Q4913400,population_title
@@ -15909,6 +16631,7 @@ Q49211,initial
 Q492110,alternative:Q16257219
 Q49212,initial
 Q4921432,initial
+Q49218,text_alias
 Q4921821,population_title
 Q49219,population_title
 Q492194,stratified_title
@@ -15973,6 +16696,7 @@ Q4937489,population_title
 Q493835,population_title
 Q493879,population_title
 Q493898,population_title
+Q49399667,text_alias
 Q4940800,population_title
 Q4941,population_title
 Q4941768,initial
@@ -16049,9 +16773,11 @@ Q4966391,initial
 Q4966510,initial
 Q4967756,initial
 Q4967989,population_title
+Q4968294,text_alias
 Q49683,variant_alias
 Q4968564,initial
 Q4970,initial
+Q49711,text_alias
 Q4971587,population_title
 Q4972597,initial
 Q4972765,population_title
@@ -16078,6 +16804,7 @@ Q4981042,stratified_title
 Q498162,variant_alias
 Q4982585,population_title
 Q498478,linked
+Q49850358,text_alias
 Q498526,initial
 Q498627,initial
 Q498663,initial
@@ -16102,6 +16829,7 @@ Q49957,initial
 Q4996408,population_title
 Q499665,population_title
 Q4997288,population_title
+Q499851,text_alias
 Q4999206,stratified_title
 Q4999908,initial
 Q5,linked
@@ -16153,6 +16881,7 @@ Q502178,population_title
 Q502209,initial
 Q50225192,initial
 Q502261,initial
+Q502359,text_alias
 Q5026210,initial
 Q5026268,initial
 Q502672,initial
@@ -16184,6 +16913,7 @@ Q50345428,initial
 Q50359023,initial
 Q5036912,initial
 Q50376645,population_title
+Q50378901,text_alias
 Q50379333,population_title
 Q50379334,population_title
 Q50379405,population_title
@@ -16191,6 +16921,7 @@ Q503818,population_title
 Q50384157,population_alias
 Q5038909,initial
 Q5038966,population_title
+Q50396447,text_alias
 Q5039833,initial
 Q50400379,alternative:Q16877698
 Q5040204,variant_title
@@ -16248,6 +16979,7 @@ Q506240,initial
 Q506325,population_title
 Q506390,population_title
 Q50650092,population_title
+Q506586,text_alias
 Q5065918,initial
 Q5065927,alternative:Q2947228
 Q5065964,population_title
@@ -16256,12 +16988,14 @@ Q5066877,initial
 Q5067759,population_title
 Q5068013,stratified_title
 Q5068272,initial
+Q506832,text_alias
 Q5070107,variant_alias
 Q507170,initial
 Q507205,population_title
 Q5075912,initial
 Q5076075,stratified_title
 Q50776,linked
+Q507875,text_alias
 Q507944,population_title
 Q50794610,initial
 Q508049,population_title
@@ -16273,6 +17007,7 @@ Q5081994,initial
 Q50820826,variant_alias
 Q508225,population_title
 Q5082396,stratified_title
+Q50824717,text_alias
 Q5083,initial
 Q508315,population_title
 Q5084371,population_title
@@ -16411,6 +17146,8 @@ Q5139603,initial
 Q5139717,population_title
 Q5139846,stratified_title
 Q51415,population_title
+Q5142117,text_alias
+Q51440799,text_alias
 Q5145082,stratified_title
 Q5145680,population_title
 Q5146,variant_alias
@@ -16435,6 +17172,7 @@ Q5152907,population_title
 Q5153548,population_title
 Q5153821,population_title
 Q5154136,population_title
+Q5154458,text_alias
 Q5154597,population_title
 Q5154946,population_title
 Q5154948,population_title
@@ -16442,6 +17180,7 @@ Q51555689,population_title
 Q51576574,linked
 Q51582,stratified_title
 Q51583672,stratified_title
+Q51590703,text_alias
 Q516108,stratified_title
 Q5161289,initial
 Q516130,variant_title
@@ -16450,6 +17189,7 @@ Q51625,initial
 Q516254,stratified_title
 Q5162670,initial
 Q5163002,population_title
+Q516313,text_alias
 Q5163461,population_title
 Q5164774,initial
 Q516490,initial
@@ -16459,6 +17199,7 @@ Q5165770,initial
 Q5167630,initial
 Q516815,population_title
 Q51682,population_title
+Q51709871,text_alias
 Q51711062,stratified_title
 Q51712190,stratified_title
 Q517138,initial
@@ -16483,7 +17224,10 @@ Q5178602,population_title
 Q5178622,initial
 Q5178675,population_title
 Q5178939,initial
+Q5179058,text_alias
+Q5179131,text_alias
 Q5179518,initial
+Q518011,text_alias
 Q5180684,initial
 Q5180847,population_title
 Q5180933,initial
@@ -16498,6 +17242,7 @@ Q5183026,initial
 Q5183180,population_title
 Q5183241,initial
 Q5184292,initial
+Q51844684,text_alias
 Q51845051,population_title
 Q51846112,initial
 Q5185184,initial
@@ -16505,6 +17250,7 @@ Q5185223,variant_title
 Q5185452,initial
 Q5185643,population_title
 Q5186503,stratified_title
+Q518675,text_alias
 Q51879462,initial
 Q518802,stratified_alias
 Q5188260,alternative:Q353333
@@ -16535,6 +17281,7 @@ Q52062986,stratified_title
 Q5206659,initial
 Q52079306,initial
 Q5207962,stratified_title
+Q5208139,text_alias
 Q52083673,population_title
 Q52083692,alternative:Q4896961
 Q52084361,initial
@@ -16598,6 +17345,7 @@ Q5227827,initial
 Q5228204,stratified_title
 Q52282137,population_title
 Q5228266,initial
+Q5228913,text_alias
 Q522910,initial
 Q523,linked
 Q5230093,population_title
@@ -16643,6 +17391,7 @@ Q5241716,variant_title
 Q52418845,stratified_title
 Q5242028,initial
 Q52423962,initial
+Q5243559,text_alias
 Q5244086,initial
 Q5244442,initial
 Q5244531,initial
@@ -16659,6 +17408,7 @@ Q5246999,initial
 Q5247845,initial
 Q5248195,initial
 Q5248905,population_title
+Q5248994,text_alias
 Q5249536,population_title
 Q525,initial
 Q525000,initial
@@ -16801,6 +17551,7 @@ Q5294739,variant_title
 Q5295523,population_title
 Q529615,initial
 Q529711,population_alias
+Q52971355,text_alias
 Q5297213,initial
 Q5297785,population_title
 Q529780,initial
@@ -16819,6 +17570,7 @@ Q530098,stratified_title
 Q5301309,population_title
 Q530171,initial
 Q5302393,initial
+Q5302860,text_alias
 Q530296,stratified_title
 Q530557,population_title
 Q530599,initial
@@ -16844,10 +17596,12 @@ Q5313403,variant_title
 Q5313643,population_title
 Q5313655,initial
 Q531424,initial
+Q5314844,text_alias
 Q5315041,variant_alias
 Q531520,population_title
 Q5315309,initial
 Q5317114,population_title
+Q5317116,text_alias
 Q531845,variant_title
 Q531877,initial
 Q5319094,initial
@@ -16871,6 +17625,7 @@ Q53268,initial
 Q5327892,stratified_title
 Q5328334,population_title
 Q5328345,stratified_title
+Q5328347,text_alias
 Q5330399,initial
 Q5331177,stratified_title
 Q5331320,variant_alias
@@ -16966,6 +17721,7 @@ Q53581254,population_title
 Q5358246,alternative:Q112665493
 Q535851,initial
 Q5359971,initial
+Q536012,text_alias
 Q5361907,stratified_title
 Q5363906,initial
 Q5364611,population_title
@@ -16980,6 +17736,7 @@ Q5366233,population_title
 Q5366454,initial
 Q5366553,initial
 Q536674,variant_title
+Q536709,text_alias
 Q536741,population_title
 Q5367420,initial
 Q53680,population_title
@@ -17044,6 +17801,7 @@ Q539834,population_title
 Q5398386,population_title
 Q5398426,linked
 Q5399835,stratified_title
+Q5400130,text_alias
 Q5401298,initial
 Q540206,initial
 Q540294,initial
@@ -17063,6 +17821,7 @@ Q541217,initial
 Q541298,initial
 Q5413659,population_title
 Q5415912,population_title
+Q5415915,text_alias
 Q54163210,population_alias
 Q5416957,initial
 Q5416971,stratified_title
@@ -17080,6 +17839,7 @@ Q54212,initial
 Q542154,initial
 Q5422375,initial
 Q5422563,population_title
+Q54228877,text_alias
 Q5425324,population_title
 Q5426,stratified_title
 Q54260,alternative:Q449110
@@ -17098,6 +17858,7 @@ Q543281,population_title
 Q5432888,initial
 Q5433056,stratified_title
 Q54336940,variant_title
+Q54338868,text_alias
 Q54339,initial
 Q543457,alternative:Q341613
 Q5434894,population_title
@@ -17132,6 +17893,8 @@ Q5447589,initial
 Q5448015,stratified_title
 Q5449349,population_alias
 Q5449430,initial
+Q5450088,text_alias
+Q5450089,text_alias
 Q5450877,population_title
 Q5451014,initial
 Q5451020,initial
@@ -17163,6 +17926,7 @@ Q5465687,stratified_title
 Q5466,variant_alias
 Q54663,initial
 Q5466903,initial
+Q54669879,text_alias
 Q54670,stratified_title
 Q54670352,population_title
 Q546706,population_title
@@ -17198,6 +17962,7 @@ Q5482536,stratified_alias
 Q54827679,alternative:Q1677043
 Q54828450,variant_alias
 Q548317,initial
+Q54834401,text_alias
 Q548370,variant_alias
 Q548479,population_title
 Q54849170,population_title
@@ -17206,6 +17971,8 @@ Q54859956,stratified_alias
 Q54860489,population_title
 Q54861253,population_title
 Q54861383,stratified_title
+Q54864502,text_alias
+Q54864681,text_alias
 Q54866713,initial
 Q548673,stratified_title
 Q5487782,initial
@@ -17232,6 +17999,7 @@ Q54938637,alternative:Q735309
 Q5494459,population_title
 Q5494860,initial
 Q5494986,alternative:Q113012
+Q549532,text_alias
 Q5495790,population_title
 Q54958428,stratified_title
 Q54959170,population_title
@@ -17239,6 +18007,8 @@ Q5496588,stratified_title
 Q5496855,population_title
 Q54971451,alternative:Q2386145
 Q54971557,alternative:Q359952
+Q5499731,text_alias
+Q5499732,text_alias
 Q549987,stratified_alias
 Q54999664,variant_alias
 Q55,initial
@@ -17257,6 +18027,7 @@ Q550234,variant_alias
 Q550238,initial
 Q5502643,stratified_title
 Q5503200,linked
+Q550419,text_alias
 Q5505418,stratified_title
 Q550555,population_title
 Q5505804,stratified_title
@@ -17271,6 +18042,7 @@ Q5507721,initial
 Q5508055,population_title
 Q5508150,stratified_title
 Q5508273,initial
+Q55096108,text_alias
 Q55104034,population_title
 Q55107540,alternative:Q120199008
 Q5511145,initial
@@ -17290,13 +18062,16 @@ Q5516953,initial
 Q55179359,variant_title
 Q55180533,initial
 Q5518262,population_title
+Q55186128,text_alias
 Q55187,variant_title
 Q5518720,stratified_title
 Q5519156,initial
+Q55196015,text_alias
 Q551997,initial
 Q5520088,stratified_title
 Q5520348,initial
 Q5520735,population_alias
+Q55211466,text_alias
 Q5521201,initial
 Q552151,variant_title
 Q5521831,stratified_title
@@ -17334,9 +18109,11 @@ Q55294,initial
 Q5529838,initial
 Q55299,population_alias
 Q5530958,population_title
+Q55314515,text_alias
 Q5531512,population_title
 Q5531522,stratified_title
 Q55315860,initial
+Q5531853,text_alias
 Q553286,population_title
 Q55333567,stratified_title
 Q553373,stratified_title
@@ -17346,6 +18123,7 @@ Q5534212,initial
 Q5534256,initial
 Q5534358,population_title
 Q55360040,initial
+Q55364002,text_alias
 Q5536771,stratified_title
 Q5536963,population_title
 Q5537226,population_title
@@ -17358,6 +18136,7 @@ Q55388,initial
 Q55389952,stratified_title
 Q5539070,initial
 Q55391147,population_title
+Q55391808,text_alias
 Q55392250,initial
 Q5539345,initial
 Q55394,population_title
@@ -17412,6 +18191,7 @@ Q555925,initial
 Q5559913,initial
 Q55600093,initial
 Q55604297,initial
+Q55605259,text_alias
 Q55608452,initial
 Q55610616,stratified_title
 Q55611005,stratified_title
@@ -17432,6 +18212,7 @@ Q55640552,stratified_title
 Q5564095,population_title
 Q5564119,initial
 Q55641253,alternative:Q16802091
+Q55642458,text_alias
 Q55643,initial
 Q55644267,stratified_title
 Q5564618,initial
@@ -17445,6 +18226,7 @@ Q5566283,population_title
 Q5566933,population_title
 Q5567599,initial
 Q5567899,population_title
+Q5568028,text_alias
 Q5568460,alternative:Q1038103
 Q5568775,population_title
 Q55688692,initial
@@ -17497,6 +18279,7 @@ Q5592942,population_title
 Q5593014,population_title
 Q5593149,initial
 Q5593265,population_title
+Q55933403,text_alias
 Q5593620,population_title
 Q5593623,population_title
 Q559382,initial
@@ -17537,12 +18320,14 @@ Q5607692,variant_title
 Q560829,initial
 Q560844,initial
 Q5608525,initial
+Q5609334,text_alias
 Q561068,population_related
 Q5610867,population_title
 Q5611097,population_title
 Q5611142,stratified_title
 Q5611147,stratified_title
 Q5611688,stratified_title
+Q5612030,text_alias
 Q561300,initial
 Q5613406,initial
 Q561384,population_title
@@ -17573,9 +18358,11 @@ Q56223900,stratified_title
 Q56225600,population_title
 Q56227031,population_title
 Q5622841,variant_title
+Q56229867,text_alias
 Q5623678,population_title
 Q5623746,population_title
 Q5623985,initial
+Q56242327,text_alias
 Q56243842,population_title
 Q56244954,initial
 Q56245720,variant_title
@@ -17632,6 +18419,7 @@ Q56427885,population_title
 Q56434240,stratified_title
 Q56436310,stratified_title
 Q564380,initial
+Q56440573,text_alias
 Q564491,population_title
 Q564494,population_title
 Q5645179,alternative:Q116037013
@@ -17657,6 +18445,7 @@ Q5648738,initial
 Q5648835,population_title
 Q5649071,initial
 Q5649413,stratified_title
+Q564971,text_alias
 Q5651140,initial
 Q56513,alternative:Q249598
 Q565203,initial
@@ -17719,6 +18508,7 @@ Q568226,stratified_title
 Q56826567,population_title
 Q568314,alternative:Q228975
 Q5684026,initial
+Q5685,text_alias
 Q56850065,initial
 Q56850370,stratified_title
 Q5685475,alternative:Q402453
@@ -17740,6 +18530,8 @@ Q5699045,population_title
 Q569913,initial
 Q569963,variant_title
 Q5700871,population_title
+Q57011127,text_alias
+Q5701247,text_alias
 Q5702231,initial
 Q5702843,initial
 Q570379,initial
@@ -17767,6 +18559,7 @@ Q5716678,initial
 Q5716684,linked
 Q571712,initial
 Q571783,initial
+Q57187934,text_alias
 Q5720812,initial
 Q572221,initial
 Q5723082,stratified_title
@@ -17783,6 +18576,8 @@ Q573164,population_title
 Q57320884,initial
 Q5732247,initial
 Q5732713,population_title
+Q573319,text_alias
+Q573323,text_alias
 Q57339488,initial
 Q573405,initial
 Q573471,population_title
@@ -17879,6 +18674,7 @@ Q57830,population_title
 Q578443,initial
 Q578459,initial
 Q578479,initial
+Q578491,text_alias
 Q5785,initial
 Q578549,population_title
 Q578703,population_title
@@ -17898,6 +18694,7 @@ Q5799463,population_title
 Q579968,initial
 Q579982,initial
 Q579989,population_title
+Q580032,text_alias
 Q580108,initial
 Q58011167,initial
 Q58016743,initial
@@ -17922,6 +18719,7 @@ Q58215,variant_alias
 Q582416,population_title
 Q582476,initial
 Q582485,population_title
+Q58254509,text_alias
 Q5826,initial
 Q5828420,variant_title
 Q582862,initial
@@ -17944,6 +18742,7 @@ Q58411226,initial
 Q58411420,initial
 Q584189,initial
 Q58419116,initial
+Q58425895,text_alias
 Q58432485,variant_alias
 Q5844140,population_title
 Q584520,population_title
@@ -17964,6 +18763,7 @@ Q585600,initial
 Q586,initial
 Q5861486,population_title
 Q5865974,variant_alias
+Q5867192,text_alias
 Q586722,initial
 Q58680,variant_title
 Q5869150,population_alias
@@ -18027,6 +18827,7 @@ Q591230,population_title
 Q5913716,initial
 Q59139,population_title
 Q59140437,stratified_title
+Q5915308,text_alias
 Q591640,initial
 Q591748,initial
 Q591791,alternative:Q412390
@@ -18037,6 +18838,7 @@ Q59240470,population_title
 Q5924395,population_title
 Q592491,variant_title
 Q592524,population_title
+Q592747,text_alias
 Q592973,initial
 Q5930,initial
 Q59304470,population_title
@@ -18049,6 +18851,8 @@ Q59351553,initial
 Q59360145,initial
 Q5936445,population_title
 Q59365764,variant_alias
+Q5936935,text_alias
+Q5936944,text_alias
 Q593759,stratified_title
 Q59387132,population_title
 Q5941096,initial
@@ -18067,6 +18871,7 @@ Q595326,population_title
 Q5953625,stratified_title
 Q5954364,initial
 Q595460,initial
+Q59557783,text_alias
 Q595734,variant_title
 Q595737,initial
 Q59574383,population_title
@@ -18083,6 +18888,7 @@ Q59661072,variant_alias
 Q5966353,variant_title
 Q59664,stratified_title
 Q596688,population_title
+Q59669977,text_alias
 Q5967375,variant_title
 Q5967465,initial
 Q5967913,variant_title
@@ -18092,10 +18898,12 @@ Q596830,initial
 Q5968697,initial
 Q5969742,initial
 Q597,initial
+Q5970740,text_alias
 Q5971195,stratified_title
 Q5971534,initial
 Q5972046,initial
 Q597230,population_title
+Q597236,text_alias
 Q597246,alternative:Q349935
 Q59725593,initial
 Q59725673,initial
@@ -18157,6 +18965,8 @@ Q599999,initial
 Q60,initial
 Q600080,population_title
 Q600273,variant_title
+Q6002760,text_alias
+Q600301,text_alias
 Q60039,initial
 Q6004589,initial
 Q60048440,stratified_title
@@ -18166,6 +18976,7 @@ Q6005919,population_title
 Q600669,initial
 Q600738,initial
 Q60076556,initial
+Q600805,text_alias
 Q60082433,stratified_alias
 Q6009375,stratified_title
 Q6009523,initial
@@ -18217,8 +19028,10 @@ Q6039389,population_title
 Q6040210,population_title
 Q6040666,population_title
 Q60410018,population_title
+Q60417193,text_alias
 Q6043873,stratified_title
 Q60449122,initial
+Q604696,text_alias
 Q6047990,population_title
 Q604844,initial
 Q604851,population_title
@@ -18311,6 +19124,7 @@ Q60775261,population_title
 Q6077569,stratified_title
 Q60775727,population_title
 Q60776623,initial
+Q60788513,text_alias
 Q60791455,population_title
 Q6079485,initial
 Q60794926,variant_title
@@ -18407,6 +19221,7 @@ Q6115145,population_title
 Q6115240,population_title
 Q6116085,population_title
 Q6116108,population_title
+Q6116442,text_alias
 Q6118117,stratified_title
 Q61185466,initial
 Q6118817,initial
@@ -18458,7 +19273,9 @@ Q6147310,initial
 Q6147978,population_title
 Q6148631,population_title
 Q6148923,initial
+Q6148929,text_alias
 Q6149058,stratified_title
+Q6149474,text_alias
 Q6149532,initial
 Q615027,population_title
 Q6150518,population_title
@@ -18471,10 +19288,14 @@ Q61543847,alternative:Q99838759
 Q6154531,initial
 Q615494,population_title
 Q615544,initial
+Q6155782,text_alias
 Q61558400,population_alias
 Q615603,alternative:Q10858025
+Q6156186,text_alias
 Q61563784,population_title
 Q615638,stratified_title
+Q61588168,text_alias
+Q615998,text_alias
 Q61609611,variant_alias
 Q616107,population_title
 Q6161132,initial
@@ -18482,6 +19303,7 @@ Q6161294,initial
 Q616136,stratified_title
 Q6162069,population_title
 Q6162149,population_title
+Q6162151,text_alias
 Q6162178,population_title
 Q6162199,initial
 Q6162219,initial
@@ -18496,8 +19318,10 @@ Q6165554,initial
 Q616633,population_title
 Q6166414,alternative:Q402621
 Q616645,stratified_title
+Q6166662,text_alias
 Q6166766,population_title
 Q6167419,initial
+Q6168369,text_alias
 Q616960,initial
 Q6169693,population_title
 Q616971,initial
@@ -18520,6 +19344,7 @@ Q61740435,initial
 Q61740820,population_title
 Q61740835,population_title
 Q617433,variant_link
+Q61744692,text_alias
 Q6174745,population_title
 Q6176270,population_title
 Q6178265,variant_title
@@ -18541,6 +19366,7 @@ Q6188826,stratified_title
 Q6188960,population_title
 Q61891813,initial
 Q61897552,initial
+Q61920078,text_alias
 Q6194366,population_title
 Q61951927,population_title
 Q6195794,population_title
@@ -18584,6 +19410,7 @@ Q62084017,initial
 Q6208438,population_title
 Q62085693,initial
 Q62085744,population_title
+Q62086748,text_alias
 Q62098205,initial
 Q62102795,stratified_alias
 Q6210751,stratified_title
@@ -18609,6 +19436,8 @@ Q6216696,stratified_title
 Q6217561,population_title
 Q621924,population_title
 Q6219379,population_title
+Q621940,text_alias
+Q622013,text_alias
 Q62207,initial
 Q6221,initial
 Q622137,initial
@@ -18690,6 +19519,7 @@ Q6266625,population_title
 Q6267098,stratified_title
 Q6267153,initial
 Q626909,initial
+Q627039,text_alias
 Q62708218,variant_alias
 Q6270918,initial
 Q6271264,variant_title
@@ -18701,6 +19531,7 @@ Q6274,initial
 Q6274959,variant_title
 Q6275436,initial
 Q627627,alternative:Q3274929
+Q62764975,text_alias
 Q6277965,stratified_title
 Q627827,variant_alias
 Q6278727,initial
@@ -18735,6 +19566,7 @@ Q6297352,population_title
 Q6298203,population_title
 Q6298851,population_title
 Q629951,initial
+Q63011220,text_alias
 Q630345,initial
 Q6303669,initial
 Q6304,population_title
@@ -18749,8 +19581,11 @@ Q6308215,population_title
 Q63086179,population_title
 Q6308768,initial
 Q63093267,population_title
+Q63101160,text_alias
 Q631066,initial
 Q6311165,initial
+Q6312065,text_alias
+Q6312099,text_alias
 Q6312543,population_title
 Q6313058,stratified_title
 Q63136858,stratified_title
@@ -18800,6 +19635,7 @@ Q634487,initial
 Q6345239,initial
 Q6345295,initial
 Q6345953,variant_title
+Q6346,text_alias
 Q634743,population_title
 Q63479774,alternative:Q248004
 Q6349033,initial
@@ -18825,8 +19661,10 @@ Q636120,population_title
 Q636178,initial
 Q6361841,alternative:Q15987059
 Q6361846,initial
+Q63639179,text_alias
 Q636419,population_title
 Q636440,population_title
+Q63666410,text_alias
 Q63677,initial
 Q63680149,population_alias
 Q63680153,population_alias
@@ -18853,6 +19691,8 @@ Q6375611,initial
 Q6375740,population_title
 Q6375824,population_title
 Q637601,initial
+Q63762699,text_alias
+Q63765754,text_alias
 Q6377133,population_title
 Q6377588,variant_title
 Q6377616,population_title
@@ -18880,6 +19720,7 @@ Q6385247,population_title
 Q63859758,initial
 Q6386044,population_title
 Q6386093,initial
+Q63861520,text_alias
 Q6386229,population_title
 Q6386741,initial
 Q6386742,population_title
@@ -18890,7 +19731,10 @@ Q6387928,population_title
 Q6388,initial
 Q6388086,population_title
 Q6388357,population_title
+Q63883936,text_alias
+Q6388534,text_alias
 Q6388643,population_title
+Q63887275,text_alias
 Q63888086,stratified_alias
 Q63888558,stratified_alias
 Q6389108,population_title
@@ -18903,6 +19747,7 @@ Q6391160,initial
 Q63912,population_title
 Q6391202,initial
 Q6391218,stratified_title
+Q639129,text_alias
 Q6391912,initial
 Q63929302,alternative:Q6384306
 Q6393019,population_title
@@ -18913,8 +19758,10 @@ Q639408,alternative:Q189009
 Q6394440,alternative:Q287606
 Q639452,population_title
 Q63946,variant_title
+Q639482,text_alias
 Q63952888,linked
 Q639584,stratified_title
+Q63958795,text_alias
 Q6395892,initial
 Q6396023,population_title
 Q6396195,variant_title
@@ -18927,12 +19774,14 @@ Q6397598,variant_title
 Q639839,population_title
 Q639912,population_title
 Q63991768,initial
+Q63993993,text_alias
 Q63998,initial
 Q64,initial
 Q64009136,population_title
 Q64009307,initial
 Q64010107,population_title
 Q64011269,initial
+Q64020997,text_alias
 Q64024661,stratified_title
 Q6402700,initial
 Q64030703,population_title
@@ -18961,6 +19810,7 @@ Q64116,initial
 Q641226,initial
 Q641362,population_title
 Q6413873,population_title
+Q64143938,text_alias
 Q641479,population_title
 Q6415268,stratified_title
 Q64162670,initial
@@ -18989,6 +19839,7 @@ Q6434461,population_title
 Q6435642,population_title
 Q6437180,population_title
 Q64374294,population_title
+Q643747,text_alias
 Q643894,population_title
 Q643942,alternative:Q1180334
 Q644041,variant_title
@@ -19005,6 +19856,8 @@ Q644687,linked
 Q6447350,population_title
 Q6447396,population_title
 Q6448601,population_title
+Q64506311,text_alias
+Q645072,text_alias
 Q6451038,population_title
 Q6451468,population_title
 Q6451470,population_title
@@ -19016,6 +19869,7 @@ Q6452715,alternative:Q224013
 Q6452765,population_title
 Q6453261,initial
 Q64539,initial
+Q645405,text_alias
 Q6455444,initial
 Q6456214,alternative:Q1037944
 Q645623,initial
@@ -19023,12 +19877,14 @@ Q6456254,initial
 Q64569221,initial
 Q6457130,initial
 Q645771,initial
+Q6457972,text_alias
 Q645928,variant_link
 Q646122,population_title
 Q646204,population_title
 Q6462520,initial
 Q646254,population_title
 Q64626529,initial
+Q64630651,text_alias
 Q6463711,initial
 Q646393,initial
 Q6465,population_related
@@ -19040,6 +19896,7 @@ Q64666096,initial
 Q646724,initial
 Q6467526,population_title
 Q64680861,initial
+Q64685307,text_alias
 Q646980,initial
 Q647001,initial
 Q647103,population_title
@@ -19051,6 +19908,7 @@ Q64738587,initial
 Q64747276,population_title
 Q64748209,population_title
 Q64748223,variant_title
+Q64753604,text_alias
 Q64767969,population_title
 Q64768024,initial
 Q64768030,initial
@@ -19084,12 +19942,16 @@ Q6484487,initial
 Q64845,population_alias
 Q64846334,stratified_title
 Q6484878,initial
+Q64849029,text_alias
+Q64860573,text_alias
+Q64860678,text_alias
 Q648640,population_title
 Q64869881,initial
 Q6487509,initial
 Q64875338,population_title
 Q64875610,initial
 Q64877729,population_title
+Q64877962,text_alias
 Q6487881,population_alias
 Q6488120,population_title
 Q648864,variant_title
@@ -19105,21 +19967,28 @@ Q6493,initial
 Q6494585,population_title
 Q6495450,population_title
 Q64955287,variant_alias
+Q64955602,text_alias
 Q649558,population_title
+Q64956030,text_alias
+Q64956468,text_alias
+Q64959609,text_alias
 Q6496130,initial
 Q6498225,population_title
 Q649838,variant_title
 Q649846,initial
 Q6498972,variant_title
 Q649898,initial
+Q64995863,text_alias
 Q65,stratified_title
 Q65006957,initial
 Q65006963,initial
 Q6501077,initial
 Q65017055,initial
+Q650236,text_alias
 Q6502565,alternative:Q1127078
 Q65030449,initial
 Q65031023,population_title
+Q65034919,text_alias
 Q650375,variant_title
 Q6504085,initial
 Q650423,initial
@@ -19135,6 +20004,7 @@ Q65056901,population_title
 Q65058223,initial
 Q65059907,population_title
 Q65060966,stratified_title
+Q65062102,text_alias
 Q650638,stratified_title
 Q6506437,initial
 Q65065688,stratified_title
@@ -19149,6 +20019,7 @@ Q65069985,population_title
 Q65074461,initial
 Q65074462,initial
 Q65074470,initial
+Q65075579,text_alias
 Q65077813,initial
 Q65080869,population_title
 Q65081383,stratified_title
@@ -19187,6 +20058,8 @@ Q6516988,variant_alias
 Q651708,initial
 Q6517434,stratified_title
 Q6517874,initial
+Q6519163,text_alias
+Q6519167,text_alias
 Q65194528,initial
 Q6519578,initial
 Q6519678,population_title
@@ -19232,13 +20105,16 @@ Q65379,initial
 Q65380,population_title
 Q653858,variant_title
 Q653884,linked
+Q653916,text_alias
 Q653921,population_title
 Q653953,population_title
 Q653965,stratified_title
 Q6539711,population_title
 Q6539830,initial
+Q65398653,text_alias
 Q654023,initial
 Q6540612,initial
+Q6540628,text_alias
 Q654128,initial
 Q654299,initial
 Q654444,population_title
@@ -19250,6 +20126,7 @@ Q6548973,population_title
 Q654921,stratified_title
 Q654958,population_title
 Q655020,variant_alias
+Q655027,text_alias
 Q65509190,stratified_alias
 Q655151,initial
 Q6551561,initial
@@ -19272,6 +20149,7 @@ Q65589340,linked
 Q6559018,alternative:Q403384
 Q656,initial
 Q656014,initial
+Q656134,text_alias
 Q656434,initial
 Q656438,stratified_title
 Q65657819,population_title
@@ -19313,6 +20191,7 @@ Q65932,population_title
 Q65935884,initial
 Q659400,population_title
 Q659417,initial
+Q65946907,text_alias
 Q65951615,population_title
 Q65953165,stratified_title
 Q65953652,initial
@@ -19359,6 +20238,7 @@ Q6625963,linked
 Q66264047,alternative:Q366909
 Q662809,initial
 Q662851,variant_alias
+Q66287877,text_alias
 Q663,stratified_title
 Q663106,variant_link
 Q66312133,initial
@@ -19370,6 +20250,7 @@ Q6633329,stratified_alias
 Q663529,initial
 Q663764,stratified_title
 Q664,initial
+Q664047,text_alias
 Q66428065,population_title
 Q6643770,stratified_title
 Q6644807,stratified_title
@@ -19412,6 +20293,7 @@ Q66685214,population_title
 Q666937,initial
 Q666969,stratified_title
 Q667,initial
+Q6670068,text_alias
 Q6670236,initial
 Q6670290,variant_title
 Q66707693,population_title
@@ -19427,6 +20309,7 @@ Q667399,initial
 Q6674110,population_title
 Q667509,population_related
 Q667571,population_title
+Q66759189,text_alias
 Q6676790,initial
 Q667891,population_title
 Q66789245,population_title
@@ -19480,6 +20363,7 @@ Q6707674,initial
 Q6708303,population_title
 Q67087482,initial
 Q670897,initial
+Q67090431,text_alias
 Q6712747,population_title
 Q6712776,population_title
 Q6712809,initial
@@ -19496,6 +20380,7 @@ Q6722317,initial
 Q672248,initial
 Q6722706,initial
 Q67228,population_title
+Q6722858,text_alias
 Q6723484,population_title
 Q672356,population_title
 Q6724316,population_title
@@ -19509,6 +20394,7 @@ Q672855,population_title
 Q6729929,initial
 Q6730925,population_title
 Q6731058,initial
+Q673110,text_alias
 Q67317221,variant_alias
 Q673198,stratified_title
 Q6732688,initial
@@ -19547,6 +20433,7 @@ Q6753139,stratified_alias
 Q6753146,stratified_title
 Q675405,initial
 Q67544956,initial
+Q6756784,text_alias
 Q6757110,population_title
 Q6758255,initial
 Q6758299,initial
@@ -19562,6 +20449,7 @@ Q6761939,initial
 Q676209,initial
 Q6762177,initial
 Q6762610,stratified_title
+Q676281,text_alias
 Q676371,stratified_title
 Q6763795,population_title
 Q6764710,initial
@@ -19575,6 +20463,7 @@ Q6766947,initial
 Q6767411,initial
 Q6767415,initial
 Q676755,variant_title
+Q67676852,text_alias
 Q67679572,initial
 Q6768031,initial
 Q6768228,variant_title
@@ -19631,6 +20520,7 @@ Q6786979,initial
 Q6787190,initial
 Q6787303,initial
 Q6788349,population_title
+Q6788358,text_alias
 Q6788382,initial
 Q678858,initial
 Q6788595,variant_title
@@ -19656,6 +20546,8 @@ Q6795179,initial
 Q679526,initial
 Q6795593,population_title
 Q679607,population_title
+Q6796341,text_alias
+Q6796347,text_alias
 Q679638,population_title
 Q6796459,initial
 Q6796831,population_title
@@ -19701,6 +20593,7 @@ Q6820238,initial
 Q6820978,initial
 Q6821152,initial
 Q682458,initial
+Q6824721,text_alias
 Q6824822,population_title
 Q682494,stratified_title
 Q6825182,initial
@@ -19777,6 +20670,7 @@ Q686578,alternative:Q1081952
 Q6866695,variant_title
 Q6868082,initial
 Q68681202,population_title
+Q686861,text_alias
 Q68690691,initial
 Q6869426,initial
 Q68712557,initial
@@ -19837,21 +20731,66 @@ Q6917191,stratified_title
 Q6917462,initial
 Q6917549,population_title
 Q6918837,stratified_title
+Q69194952,text_alias
 Q692009,population_title
 Q692104,population_title
+Q69220035,text_alias
+Q69225210,text_alias
 Q6923652,population_title
+Q69238882,text_alias
 Q692402,population_title
 Q692417,stratified_title
+Q69255344,text_alias
+Q69261651,text_alias
+Q69261817,text_alias
 Q6926441,population_title
+Q69264946,text_alias
 Q6927,initial
 Q6927123,initial
 Q6927652,population_title
+Q69278241,text_alias
+Q69279360,text_alias
+Q69279891,text_alias
+Q69281422,text_alias
+Q69281429,text_alias
+Q69281967,text_alias
+Q69281969,text_alias
+Q69282488,text_alias
+Q69282966,text_alias
+Q69282972,text_alias
 Q692832,initial
+Q69283984,text_alias
+Q69284006,text_alias
+Q69284535,text_alias
 Q6928472,stratified_title
+Q69285599,text_alias
+Q69285634,text_alias
+Q69286129,text_alias
+Q69286142,text_alias
+Q69286627,text_alias
+Q69286639,text_alias
+Q69287145,text_alias
+Q69287655,text_alias
 Q6928805,initial
+Q69288173,text_alias
 Q6928827,initial
+Q69288680,text_alias
+Q69288692,text_alias
+Q69289735,text_alias
+Q69290987,text_alias
 Q6929103,initial
+Q69291403,text_alias
+Q69293537,text_alias
+Q69294095,text_alias
+Q69294745,text_alias
+Q69295144,text_alias
+Q69296014,text_alias
+Q69296813,text_alias
+Q69296942,text_alias
+Q69297786,text_alias
+Q69298860,text_alias
 Q69304863,stratified_title
+Q69304942,text_alias
 Q69305228,stratified_title
 Q69305391,stratified_title
 Q69305815,initial
@@ -19864,6 +20803,7 @@ Q6935255,initial
 Q6935286,population_title
 Q6935321,initial
 Q6936474,stratified_title
+Q693661,text_alias
 Q69370,population_title
 Q693794,stratified_title
 Q6938,variant_alias
@@ -19888,6 +20828,8 @@ Q694589,population_related
 Q6946216,population_title
 Q6946312,initial
 Q6946600,population_title
+Q6946687,text_alias
+Q6946688,text_alias
 Q69469925,variant_alias
 Q694877,population_title
 Q6949,population_title
@@ -19953,6 +20895,7 @@ Q6991223,population_title
 Q6991423,population_title
 Q69916664,initial
 Q699246,alternative:Q1271252
+Q69925482,text_alias
 Q6994327,stratified_title
 Q6995918,initial
 Q699612,alternative:Q295116
@@ -20050,12 +20993,15 @@ Q70598,population_title
 Q705995,stratified_title
 Q70602,population_title
 Q70602847,population_alias
+Q7060381,text_alias
+Q7060383,text_alias
 Q7061,initial
 Q7062038,initial
 Q7062242,initial
 Q7062902,population_title
 Q706293,stratified_title
 Q7063,initial
+Q70631345,text_alias
 Q706333,stratified_title
 Q7063664,initial
 Q706372,initial
@@ -20078,6 +21024,8 @@ Q707336,stratified_title
 Q7074767,alternative:Q1476820
 Q707484,population_title
 Q7076805,initial
+Q7076905,text_alias
+Q7076943,text_alias
 Q7076964,initial
 Q707813,linked
 Q707826,initial
@@ -20101,9 +21049,11 @@ Q7083802,population_title
 Q708472,initial
 Q708474,population_title
 Q7084982,population_title
+Q7085231,text_alias
 Q7085276,population_title
 Q7085896,variant_alias
 Q7085897,variant_alias
+Q708772,text_alias
 Q7087936,variant_title
 Q7088396,population_title
 Q709,population_title
@@ -20139,6 +21089,7 @@ Q711,initial
 Q7112014,initial
 Q7113342,initial
 Q7114151,initial
+Q711428,text_alias
 Q7114795,initial
 Q7115423,population_title
 Q71171,initial
@@ -20170,6 +21121,7 @@ Q713009,population_title
 Q7130343,population_alias
 Q7130466,initial
 Q7130724,population_title
+Q7131201,text_alias
 Q71316926,initial
 Q7131926,initial
 Q7132636,stratified_title
@@ -20218,6 +21170,7 @@ Q715333,population_title
 Q7153378,population_title
 Q715377,variant_title
 Q7154704,initial
+Q7155,text_alias
 Q7155022,population_title
 Q715523,initial
 Q7155393,initial
@@ -20302,6 +21255,7 @@ Q7183476,variant_title
 Q7183818,initial
 Q718394,variant_alias
 Q7183994,variant_title
+Q71846830,text_alias
 Q718487,population_title
 Q7185828,population_title
 Q7187,population_related
@@ -20359,8 +21313,10 @@ Q7222702,stratified_title
 Q722352,population_title
 Q722458,stratified_title
 Q722498,alternative:Q1241906
+Q72255000,text_alias
 Q7225779,population_title
 Q72259,initial
+Q7228420,text_alias
 Q7228828,population_title
 Q72291,stratified_title
 Q7229790,population_title
@@ -20455,6 +21411,7 @@ Q7270052,stratified_title
 Q7270053,stratified_title
 Q727093,linked
 Q727285,population_title
+Q7273396,text_alias
 Q7273485,initial
 Q7274704,initial
 Q7275,alternative:Q12251220
@@ -20467,6 +21424,7 @@ Q72778,initial
 Q7278,linked
 Q727810,stratified_title
 Q727918,stratified_title
+Q727928,text_alias
 Q7279457,population_title
 Q7280155,population_title
 Q728115,population_title
@@ -20551,6 +21509,7 @@ Q7306120,stratified_title
 Q730633,population_title
 Q7307777,variant_title
 Q7307945,initial
+Q73085092,text_alias
 Q7308591,population_title
 Q730892,stratified_title
 Q730907,population_title
@@ -20728,6 +21687,7 @@ Q7374790,population_title
 Q7375,population_title
 Q737547,initial
 Q73763554,population_title
+Q73767382,text_alias
 Q7377514,variant_title
 Q7377559,initial
 Q7377915,initial
@@ -20801,6 +21761,7 @@ Q74038155,population_alias
 Q7403867,population_title
 Q7405175,initial
 Q7405698,initial
+Q74064268,text_alias
 Q7407,initial
 Q7407158,population_title
 Q7407602,initial
@@ -20902,6 +21863,7 @@ Q7448268,population_title
 Q7448481,initial
 Q7449155,population_title
 Q7450303,population_title
+Q7452137,text_alias
 Q7453345,stratified_title
 Q7453350,population_title
 Q7454313,initial
@@ -20975,6 +21937,7 @@ Q7499502,stratified_title
 Q750,initial
 Q7501435,initial
 Q7502188,population_title
+Q750262,text_alias
 Q7503063,initial
 Q750407,stratified_title
 Q75044210,initial
@@ -20992,6 +21955,7 @@ Q75135095,initial
 Q75140936,population_title
 Q7514376,initial
 Q7514514,stratified_title
+Q751564,text_alias
 Q7515877,initial
 Q7516348,population_title
 Q7516504,initial
@@ -21018,6 +21982,7 @@ Q75256320,alternative:Q57320884
 Q75259505,alternative:Q57320884
 Q75267608,alternative:Q1128586
 Q75275618,alternative:Q16784546
+Q75279496,text_alias
 Q752898,initial
 Q75308418,initial
 Q7531,initial
@@ -21034,6 +21999,7 @@ Q753647,initial
 Q753713,stratified_title
 Q7538723,initial
 Q753905,population_title
+Q753950,text_alias
 Q7539730,alternative:Q15947410
 Q7539867,stratified_title
 Q754,initial
@@ -21051,6 +22017,7 @@ Q7546377,initial
 Q75478,variant_link
 Q75479444,alternative:Q1677043
 Q7548740,initial
+Q75490657,text_alias
 Q7550,initial
 Q755006,initial
 Q755045,population_title
@@ -21088,13 +22055,17 @@ Q7566224,population_title
 Q7566303,population_title
 Q7567315,initial
 Q7568603,population_alias
+Q7569485,text_alias
+Q7569488,text_alias
 Q757110,stratified_title
 Q7571402,population_title
 Q7573131,variant_alias
 Q757318,initial
 Q7573860,initial
+Q757447,text_alias
 Q7574790,initial
 Q7576962,population_title
+Q7578876,text_alias
 Q7579896,population_alias
 Q758118,population_title
 Q7581969,population_title
@@ -21117,6 +22088,7 @@ Q759420,stratified_title
 Q7596077,population_title
 Q7596208,population_title
 Q7596486,stratified_title
+Q75966367,text_alias
 Q7597627,initial
 Q7598173,stratified_alias
 Q7598367,population_title
@@ -21134,6 +22106,7 @@ Q7602084,initial
 Q7602473,alternative:Q257117
 Q760398,initial
 Q760413,initial
+Q76043417,text_alias
 Q7604509,stratified_title
 Q7604526,population_title
 Q7604707,variant_alias
@@ -21141,6 +22114,9 @@ Q7604848,variant_alias
 Q760623,initial
 Q7606556,stratified_title
 Q760675,population_title
+Q760677,text_alias
+Q760772,text_alias
+Q760797,text_alias
 Q7608521,initial
 Q7609,population_title
 Q7609282,stratified_title
@@ -21149,12 +22125,15 @@ Q7609616,alternative:Q1211911
 Q7609830,variant_title
 Q761,initial
 Q7610060,population_title
+Q7610061,text_alias
+Q7610065,text_alias
 Q7610656,variant_title
 Q7610791,variant_title
 Q7611027,initial
 Q7611244,population_title
 Q7611840,population_title
 Q7612131,stratified_title
+Q76121512,text_alias
 Q7612245,population_title
 Q7612264,initial
 Q7612478,population_title
@@ -21165,6 +22144,7 @@ Q7613460,initial
 Q7613507,variant_alias
 Q7613508,variant_alias
 Q7613709,initial
+Q761402,text_alias
 Q761485,population_title
 Q7615031,population_title
 Q7615763,initial
@@ -21201,6 +22181,7 @@ Q7633853,variant_title
 Q7634090,initial
 Q7634290,initial
 Q7635757,initial
+Q76361943,text_alias
 Q76364503,alternative:Q4766425
 Q7636729,variant_title
 Q7637147,population_title
@@ -21236,6 +22217,7 @@ Q7658,initial
 Q7658450,variant_alias
 Q7658453,variant_alias
 Q7658668,initial
+Q7658867,text_alias
 Q765921,initial
 Q7659459,initial
 Q766,initial
@@ -21309,6 +22291,7 @@ Q7692971,initial
 Q7693531,population_title
 Q769389,population_title
 Q769712,initial
+Q769716,text_alias
 Q7697410,stratified_title
 Q77,linked
 Q77002510,alternative:Q16882935
@@ -21369,6 +22352,7 @@ Q772630,initial
 Q772633,population_title
 Q772682,initial
 Q7726988,population_title
+Q7726989,text_alias
 Q7727976,stratified_title
 Q7727977,stratified_title
 Q7729248,initial
@@ -21383,6 +22367,7 @@ Q7733036,population_title
 Q7733119,population_title
 Q773325,population_title
 Q7733941,stratified_title
+Q77343,text_alias
 Q7734468,initial
 Q7735,linked
 Q7735365,population_title
@@ -21444,6 +22429,7 @@ Q776556,initial
 Q7765664,initial
 Q77659264,initial
 Q7766129,initial
+Q776740,text_alias
 Q7767804,initial
 Q7767823,initial
 Q7768953,population_title
@@ -21488,6 +22474,7 @@ Q7795648,initial
 Q7796018,initial
 Q7796035,initial
 Q77963524,initial
+Q779654,text_alias
 Q7797846,stratified_title
 Q7797999,initial
 Q779973,initial
@@ -21502,6 +22489,7 @@ Q7803013,stratified_title
 Q7803862,initial
 Q7804342,initial
 Q780442,population_title
+Q780539,text_alias
 Q7805604,population_title
 Q7806827,initial
 Q7807348,population_title
@@ -21640,6 +22628,7 @@ Q786141,population_title
 Q7862392,population_title
 Q7863265,alternative:Q1329835
 Q7863266,alternative:Q1329835
+Q7864963,text_alias
 Q7865540,initial
 Q7865891,population_title
 Q7865896,variant_alias
@@ -21757,6 +22746,7 @@ Q7930946,population_title
 Q7930989,linked
 Q7931535,initial
 Q7931546,population_title
+Q793241,text_alias
 Q7932547,population_title
 Q793283,stratified_title
 Q7934013,population_title
@@ -21788,6 +22778,7 @@ Q7950559,population_title
 Q7950562,population_title
 Q7950732,population_title
 Q7951385,population_title
+Q7951978,text_alias
 Q795276,variant_title
 Q79529,variant_alias
 Q795330,initial
@@ -21956,6 +22947,7 @@ Q7973703,population_title
 Q797423,population_title
 Q7974689,initial
 Q7974832,population_title
+Q7974835,text_alias
 Q79750,population_title
 Q7975052,stratified_title
 Q7975884,initial
@@ -21971,6 +22963,7 @@ Q7977851,initial
 Q79778526,population_title
 Q7977963,population_title
 Q797839,initial
+Q7978757,text_alias
 Q797902,initial
 Q7980702,initial
 Q79815,variant_alias
@@ -22039,6 +23032,7 @@ Q8008983,population_title
 Q8009939,initial
 Q801,initial
 Q8010075,alternative:Q1128572
+Q80101804,text_alias
 Q8010690,variant_title
 Q8010703,initial
 Q8010717,population_title
@@ -22046,6 +23040,7 @@ Q80122004,variant_alias
 Q8012206,population_title
 Q8013092,initial
 Q8013344,initial
+Q801347,text_alias
 Q8015979,stratified_title
 Q8016,initial
 Q8016237,variant_title
@@ -22075,6 +23070,7 @@ Q8030894,stratified_title
 Q8031518,population_title
 Q8031616,population_title
 Q80322391,population_title
+Q80329696,text_alias
 Q8033680,initial
 Q8035395,population_title
 Q8035640,population_title
@@ -22117,6 +23113,8 @@ Q8057851,population_title
 Q8057853,population_title
 Q8057864,population_title
 Q8058869,population_title
+Q8058871,text_alias
+Q8058873,text_alias
 Q8058874,stratified_title
 Q805933,population_title
 Q8059804,stratified_title
@@ -22141,6 +23139,7 @@ Q80728,initial
 Q8073176,initial
 Q8073526,population_title
 Q8074317,initial
+Q8076518,text_alias
 Q8077937,population_title
 Q808,population_title
 Q80817,stratified_title
@@ -22154,6 +23153,7 @@ Q80861667,stratified_title
 Q808967,variant_link
 Q809,variant_alias
 Q809061,variant_alias
+Q809114,text_alias
 Q809128,initial
 Q80924,initial
 Q8093,stratified_title
@@ -22179,6 +23179,7 @@ Q81110,variant_alias
 Q811102,population_related
 Q8113084,population_title
 Q811510,population_title
+Q81152723,text_alias
 Q81160756,initial
 Q81165164,variant_alias
 Q811979,linked
@@ -22191,6 +23192,7 @@ Q813,population_title
 Q813152,initial
 Q81328,population_title
 Q813376,population_title
+Q813445,text_alias
 Q8138100,initial
 Q8138717,initial
 Q8139370,initial
@@ -22209,10 +23211,13 @@ Q815612,alternative:Q396128
 Q815688,population_title
 Q8157228,variant_alias
 Q815794,population_title
+Q815796,text_alias
+Q815797,text_alias
 Q815945,population_title
 Q816,initial
 Q81628260,population_title
 Q816291,initial
+Q816325,text_alias
 Q81637,initial
 Q816472,variant_title
 Q81650450,alternative:Q57320884
@@ -22251,6 +23256,7 @@ Q822174,initial
 Q822469,stratified_title
 Q82250,stratified_title
 Q822643,stratified_title
+Q822722,text_alias
 Q822778,initial
 Q822807,initial
 Q822881,initial
@@ -22271,10 +23277,12 @@ Q825946,initial
 Q8259725,initial
 Q826,linked
 Q8261,variant_link
+Q826177,text_alias
 Q82640,initial
 Q826477,stratified_title
 Q82655,population_title
 Q826561,alternative:Q218260
+Q826642,text_alias
 Q82670,initial
 Q826745,population_title
 Q826751,stratified_title
@@ -22284,6 +23292,7 @@ Q827047,initial
 Q82714,initial
 Q8273572,initial
 Q827379,stratified_title
+Q82754,text_alias
 Q827604,initial
 Q8277493,population_title
 Q82794,initial
@@ -22297,6 +23306,7 @@ Q82955,initial
 Q829669,initial
 Q829960,initial
 Q830280,population_title
+Q830285,text_alias
 Q830350,population_title
 Q830357,initial
 Q830594,population_title
@@ -22321,6 +23331,7 @@ Q83270,variant_link
 Q832745,initial
 Q83286,linked
 Q833,initial
+Q83302623,text_alias
 Q83303,initial
 Q833088,initial
 Q8331,initial
@@ -22346,6 +23357,7 @@ Q8354948,population_title
 Q8356,initial
 Q836,initial
 Q836013,initial
+Q83638629,text_alias
 Q83652326,initial
 Q83654704,population_alias
 Q83663,initial
@@ -22362,6 +23374,7 @@ Q837460,stratified_title
 Q837582,initial
 Q83760,initial
 Q837615,variant_alias
+Q83780840,text_alias
 Q837838,initial
 Q837922,initial
 Q83808444,population_title
@@ -22371,6 +23384,7 @@ Q838162,initial
 Q83827605,initial
 Q838330,variant_link
 Q838333,variant_link
+Q83835,text_alias
 Q838584,initial
 Q838762,population_title
 Q838791,population_title
@@ -22380,6 +23394,7 @@ Q839294,population_title
 Q83973479,population_title
 Q839805,population_title
 Q839831,population_title
+Q839834,text_alias
 Q839933,stratified_title
 Q84,initial
 Q840250,stratified_title
@@ -22439,6 +23454,7 @@ Q844993,stratified_title
 Q845056,population_title
 Q845141,stratified_title
 Q845722,initial
+Q845772,text_alias
 Q84587038,stratified_title
 Q84587630,population_title
 Q84594779,stratified_title
@@ -22483,6 +23499,7 @@ Q849944,population_title
 Q85,initial
 Q850394,stratified_title
 Q850412,variant_alias
+Q85050663,text_alias
 Q85060,population_title
 Q850837,initial
 Q850855,initial
@@ -22496,6 +23513,7 @@ Q8525325,population_title
 Q85260242,initial
 Q852673,population_title
 Q852684,population_title
+Q852753,text_alias
 Q852835,initial
 Q853286,variant_title
 Q853347,initial
@@ -22522,6 +23540,7 @@ Q85671618,population_title
 Q856887,variant_alias
 Q85719482,stratified_title
 Q85724002,alternative:Q242713
+Q85739324,text_alias
 Q85742145,population_title
 Q85744715,population_title
 Q85749808,population_title
@@ -22529,6 +23548,7 @@ Q85749914,initial
 Q85751777,stratified_title
 Q85752368,stratified_title
 Q85761472,population_title
+Q85763908,text_alias
 Q85767695,population_title
 Q857771,initial
 Q85779299,population_title
@@ -22557,6 +23577,7 @@ Q85876782,initial
 Q858778,population_title
 Q858810,variant_alias
 Q859113,population_title
+Q85912168,text_alias
 Q8592002,population_title
 Q859230,population_title
 Q85928017,population_alias
@@ -22668,6 +23689,7 @@ Q8719053,linked
 Q871941,initial
 Q872181,population_title
 Q872477,stratified_title
+Q87293829,text_alias
 Q872948,initial
 Q8731670,initial
 Q873376,initial
@@ -22683,6 +23705,7 @@ Q875108,initial
 Q8752,variant_alias
 Q875434,population_title
 Q87568,population_title
+Q87578604,text_alias
 Q875847,initial
 Q875964,stratified_title
 Q876301,stratified_title
@@ -22701,12 +23724,15 @@ Q878249,population_title
 Q8785,variant_alias
 Q8786,variant_alias
 Q87866217,population_title
+Q878759,text_alias
 Q8798,variant_alias
+Q88,text_alias
 Q8802,initial
 Q880581,initial
 Q880735,variant_title
 Q881,initial
 Q8810,population_title
+Q88118041,text_alias
 Q881375,variant_title
 Q881391,variant_alias
 Q881393,initial
@@ -22757,6 +23783,7 @@ Q889373,variant_alias
 Q889604,population_title
 Q889622,population_title
 Q890223,variant_alias
+Q89031921,text_alias
 Q890343,population_title
 Q89065265,variant_alias
 Q891,population_title
@@ -22770,10 +23797,13 @@ Q891679,stratified_title
 Q891723,linked
 Q891796,population_title
 Q891827,population_related
+Q89186467,text_alias
+Q89208277,text_alias
 Q892169,stratified_title
 Q892188,initial
 Q892999,population_alias
 Q8932,linked
+Q893594,text_alias
 Q8937989,variant_alias
 Q894,stratified_title
 Q89426292,initial
@@ -22801,7 +23831,10 @@ Q898857,population_title
 Q899147,initial
 Q899356,population_alias
 Q899746,initial
+Q89978576,text_alias
 Q90,initial
+Q90009563,text_alias
+Q90028308,text_alias
 Q9003025,population_title
 Q90038476,stratified_title
 Q9006057,initial
@@ -22870,6 +23903,10 @@ Q9083,variant_alias
 Q908436,initial
 Q908556,population_title
 Q908577,population_title
+Q9088583,text_alias
+Q9088586,text_alias
+Q9088590,text_alias
+Q9088591,text_alias
 Q909083,stratified_title
 Q909086,stratified_title
 Q9090984,initial
@@ -22897,6 +23934,7 @@ Q911837,variant_title
 Q911904,initial
 Q911928,population_title
 Q912,population_title
+Q91220263,text_alias
 Q912279,stratified_title
 Q912283,initial
 Q9124719,stratified_title
@@ -22921,14 +23959,18 @@ Q9150253,initial
 Q915031,alternative:Q1270770
 Q9151342,population_title
 Q915636,variant_title
+Q9157640,text_alias
 Q916,initial
 Q9164841,variant_alias
 Q9166,variant_alias
+Q91665648,text_alias
 Q91670345,initial
 Q9168,variant_alias
 Q9168155,initial
 Q9168864,variant_alias
+Q917211,text_alias
 Q917330,initial
+Q917396,text_alias
 Q9176,variant_alias
 Q9179196,initial
 Q918145,population_title
@@ -22950,6 +23992,7 @@ Q920124,initial
 Q920182,stratified_title
 Q920381,initial
 Q9203822,variant_alias
+Q92055502,text_alias
 Q920696,initial
 Q920715,initial
 Q920752,initial
@@ -22989,6 +24032,7 @@ Q924729,population_title
 Q924783,initial
 Q924791,stratified_title
 Q924934,initial
+Q92505212,text_alias
 Q9251,stratified_title
 Q9252,variant_alias
 Q925321,population_title
@@ -23006,12 +24050,15 @@ Q925935,stratified_title
 Q925940,initial
 Q925943,variant_title
 Q926,initial
+Q926191,text_alias
 Q926217,population_title
 Q926253,initial
 Q926316,initial
+Q92632886,text_alias
 Q926354,variant_alias
 Q926665,initial
 Q927245,population_title
+Q92747,text_alias
 Q927531,initial
 Q927541,population_title
 Q92767465,population_title
@@ -23038,9 +24085,11 @@ Q928366,population_title
 Q9283783,initial
 Q928405,alternative:Q1460033
 Q92841,initial
+Q9285073,text_alias
 Q9288,variant_alias
 Q928904,stratified_title
 Q928944,population_title
+Q928955,text_alias
 Q928975,alternative:Q58210943
 Q929,population_related
 Q929099,population_title
@@ -23068,6 +24117,7 @@ Q930650,population_title
 Q9307,variant_alias
 Q9309,stratified_alias
 Q9312792,initial
+Q93129379,text_alias
 Q9314,variant_title
 Q931556,initial
 Q931644,population_title
@@ -23079,10 +24129,13 @@ Q9321426,stratified_title
 Q9322,population_title
 Q932244,variant_alias
 Q93233984,population_alias
+Q93234631,text_alias
+Q93239582,text_alias
 Q9324236,alternative:Q116743031
 Q932576,initial
 Q93259,linked
 Q9326,initial
+Q932601,text_alias
 Q932959,population_title
 Q932962,initial
 Q933040,initial
@@ -23105,13 +24158,16 @@ Q9343696,population_title
 Q9344265,alternative:Q257117
 Q934428,population_title
 Q9346766,stratified_title
+Q934724,text_alias
 Q934828,initial
 Q934830,initial
 Q935173,initial
 Q935299,population_alias
 Q935522,alternative:Q107110
 Q935526,initial
+Q93555,text_alias
 Q9355843,population_title
+Q93563295,text_alias
 Q9356357,population_title
 Q93566,stratified_title
 Q9359111,population_title
@@ -23152,14 +24208,17 @@ Q940664,population_title
 Q940673,population_title
 Q940804,initial
 Q941049,population_title
+Q941152,text_alias
 Q941181,population_title
 Q94123,initial
 Q94123348,population_title
 Q941482,initial
 Q94155142,initial
 Q941559,alternative:Q231459
+Q941592,text_alias
 Q941857,population_title
 Q9420,initial
+Q942110,text_alias
 Q942253,variant_title
 Q942278,alternative:Q440721
 Q94255,initial
@@ -23191,6 +24250,7 @@ Q9461,variant_title
 Q946297,variant_link
 Q946800,stratified_title
 Q94695648,initial
+Q947093,text_alias
 Q947185,initial
 Q94765864,population_title
 Q947760,stratified_title
@@ -23201,6 +24261,7 @@ Q948329,linked
 Q948405,population_title
 Q94861615,variant_alias
 Q948668,initial
+Q94904718,text_alias
 Q949079,initial
 Q949149,population_title
 Q949152,initial
@@ -23257,6 +24318,7 @@ Q957481,population_title
 Q957543,initial
 Q95769077,population_alias
 Q957754,initial
+Q957926,text_alias
 Q958,population_title
 Q9580,stratified_title
 Q9582,variant_title
@@ -23274,19 +24336,25 @@ Q959790,variant_link
 Q95995934,population_title
 Q96,initial
 Q96007448,initial
+Q96012091,text_alias
 Q96036411,population_title
 Q96045567,initial
 Q960614,population_title
 Q96091667,stratified_alias
 Q9610,variant_alias
+Q9610178,text_alias
 Q961480,population_title
 Q9616240,population_title
+Q961888,text_alias
+Q961989,text_alias
 Q961995,population_title
 Q962,initial
 Q962034,alternative:Q4376240
 Q96205143,population_title
 Q962308,initial
+Q9624,text_alias
 Q962408,population_title
+Q962499,text_alias
 Q962612,population_title
 Q96270646,initial
 Q96272886,alternative:Q298895
@@ -23303,7 +24371,9 @@ Q963556,initial
 Q96361344,initial
 Q96368709,initial
 Q963716,initial
+Q96372054,text_alias
 Q96372934,initial
+Q96373071,text_alias
 Q96376093,stratified_title
 Q96379656,initial
 Q96380440,stratified_title
@@ -23320,6 +24390,7 @@ Q9640,initial
 Q96400520,population_title
 Q96400928,population_title
 Q96405040,variant_title
+Q96405220,text_alias
 Q96405242,population_title
 Q96411722,initial
 Q96414526,population_title
@@ -23335,17 +24406,23 @@ Q96473779,alternative:Q29054
 Q96473792,alternative:Q29054
 Q96474603,stratified_alias
 Q96474676,population_alias
+Q96474677,text_alias
 Q96474691,stratified_alias
+Q96474700,text_alias
 Q96476425,stratified_title
+Q96482439,text_alias
 Q965,population_related
+Q9653,text_alias
 Q965347,initial
 Q9654785,initial
 Q96548,initial
 Q9655,initial
 Q96588808,initial
+Q96592948,text_alias
 Q966168,stratified_title
 Q9661859,initial
 Q966188,initial
+Q96640482,text_alias
 Q966528,initial
 Q966754,stratified_title
 Q966757,population_title
@@ -23371,12 +24448,15 @@ Q968718,initial
 Q968807,population_title
 Q969061,population_title
 Q96907263,initial
+Q969420,text_alias
 Q969544,initial
 Q9696,variant_title
+Q969772,text_alias
 Q969843,initial
 Q969862,alternative:Q218904
 Q97,population_title
 Q970,linked
+Q97010267,text_alias
 Q970280,initial
 Q970447,variant_title
 Q970467,initial
@@ -23389,6 +24469,8 @@ Q971195,population_title
 Q97159974,stratified_title
 Q97175405,initial
 Q97180286,initial
+Q97180476,text_alias
+Q97181716,text_alias
 Q97186497,population_title
 Q971906,stratified_title
 Q971915,initial
@@ -23445,11 +24527,13 @@ Q97743643,initial
 Q977450,population_alias
 Q97748250,stratified_title
 Q977529,stratified_title
+Q977603,text_alias
 Q9778,variant_link
 Q97798605,stratified_title
 Q978051,population_title
 Q978126,initial
 Q97819239,variant_alias
+Q978420,text_alias
 Q978633,population_title
 Q978725,initial
 Q979251,population_title
@@ -23499,6 +24583,7 @@ Q98382950,variant_alias
 Q98382957,variant_alias
 Q983832,population_title
 Q983974,population_title
+Q98399583,text_alias
 Q98404905,stratified_alias
 Q9842,population_alias
 Q984234,initial
@@ -23623,6 +24708,7 @@ Q99846157,initial
 Q998547,population_title
 Q998729,stratified_title
 Q99887344,population_title
+Q99895439,text_alias
 Q999098,alternative:Q7181124
 Q99932986,stratified_alias
 Q9996,variant_alias

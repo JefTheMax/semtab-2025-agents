@@ -3,16 +3,16 @@
   "table": "0W7U5HOO",
   "plan": [
    "43e69ae387eaaf49ed7ab695",
-   "59b98416fc74f22bea2eae01",
-   "18009b0f10c819d96ffbfa4a"
+   "63f9b104f72ae0d0a2156d81",
+   "75970d19166d16099e1c550b"
   ],
   "columns_inferred": {
    "0": {
-    "topic": "P",
+    "topic": "O",
     "steps": [
      "43e69ae387eaaf49ed7ab695",
-     "59b98416fc74f22bea2eae01",
-     "18009b0f10c819d96ffbfa4a"
+     "63f9b104f72ae0d0a2156d81",
+     "75970d19166d16099e1c550b"
     ]
    },
    "1": {
@@ -101,8 +101,10 @@
   "family": "Wikidata",
   "rows": 5,
   "columns": 3,
-  "corrections": 0,
-  "by_task": {},
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
   "cea": 15
  },
  {
@@ -346,8 +348,7 @@
     "topic": "O",
     "steps": [
      "ec8a17f7d213c2f3c1c1bcdc",
-     "6079f3b2f83a0ed5e9ba0e75",
-     "e6a1b62de633f0221e4d0a12"
+     "11f051a55a8cd1a843027f95"
     ]
    }
   },
@@ -630,11 +631,11 @@
     ]
    },
    "3": {
-    "topic": "O",
+    "topic": "G",
     "steps": [
      "eb39369bbd5465de7e6e3332",
-     "349ed44515b574532ba72c30",
-     "9014b736919ee10d228c1902"
+     "c0dac6777921260ed0355917",
+     "df24b9e65f408850cc6b8d6e"
     ]
    }
   },
@@ -958,10 +959,8 @@
   "family": "Wikidata",
   "rows": 5,
   "columns": 3,
-  "corrections": 1,
-  "by_task": {
-   "cea": 1
-  },
+  "corrections": 0,
+  "by_task": {},
   "cea": 15
  },
  {
@@ -1068,14 +1067,16 @@
   "table": "T1F1IVJ8",
   "plan": [
    "02a40b17f2e3c339ffcde490",
-   "8bee2629ea9ec6d91e522e47"
+   "d18ba0b34b839473dd297547",
+   "bf55dd69f64fafe063825fa1"
   ],
   "columns_inferred": {
    "0": {
-    "topic": "O",
+    "topic": "S",
     "steps": [
      "02a40b17f2e3c339ffcde490",
-     "8bee2629ea9ec6d91e522e47"
+     "d18ba0b34b839473dd297547",
+     "bf55dd69f64fafe063825fa1"
     ]
    },
    "1": {
@@ -1303,14 +1304,14 @@
   "table": "ERZYJQE9",
   "plan": [
    "7ae8588be096cad03b4e3c53",
-   "aaab11664173706b7e5b3af9"
+   "91e1e11afbebe3ed718fa035"
   ],
   "columns_inferred": {
    "0": {
     "topic": "S",
     "steps": [
      "7ae8588be096cad03b4e3c53",
-     "aaab11664173706b7e5b3af9"
+     "91e1e11afbebe3ed718fa035"
     ]
    },
    "1": {
@@ -1342,8 +1343,10 @@
   "family": "Wikidata",
   "rows": 3,
   "columns": 4,
-  "corrections": 0,
-  "by_task": {},
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
   "cea": 12
  },
  {
@@ -1453,7 +1456,7 @@
     "steps": [
      "480e6db5a56124fdd8e9ad8a",
      "e4a4b3a2d0d5d78731d10c25",
-     "bb57038c7d8ecf44c5ff4853"
+     "49c02521191d4a9be0318c5a"
     ]
    },
    "2": {
@@ -1559,10 +1562,10 @@
     ]
    },
    "1": {
-    "topic": "S",
+    "topic": "P",
     "steps": [
      "7a297fb6d13e395490043dfa",
-     "5bc1957592a92f9aadac13b3"
+     "c8f0aede2b879db0bafa4fed"
     ]
    },
    "2": {
@@ -1600,8 +1603,10 @@
   "family": "Wikidata",
   "rows": 3,
   "columns": 6,
-  "corrections": 0,
-  "by_task": {},
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
   "cea": 18
  },
  {
@@ -1729,16 +1734,14 @@
   "table": "EPJXK4CL",
   "plan": [
    "35046b6751cfbddc2cb93315",
-   "1a5a6dc8b79dc5ff05c92f80",
-   "03d0b85695b7efd100bacc4f"
+   "e6b7b2ed4abf255cf7d345eb"
   ],
   "columns_inferred": {
    "0": {
     "topic": "S",
     "steps": [
      "35046b6751cfbddc2cb93315",
-     "1a5a6dc8b79dc5ff05c92f80",
-     "03d0b85695b7efd100bacc4f"
+     "e6b7b2ed4abf255cf7d345eb"
     ]
    },
    "1": {
@@ -1816,8 +1819,10 @@
   "family": "Wikidata",
   "rows": 12,
   "columns": 2,
-  "corrections": 0,
-  "by_task": {},
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
   "cea": 24
  },
  {
@@ -1889,8 +1894,10 @@
   "family": "Wikidata",
   "rows": 5,
   "columns": 4,
-  "corrections": 0,
-  "by_task": {},
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
   "cea": 20
  },
  {
@@ -2050,14 +2057,14 @@
   "table": "QBBT7POE",
   "plan": [
    "0e2a596370a6d14e64b25bed",
-   "4c6c5bfafb2ab357c8242783"
+   "e616183621e04546f9c7924b"
   ],
   "columns_inferred": {
    "1": {
-    "topic": "S",
+    "topic": "O",
     "steps": [
      "0e2a596370a6d14e64b25bed",
-     "4c6c5bfafb2ab357c8242783"
+     "e616183621e04546f9c7924b"
     ]
    },
    "2": {
@@ -2094,10 +2101,8 @@
   "family": "Wikidata",
   "rows": 3,
   "columns": 6,
-  "corrections": 1,
-  "by_task": {
-   "cea": 1
-  },
+  "corrections": 0,
+  "by_task": {},
   "cea": 18
  },
  {
@@ -2179,11 +2184,11 @@
     ]
    },
    "2": {
-    "topic": "O",
+    "topic": "P",
     "steps": [
      "3dde40fb732587b9283b0cbe",
-     "50faf655478fa01228cd03d9",
-     "15ddb0e9477ce3614b7adfc2"
+     "4cf06f2e5ee30365b1dd3f34",
+     "ddd377f5f650ada38e9bcd34"
     ]
    },
    "3": {
@@ -2325,16 +2330,16 @@
   "table": "22QIVVNB",
   "plan": [
    "1109a5f39f928b440e5f2911",
-   "6917a51a83783bc3b87a0820",
-   "8fa674265fe88d007dd310d8"
+   "984b8ed2c459a2176fe52262",
+   "8adbebec397b46d0e7c1fb2c"
   ],
   "columns_inferred": {
    "1": {
     "topic": "S",
     "steps": [
      "1109a5f39f928b440e5f2911",
-     "6917a51a83783bc3b87a0820",
-     "8fa674265fe88d007dd310d8"
+     "984b8ed2c459a2176fe52262",
+     "8adbebec397b46d0e7c1fb2c"
     ]
    }
   },
@@ -2489,8 +2494,10 @@
   "family": "Wikidata",
   "rows": 5,
   "columns": 5,
-  "corrections": 0,
-  "by_task": {},
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
   "cea": 25
  },
  {
@@ -2622,10 +2629,8 @@
   "family": "Wikidata",
   "rows": 14,
   "columns": 2,
-  "corrections": 1,
-  "by_task": {
-   "cea": 1
-  },
+  "corrections": 0,
+  "by_task": {},
   "cea": 28
  },
  {
@@ -2777,9 +2782,9 @@
   "family": "Wikidata",
   "rows": 6,
   "columns": 2,
-  "corrections": 3,
+  "corrections": 4,
   "by_task": {
-   "cea": 3
+   "cea": 4
   },
   "cea": 12
  },
@@ -2895,8 +2900,10 @@
   "family": "Wikidata",
   "rows": 4,
   "columns": 8,
-  "corrections": 0,
-  "by_task": {},
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
   "cea": 32
  },
  {
@@ -3020,9 +3027,9 @@
   "family": "Wikidata",
   "rows": 12,
   "columns": 2,
-  "corrections": 2,
+  "corrections": 3,
   "by_task": {
-   "cea": 2
+   "cea": 3
   },
   "cea": 24
  },
@@ -3046,8 +3053,7 @@
     "topic": "O",
     "steps": [
      "cc46a4aca4818ef449d369e9",
-     "06c7cd8cf74a7104c9daf029",
-     "20974ddfb3296380cb4402ae"
+     "a6b4e3366fd627afb5c1fdbf"
     ]
    }
   },
@@ -3102,14 +3108,14 @@
   "table": "MI9FLB9S",
   "plan": [
    "52d868eee87b8e3f5acf3a5d",
-   "92d7a9a0138fc63c81561836"
+   "8c275044dacd704dc832098a"
   ],
   "columns_inferred": {
    "0": {
     "topic": "S",
     "steps": [
      "52d868eee87b8e3f5acf3a5d",
-     "92d7a9a0138fc63c81561836"
+     "8c275044dacd704dc832098a"
     ]
    },
    "3": {
@@ -3356,9 +3362,9 @@
   "family": "Wikidata",
   "rows": 10,
   "columns": 3,
-  "corrections": 6,
+  "corrections": 3,
   "by_task": {
-   "cea": 6
+   "cea": 3
   },
   "cea": 30
  },
@@ -3412,32 +3418,32 @@
   "family": "Wikidata",
   "rows": 8,
   "columns": 7,
-  "corrections": 0,
-  "by_task": {},
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
   "cea": 56
  },
  {
   "table": "KKKOPQ76",
   "plan": [
    "bde643f8bbf087eb6fb5ea55",
-   "dc8a2131e9bbf1a768cac895",
-   "637078d3abf2556a77f25df1"
+   "545763f24104f5ff10413c91"
   ],
   "columns_inferred": {
    "0": {
     "topic": "O",
     "steps": [
      "bde643f8bbf087eb6fb5ea55",
-     "dc8a2131e9bbf1a768cac895",
-     "637078d3abf2556a77f25df1"
+     "545763f24104f5ff10413c91"
     ]
    },
    "1": {
-    "topic": "P",
+    "topic": "O",
     "steps": [
      "09a8ea2a55ee6bd2779c5486",
-     "fc21e73a7eed392144dbc7f8",
-     "a1d77d6b9e5800875d2fa844"
+     "639b85a9e1542e1ab7be0879",
+     "7701660c2f6967bdc29da49c"
     ]
    },
    "2": {
@@ -3452,9 +3458,9 @@
   "family": "Wikidata",
   "rows": 9,
   "columns": 3,
-  "corrections": 5,
+  "corrections": 6,
   "by_task": {
-   "cea": 5
+   "cea": 6
   },
   "cea": 27
  },
@@ -3515,8 +3521,8 @@
     "topic": "S",
     "steps": [
      "cfa717b5ded1230ab6d04678",
-     "0e53fc95ba3e55138f32f18d",
-     "45c6e138e67a09351171d19a"
+     "9ee10c8a1bed2997f3714c16",
+     "ee7a3191c8ba2fb6505d89ff"
     ]
    },
    "5": {
@@ -3721,10 +3727,8 @@
   "family": "Wikidata",
   "rows": 11,
   "columns": 4,
-  "corrections": 1,
-  "by_task": {
-   "cea": 1
-  },
+  "corrections": 0,
+  "by_task": {},
   "cea": 44
  },
  {
@@ -3789,14 +3793,14 @@
   "table": "FFCF4GUK",
   "plan": [
    "39e24e919a0aaeff38c5608e",
-   "66be882d27c7f4d6e299b8c7"
+   "c6da85cc5e90242dc1e0325d"
   ],
   "columns_inferred": {
    "0": {
     "topic": "O",
     "steps": [
      "39e24e919a0aaeff38c5608e",
-     "66be882d27c7f4d6e299b8c7"
+     "c6da85cc5e90242dc1e0325d"
     ]
    }
   },
@@ -3804,9 +3808,9 @@
   "family": "Wikidata",
   "rows": 9,
   "columns": 4,
-  "corrections": 3,
+  "corrections": 1,
   "by_task": {
-   "cea": 3
+   "cea": 1
   },
   "cea": 36
  },
@@ -3962,7 +3966,7 @@
     "topic": "O",
     "steps": [
      "19eaad0dc4717cac4406e9e0",
-     "812bdec35e058020bafca1fa"
+     "40578b9f2b12c1a184fa4963"
     ]
    }
   },
@@ -4021,11 +4025,11 @@
     ]
    },
    "1": {
-    "topic": "O",
+    "topic": "S",
     "steps": [
      "a8cef439645ce47e24b36309",
-     "d54c309fcc70a1e25b3272c6",
-     "3b6a105b0e9e75ab4c98c2d3"
+     "21379ac8b9e56ae6f21eb1e6",
+     "eb815c9b8f09645f66d99a0a"
     ]
    }
   },
@@ -4042,7 +4046,7 @@
   "plan": [
    "8f6efb4a965895c33bf8218d",
    "eeb341c054ac0d4334847196",
-   "c469b3ba42c9f5d6bf3d89a1"
+   "091dd529519161f2e78f90c8"
   ],
   "columns_inferred": {
    "1": {
@@ -4050,7 +4054,7 @@
     "steps": [
      "8f6efb4a965895c33bf8218d",
      "eeb341c054ac0d4334847196",
-     "c469b3ba42c9f5d6bf3d89a1"
+     "091dd529519161f2e78f90c8"
     ]
    },
    "2": {
@@ -4065,8 +4069,10 @@
   "family": "Wikidata",
   "rows": 11,
   "columns": 3,
-  "corrections": 0,
-  "by_task": {},
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
   "cea": 33
  },
  {
@@ -4326,7 +4332,7 @@
     "topic": "G",
     "steps": [
      "3014d162d09d3d3a7b73e761",
-     "65724dfb9ba94f892b74d3b4"
+     "98228c0b684b7d5a539437d6"
     ]
    }
   },
@@ -4473,14 +4479,14 @@
   "table": "3QSIUZRA",
   "plan": [
    "1ef3e721bc8686e4ed8ba0cd",
-   "984f7f4e5888baf4682c8dc9"
+   "9ce36812acae063a59514a72"
   ],
   "columns_inferred": {
    "1": {
     "topic": "O",
     "steps": [
      "1ef3e721bc8686e4ed8ba0cd",
-     "984f7f4e5888baf4682c8dc9"
+     "9ce36812acae063a59514a72"
     ]
    },
    "2": {
@@ -4609,10 +4615,8 @@
   "family": "Wikidata",
   "rows": 4,
   "columns": 14,
-  "corrections": 1,
-  "by_task": {
-   "cea": 1
-  },
+  "corrections": 0,
+  "by_task": {},
   "cea": 56
  },
  {
@@ -4729,9 +4733,9 @@
   "family": "Wikidata",
   "rows": 7,
   "columns": 5,
-  "corrections": 2,
+  "corrections": 1,
   "by_task": {
-   "cea": 2
+   "cea": 1
   },
   "cea": 35
  },
@@ -4845,7 +4849,7 @@
     "topic": "S",
     "steps": [
      "8c0ce4eae9ea37258e90924c",
-     "4971086e6a0462aff4c32d5b"
+     "1ff349ae799a54a78716ec73"
     ]
    }
   },
@@ -4878,8 +4882,10 @@
   "family": "Wikidata",
   "rows": 16,
   "columns": 2,
-  "corrections": 0,
-  "by_task": {},
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
   "cea": 32
  },
  {
@@ -4922,9 +4928,9 @@
   "family": "Wikidata",
   "rows": 8,
   "columns": 4,
-  "corrections": 4,
+  "corrections": 1,
   "by_task": {
-   "cea": 4
+   "cea": 1
   },
   "cea": 32
  },
@@ -4946,7 +4952,7 @@
     "topic": "S",
     "steps": [
      "443b6a5dc14ffac074a95ac7",
-     "8765db9cc7ce7f39e0f5f5f6"
+     "35323b471926a4a5de9b7371"
     ]
    },
    "2": {
@@ -5000,10 +5006,8 @@
   "family": "Wikidata",
   "rows": 7,
   "columns": 4,
-  "corrections": 1,
-  "by_task": {
-   "cea": 1
-  },
+  "corrections": 0,
+  "by_task": {},
   "cea": 28
  },
  {
@@ -5062,9 +5066,9 @@
   "family": "Wikidata",
   "rows": 10,
   "columns": 3,
-  "corrections": 3,
+  "corrections": 2,
   "by_task": {
-   "cea": 3
+   "cea": 2
   },
   "cea": 30
  },
@@ -5108,8 +5112,10 @@
   "family": "Wikidata",
   "rows": 6,
   "columns": 4,
-  "corrections": 0,
-  "by_task": {},
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
   "cea": 24
  },
  {
@@ -5138,8 +5144,10 @@
   "family": "Wikidata",
   "rows": 8,
   "columns": 3,
-  "corrections": 0,
-  "by_task": {},
+  "corrections": 2,
+  "by_task": {
+   "cea": 2
+  },
   "cea": 24
  },
  {
@@ -5258,9 +5266,9 @@
   "family": "Wikidata",
   "rows": 12,
   "columns": 4,
-  "corrections": 1,
+  "corrections": 3,
   "by_task": {
-   "cea": 1
+   "cea": 3
   },
   "cea": 48
  },
@@ -5284,7 +5292,7 @@
     "topic": "O",
     "steps": [
      "c09fa09578b0af31f49b66fb",
-     "2e4a3053c4e793fbb1f89b58"
+     "3d3e156849d98992229f46cd"
     ]
    }
   },
@@ -5608,7 +5616,7 @@
     "steps": [
      "ebb77964fa69c546e21f1fab",
      "2458a2e09cadaffb1941b50b",
-     "86f5452e2f5536fdde89b3b0"
+     "6e3b653c14c0f35e9be5a5cb"
     ]
    }
   },
@@ -5718,9 +5726,9 @@
   "family": "Wikidata",
   "rows": 10,
   "columns": 4,
-  "corrections": 3,
+  "corrections": 2,
   "by_task": {
-   "cea": 3
+   "cea": 2
   },
   "cea": 40
  },
@@ -5745,8 +5753,10 @@
   "family": "Wikidata",
   "rows": 20,
   "columns": 2,
-  "corrections": 0,
-  "by_task": {},
+  "corrections": 3,
+  "by_task": {
+   "cea": 3
+  },
   "cea": 40
  },
  {
@@ -5778,16 +5788,16 @@
   "table": "HFCLO68V",
   "plan": [
    "8b38fe5141ff355bb64377cb",
-   "5e5387c232a99cb7667d38af",
-   "2372fa218eede35320d9c4f3"
+   "3df65a523b2d5a5744aded8f",
+   "ba3e4b902b5462649e0a00a9"
   ],
   "columns_inferred": {
    "1": {
     "topic": "O",
     "steps": [
      "8b38fe5141ff355bb64377cb",
-     "5e5387c232a99cb7667d38af",
-     "2372fa218eede35320d9c4f3"
+     "3df65a523b2d5a5744aded8f",
+     "ba3e4b902b5462649e0a00a9"
     ]
    },
    "2": {
@@ -5987,9 +5997,9 @@
   "family": "Wikidata",
   "rows": 9,
   "columns": 4,
-  "corrections": 2,
+  "corrections": 3,
   "by_task": {
-   "cea": 2
+   "cea": 3
   },
   "cea": 36
  },
@@ -6056,16 +6066,16 @@
   "table": "BGKACMQ4",
   "plan": [
    "6cae7dfad8ccae2c1d47cb32",
-   "e81b9bac1d1ac35bc9dde962",
-   "0591b2386c6cf58ca5aaeeef"
+   "a7db67a4e51c4b87c2bcb3fa",
+   "5062ce0805b847edc6807299"
   ],
   "columns_inferred": {
    "1": {
     "topic": "O",
     "steps": [
      "6cae7dfad8ccae2c1d47cb32",
-     "e81b9bac1d1ac35bc9dde962",
-     "0591b2386c6cf58ca5aaeeef"
+     "a7db67a4e51c4b87c2bcb3fa",
+     "5062ce0805b847edc6807299"
     ]
    },
    "4": {
@@ -6176,8 +6186,10 @@
   "family": "Wikidata",
   "rows": 11,
   "columns": 10,
-  "corrections": 0,
-  "by_task": {},
+  "corrections": 3,
+  "by_task": {
+   "cea": 3
+  },
   "cea": 110
  },
  {
@@ -6333,10 +6345,8 @@
   "family": "Wikidata",
   "rows": 10,
   "columns": 7,
-  "corrections": 1,
-  "by_task": {
-   "cea": 1
-  },
+  "corrections": 0,
+  "by_task": {},
   "cea": 70
  },
  {
@@ -6376,9 +6386,9 @@
   "family": "Wikidata",
   "rows": 10,
   "columns": 5,
-  "corrections": 2,
+  "corrections": 1,
   "by_task": {
-   "cea": 2
+   "cea": 1
   },
   "cea": 50
  },
@@ -6400,8 +6410,8 @@
     "topic": "S",
     "steps": [
      "4b183c3dac166bb09d7ebe4e",
-     "fdbe5a39dcaa249d93ce216e",
-     "77d6026340fa0c223c5be196"
+     "f42c4a26a8d7eaa8e0c3d7d1",
+     "ceb19af4c24592221b34979a"
     ]
    },
    "3": {
@@ -6543,9 +6553,9 @@
   "family": "Wikidata",
   "rows": 10,
   "columns": 6,
-  "corrections": 4,
+  "corrections": 5,
   "by_task": {
-   "cea": 4
+   "cea": 5
   },
   "cea": 60
  },
@@ -6577,7 +6587,7 @@
     "topic": "O",
     "steps": [
      "99746aa8909a1fb88c5d8da0",
-     "57cf88158f0f3d0a22471665"
+     "665de0636226f8865780b328"
     ]
    }
   },
@@ -6680,9 +6690,9 @@
   "family": "Wikidata",
   "rows": 10,
   "columns": 3,
-  "corrections": 1,
+  "corrections": 2,
   "by_task": {
-   "cea": 1
+   "cea": 2
   },
   "cea": 30
  },
@@ -6776,8 +6786,10 @@
   "family": "Wikidata",
   "rows": 9,
   "columns": 4,
-  "corrections": 0,
-  "by_task": {},
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
   "cea": 36
  },
  {
@@ -6897,9 +6909,9 @@
   "family": "Wikidata",
   "rows": 11,
   "columns": 5,
-  "corrections": 3,
+  "corrections": 1,
   "by_task": {
-   "cea": 3
+   "cea": 1
   },
   "cea": 55
  },
@@ -6932,23 +6944,21 @@
   "table": "QBMUNJIP",
   "plan": [
    "c986d84a0b40891868305fcb",
-   "8d71278b4000454cd9f67a5a",
-   "c09467df48b3cf72b2e6511b"
+   "5a51ce8ebedc725bc3b62f35"
   ],
   "columns_inferred": {
    "0": {
     "topic": "O",
     "steps": [
      "c986d84a0b40891868305fcb",
-     "8d71278b4000454cd9f67a5a",
-     "c09467df48b3cf72b2e6511b"
+     "5a51ce8ebedc725bc3b62f35"
     ]
    },
    "2": {
     "topic": "S",
     "steps": [
      "ec3d16480de8c4b3aa15a4fd",
-     "5e58b02e6fc98c5eb1a6ecf0"
+     "ae08fc8353f29b3c496aa411"
     ]
    }
   },
@@ -7099,8 +7109,10 @@
   "family": "Wikidata",
   "rows": 19,
   "columns": 3,
-  "corrections": 0,
-  "by_task": {},
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
   "cea": 57
  },
  {
@@ -7118,11 +7130,10 @@
     ]
    },
    "1": {
-    "topic": "O",
+    "topic": "S",
     "steps": [
      "4210c034e512fe152f352cb4",
-     "1bc3dc5852a6070700a1f063",
-     "d41984b0d30dac77b2bb3655"
+     "10edd833dbad4e60b6ffe0fd"
     ]
    },
    "2": {
@@ -7215,8 +7226,8 @@
     "topic": "S",
     "steps": [
      "6b96b9370fc8cb7df3c5031f",
-     "41314ab31af6079a1378c1b0",
-     "8e9bffcb70b7242324fcd992"
+     "9a84489b58a97e1a766eda4f",
+     "6f255f6022f68ea578a18d0b"
     ]
    }
   },
@@ -7311,9 +7322,9 @@
   "family": "Wikidata",
   "rows": 9,
   "columns": 4,
-  "corrections": 2,
+  "corrections": 1,
   "by_task": {
-   "cea": 2
+   "cea": 1
   },
   "cea": 36
  },
@@ -7397,10 +7408,8 @@
   "family": "Wikidata",
   "rows": 11,
   "columns": 5,
-  "corrections": 1,
-  "by_task": {
-   "cea": 1
-  },
+  "corrections": 0,
+  "by_task": {},
   "cea": 55
  },
  {
@@ -7535,9 +7544,9 @@
   "family": "Wikidata",
   "rows": 10,
   "columns": 4,
-  "corrections": 5,
+  "corrections": 4,
   "by_task": {
-   "cea": 5
+   "cea": 4
   },
   "cea": 40
  },
@@ -7628,11 +7637,11 @@
     ]
    },
    "4": {
-    "topic": "O",
+    "topic": "S",
     "steps": [
      "cc736d546bce5a71de206d72",
-     "4afab0610a0014a58cb30026",
-     "6cc1b122a45b6e2e0b28b359"
+     "812e30e400d90f53f6823603",
+     "466dd757214e21630aa058e7"
     ]
    }
   },
@@ -7640,10 +7649,8 @@
   "family": "Wikidata",
   "rows": 12,
   "columns": 5,
-  "corrections": 1,
-  "by_task": {
-   "cea": 1
-  },
+  "corrections": 0,
+  "by_task": {},
   "cea": 60
  },
  {
@@ -7776,8 +7783,10 @@
   "family": "Wikidata",
   "rows": 10,
   "columns": 3,
-  "corrections": 0,
-  "by_task": {},
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
   "cea": 30
  },
  {
@@ -7821,8 +7830,10 @@
   "family": "Wikidata",
   "rows": 5,
   "columns": 4,
-  "corrections": 0,
-  "by_task": {},
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
   "cea": 20
  },
  {
@@ -8020,9 +8031,9 @@
   "family": "Wikidata",
   "rows": 17,
   "columns": 3,
-  "corrections": 1,
+  "corrections": 2,
   "by_task": {
-   "cea": 1
+   "cea": 2
   },
   "cea": 51
  },
@@ -8046,8 +8057,8 @@
     "topic": "P",
     "steps": [
      "df21018c0bb53c36d57f19d0",
-     "a0f77d04c689a75db8046313",
-     "96a4afbc324e2a087737252d"
+     "e5f550b555083f9ea0f5b915",
+     "c27315f9fabc2c1711efb010"
     ]
    },
    "3": {
@@ -8170,8 +8181,8 @@
     "topic": "S",
     "steps": [
      "8ed4275166ab319152e6797d",
-     "cb207b24d8d36ab8766d56e1",
-     "dc59ca905362f5a8f6296f02"
+     "5e61d3949f457fdc014199e7",
+     "ac6f7e0f050c448c5f9541df"
     ]
    },
    "3": {
@@ -8250,9 +8261,9 @@
   "family": "Wikidata",
   "rows": 19,
   "columns": 3,
-  "corrections": 2,
+  "corrections": 1,
   "by_task": {
-   "cea": 2
+   "cea": 1
   },
   "cea": 57
  },
@@ -8554,8 +8565,10 @@
   "family": "Wikidata",
   "rows": 9,
   "columns": 4,
-  "corrections": 0,
-  "by_task": {},
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
   "cea": 36
  },
  {
@@ -8602,14 +8615,14 @@
   "table": "HLK7Z9NM",
   "plan": [
    "63b755dc7ca3e4ad5e98bdf5",
-   "b1967de8ac55eaf4b6698802"
+   "ff13acaf898e24d6e01f748a"
   ],
   "columns_inferred": {
    "1": {
     "topic": "O",
     "steps": [
      "63b755dc7ca3e4ad5e98bdf5",
-     "b1967de8ac55eaf4b6698802"
+     "ff13acaf898e24d6e01f748a"
     ]
    },
    "2": {
@@ -8655,16 +8668,16 @@
   "table": "NBQYA281",
   "plan": [
    "08dacce229ff116e9a2d5173",
-   "02002e87098abaea09644d53",
-   "299c051879324fc4b326a278"
+   "50da16a3ffc0313cdc85102e",
+   "62a0d7040b8e5468397199c3"
   ],
   "columns_inferred": {
    "1": {
     "topic": "P",
     "steps": [
      "08dacce229ff116e9a2d5173",
-     "02002e87098abaea09644d53",
-     "299c051879324fc4b326a278"
+     "50da16a3ffc0313cdc85102e",
+     "62a0d7040b8e5468397199c3"
     ]
    }
   },
@@ -8720,8 +8733,10 @@
   "family": "Wikidata",
   "rows": 11,
   "columns": 4,
-  "corrections": 0,
-  "by_task": {},
+  "corrections": 2,
+  "by_task": {
+   "cea": 2
+  },
   "cea": 44
  },
  {
@@ -8749,7 +8764,7 @@
     "topic": "O",
     "steps": [
      "b7af4c52af90b391855046a4",
-     "b38ed5fbc583c9859074a414"
+     "b72c1c5da1821c863adf160f"
     ]
    }
   },
@@ -8780,11 +8795,11 @@
     ]
    },
    "2": {
-    "topic": "O",
+    "topic": "S",
     "steps": [
      "57f33ea95873005556101951",
-     "c8f97bb2952eb00e3c2c6c22",
-     "e565dcc2853f8651e85d925a"
+     "fd11b1db1b9685b096b6207e",
+     "30d29ace5fe6e5d9096a803d"
     ]
    },
    "3": {
@@ -8815,9 +8830,9 @@
   "family": "Wikidata",
   "rows": 5,
   "columns": 6,
-  "corrections": 4,
+  "corrections": 2,
   "by_task": {
-   "cea": 4
+   "cea": 2
   },
   "cea": 30
  },
@@ -8872,16 +8887,16 @@
   "table": "IDVOCKWJ",
   "plan": [
    "80e96e4675ca781a3450800c",
-   "bb3c9d2bdeff756fab262fd0",
-   "7270a127c5c60076e41680be"
+   "d7836eaada1cb384d91e4431",
+   "6578d4eeeb5b35a4ce591e39"
   ],
   "columns_inferred": {
    "2": {
-    "topic": "S",
+    "topic": "O",
     "steps": [
      "80e96e4675ca781a3450800c",
-     "bb3c9d2bdeff756fab262fd0",
-     "7270a127c5c60076e41680be"
+     "d7836eaada1cb384d91e4431",
+     "6578d4eeeb5b35a4ce591e39"
     ]
    }
   },
@@ -8938,14 +8953,14 @@
   "table": "4JODFZRB",
   "plan": [
    "ccd8ce046954fe4355918cc4",
-   "64ad0729b3866b424fbf2b5c"
+   "3c065f512087f4bfceeef7e6"
   ],
   "columns_inferred": {
    "0": {
     "topic": "O",
     "steps": [
      "ccd8ce046954fe4355918cc4",
-     "64ad0729b3866b424fbf2b5c"
+     "3c065f512087f4bfceeef7e6"
     ]
    },
    "1": {
@@ -9000,9 +9015,9 @@
   "family": "Wikidata",
   "rows": 13,
   "columns": 3,
-  "corrections": 1,
+  "corrections": 2,
   "by_task": {
-   "cea": 1
+   "cea": 2
   },
   "cea": 39
  },
@@ -9046,8 +9061,10 @@
   "family": "Wikidata",
   "rows": 8,
   "columns": 5,
-  "corrections": 0,
-  "by_task": {},
+  "corrections": 2,
+  "by_task": {
+   "cea": 2
+  },
   "cea": 40
  },
  {
@@ -9131,8 +9148,10 @@
   "family": "Wikidata",
   "rows": 5,
   "columns": 9,
-  "corrections": 0,
-  "by_task": {},
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
   "cea": 45
  },
  {
@@ -9179,8 +9198,7 @@
     "topic": "S",
     "steps": [
      "0311738a0d7c3703d0b96ca9",
-     "173e25cc55968f5236e36729",
-     "bc810606e04f5f2196b5e51f"
+     "34e7a37c7231f292bf66946a"
     ]
    }
   },
@@ -9238,9 +9256,9 @@
   "family": "Wikidata",
   "rows": 13,
   "columns": 4,
-  "corrections": 3,
+  "corrections": 2,
   "by_task": {
-   "cea": 3
+   "cea": 2
   },
   "cea": 52
  },
@@ -9312,18 +9330,18 @@
     ]
    },
    "4": {
-    "topic": "O",
+    "topic": "S",
     "steps": [
      "65902323ffbd4d8bdbee90dc",
-     "c17f0f8f9fa4aef3ac6806a1",
-     "a7dc39852c5ce5627526532c"
+     "2e3293982cbca0bf79d4333c",
+     "48b38984dffe279d5499ff85"
     ]
    },
    "5": {
     "topic": "S",
     "steps": [
      "bbe31f6b92b1e35e75ddf8d5",
-     "ca76f7edab7fe3ddf913abfb"
+     "724afae0cd41a9d5f5c3620a"
     ]
    }
   },
@@ -9331,9 +9349,9 @@
   "family": "Wikidata",
   "rows": 10,
   "columns": 6,
-  "corrections": 4,
+  "corrections": 8,
   "by_task": {
-   "cea": 4
+   "cea": 8
   },
   "cea": 60
  },
@@ -9363,9 +9381,9 @@
   "family": "Wikidata",
   "rows": 22,
   "columns": 3,
-  "corrections": 4,
+  "corrections": 6,
   "by_task": {
-   "cea": 4
+   "cea": 6
   },
   "cea": 66
  },
@@ -9419,16 +9437,16 @@
   "table": "ZYYHVMJU",
   "plan": [
    "207fd41cfab260408c1fddf2",
-   "14d3620e6d2bc44cd323253f",
-   "20246514175ceb8016cc419c"
+   "07674bc1918462027d8926a0",
+   "c95fd48d94e5d2ed00d848b3"
   ],
   "columns_inferred": {
    "0": {
     "topic": "S",
     "steps": [
      "207fd41cfab260408c1fddf2",
-     "14d3620e6d2bc44cd323253f",
-     "20246514175ceb8016cc419c"
+     "07674bc1918462027d8926a0",
+     "c95fd48d94e5d2ed00d848b3"
     ]
    },
    "2": {
@@ -9594,8 +9612,8 @@
     "topic": "S",
     "steps": [
      "b9829d258a2be0d21327fa84",
-     "955278fec3a13da9f10ccd07",
-     "b46b92a7633b1a8bd2c6d72f"
+     "65c5b71fd52920972227729f",
+     "d0add1309456b9e260baf949"
     ]
    },
    "12": {
@@ -9627,10 +9645,8 @@
   "family": "Wikidata",
   "rows": 5,
   "columns": 15,
-  "corrections": 1,
-  "by_task": {
-   "cea": 1
-  },
+  "corrections": 0,
+  "by_task": {},
   "cea": 75
  },
  {
@@ -9659,9 +9675,9 @@
   "family": "Wikidata",
   "rows": 19,
   "columns": 4,
-  "corrections": 1,
+  "corrections": 2,
   "by_task": {
-   "cea": 1
+   "cea": 2
   },
   "cea": 76
  },
@@ -9694,10 +9710,8 @@
   "family": "Wikidata",
   "rows": 19,
   "columns": 3,
-  "corrections": 1,
-  "by_task": {
-   "cea": 1
-  },
+  "corrections": 0,
+  "by_task": {},
   "cea": 57
  },
  {
@@ -9895,14 +9909,14 @@
   "table": "YFUJWGJO",
   "plan": [
    "248f13c1d0cc0ee8ed0fd681",
-   "2e196cb0909d6c0b8d1de433"
+   "a481f699bb69e85b145c8525"
   ],
   "columns_inferred": {
    "0": {
     "topic": "S",
     "steps": [
      "248f13c1d0cc0ee8ed0fd681",
-     "2e196cb0909d6c0b8d1de433"
+     "a481f699bb69e85b145c8525"
     ]
    },
    "1": {
@@ -9983,10 +9997,10 @@
     ]
    },
    "2": {
-    "topic": "O",
+    "topic": "S",
     "steps": [
      "8876f3329338fa253fde99c6",
-     "36c33a6feceece9ba953635f"
+     "d84d705d9f4c2a959e1fa8b9"
     ]
    },
    "3": {
@@ -10001,24 +10015,26 @@
   "family": "Wikidata",
   "rows": 5,
   "columns": 4,
-  "corrections": 0,
-  "by_task": {},
+  "corrections": 2,
+  "by_task": {
+   "cea": 2
+  },
   "cea": 20
  },
  {
   "table": "6ZGVTK0W",
   "plan": [
    "bf1a461a620fd02603ef2fbf",
-   "bfaf8985eca5b64f92f96bc8",
-   "b1f2187d7827d4a9aa0c6946"
+   "8d33a1b33670d9b45ad9c7c9",
+   "9463bf373c45df91a693a03f"
   ],
   "columns_inferred": {
    "0": {
     "topic": "O",
     "steps": [
      "bf1a461a620fd02603ef2fbf",
-     "bfaf8985eca5b64f92f96bc8",
-     "b1f2187d7827d4a9aa0c6946"
+     "8d33a1b33670d9b45ad9c7c9",
+     "9463bf373c45df91a693a03f"
     ]
    },
    "1": {
@@ -10050,14 +10066,14 @@
   "table": "BJAPLGRL",
   "plan": [
    "0ea28ba163cc3608d555e1d9",
-   "3c0e78b73f29798ddc3072f7"
+   "e63cd72db2f8bc5af00e8019"
   ],
   "columns_inferred": {
    "0": {
     "topic": "O",
     "steps": [
      "0ea28ba163cc3608d555e1d9",
-     "3c0e78b73f29798ddc3072f7"
+     "e63cd72db2f8bc5af00e8019"
     ]
    },
    "1": {
@@ -10072,9 +10088,9 @@
   "family": "Wikidata",
   "rows": 15,
   "columns": 2,
-  "corrections": 7,
+  "corrections": 8,
   "by_task": {
-   "cea": 7
+   "cea": 8
   },
   "cea": 30
  },
@@ -10082,24 +10098,21 @@
   "table": "G57C10JH",
   "plan": [
    "c30576a07a3f145cb02b4873",
-   "9c86f79c76ac38e31a27321b",
-   "1e2aade30fb7f5759c757918"
+   "53466678f3c8ef3c42dafcad"
   ],
   "columns_inferred": {
    "2": {
-    "topic": "S",
+    "topic": "O",
     "steps": [
      "c30576a07a3f145cb02b4873",
-     "9c86f79c76ac38e31a27321b",
-     "1e2aade30fb7f5759c757918"
+     "53466678f3c8ef3c42dafcad"
     ]
    },
    "3": {
-    "topic": "S",
+    "topic": "O",
     "steps": [
      "c30576a07a3f145cb02b4873",
-     "9c86f79c76ac38e31a27321b",
-     "1e2aade30fb7f5759c757918"
+     "53466678f3c8ef3c42dafcad"
     ]
    },
    "4": {
@@ -10176,8 +10189,10 @@
   "family": "Wikidata",
   "rows": 21,
   "columns": 3,
-  "corrections": 0,
-  "by_task": {},
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
   "cea": 63
  },
  {
@@ -10226,14 +10241,14 @@
   "table": "ZM2ZVMV7",
   "plan": [
    "60ccb06899524fe6a169501c",
-   "962084500a360965353566a9"
+   "f4d7c7dfca41547331a2e7a6"
   ],
   "columns_inferred": {
    "0": {
     "topic": "O",
     "steps": [
      "60ccb06899524fe6a169501c",
-     "962084500a360965353566a9"
+     "f4d7c7dfca41547331a2e7a6"
     ]
    },
    "1": {
@@ -10256,9 +10271,9 @@
   "family": "Wikidata",
   "rows": 11,
   "columns": 12,
-  "corrections": 1,
+  "corrections": 2,
   "by_task": {
-   "cea": 1
+   "cea": 2
   },
   "cea": 132
  },
@@ -10298,14 +10313,14 @@
   "table": "CHN4BZCN",
   "plan": [
    "1f8fb4b591fd68def9e90c75",
-   "140d2c10bcdd7c5b7de43cc7"
+   "ecf89b250d3fe3b4fc4941b1"
   ],
   "columns_inferred": {
    "0": {
     "topic": "S",
     "steps": [
      "1f8fb4b591fd68def9e90c75",
-     "140d2c10bcdd7c5b7de43cc7"
+     "ecf89b250d3fe3b4fc4941b1"
     ]
    }
   },
@@ -10313,9 +10328,9 @@
   "family": "Wikidata",
   "rows": 22,
   "columns": 8,
-  "corrections": 3,
+  "corrections": 2,
   "by_task": {
-   "cea": 3
+   "cea": 2
   },
   "cea": 176
  },
@@ -10339,7 +10354,7 @@
     "topic": "S",
     "steps": [
      "fb90d69b51bad58c9626b31a",
-     "d62d1b0cabdcff8d0cc7bdd5"
+     "97e25f54d33e4ddf378d20f5"
     ]
    },
    "2": {
@@ -10544,9 +10559,9 @@
   "family": "Wikidata",
   "rows": 14,
   "columns": 4,
-  "corrections": 10,
+  "corrections": 11,
   "by_task": {
-   "cea": 10
+   "cea": 11
   },
   "cea": 56
  },
@@ -10603,22 +10618,21 @@
   "table": "OWPSRLQM",
   "plan": [
    "2728ebf3a64037bb43bae3aa",
-   "35c98d3b4b54336e182d26dc"
+   "9ecac4e976ca35b1ff85dd03"
   ],
   "columns_inferred": {
    "1": {
-    "topic": "S",
+    "topic": "O",
     "steps": [
      "2728ebf3a64037bb43bae3aa",
-     "35c98d3b4b54336e182d26dc"
+     "9ecac4e976ca35b1ff85dd03"
     ]
    },
    "2": {
-    "topic": "S",
+    "topic": "P",
     "steps": [
      "dabae1800292e1111ce7dca0",
-     "04f4201e9e0715b24c1d69a9",
-     "9519b4a71ef365aa2236a4ed"
+     "3a8e90e52dfc327f07a8c97d"
     ]
    },
    "3": {
@@ -10704,7 +10718,7 @@
     "steps": [
      "25f1992f39e75a108399c226",
      "2bd5dc92d8ebfc41a13af560",
-     "1612a2bbbe19cdc4d6b4520e"
+     "ee05996a145d7a91967ad20e"
     ]
    },
    "3": {
@@ -10720,10 +10734,8 @@
   "family": "Wikidata",
   "rows": 8,
   "columns": 4,
-  "corrections": 5,
-  "by_task": {
-   "cea": 5
-  },
+  "corrections": 0,
+  "by_task": {},
   "cea": 32
  },
  {
@@ -10839,9 +10851,9 @@
   "family": "Wikidata",
   "rows": 19,
   "columns": 3,
-  "corrections": 2,
+  "corrections": 4,
   "by_task": {
-   "cea": 2
+   "cea": 4
   },
   "cea": 57
  },
@@ -11142,10 +11154,11 @@
     ]
    },
    "4": {
-    "topic": "O",
+    "topic": "S",
     "steps": [
      "bc050b11e45f2d4c775cdd47",
-     "7b263b0609f6588a94ef8b5a"
+     "b00787e5c29a2ac4c40eb122",
+     "18f157e21c4dc26624402174"
     ]
    }
   },
@@ -11242,10 +11255,8 @@
   "family": "Wikidata",
   "rows": 18,
   "columns": 4,
-  "corrections": 2,
-  "by_task": {
-   "cea": 2
-  },
+  "corrections": 0,
+  "by_task": {},
   "cea": 72
  },
  {
@@ -11300,9 +11311,9 @@
   "family": "Wikidata",
   "rows": 9,
   "columns": 5,
-  "corrections": 3,
+  "corrections": 2,
   "by_task": {
-   "cea": 3
+   "cea": 2
   },
   "cea": 45
  },
@@ -11340,9 +11351,9 @@
   "family": "Wikidata",
   "rows": 26,
   "columns": 3,
-  "corrections": 3,
+  "corrections": 2,
   "by_task": {
-   "cea": 3
+   "cea": 2
   },
   "cea": 78
  },
@@ -11382,9 +11393,9 @@
   "family": "Wikidata",
   "rows": 14,
   "columns": 10,
-  "corrections": 1,
+  "corrections": 2,
   "by_task": {
-   "cea": 1
+   "cea": 2
   },
   "cea": 140
  },
@@ -11425,9 +11436,9 @@
   "family": "Wikidata",
   "rows": 8,
   "columns": 3,
-  "corrections": 11,
+  "corrections": 12,
   "by_task": {
-   "cea": 11
+   "cea": 12
   },
   "cea": 24
  },
@@ -11515,9 +11526,9 @@
   "family": "Wikidata",
   "rows": 8,
   "columns": 10,
-  "corrections": 6,
+  "corrections": 8,
   "by_task": {
-   "cea": 6
+   "cea": 8
   },
   "cea": 80
  },
@@ -11584,9 +11595,9 @@
   "family": "Wikidata",
   "rows": 7,
   "columns": 16,
-  "corrections": 4,
+  "corrections": 2,
   "by_task": {
-   "cea": 4
+   "cea": 2
   },
   "cea": 112
  },
@@ -11649,9 +11660,9 @@
   "family": "Wikidata",
   "rows": 26,
   "columns": 3,
-  "corrections": 1,
+  "corrections": 6,
   "by_task": {
-   "cea": 1
+   "cea": 6
   },
   "cea": 78
  },
@@ -11713,9 +11724,9 @@
   "family": "Wikidata",
   "rows": 9,
   "columns": 7,
-  "corrections": 7,
+  "corrections": 8,
   "by_task": {
-   "cea": 7
+   "cea": 8
   },
   "cea": 63
  },
@@ -11795,8 +11806,8 @@
     "topic": "S",
     "steps": [
      "a09a1c86d9be869c0cc4c215",
-     "36d8fcf0f4a17126fa998772",
-     "af7c939f7d53a166881d4489"
+     "d1571d7213f583a0665c4081",
+     "b81f79ea853be5598dede87b"
     ]
    }
   },
@@ -11911,16 +11922,14 @@
   "table": "OEHDJ1EJ",
   "plan": [
    "cc5ab71207e1cd24384484a6",
-   "9f27a4719ec62e198673ad81",
-   "7949aa849debba9fd05a2659"
+   "955ecd8217d8b6b255bc4ace"
   ],
   "columns_inferred": {
    "0": {
     "topic": "O",
     "steps": [
      "cc5ab71207e1cd24384484a6",
-     "9f27a4719ec62e198673ad81",
-     "7949aa849debba9fd05a2659"
+     "955ecd8217d8b6b255bc4ace"
     ]
    },
    "1": {
@@ -12103,11 +12112,11 @@
     ]
    },
    "1": {
-    "topic": "P",
+    "topic": "O",
     "steps": [
      "9989128efd34964d3ce3e2c6",
-     "6c8f49ba9f98032d6716dd48",
-     "6df997f807c46b1f33c694f4"
+     "a71f6358838d9663252c513b",
+     "fe441839af53a95724fd3e24"
     ]
    },
    "2": {
@@ -12161,9 +12170,9 @@
   "family": "Wikidata",
   "rows": 11,
   "columns": 15,
-  "corrections": 6,
+  "corrections": 4,
   "by_task": {
-   "cea": 6
+   "cea": 4
   },
   "cea": 165
  },
@@ -12230,9 +12239,9 @@
   "family": "Wikidata",
   "rows": 29,
   "columns": 4,
-  "corrections": 6,
+  "corrections": 5,
   "by_task": {
-   "cea": 6
+   "cea": 5
   },
   "cea": 116
  },
@@ -12327,9 +12336,9 @@
   "family": "Wikidata",
   "rows": 13,
   "columns": 11,
-  "corrections": 1,
+  "corrections": 2,
   "by_task": {
-   "cea": 1
+   "cea": 2
   },
   "cea": 143
  },
@@ -12337,16 +12346,16 @@
   "table": "DQXXMWRV",
   "plan": [
    "74e3780bf786e5819470c22a",
-   "5a741a1866ffe5f61d5850af",
-   "299282ee8995328f5ebf4b44"
+   "cc894beebcdd52e48f0c5016",
+   "e04dd590c52d8983674f01b0"
   ],
   "columns_inferred": {
    "1": {
-    "topic": "S",
+    "topic": "O",
     "steps": [
      "74e3780bf786e5819470c22a",
-     "5a741a1866ffe5f61d5850af",
-     "299282ee8995328f5ebf4b44"
+     "cc894beebcdd52e48f0c5016",
+     "e04dd590c52d8983674f01b0"
     ]
    },
    "2": {
@@ -12399,26 +12408,24 @@
   "family": "Wikidata",
   "rows": 39,
   "columns": 4,
-  "corrections": 12,
-  "by_task": {
-   "cea": 12
-  },
+  "corrections": 0,
+  "by_task": {},
   "cea": 156
  },
  {
   "table": "77YVPTZK",
   "plan": [
    "26705787f16304a4f6bbbf8c",
-   "7df10f4dfe8be0257101f2f9",
-   "52f0075a6fe04528f11c0834"
+   "7c891f0b8c9c891f5aa364ec",
+   "1418861ddb396401d2d2c7e0"
   ],
   "columns_inferred": {
    "1": {
-    "topic": "O",
+    "topic": "S",
     "steps": [
      "26705787f16304a4f6bbbf8c",
-     "7df10f4dfe8be0257101f2f9",
-     "52f0075a6fe04528f11c0834"
+     "7c891f0b8c9c891f5aa364ec",
+     "1418861ddb396401d2d2c7e0"
     ]
    },
    "2": {
@@ -12455,9 +12462,9 @@
   "family": "Wikidata",
   "rows": 10,
   "columns": 6,
-  "corrections": 3,
+  "corrections": 2,
   "by_task": {
-   "cea": 3
+   "cea": 2
   },
   "cea": 60
  },
@@ -12496,9 +12503,9 @@
   "family": "Wikidata",
   "rows": 19,
   "columns": 4,
-  "corrections": 8,
+  "corrections": 9,
   "by_task": {
-   "cea": 8
+   "cea": 9
   },
   "cea": 76
  },
@@ -12568,9 +12575,9 @@
   "family": "Wikidata",
   "rows": 18,
   "columns": 5,
-  "corrections": 5,
+  "corrections": 4,
   "by_task": {
-   "cea": 5
+   "cea": 4
   },
   "cea": 90
  },
@@ -12648,9 +12655,9 @@
   "family": "Wikidata",
   "rows": 28,
   "columns": 3,
-  "corrections": 7,
+  "corrections": 8,
   "by_task": {
-   "cea": 7
+   "cea": 8
   },
   "cea": 84
  },
@@ -12674,8 +12681,8 @@
     "topic": "S",
     "steps": [
      "c95d107cf206f7d007dd37e1",
-     "41df2f30e32856e9150ae6ca",
-     "cd46fe61c19a31a034af728c"
+     "9d7ffc559a0f60825546e68d",
+     "55e2adb99ae958f70cf6626f"
     ]
    }
   },
@@ -12683,10 +12690,8 @@
   "family": "Wikidata",
   "rows": 16,
   "columns": 11,
-  "corrections": 2,
-  "by_task": {
-   "cea": 2
-  },
+  "corrections": 0,
+  "by_task": {},
   "cea": 176
  },
  {
@@ -12791,24 +12796,22 @@
   "family": "Wikidata",
   "rows": 20,
   "columns": 4,
-  "corrections": 1,
-  "by_task": {
-   "cea": 1
-  },
+  "corrections": 0,
+  "by_task": {},
   "cea": 80
  },
  {
   "table": "DYWWZSW9",
   "plan": [
    "7d18ef71e1e05e709ecf3459",
-   "429abe7aaaba8832189c6b48"
+   "b1404377616bad1e0c283e84"
   ],
   "columns_inferred": {
    "0": {
     "topic": "S",
     "steps": [
      "7d18ef71e1e05e709ecf3459",
-     "429abe7aaaba8832189c6b48"
+     "b1404377616bad1e0c283e84"
     ]
    },
    "1": {
@@ -12840,9 +12843,9 @@
   "family": "Wikidata",
   "rows": 12,
   "columns": 5,
-  "corrections": 2,
+  "corrections": 1,
   "by_task": {
-   "cea": 2
+   "cea": 1
   },
   "cea": 60
  },
@@ -12875,9 +12878,9 @@
   "family": "Wikidata",
   "rows": 15,
   "columns": 15,
-  "corrections": 1,
+  "corrections": 3,
   "by_task": {
-   "cea": 1
+   "cea": 3
   },
   "cea": 225
  },
@@ -12908,7 +12911,7 @@
     "topic": "S",
     "steps": [
      "4035ff8d3223dc526a28e704",
-     "e87877e5d3057845ce82f7cf"
+     "381dfa13eba04eefa6eb7612"
     ]
    },
    "4": {
@@ -13017,9 +13020,9 @@
   "family": "Wikidata",
   "rows": 16,
   "columns": 8,
-  "corrections": 4,
+  "corrections": 3,
   "by_task": {
-   "cea": 4
+   "cea": 3
   },
   "cea": 128
  },
@@ -13164,9 +13167,9 @@
   "family": "Wikidata",
   "rows": 15,
   "columns": 6,
-  "corrections": 1,
+  "corrections": 3,
   "by_task": {
-   "cea": 1
+   "cea": 3
   },
   "cea": 90
  },
@@ -13192,10 +13195,10 @@
     ]
    },
    "3": {
-    "topic": "O",
+    "topic": "S",
     "steps": [
      "dfe3240b00bd8fe8279a834f",
-     "a31ef7f41de97e7223bb2a65"
+     "4693019ca3fd3bc27d6c794d"
     ]
    }
   },
@@ -13203,9 +13206,9 @@
   "family": "Wikidata",
   "rows": 10,
   "columns": 4,
-  "corrections": 8,
+  "corrections": 9,
   "by_task": {
-   "cea": 8
+   "cea": 9
   },
   "cea": 40
  },
@@ -13326,9 +13329,9 @@
   "family": "Wikidata",
   "rows": 28,
   "columns": 5,
-  "corrections": 3,
+  "corrections": 1,
   "by_task": {
-   "cea": 3
+   "cea": 1
   },
   "cea": 140
  },
@@ -13408,8 +13411,8 @@
     "topic": "P",
     "steps": [
      "362d6ca971fc394fe6922479",
-     "9b2dbfd808ed81c6e26a6c22",
-     "b13d7865cb18f39e367ae005"
+     "45750fb4b9c87877c15c3f69",
+     "0055d27aca3c709d0cd14200"
     ]
    }
   },
@@ -13456,8 +13459,10 @@
   "family": "Wikidata",
   "rows": 18,
   "columns": 5,
-  "corrections": 0,
-  "by_task": {},
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
   "cea": 90
  },
  {
@@ -13620,8 +13625,10 @@
   "family": "Wikidata",
   "rows": 8,
   "columns": 8,
-  "corrections": 0,
-  "by_task": {},
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
   "cea": 64
  },
  {
@@ -13785,9 +13792,9 @@
   "family": "Wikidata",
   "rows": 19,
   "columns": 13,
-  "corrections": 2,
+  "corrections": 3,
   "by_task": {
-   "cea": 2
+   "cea": 3
   },
   "cea": 247
  },
@@ -13795,14 +13802,14 @@
   "table": "I9SSICJ2",
   "plan": [
    "ce259d3be77781d343e53e7c",
-   "44671a50adfd9704688edbda"
+   "9cd2b20e934a1a90aea27088"
   ],
   "columns_inferred": {
    "0": {
     "topic": "O",
     "steps": [
      "ce259d3be77781d343e53e7c",
-     "44671a50adfd9704688edbda"
+     "9cd2b20e934a1a90aea27088"
     ]
    },
    "1": {
@@ -13906,10 +13913,8 @@
   "family": "Wikidata",
   "rows": 13,
   "columns": 6,
-  "corrections": 1,
-  "by_task": {
-   "cea": 1
-  },
+  "corrections": 0,
+  "by_task": {},
   "cea": 78
  },
  {
@@ -13984,9 +13989,9 @@
   "family": "Wikidata",
   "rows": 21,
   "columns": 15,
-  "corrections": 3,
+  "corrections": 1,
   "by_task": {
-   "cea": 3
+   "cea": 1
   },
   "cea": 315
  },
@@ -14025,8 +14030,8 @@
     "topic": "S",
     "steps": [
      "718f10fd155f980f5752b478",
-     "d9ed2b3e93d1494f41cc61a4",
-     "0701821209e06a348117200c"
+     "6aec660c3813ec967549f0a8",
+     "a13400ab855ff900eaf005b7"
     ]
    }
   },
@@ -14034,9 +14039,9 @@
   "family": "Wikidata",
   "rows": 35,
   "columns": 4,
-  "corrections": 9,
+  "corrections": 6,
   "by_task": {
-   "cea": 9
+   "cea": 6
   },
   "cea": 140
  },
@@ -14067,16 +14072,16 @@
   "table": "5RHA1LUL",
   "plan": [
    "66a26344b432a9810bd402dd",
-   "017d8e126c808f1c6928a7d6",
-   "438109dd9224f5557f39e5d4"
+   "a080032a35a2af9c73266856",
+   "cf51412b1ebeaf8feb78e08b"
   ],
   "columns_inferred": {
    "0": {
     "topic": "O",
     "steps": [
      "66a26344b432a9810bd402dd",
-     "017d8e126c808f1c6928a7d6",
-     "438109dd9224f5557f39e5d4"
+     "a080032a35a2af9c73266856",
+     "cf51412b1ebeaf8feb78e08b"
     ]
    },
    "1": {
@@ -14131,9 +14136,9 @@
   "family": "Wikidata",
   "rows": 14,
   "columns": 7,
-  "corrections": 12,
+  "corrections": 10,
   "by_task": {
-   "cea": 12
+   "cea": 10
   },
   "cea": 98
  },
@@ -14246,7 +14251,7 @@
     "topic": "S",
     "steps": [
      "6a7a7458295d30ce38a36537",
-     "17be23299e61cd14b293b513"
+     "aa21cea1d46303a394a20907"
     ]
    }
   },
@@ -14254,9 +14259,9 @@
   "family": "Wikidata",
   "rows": 22,
   "columns": 11,
-  "corrections": 2,
+  "corrections": 3,
   "by_task": {
-   "cea": 2
+   "cea": 3
   },
   "cea": 242
  },
@@ -14293,9 +14298,9 @@
   "family": "Wikidata",
   "rows": 14,
   "columns": 3,
-  "corrections": 1,
+  "corrections": 4,
   "by_task": {
-   "cea": 1
+   "cea": 4
   },
   "cea": 42
  },
@@ -14347,9 +14352,9 @@
   "family": "Wikidata",
   "rows": 15,
   "columns": 10,
-  "corrections": 2,
+  "corrections": 1,
   "by_task": {
-   "cea": 2
+   "cea": 1
   },
   "cea": 150
  },
@@ -14381,10 +14386,8 @@
   "family": "Wikidata",
   "rows": 56,
   "columns": 3,
-  "corrections": 1,
-  "by_task": {
-   "cea": 1
-  },
+  "corrections": 0,
+  "by_task": {},
   "cea": 168
  },
  {
@@ -14486,9 +14489,9 @@
   "family": "Wikidata",
   "rows": 11,
   "columns": 12,
-  "corrections": 18,
+  "corrections": 16,
   "by_task": {
-   "cea": 18
+   "cea": 16
   },
   "cea": 132
  },
@@ -14627,9 +14630,9 @@
   "family": "Wikidata",
   "rows": 9,
   "columns": 19,
-  "corrections": 2,
+  "corrections": 1,
   "by_task": {
-   "cea": 2
+   "cea": 1
   },
   "cea": 171
  },
@@ -14693,8 +14696,10 @@
   "family": "Wikidata",
   "rows": 19,
   "columns": 7,
-  "corrections": 0,
-  "by_task": {},
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
   "cea": 133
  },
  {
@@ -14732,9 +14737,9 @@
   "family": "Wikidata",
   "rows": 30,
   "columns": 3,
-  "corrections": 5,
+  "corrections": 3,
   "by_task": {
-   "cea": 5
+   "cea": 3
   },
   "cea": 90
  },
@@ -14778,9 +14783,9 @@
   "family": "Wikidata",
   "rows": 19,
   "columns": 4,
-  "corrections": 10,
+  "corrections": 11,
   "by_task": {
-   "cea": 10
+   "cea": 11
   },
   "cea": 76
  },
@@ -14904,9 +14909,9 @@
   "family": "Wikidata",
   "rows": 30,
   "columns": 3,
-  "corrections": 2,
+  "corrections": 3,
   "by_task": {
-   "cea": 2
+   "cea": 3
   },
   "cea": 90
  },
@@ -14943,10 +14948,8 @@
   "family": "Wikidata",
   "rows": 36,
   "columns": 3,
-  "corrections": 1,
-  "by_task": {
-   "cea": 1
-  },
+  "corrections": 0,
+  "by_task": {},
   "cea": 108
  },
  {
@@ -15023,10 +15026,8 @@
   "family": "Wikidata",
   "rows": 9,
   "columns": 5,
-  "corrections": 1,
-  "by_task": {
-   "cea": 1
-  },
+  "corrections": 0,
+  "by_task": {},
   "cea": 45
  },
  {
@@ -15151,9 +15152,9 @@
   "family": "Wikidata",
   "rows": 17,
   "columns": 6,
-  "corrections": 10,
+  "corrections": 9,
   "by_task": {
-   "cea": 10
+   "cea": 9
   },
   "cea": 102
  },
@@ -15209,9 +15210,9 @@
   "family": "Wikidata",
   "rows": 16,
   "columns": 6,
-  "corrections": 11,
+  "corrections": 12,
   "by_task": {
-   "cea": 11
+   "cea": 12
   },
   "cea": 96
  },
@@ -15267,9 +15268,9 @@
   "family": "Wikidata",
   "rows": 18,
   "columns": 8,
-  "corrections": 2,
+  "corrections": 4,
   "by_task": {
-   "cea": 2
+   "cea": 4
   },
   "cea": 144
  },
@@ -15337,8 +15338,10 @@
   "family": "Wikidata",
   "rows": 12,
   "columns": 7,
-  "corrections": 0,
-  "by_task": {},
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
   "cea": 84
  },
  {
@@ -15383,8 +15386,10 @@
   "family": "Wikidata",
   "rows": 28,
   "columns": 4,
-  "corrections": 0,
-  "by_task": {},
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
   "cea": 112
  },
  {
@@ -15546,8 +15551,10 @@
   "family": "Wikidata",
   "rows": 38,
   "columns": 2,
-  "corrections": 0,
-  "by_task": {},
+  "corrections": 2,
+  "by_task": {
+   "cea": 2
+  },
   "cea": 76
  },
  {
@@ -15585,7 +15592,7 @@
     "topic": "O",
     "steps": [
      "67edae6dfbb6df405e4b4b19",
-     "153956c7f728ad1873775cce"
+     "effd8a4759c7110409a694cf"
     ]
    },
    "4": {
@@ -15696,8 +15703,10 @@
   "family": "Wikidata",
   "rows": 17,
   "columns": 6,
-  "corrections": 0,
-  "by_task": {},
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
   "cea": 102
  },
  {
@@ -15745,8 +15754,10 @@
   "family": "Wikidata",
   "rows": 37,
   "columns": 4,
-  "corrections": 0,
-  "by_task": {},
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
   "cea": 148
  },
  {
@@ -15849,9 +15860,9 @@
   "family": "Wikidata",
   "rows": 26,
   "columns": 3,
-  "corrections": 8,
+  "corrections": 5,
   "by_task": {
-   "cea": 8
+   "cea": 5
   },
   "cea": 78
  },
@@ -15891,9 +15902,9 @@
   "family": "Wikidata",
   "rows": 12,
   "columns": 4,
-  "corrections": 3,
+  "corrections": 2,
   "by_task": {
-   "cea": 3
+   "cea": 2
   },
   "cea": 48
  },
@@ -15934,9 +15945,9 @@
   "family": "Wikidata",
   "rows": 31,
   "columns": 4,
-  "corrections": 1,
+  "corrections": 2,
   "by_task": {
-   "cea": 1
+   "cea": 2
   },
   "cea": 124
  },
@@ -15982,9 +15993,9 @@
   "family": "Wikidata",
   "rows": 7,
   "columns": 5,
-  "corrections": 3,
+  "corrections": 2,
   "by_task": {
-   "cea": 3
+   "cea": 2
   },
   "cea": 35
  },
@@ -16104,8 +16115,10 @@
   "family": "Wikidata",
   "rows": 6,
   "columns": 15,
-  "corrections": 0,
-  "by_task": {},
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
   "cea": 90
  },
  {
@@ -16133,11 +16146,11 @@
     ]
    },
    "2": {
-    "topic": "G",
+    "topic": "S",
     "steps": [
      "354f40c186a4222a8cad6408",
-     "47622b309a71fc919a61a78f",
-     "1183c6f7a2233cbdb359e5ec"
+     "489a3567fccb3dcce0d82de3",
+     "a0d55a4c3cf520da8b88f882"
     ]
    },
    "3": {
@@ -16153,9 +16166,9 @@
   "family": "Wikidata",
   "rows": 18,
   "columns": 4,
-  "corrections": 3,
+  "corrections": 7,
   "by_task": {
-   "cea": 3
+   "cea": 7
   },
   "cea": 72
  },
@@ -16403,10 +16416,8 @@
   "family": "Wikidata",
   "rows": 20,
   "columns": 7,
-  "corrections": 3,
-  "by_task": {
-   "cea": 3
-  },
+  "corrections": 0,
+  "by_task": {},
   "cea": 140
  },
  {
@@ -16478,9 +16489,9 @@
   "family": "Wikidata",
   "rows": 31,
   "columns": 6,
-  "corrections": 2,
+  "corrections": 1,
   "by_task": {
-   "cea": 2
+   "cea": 1
   },
   "cea": 186
  },
@@ -16488,16 +16499,16 @@
   "table": "7L8QSMYM",
   "plan": [
    "183d101bf889caf803c970c0",
-   "9f6380aa3b9b03c245404351",
-   "5e46e5570ae801dc0a68b480"
+   "2dad2d69c54ab955b60bd9d3",
+   "d951ea11469b7462547cf005"
   ],
   "columns_inferred": {
    "0": {
-    "topic": "O",
+    "topic": "S",
     "steps": [
      "183d101bf889caf803c970c0",
-     "9f6380aa3b9b03c245404351",
-     "5e46e5570ae801dc0a68b480"
+     "2dad2d69c54ab955b60bd9d3",
+     "d951ea11469b7462547cf005"
     ]
    },
    "1": {
@@ -16512,8 +16523,8 @@
     "topic": "O",
     "steps": [
      "d88f9a61fb163a5757dcbbdf",
-     "f9c4c5ea02f5a331fb6f2869",
-     "81fefefc4ec30a5f31fd4a6b"
+     "65ec4d0c4db8335effbdd8d0",
+     "727ced23734b449057c7e154"
     ]
    },
    "4": {
@@ -16643,9 +16654,9 @@
   "family": "Wikidata",
   "rows": 29,
   "columns": 6,
-  "corrections": 6,
+  "corrections": 9,
   "by_task": {
-   "cea": 6
+   "cea": 9
   },
   "cea": 174
  },
@@ -16696,9 +16707,9 @@
   "family": "Wikidata",
   "rows": 30,
   "columns": 7,
-  "corrections": 19,
+  "corrections": 6,
   "by_task": {
-   "cea": 19
+   "cea": 6
   },
   "cea": 210
  },
@@ -16950,24 +16961,22 @@
   "family": "Wikidata",
   "rows": 12,
   "columns": 18,
-  "corrections": 4,
-  "by_task": {
-   "cea": 4
-  },
+  "corrections": 0,
+  "by_task": {},
   "cea": 216
  },
  {
   "table": "3JPX5RZJ",
   "plan": [
    "72f257c8e24374bc104e1390",
-   "e390d5772688d027b75aaa2e"
+   "f81d8987584246bae45855cd"
   ],
   "columns_inferred": {
    "0": {
     "topic": "S",
     "steps": [
      "72f257c8e24374bc104e1390",
-     "e390d5772688d027b75aaa2e"
+     "f81d8987584246bae45855cd"
     ]
    },
    "1": {
@@ -16989,9 +16998,9 @@
   "family": "Wikidata",
   "rows": 42,
   "columns": 5,
-  "corrections": 21,
+  "corrections": 14,
   "by_task": {
-   "cea": 21
+   "cea": 14
   },
   "cea": 210
  },
@@ -17074,9 +17083,9 @@
   "family": "Wikidata",
   "rows": 52,
   "columns": 4,
-  "corrections": 9,
+  "corrections": 6,
   "by_task": {
-   "cea": 9
+   "cea": 6
   },
   "cea": 208
  },
@@ -17114,10 +17123,8 @@
   "family": "Wikidata",
   "rows": 24,
   "columns": 3,
-  "corrections": 1,
-  "by_task": {
-   "cea": 1
-  },
+  "corrections": 0,
+  "by_task": {},
   "cea": 72
  },
  {
@@ -17147,7 +17154,7 @@
     "topic": "S",
     "steps": [
      "99fabd408291d4e9580ba709",
-     "f380476683096f0d3a68ea07"
+     "0dc06f2138ea7393d983a55b"
     ]
    }
   },
@@ -17155,9 +17162,9 @@
   "family": "Wikidata",
   "rows": 68,
   "columns": 3,
-  "corrections": 2,
+  "corrections": 3,
   "by_task": {
-   "cea": 2
+   "cea": 3
   },
   "cea": 204
  },
@@ -17188,10 +17195,8 @@
   "family": "Wikidata",
   "rows": 59,
   "columns": 2,
-  "corrections": 2,
-  "by_task": {
-   "cea": 2
-  },
+  "corrections": 0,
+  "by_task": {},
   "cea": 118
  },
  {
@@ -17229,8 +17234,10 @@
   "family": "Wikidata",
   "rows": 54,
   "columns": 8,
-  "corrections": 0,
-  "by_task": {},
+  "corrections": 1,
+  "by_task": {
+   "cea": 1
+  },
   "cea": 432
  },
  {
@@ -17309,16 +17316,16 @@
   "table": "VOLLKRQE",
   "plan": [
    "7aace3e6c7a08f6ab29d8edc",
-   "dd48a2cb9518bfa77d2033b0",
-   "5596d0b3bd56899ec792d27a"
+   "b850daa950c68e705ceca52d",
+   "1a7713be5bafe51124e4ff9a"
   ],
   "columns_inferred": {
    "0": {
     "topic": "O",
     "steps": [
      "7aace3e6c7a08f6ab29d8edc",
-     "dd48a2cb9518bfa77d2033b0",
-     "5596d0b3bd56899ec792d27a"
+     "b850daa950c68e705ceca52d",
+     "1a7713be5bafe51124e4ff9a"
     ]
    },
    "1": {
@@ -17355,9 +17362,9 @@
   "family": "Wikidata",
   "rows": 47,
   "columns": 5,
-  "corrections": 10,
+  "corrections": 7,
   "by_task": {
-   "cea": 10
+   "cea": 7
   },
   "cea": 235
  },
@@ -17412,9 +17419,9 @@
   "family": "Wikidata",
   "rows": 30,
   "columns": 5,
-  "corrections": 13,
+  "corrections": 14,
   "by_task": {
-   "cea": 13
+   "cea": 14
   },
   "cea": 150
  },
@@ -17452,9 +17459,9 @@
   "family": "Wikidata",
   "rows": 25,
   "columns": 3,
-  "corrections": 15,
+  "corrections": 13,
   "by_task": {
-   "cea": 15
+   "cea": 13
   },
   "cea": 75
  },
@@ -17495,9 +17502,9 @@
   "family": "Wikidata",
   "rows": 53,
   "columns": 3,
-  "corrections": 1,
+  "corrections": 3,
   "by_task": {
-   "cea": 1
+   "cea": 3
   },
   "cea": 159
  },
@@ -17580,9 +17587,9 @@
   "family": "Wikidata",
   "rows": 25,
   "columns": 9,
-  "corrections": 3,
+  "corrections": 1,
   "by_task": {
-   "cea": 3
+   "cea": 1
   },
   "cea": 225
  },
@@ -17590,14 +17597,14 @@
   "table": "9XES00SE",
   "plan": [
    "4f8513359f21e1507c519e2d",
-   "9c538371ef649cb2329fb314"
+   "5fb9218f0632b054c694f574"
   ],
   "columns_inferred": {
    "0": {
     "topic": "O",
     "steps": [
      "4f8513359f21e1507c519e2d",
-     "9c538371ef649cb2329fb314"
+     "5fb9218f0632b054c694f574"
     ]
    },
    "1": {
@@ -17626,9 +17633,9 @@
   "family": "Wikidata",
   "rows": 58,
   "columns": 7,
-  "corrections": 18,
+  "corrections": 8,
   "by_task": {
-   "cea": 18
+   "cea": 8
   },
   "cea": 406
  },
@@ -17666,9 +17673,9 @@
   "family": "Wikidata",
   "rows": 30,
   "columns": 4,
-  "corrections": 9,
+  "corrections": 12,
   "by_task": {
-   "cea": 9
+   "cea": 12
   },
   "cea": 120
  },
@@ -17676,16 +17683,16 @@
   "table": "H7DHK3ZZ",
   "plan": [
    "5e5969d6b5c0a4247cff6924",
-   "d776320edf8193d2411fa601",
-   "a404ef65e7244f51cd093088"
+   "23c5d2fe189259cd00bd5626",
+   "e0cbf5fbed29d2f9a6e150fa"
   ],
   "columns_inferred": {
    "1": {
     "topic": "G",
     "steps": [
      "5e5969d6b5c0a4247cff6924",
-     "d776320edf8193d2411fa601",
-     "a404ef65e7244f51cd093088"
+     "23c5d2fe189259cd00bd5626",
+     "e0cbf5fbed29d2f9a6e150fa"
     ]
    }
   },
@@ -17693,10 +17700,8 @@
   "family": "Wikidata",
   "rows": 50,
   "columns": 8,
-  "corrections": 3,
-  "by_task": {
-   "cea": 3
-  },
+  "corrections": 0,
+  "by_task": {},
   "cea": 400
  },
  {
@@ -17739,9 +17744,9 @@
   "family": "Wikidata",
   "rows": 52,
   "columns": 4,
-  "corrections": 1,
+  "corrections": 4,
   "by_task": {
-   "cea": 1
+   "cea": 4
   },
   "cea": 208
  },
@@ -17842,9 +17847,9 @@
   "family": "Wikidata",
   "rows": 38,
   "columns": 2,
-  "corrections": 3,
+  "corrections": 4,
   "by_task": {
-   "cea": 3
+   "cea": 4
   },
   "cea": 76
  },
@@ -17884,9 +17889,9 @@
   "family": "Wikidata",
   "rows": 44,
   "columns": 3,
-  "corrections": 18,
+  "corrections": 12,
   "by_task": {
-   "cea": 18
+   "cea": 12
   },
   "cea": 132
  },
@@ -17946,9 +17951,9 @@
   "family": "Wikidata",
   "rows": 28,
   "columns": 4,
-  "corrections": 5,
+  "corrections": 7,
   "by_task": {
-   "cea": 5
+   "cea": 7
   },
   "cea": 112
  },
@@ -17991,24 +17996,24 @@
     ]
    },
    "4": {
-    "topic": "O",
+    "topic": "S",
     "steps": [
      "cd9a6263418bd6f80117046c",
-     "c1aa2e59dfcdb54e0ff4d963"
+     "606dac8721409a3b95ad3c9c"
     ]
    },
    "5": {
-    "topic": "O",
+    "topic": "P",
     "steps": [
      "4e4bcd7345c82cf207fd7941",
-     "3b95267468c5de0316935e17"
+     "09fb7be0dabcac443fb8dfea"
     ]
    },
    "6": {
     "topic": "S",
     "steps": [
      "d2585e9870e92caa3ca94db4",
-     "bf5fa8289ea43bc627ef7eec"
+     "77bb6ae3e2bd1a48da1f979d"
     ]
    },
    "7": {
@@ -18067,14 +18072,14 @@
     "topic": "O",
     "steps": [
      "7268076eab952f42fc24c6fd",
-     "06c7f07300903f609ffe2acb"
+     "6a94b1015819077453629a6c"
     ]
    },
    "15": {
     "topic": "O",
     "steps": [
      "b48edf0e39ab02bbd3ae0b99",
-     "0f4089963e1d2d4fa73bedb9"
+     "f2dec3583ab70cea130f91b2"
     ]
    }
   },
@@ -18082,9 +18087,9 @@
   "family": "Wikidata",
   "rows": 7,
   "columns": 16,
-  "corrections": 9,
+  "corrections": 5,
   "by_task": {
-   "cea": 9
+   "cea": 5
   },
   "cea": 112
  },
@@ -18121,8 +18126,8 @@
     "topic": "O",
     "steps": [
      "01904b22376a446ff7a93eff",
-     "8424e3db638a95248a932129",
-     "5f5e77c7d8cffbcf669e01eb"
+     "d04c2cc8d9cf48bde7569b85",
+     "28d3368101fd4046d521bc39"
     ]
    }
   },
@@ -18130,9 +18135,9 @@
   "family": "Wikidata",
   "rows": 42,
   "columns": 5,
-  "corrections": 23,
+  "corrections": 9,
   "by_task": {
-   "cea": 23
+   "cea": 9
   },
   "cea": 210
  },
@@ -18189,9 +18194,9 @@
   "family": "Wikidata",
   "rows": 26,
   "columns": 5,
-  "corrections": 3,
+  "corrections": 5,
   "by_task": {
-   "cea": 3
+   "cea": 5
   },
   "cea": 130
  },
@@ -18261,9 +18266,9 @@
   "family": "Wikidata",
   "rows": 52,
   "columns": 7,
-  "corrections": 11,
+  "corrections": 6,
   "by_task": {
-   "cea": 11
+   "cea": 6
   },
   "cea": 364
  },
@@ -18353,14 +18358,14 @@
   "table": "WNWITA2H",
   "plan": [
    "ee51701ae57e3d6ef4ee2bec",
-   "1358f747a20d0cb1343a9a2d"
+   "d691a67980628c9b930554ed"
   ],
   "columns_inferred": {
    "2": {
     "topic": "S",
     "steps": [
      "ee51701ae57e3d6ef4ee2bec",
-     "1358f747a20d0cb1343a9a2d"
+     "d691a67980628c9b930554ed"
     ]
    }
   },
@@ -18419,9 +18424,9 @@
   "family": "Wikidata",
   "rows": 39,
   "columns": 4,
-  "corrections": 3,
+  "corrections": 2,
   "by_task": {
-   "cea": 3
+   "cea": 2
   },
   "cea": 156
  },
@@ -18510,7 +18515,8 @@
     "topic": "O",
     "steps": [
      "b9c29d45a758bf39085adfb6",
-     "a82dd9c0371d70352e5b8518"
+     "97d75b14d1d075105dfb597d",
+     "0ca0b0412f1a5751968e55af"
     ]
    },
    "3": {
@@ -18541,9 +18547,9 @@
   "family": "Wikidata",
   "rows": 27,
   "columns": 6,
-  "corrections": 7,
+  "corrections": 4,
   "by_task": {
-   "cea": 7
+   "cea": 4
   },
   "cea": 162
  },
@@ -18656,9 +18662,9 @@
   "family": "Wikidata",
   "rows": 22,
   "columns": 12,
-  "corrections": 3,
+  "corrections": 2,
   "by_task": {
-   "cea": 3
+   "cea": 2
   },
   "cea": 264
  },
@@ -18680,8 +18686,8 @@
     "topic": "O",
     "steps": [
      "be95b573fdb2996944ae303a",
-     "bb3a1135d6e7b9215d3b9cb9",
-     "8112e4aae1a9b6a4e939e9ac"
+     "7432cfba48143e0a69286c5a",
+     "954ca99c21dbbc5a2e0c3abf"
     ]
    }
   },
@@ -18689,9 +18695,9 @@
   "family": "Wikidata",
   "rows": 40,
   "columns": 2,
-  "corrections": 18,
+  "corrections": 19,
   "by_task": {
-   "cea": 18
+   "cea": 19
   },
   "cea": 80
  },
@@ -18957,9 +18963,9 @@
   "family": "Wikidata",
   "rows": 21,
   "columns": 21,
-  "corrections": 9,
+  "corrections": 5,
   "by_task": {
-   "cea": 9
+   "cea": 5
   },
   "cea": 441
  },
@@ -19063,9 +19069,9 @@
   "family": "Wikidata",
   "rows": 115,
   "columns": 4,
-  "corrections": 7,
+  "corrections": 5,
   "by_task": {
-   "cea": 7
+   "cea": 5
   },
   "cea": 460
  },
@@ -19087,7 +19093,7 @@
     "topic": "O",
     "steps": [
      "d7e054c685d5017510e6ae67",
-     "4d424873b178bbbde2511a72"
+     "06e0ea8ed30e6ba89496a0b8"
     ]
    },
    "2": {
@@ -19144,9 +19150,9 @@
   "family": "Wikidata",
   "rows": 217,
   "columns": 9,
-  "corrections": 178,
+  "corrections": 190,
   "by_task": {
-   "cea": 178
+   "cea": 190
   },
   "cea": 1953
  },
@@ -19220,9 +19226,9 @@
   "family": "Wikidata",
   "rows": 55,
   "columns": 8,
-  "corrections": 18,
+  "corrections": 9,
   "by_task": {
-   "cea": 18
+   "cea": 9
   },
   "cea": 440
  },
@@ -19248,10 +19254,10 @@
     ]
    },
    "2": {
-    "topic": "O",
+    "topic": "S",
     "steps": [
      "563bb7396696eff29f2e09c3",
-     "a42dfc545a53fdedc36cabba"
+     "c1ddb363bd3ac5d6ce8f986b"
     ]
    },
    "3": {
@@ -19266,9 +19272,9 @@
   "family": "Wikidata",
   "rows": 197,
   "columns": 4,
-  "corrections": 46,
+  "corrections": 32,
   "by_task": {
-   "cea": 46
+   "cea": 32
   },
   "cea": 788
  },
@@ -19331,8 +19337,8 @@
     "topic": "O",
     "steps": [
      "d4b9a776e9d33249d7740a64",
-     "44d3e6d61b90ca569ee223aa",
-     "0c493ec53af7a8ead9e83a6f"
+     "7f0ba71f93b5958e11c59037",
+     "dd9b4c95985a1139bd264204"
     ]
    }
   },
@@ -19340,9 +19346,9 @@
   "family": "Wikidata",
   "rows": 34,
   "columns": 7,
-  "corrections": 2,
+  "corrections": 6,
   "by_task": {
-   "cea": 2
+   "cea": 6
   },
   "cea": 238
  },
@@ -19414,9 +19420,9 @@
   "family": "Wikidata",
   "rows": 21,
   "columns": 4,
-  "corrections": 3,
+  "corrections": 2,
   "by_task": {
-   "cea": 3
+   "cea": 2
   },
   "cea": 84
  },
@@ -19446,9 +19452,9 @@
   "family": "Wikidata",
   "rows": 150,
   "columns": 4,
-  "corrections": 8,
+  "corrections": 7,
   "by_task": {
-   "cea": 8
+   "cea": 7
   },
   "cea": 600
  },
@@ -19533,9 +19539,9 @@
   "family": "Wikidata",
   "rows": 49,
   "columns": 4,
-  "corrections": 4,
+  "corrections": 5,
   "by_task": {
-   "cea": 4
+   "cea": 5
   },
   "cea": 196
  },
@@ -19543,14 +19549,14 @@
   "table": "YYPATIOW",
   "plan": [
    "5178a7a713a90ec36c5e8649",
-   "bc39295cd539945f90a3fcd8"
+   "912e15bba7351509ce30da7c"
   ],
   "columns_inferred": {
    "0": {
     "topic": "O",
     "steps": [
      "5178a7a713a90ec36c5e8649",
-     "bc39295cd539945f90a3fcd8"
+     "912e15bba7351509ce30da7c"
     ]
    },
    "1": {
@@ -19597,9 +19603,9 @@
   "family": "Wikidata",
   "rows": 161,
   "columns": 6,
-  "corrections": 23,
+  "corrections": 26,
   "by_task": {
-   "cea": 23
+   "cea": 26
   },
   "cea": 966
  },
@@ -19638,9 +19644,9 @@
   "family": "Wikidata",
   "rows": 123,
   "columns": 5,
-  "corrections": 3,
+  "corrections": 12,
   "by_task": {
-   "cea": 3
+   "cea": 12
   },
   "cea": 615
  },
@@ -19672,9 +19678,9 @@
   "family": "Wikidata",
   "rows": 319,
   "columns": 9,
-  "corrections": 44,
+  "corrections": 19,
   "by_task": {
-   "cea": 44
+   "cea": 19
   },
   "cea": 2871
  },
@@ -19788,9 +19794,9 @@
   "family": "Wikidata",
   "rows": 21,
   "columns": 11,
-  "corrections": 36,
+  "corrections": 41,
   "by_task": {
-   "cea": 36
+   "cea": 41
   },
   "cea": 231
  },
@@ -19854,9 +19860,9 @@
   "family": "Wikidata",
   "rows": 47,
   "columns": 6,
-  "corrections": 6,
+  "corrections": 10,
   "by_task": {
-   "cea": 6
+   "cea": 10
   },
   "cea": 282
  },
@@ -19928,9 +19934,9 @@
   "family": "Wikidata",
   "rows": 10,
   "columns": 5,
-  "corrections": 6,
+  "corrections": 5,
   "by_task": {
-   "cea": 6
+   "cea": 5
   },
   "cea": 50
  },
@@ -19987,9 +19993,9 @@
   "family": "Wikidata",
   "rows": 69,
   "columns": 5,
-  "corrections": 20,
+  "corrections": 15,
   "by_task": {
-   "cea": 20
+   "cea": 15
   },
   "cea": 345
  },
@@ -20079,9 +20085,9 @@
   "family": "Wikidata",
   "rows": 184,
   "columns": 5,
-  "corrections": 110,
+  "corrections": 105,
   "by_task": {
-   "cea": 110
+   "cea": 105
   },
   "cea": 920
  },
@@ -20119,9 +20125,9 @@
   "family": "Wikidata",
   "rows": 58,
   "columns": 4,
-  "corrections": 1,
+  "corrections": 4,
   "by_task": {
-   "cea": 1
+   "cea": 4
   },
   "cea": 232
  },
@@ -20186,9 +20192,9 @@
   "family": "Wikidata",
   "rows": 53,
   "columns": 7,
-  "corrections": 2,
+  "corrections": 3,
   "by_task": {
-   "cea": 2
+   "cea": 3
   },
   "cea": 371
  },
@@ -20229,9 +20235,9 @@
   "family": "Wikidata",
   "rows": 158,
   "columns": 6,
-  "corrections": 122,
+  "corrections": 111,
   "by_task": {
-   "cea": 122
+   "cea": 111
   },
   "cea": 948
  },
@@ -20270,9 +20276,9 @@
   "family": "Wikidata",
   "rows": 177,
   "columns": 3,
-  "corrections": 3,
+  "corrections": 1,
   "by_task": {
-   "cea": 3
+   "cea": 1
   },
   "cea": 531
  },
@@ -20311,9 +20317,9 @@
   "family": "Wikidata",
   "rows": 500,
   "columns": 4,
-  "corrections": 102,
+  "corrections": 43,
   "by_task": {
-   "cea": 102
+   "cea": 43
   },
   "cea": 2000
  },
@@ -20321,14 +20327,14 @@
   "table": "NQIQCPCD",
   "plan": [
    "d60ecab30922b81ab976c75d",
-   "624f16013210bc84e6b6768f"
+   "8e4cc8bc102ba1a9a9b25000"
   ],
   "columns_inferred": {
    "1": {
     "topic": "S",
     "steps": [
      "d60ecab30922b81ab976c75d",
-     "624f16013210bc84e6b6768f"
+     "8e4cc8bc102ba1a9a9b25000"
     ]
    },
    "2": {
@@ -20397,9 +20403,9 @@
   "family": "Wikidata",
   "rows": 51,
   "columns": 3,
-  "corrections": 10,
+  "corrections": 14,
   "by_task": {
-   "cea": 10
+   "cea": 14
   },
   "cea": 153
  },
@@ -20444,9 +20450,9 @@
   "family": "Wikidata",
   "rows": 34,
   "columns": 6,
-  "corrections": 19,
+  "corrections": 10,
   "by_task": {
-   "cea": 19
+   "cea": 10
   },
   "cea": 204
  },
@@ -20501,9 +20507,9 @@
   "family": "Wikidata",
   "rows": 30,
   "columns": 5,
-  "corrections": 11,
+  "corrections": 15,
   "by_task": {
-   "cea": 11
+   "cea": 15
   },
   "cea": 150
  },
@@ -20579,9 +20585,9 @@
   "family": "Wikidata",
   "rows": 166,
   "columns": 4,
-  "corrections": 30,
+  "corrections": 37,
   "by_task": {
-   "cea": 30
+   "cea": 37
   },
   "cea": 664
  },
@@ -20632,9 +20638,9 @@
   "family": "Wikidata",
   "rows": 45,
   "columns": 5,
-  "corrections": 8,
+  "corrections": 11,
   "by_task": {
-   "cea": 8
+   "cea": 11
   },
   "cea": 225
  },
@@ -20678,9 +20684,9 @@
   "family": "Wikidata",
   "rows": 75,
   "columns": 5,
-  "corrections": 79,
+  "corrections": 81,
   "by_task": {
-   "cea": 79
+   "cea": 81
   },
   "cea": 375
  },
@@ -20762,9 +20768,9 @@
   "family": "Wikidata",
   "rows": 75,
   "columns": 5,
-  "corrections": 10,
+  "corrections": 5,
   "by_task": {
-   "cea": 10
+   "cea": 5
   },
   "cea": 375
  },
@@ -20802,9 +20808,9 @@
   "family": "Wikidata",
   "rows": 65,
   "columns": 4,
-  "corrections": 19,
+  "corrections": 17,
   "by_task": {
-   "cea": 19
+   "cea": 17
   },
   "cea": 260
  },
@@ -20834,14 +20840,14 @@
     "topic": "S",
     "steps": [
      "2ce29fa9380dceef3cb0aaa9",
-     "525828ad5b6e929f57d1a196"
+     "a2a267bbc777890524bb9b48"
     ]
    },
    "3": {
-    "topic": "O",
+    "topic": "S",
     "steps": [
      "a2d4faaf3d799f6f5ba04aa0",
-     "edae50aba834e5719e6d73e1"
+     "f9d449f1b39698e95fd35ffb"
     ]
    }
   },
@@ -20849,9 +20855,9 @@
   "family": "Wikidata",
   "rows": 42,
   "columns": 5,
-  "corrections": 33,
+  "corrections": 30,
   "by_task": {
-   "cea": 33
+   "cea": 30
   },
   "cea": 210
  },
@@ -20859,16 +20865,16 @@
   "table": "4SG1UAAV",
   "plan": [
    "51721cd56feb00c5733e9ae5",
-   "6a4ebec0d7e61c9980ee7aa6",
-   "1537f1c3dc1dfc2d831acc3f"
+   "ad6c1f9d92cdba1594a13cc5",
+   "0a31d3749f2bed2236b9094b"
   ],
   "columns_inferred": {
    "0": {
     "topic": "S",
     "steps": [
      "51721cd56feb00c5733e9ae5",
-     "6a4ebec0d7e61c9980ee7aa6",
-     "1537f1c3dc1dfc2d831acc3f"
+     "ad6c1f9d92cdba1594a13cc5",
+     "0a31d3749f2bed2236b9094b"
     ]
    },
    "1": {
@@ -20922,8 +20928,10 @@
   "family": "Wikidata",
   "rows": 30,
   "columns": 8,
-  "corrections": 0,
-  "by_task": {},
+  "corrections": 5,
+  "by_task": {
+   "cea": 5
+  },
   "cea": 240
  },
  {
@@ -21013,9 +21021,9 @@
   "family": "Wikidata",
   "rows": 182,
   "columns": 5,
-  "corrections": 50,
+  "corrections": 49,
   "by_task": {
-   "cea": 50
+   "cea": 49
   },
   "cea": 910
  },
@@ -21045,9 +21053,9 @@
   "family": "Wikidata",
   "rows": 216,
   "columns": 4,
-  "corrections": 20,
+  "corrections": 6,
   "by_task": {
-   "cea": 20
+   "cea": 6
   },
   "cea": 864
  },
@@ -21102,9 +21110,9 @@
   "family": "Wikidata",
   "rows": 56,
   "columns": 5,
-  "corrections": 22,
+  "corrections": 24,
   "by_task": {
-   "cea": 22
+   "cea": 24
   },
   "cea": 280
  },
@@ -21135,9 +21143,9 @@
   "family": "Wikidata",
   "rows": 89,
   "columns": 2,
-  "corrections": 2,
+  "corrections": 1,
   "by_task": {
-   "cea": 2
+   "cea": 1
   },
   "cea": 178
  },
@@ -21213,9 +21221,9 @@
   "family": "Wikidata",
   "rows": 43,
   "columns": 8,
-  "corrections": 18,
+  "corrections": 22,
   "by_task": {
-   "cea": 18
+   "cea": 22
   },
   "cea": 344
  },
@@ -21223,16 +21231,16 @@
   "table": "1QM3XGON",
   "plan": [
    "0d0292641a2aed2ef2ed7732",
-   "8018789295fa5c4ccf74be65",
-   "c4429288022c0cea7fe597f2"
+   "bc1676c5ffe2a8ba1fd0904e",
+   "9886e3674a311b1daaec9590"
   ],
   "columns_inferred": {
    "0": {
     "topic": "O",
     "steps": [
      "0d0292641a2aed2ef2ed7732",
-     "8018789295fa5c4ccf74be65",
-     "c4429288022c0cea7fe597f2"
+     "bc1676c5ffe2a8ba1fd0904e",
+     "9886e3674a311b1daaec9590"
     ]
    },
    "1": {
@@ -21279,9 +21287,9 @@
   "family": "Wikidata",
   "rows": 115,
   "columns": 6,
-  "corrections": 138,
+  "corrections": 164,
   "by_task": {
-   "cea": 138
+   "cea": 164
   },
   "cea": 690
  },
@@ -21302,10 +21310,10 @@
     ]
    },
    "1": {
-    "topic": "O",
+    "topic": "S",
     "steps": [
      "8842ff373572992c89c85c09",
-     "ec21adfabcdb1395a0478aa6"
+     "d9cc6500bd29d6a8b8e83542"
     ]
    },
    "2": {

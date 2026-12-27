@@ -69,15 +69,19 @@ def review(session, task, coords, question, initial, probe, choices, answers, ev
                 question
                 + " SPARQL "
                 + fact
-                + ". Is this the same entry? Type alone is insufficient. Reject weak matches."
+                + ". Compare the candidate with the row. Scores are percentages. "
+                "Accept an exact title or a near-exact description with supporting metadata. "
+                "For a repaired code require sequence support. Reject a type-only match. "
+                "Sequence or independent corroboration=" + str(evidence["independent"])
             )
             verdict = session.ask(
-                "reviewer", proof, dict(U="uncertain", F="conflict", Y="same entry")
+                "reviewer",
+                proof,
+                dict(A="accept supported match", B="reject unsupported match"),
             )
             evidence["tie_break"] = session.steps[-1]
-            confirmed = verdict == "Y" or (
-                verdict == "U" and evidence.get("independent", False)
-            )
+            evidence["verdict"] = verdict
+            confirmed = verdict == "A" and evidence["independent"]
             final = (
                 values["A"]
                 if confirmed and evidence["strong"] and "typed=1" in fact
@@ -86,6 +90,14 @@ def review(session, task, coords, question, initial, probe, choices, answers, ev
             reason = (
                 "supported independent evidence" if final else "insufficient evidence"
             )
+    if (
+        task == "cta"
+        and not final
+        and evidence.get("graph_choice")
+        and len(evidence["alternatives"]) == 1
+    ):
+        final = evidence["graph_choice"]
+        reason = "single schema match confirmed by instances"
     if evidence.get("preserve_key"):
         final = evidence["original"]
         reason = "retain exact key without two independent contradictory fields"

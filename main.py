@@ -37,12 +37,18 @@ def experiment(args):
         verify_history()
     stats = Path("results/usage.json")
     data = json.loads(stats.read_text() or "{}") if stats.exists() else {}
+    from scripts.versions import preserve
+
+    preserve(args.track, args.fresh)
     with running():
         model = Model(cfg)
         for track in tracks:
             data[track] = measured(model, track, args.fresh)
             if track == "mammotab":
                 data["mammo_blind"] = measured(model, track, args.fresh, isolated=True)
+                from scripts.independent import run
+
+                run(model, args.fresh)
             if track == "secu_table":
                 data["secu_raw"] = measured(model, track, args.fresh, raw=True)
             if track != "secu_test":

@@ -48,10 +48,9 @@ def audit(track):
                 row["reason"] == "unique compatible term with observed graph instances"
             )
             c["adjudication"] += "tie_break" in row
-            c["confirmed"] += (
-                row.get("tie_break") is not None
-                and calls[row["tie_break"]]["action"] == "Y"
-            )
+            c["confirmed"] += row.get("tie_break") is not None and calls[
+                row["tie_break"]
+            ]["action"] in ("A", "Y")
             c["stable_alternative"] += row["stable"] and decoded[0] in ("B", "C")
             c["stable_abstain"] += row["stable"] and decoded[0] == "N"
             c["multi_entity"] += len(k) > 2

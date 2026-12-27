@@ -113,6 +113,11 @@ def main():
     from scripts.diagnostics import main as diagnostics
 
     diagnostics()
+    from scripts.independent import evaluate as independent
+    from scripts.reconcile import main as reconcile
+
+    reconcile()
+    independent()
 
 
 if __name__ == "__main__":

@@ -1,11 +1,11 @@
 {
   "cutoff": "2024-07-20T23:59:59Z",
-  "requested": 23630,
+  "requested": 24716,
   "statuses": {
-    "ok": 23289,
-    "no_en_label": 54,
+    "ok": 24290,
+    "no_en_label": 77,
     "redirect": 8,
-    "no_revision_by_cutoff": 278,
+    "no_revision_by_cutoff": 340,
     "missing": 1
   },
   "included": {
@@ -13,6 +13,7 @@
     "population_related": 160,
     "variant_alias": 814,
     "population_title": 7252,
+    "text_alias": 1001,
     "variant_title": 1096,
     "stratified_title": 2808,
     "alternative": 1030,
@@ -21,10 +22,10 @@
     "linked": 420,
     "variant_link": 230
   },
-  "entities": 23289,
-  "triples": 318001,
+  "entities": 24290,
+  "triples": 329881,
   "latest": "2024-07-20T23:56:23Z",
   "earliest": "2015-08-10T16:48:06Z",
-  "disambiguation": 4027,
-  "sha256": "b67209ffbe208fb489c346707108ca7a019487ea6e790865159deea66fb4c0a6"
+  "disambiguation": 4036,
+  "sha256": "2b32ddd260572113a390103f041dc1a04ee9f2d65c499e6dcc83ecaebab6dd8d"
 }

@@ -118,9 +118,5 @@ class Checks(unittest.TestCase):
         paths = set(members())
         self.assertFalse({p.as_posix() for p in inputs()} - paths)
         self.assertIn("results/history/wikidata-20240720.jsonl.gz", paths)
-        self.assertFalse(
-            any(
-                p.startswith(("results/cache/", "data/cleaning/", ".git/"))
-                for p in paths
-            )
-        )
+        self.assertEqual(sum(p.startswith("data/cleaning/") for p in paths), 1554)
+        self.assertFalse(any(p.startswith(("results/cache/", ".git/")) for p in paths))

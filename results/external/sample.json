@@ -1,0 +1,162 @@
+[
+  {
+    "table": "SRJOQTVP",
+    "offset": "13671304638",
+    "packed": "132",
+    "size": "157",
+    "crc": "3867376439",
+    "decile": 1
+  },
+  {
+    "table": "EBSKINIQ",
+    "offset": "13617224778",
+    "packed": "75",
+    "size": "86",
+    "crc": "3739558629",
+    "decile": 1
+  },
+  {
+    "table": "XWY5KC5N",
+    "offset": "14116853935",
+    "packed": "151",
+    "size": "234",
+    "crc": "2542271859",
+    "decile": 2
+  },
+  {
+    "table": "KJ7DL4AG",
+    "offset": "13907877166",
+    "packed": "192",
+    "size": "232",
+    "crc": "622937581",
+    "decile": 2
+  },
+  {
+    "table": "D2ESBUCX",
+    "offset": "13667024658",
+    "packed": "158",
+    "size": "315",
+    "crc": "1732307752",
+    "decile": 3
+  },
+  {
+    "table": "ZTPVDXQI",
+    "offset": "13768423263",
+    "packed": "230",
+    "size": "328",
+    "crc": "2199322760",
+    "decile": 3
+  },
+  {
+    "table": "QILAPKHK",
+    "offset": "13818008512",
+    "packed": "270",
+    "size": "394",
+    "crc": "4279306360",
+    "decile": 4
+  },
+  {
+    "table": "HKXSBRT8",
+    "offset": "13946815934",
+    "packed": "302",
+    "size": "471",
+    "crc": "2067836173",
+    "decile": 4
+  },
+  {
+    "table": "RPIIWX54",
+    "offset": "13796704116",
+    "packed": "361",
+    "size": "607",
+    "crc": "3926156509",
+    "decile": 5
+  },
+  {
+    "table": "55IVU6J0",
+    "offset": "13641379750",
+    "packed": "275",
+    "size": "573",
+    "crc": "3294404834",
+    "decile": 5
+  },
+  {
+    "table": "KTLMZBQE",
+    "offset": "13778806860",
+    "packed": "425",
+    "size": "646",
+    "crc": "2726157849",
+    "decile": 6
+  },
+  {
+    "table": "IYY54TVJ",
+    "offset": "13850729392",
+    "packed": "306",
+    "size": "684",
+    "crc": "1088420204",
+    "decile": 6
+  },
+  {
+    "table": "WAHBUARV",
+    "offset": "13941798758",
+    "packed": "551",
+    "size": "1058",
+    "crc": "2951550018",
+    "decile": 7
+  },
+  {
+    "table": "3TS9QIDG",
+    "offset": "13772619254",
+    "packed": "441",
+    "size": "1013",
+    "crc": "3221611510",
+    "decile": 7
+  },
+  {
+    "table": "MX5N9NJD",
+    "offset": "14150282089",
+    "packed": "800",
+    "size": "1587",
+    "crc": "544947123",
+    "decile": 8
+  },
+  {
+    "table": "DRONSU07",
+    "offset": "14076038638",
+    "packed": "837",
+    "size": "1585",
+    "crc": "3040001587",
+    "decile": 8
+  },
+  {
+    "table": "QBPXZHAC",
+    "offset": "13927545123",
+    "packed": "925",
+    "size": "1838",
+    "crc": "159928612",
+    "decile": 9
+  },
+  {
+    "table": "X3MEFWTW",
+    "offset": "13659244515",
+    "packed": "497",
+    "size": "1892",
+    "crc": "2911057300",
+    "decile": 9
+  },
+  {
+    "table": "SDFWANNU",
+    "offset": "13804680612",
+    "packed": "1541",
+    "size": "4577",
+    "crc": "2604288094",
+    "decile": 10
+  },
+  {
+    "table": "9YLB46V4",
+    "offset": "13743460618",
+    "packed": "872",
+    "size": "4190",
+    "crc": "2972634457",
+    "decile": 10
+  }
+]

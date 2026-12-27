@@ -122,7 +122,11 @@ def decide(session, index, coords, text, context, topic, classes, pool, initial)
             for o in index.links[q].get(p, [])
             if o in index.items
         )
-        return f"{name[:34]}, {desc[:68]}, {','.join(known[:2])[:34]} " + band(row)
+        return (
+            f"{name[:34]}, {desc[:68]}, {','.join(known[:2])[:34]} "
+            + band(row)
+            + f" similarity={round(sim)} evidence gain={round(score - sim)}"
+        )
 
     def probe(action):
         signals = []

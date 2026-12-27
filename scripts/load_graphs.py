@@ -25,6 +25,10 @@ def sepses(folder):
             "CWE-2019.ttl",
             "https://raw.githubusercontent.com/sepses/cyber-kg-converter/1bb8268da/src/main/resources/owl/CWE.ttl",
         ),
+        (
+            "cwe.rml",
+            "https://raw.githubusercontent.com/sepses/cyber-kg-converter/0dc8258090f1e6bc5ea9f1c58fd0220e21e517c7/src/main/resources/rml/cwe-xml.rml",
+        ),
         ("cwe-2025.zip", "https://cwe.mitre.org/data/xml/cwec_v4.17.xml.zip"),
         ("cwe.zip", "https://cwe.mitre.org/data/xml/cwec_v5.1.xml.zip"),
     ]:
@@ -37,8 +41,6 @@ def sepses(folder):
 
     pins = json.loads(Path("config/sources.json").read_text())
     for name, sha in pins.items():
-        if name == "cwe.rml" and not (folder / name).exists():
-            continue
         if hashlib.sha256((folder / name).read_bytes()).hexdigest() != sha:
             raise ValueError("Source version mismatch: " + name)
     graph = Store()

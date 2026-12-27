@@ -109,6 +109,7 @@ def annotate(session, t, index, ontology, family, targets, output, before):
             support = True
             independent = bool(is_cve and consistent(normalized, i, match))
             override = False
+            proof = {}
             if not is_cve:
                 hints = [
                     norm(v[:120])
@@ -138,29 +139,60 @@ def annotate(session, t, index, ontology, family, targets, output, before):
                 row_support = 0
                 from scripts.taxonomy import BASE
 
-                for k, v in [("status", status), ("abstraction", level)]:
-                    if v:
-                        item = next(
-                            index.graph.query(
-                                f"<{BASE + match.split('/')[-1]}> <{CWE + k}> ?v"
-                            ),
-                            None,
-                        )
-                        row_support += int(bool(item and norm(v) == norm(item["v"])))
+                def metadata(candidate):
+                    if not candidate:
+                        return 0
+                    source = BASE + candidate.split("/")[-1]
+                    hits = 0
+                    for k, v in (("status", status), ("abstraction", level)):
+                        if v:
+                            item = next(
+                                index.graph.query(f"<{source}> <{CWE + k}> ?v"), None
+                            )
+                            hits += int(bool(item and norm(v) == norm(item["v"])))
+                    return hits
+
+                row_support = metadata(match)
+                old_support = metadata(q)
+                # Перестановки слов и опечатки проверяем ещё и по описанию.
+                from rapidfuzz.fuzz import token_sort_ratio
+
+                title_words = round(token_sort_ratio(norm(rawname), norm(name)))
+                corroborated = (
+                    max(similarity, title_words) >= 80 and ds >= 70 and row_support == 2
+                )
+                proof = dict(
+                    title=similarity,
+                    words=title_words,
+                    description=ds,
+                    metadata=row_support,
+                    key_metadata=old_support,
+                )
                 support = (
-                    clean_name
+                    corroborated
+                    or (ds >= 91 and row_support == 2)
+                    or clean_name
                     or ds >= 96
                     or (ds >= 90 and similarity >= 80 and row_support >= 1)
                     or (similarity >= 96 and len(rawname) >= 20)
                     or (similarity >= 92 and (ds >= 82 or row_support >= 1))
                 )
-                independent = (clean_name and (ds >= 82 or row_support >= 1)) or (
-                    ds >= 92 and similarity >= 86
+                independent = (
+                    corroborated
+                    or (ds >= 95 and row_support == 2)
+                    or (clean_name and (ds >= 82 or row_support >= 1))
+                    or (ds >= 92 and similarity >= 86)
                 )
                 override = bool(
-                    q and ds >= 96 and similarity >= 96 and supports(q) == 0
+                    q
+                    and supports(q) == 0
+                    and (
+                        (ds >= 96 and similarity >= 90)
+                        or ((clean_name or ds >= 98) and row_support > old_support)
+                        or (clean_name and ds >= 80 and row_support >= old_support)
+                    )
                 )
-                context += f" title similarity {similarity} description {ds} matching metadata {row_support} exact fields for alternative {supports(match)} original {supports(q)}"
+                context += f" key metadata {old_support} title words {title_words} title similarity {similarity} description {ds} matching metadata {row_support} exact fields for alternative {supports(match)} original {supports(q)}"
                 if q:
                     context += (
                         " original title "
@@ -234,6 +266,7 @@ def annotate(session, t, index, ontology, family, targets, output, before):
                 dict(
                     proposal_steps=plan,
                     strong=support,
+                    signals=proof,
                     independent=independent,
                     preserve_key=bool(q and not override),
                     original=uri(q),
