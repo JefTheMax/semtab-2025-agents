@@ -110,6 +110,9 @@ def main():
     from scripts.audit import main as audit
 
     audit()
+    from scripts.diagnostics import main as diagnostics
+
+    diagnostics()
 
 
 if __name__ == "__main__":

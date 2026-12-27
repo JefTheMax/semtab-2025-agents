@@ -85,7 +85,15 @@ class Agents(unittest.TestCase):
                         check(r["steps"], "reviewer")
                         self.assertIn(r["repeat"], calls)
                         self.assertGreaterEqual(len(r["order"]), 2)
-                        if not r["stable"] and "tie_break" not in r:
+                        if not r["stable"]:
+                            self.assertIn("extra_sparql", r)
+                        if (
+                            not r["stable"]
+                            and "tie_break" not in r
+                            and "strong" not in r
+                            and not r.get("graph_choice")
+                            and r.get("reason") != "SPARQL type and column consensus"
+                        ):
                             self.assertEqual(r["before"], r["after"])
                     else:
                         self.assertFalse(r["steps"])

@@ -44,13 +44,52 @@ def annotate(session, t, index, ontology, family, targets, output, before):
         + f" exact decile {rate}/10"
     )
 
+    import re
+
+    from rapidfuzz.fuzz import ratio
+
+    fields = t["headers"]
+
+    def field(row, key):
+        return (
+            row[fields.index(key)]
+            if key in fields and fields.index(key) < len(row)
+            else ""
+        )
+
+    samples = []
+    for pos in sorted(set([0, len(rows) // 2, len(rows) - 1])) if rows else ():
+        row = rows[pos]
+        shape = (
+            re.sub(r"\d+", "n", codes[pos])[:16]
+            if is_cve
+            else ("key" if exact[pos] else "missing")
+        )
+        samples.append(
+            (shape or "empty")
+            + " "
+            + field(row, "Status")[:12]
+            + " "
+            + field(row, "Weakness Abstraction")[:12]
+        )
+    question += " sample rows " + " / ".join(samples)
+
     def probe(a):
         q = uri(next((v for v in exact if v), None))
-        return check(index.graph, q, a)
+        evidence = check(index.graph, q, a)
+        if a == "L":
+            evidence += f" coverage={rate * 10} percent band"
+        if a == "S":
+            evidence += " inspect " + (
+                "catalog codes" if is_cve else "name and description"
+            )
+        return evidence
 
     strategies = {
-        "E": "exact ID",
-        "D": "normalize punctuation" if is_cve else "match name and ID",
+        "E": "use exact IDs alone when coverage is complete",
+        "D": "repair punctuation when incomplete"
+        if is_cve
+        else "use IDs and recover missing keys from matching names",
     }
     mode = session.loop("annotator", question, probe, lambda: strategies)
     plan = session.steps
@@ -67,6 +106,9 @@ def annotate(session, t, index, ontology, family, targets, output, before):
             context = "name match" if match else "no name match"
         final = initial
         if match and match != q:
+            support = True
+            independent = bool(is_cve and consistent(normalized, i, match))
+            override = False
             if not is_cve:
                 hints = [
                     norm(v[:120])
@@ -81,7 +123,55 @@ def annotate(session, t, index, ontology, family, targets, output, before):
                         if text
                     )
 
-                context += f" corroborating fields for name {supports(match)} for code {supports(q)}"
+                name, desc = index.items[match]
+                rawname = field(rows[i], "Name")
+                similarity = round(ratio(norm(rawname), norm(name)))
+                description = field(rows[i], "Description")
+                ds = (
+                    round(ratio(norm(description[:120]), norm(desc[:120])))
+                    if description
+                    else 0
+                )
+                clean_name = sorted(norm(rawname).split()) == sorted(norm(name).split())
+                status = field(rows[i], "Status")
+                level = field(rows[i], "Weakness Abstraction")
+                row_support = 0
+                from scripts.taxonomy import BASE
+
+                for k, v in [("status", status), ("abstraction", level)]:
+                    if v:
+                        item = next(
+                            index.graph.query(
+                                f"<{BASE + match.split('/')[-1]}> <{CWE + k}> ?v"
+                            ),
+                            None,
+                        )
+                        row_support += int(bool(item and norm(v) == norm(item["v"])))
+                support = (
+                    clean_name
+                    or ds >= 96
+                    or (ds >= 90 and similarity >= 80 and row_support >= 1)
+                    or (similarity >= 96 and len(rawname) >= 20)
+                    or (similarity >= 92 and (ds >= 82 or row_support >= 1))
+                )
+                independent = (clean_name and (ds >= 82 or row_support >= 1)) or (
+                    ds >= 92 and similarity >= 86
+                )
+                override = bool(
+                    q and ds >= 96 and similarity >= 96 and supports(q) == 0
+                )
+                context += f" title similarity {similarity} description {ds} matching metadata {row_support} exact fields for alternative {supports(match)} original {supports(q)}"
+                if q:
+                    context += (
+                        " original title "
+                        + index.items[q][0][:38]
+                        + " proposed "
+                        + name[:38]
+                    )
+                elif not clean_name:
+                    context += " input " + rawname[:24] + " proposed " + name[:24]
+                if not support and not q:
+                    initial = None
             question = (
                 f"CEA {family} {context} existing exact identifier={int(bool(q))}"
             )
@@ -143,6 +233,10 @@ def annotate(session, t, index, ontology, family, targets, output, before):
                 lambda: answers,
                 dict(
                     proposal_steps=plan,
+                    strong=support,
+                    independent=independent,
+                    preserve_key=bool(q and not override),
+                    original=uri(q),
                     context=context,
                     alternatives=[uri(q), uri(match)],
                 ),

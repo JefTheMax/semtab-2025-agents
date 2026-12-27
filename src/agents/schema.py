@@ -53,6 +53,19 @@ class Ontology:
         return ok, observed, ",".join(sorted(ranges)) or "-"
 
 
+def canonical(cls):
+    return {"AplicablePlatform": "ApplicablePlatform"}.get(cls, cls)
+
+
+def compatible(ontology, uri, family, cls):
+    allowed, _, ranges = ontology.check(uri, "cpa", family)
+    if not allowed:
+        return False
+    if not cls:
+        return True
+    return canonical(cls) in {canonical(x) for x in ranges.split(",")}
+
+
 def annotate(session, ont, t, family, output, before):
     headers = t["headers"]
     for j, h in enumerate(headers):
@@ -114,11 +127,16 @@ def annotate(session, ont, t, family, output, before):
             pool = sorted([(adjust(s, n, u), n, u) for s, n, u in pool], reverse=True)
 
             # Строгий первый проход и более широкий повторный поиск.
+            def admissible(u):
+                if task == "cpa":
+                    return compatible(ont, u, family, inferred)
+                return ont.check(u, task, family)[0]
+
             def candidates(retry):
                 return [
                     (s, n, u)
                     for s, n, u in (pool if retry else lexical)
-                    if s >= (75 if retry else 94) and ont.check(u, task, family)[0]
+                    if s >= (75 if retry else 94) and admissible(u)
                 ][:3]
 
             def options(retry):
@@ -166,6 +184,15 @@ def annotate(session, ont, t, family, output, before):
             checking = True
 
             # Дополнительная проверка совместимости с источником, диапазоном и экземплярами.
+            # Подкрепление для разрешения спора. Выбирается только один совместимый
+            # термин, подтверждённый фактами, а не просто схожий по написанию.
+            retry_pool = candidates(True)
+            supported = [
+                u
+                for s, n, u in retry_pool
+                if s >= 100 and ont.check(u, task, family)[1]
+            ]
+            graph_choice = supported[0] if len(supported) == 1 else ""
             final = review(
                 session,
                 task,
@@ -183,11 +210,14 @@ def annotate(session, ont, t, family, output, before):
                 lambda: answers(True),
                 dict(
                     proposal_steps=steps,
+                    graph_choice=graph_choice,
                     profile=profile,
                     field=h,
                     alternatives=list(answers(True).values())[1:],
                 ),
             )
+            if task == "cpa" and final and not compatible(ont, final, family, inferred):
+                raise ValueError((t["name"], j, inferred, final))
             if task == "cta" and final:
                 inferred = final.split("#")[-1]
             for dest, uri in [(before, initial), (output, final)]:

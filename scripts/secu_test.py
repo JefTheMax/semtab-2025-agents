@@ -17,4 +17,7 @@ def inputs():
             with z.open(name) as fp:
                 rows = csv.reader(io.TextIOWrapper(fp, encoding="utf-8-sig"))
                 headers = next(rows)
-                yield prepare(Path(name).stem, headers, [r or [""] for r in rows], True)
+                original = [r or [""] for r in rows]
+                table = prepare(Path(name).stem, headers, original, True)
+                table["original"] = original
+                yield table

@@ -54,6 +54,11 @@ def annotate(model, track, fresh=True, raw=False, isolated=False):
         else:
             for name, col, row in json.loads(Path("data/targets/cea.json").read_text()):
                 targets[name].append((int(row) - 1, int(col)))
+    counts = (
+        json.loads(Path("results/secu_table/cleaned.json").read_text())
+        if track == "secu_table" and not raw
+        else {}
+    )
     cleaning = Counter()
     logs = []
     tasks = ["cea"] if track == "mammotab" else ["cea", "cta", "cpa"]
@@ -64,7 +69,7 @@ def annotate(model, track, fresh=True, raw=False, isolated=False):
         pos = len(session.trace)
         before = defaultdict(list)
         out = defaultdict(list)
-        cleaned = 0
+        cleaned = counts.get(name, 0)
         if track == "mammotab":
             from src.agents.mammo import annotate_cells
 
@@ -79,7 +84,9 @@ def annotate(model, track, fresh=True, raw=False, isolated=False):
             )
             if track == "secu_test":
                 detail = clean_record(t, dictionary)
-                cleaned = sum(detail.values())
+                from src.preprocessing import record_changes
+
+                cleaned = record_changes("secu_test", t, t.pop("original"))
                 cleaning.update(detail)
             coords = (
                 targets[name]

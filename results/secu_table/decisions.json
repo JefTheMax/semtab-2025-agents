@@ -2,12 +2,11 @@
  {
   "table": "table1",
   "plan": [
-   "99900e26834c4376424b183e",
-   "28e0bc02f50624d54b5ce275",
-   "d56cd1b28c4fa3ed52e4bcdf"
+   "e58b83e60269fa2ab59a3c29",
+   "0d751c7e5ad1e0d6ce720a2b"
   ],
   "columns_inferred": {},
-  "cleaned": 0,
+  "cleaned": 1,
   "family": "CWE",
   "rows": 26,
   "columns": 23,
@@ -23,12 +22,11 @@
  {
   "table": "table11",
   "plan": [
-   "99900e26834c4376424b183e",
-   "28e0bc02f50624d54b5ce275",
-   "d56cd1b28c4fa3ed52e4bcdf"
+   "a418d0273f2a9c44e7426ce6",
+   "febd894c864a4e599ffcf800"
   ],
   "columns_inferred": {},
-  "cleaned": 0,
+  "cleaned": 1,
   "family": "CWE",
   "rows": 16,
   "columns": 23,
@@ -44,9 +42,8 @@
  {
   "table": "table12",
   "plan": [
-   "99900e26834c4376424b183e",
-   "28e0bc02f50624d54b5ce275",
-   "d56cd1b28c4fa3ed52e4bcdf"
+   "c98320323761d1e3085d131e",
+   "e7310f85c9a7e585bfce893b"
   ],
   "columns_inferred": {},
   "cleaned": 0,
@@ -65,17 +62,16 @@
  {
   "table": "table13",
   "plan": [
-   "44337881cf8ac0b8ff3b07b4",
-   "364d57ec65bead15498f220b"
+   "81fab5b899b14e8588e49322",
+   "d6ffb2d1c98037e449cc7649"
   ],
   "columns_inferred": {},
-  "cleaned": 0,
+  "cleaned": 13,
   "family": "CWE",
   "rows": 16,
   "columns": 23,
-  "corrections": 22,
+  "corrections": 6,
   "by_task": {
-   "cea": 16,
    "cta": 2,
    "cpa": 4
   },
@@ -86,9 +82,8 @@
  {
   "table": "table14",
   "plan": [
-   "99900e26834c4376424b183e",
-   "28e0bc02f50624d54b5ce275",
-   "d56cd1b28c4fa3ed52e4bcdf"
+   "619a33aa78f5854e71db6f4b",
+   "d14ce1892f8129b95eb17b95"
   ],
   "columns_inferred": {},
   "cleaned": 0,
@@ -107,53 +102,52 @@
  {
   "table": "table15",
   "plan": [
-   "5ef8a24b095a858344c32294",
-   "45a4cdc97c98b326f9902c27"
+   "0285cb2e0f94f15918a0dcf5",
+   "150362ca1de1ef1edfa34ae8"
   ],
   "columns_inferred": {},
-  "cleaned": 0,
+  "cleaned": 11,
   "family": "CWE",
   "rows": 13,
   "columns": 23,
-  "corrections": 14,
+  "corrections": 12,
   "by_task": {
-   "cea": 8,
+   "cea": 7,
    "cta": 2,
-   "cpa": 4
+   "cpa": 3
   },
   "cea": 9,
   "cta": 7,
-  "cpa": 15
+  "cpa": 14
  },
  {
   "table": "table16",
   "plan": [
-   "99900e26834c4376424b183e",
-   "28e0bc02f50624d54b5ce275",
-   "d56cd1b28c4fa3ed52e4bcdf"
+   "c98320323761d1e3085d131e",
+   "e7310f85c9a7e585bfce893b"
   ],
   "columns_inferred": {},
-  "cleaned": 0,
+  "cleaned": 10,
   "family": "CWE",
   "rows": 523,
   "columns": 23,
-  "corrections": 6,
+  "corrections": 7,
   "by_task": {
-   "cta": 2,
+   "cta": 3,
    "cpa": 4
   },
   "cea": 410,
-  "cta": 7,
+  "cta": 6,
   "cpa": 15
  },
  {
   "table": "table18",
   "plan": [
-   "80a10d6ee32e66a0069fa265",
-   "66787a4cd3310fa2df12b222"
+   "23e009d17bdae1cdbe8a6f16",
+   "b6e2f1c67731fa13718eb843"
   ],
   "columns_inferred": {},
-  "cleaned": 0,
+  "cleaned": 3,
   "family": "CWE",
   "rows": 523,
   "columns": 2,
@@ -168,17 +162,17 @@
  {
   "table": "table19",
   "plan": [
-   "44337881cf8ac0b8ff3b07b4",
-   "cc5c6439c45b4729e477d512"
+   "5d0cb7816dba457b277db26b",
+   "2010e676ebbb37e532d9838d"
   ],
   "columns_inferred": {},
-  "cleaned": 0,
+  "cleaned": 854,
   "family": "CWE",
   "rows": 524,
   "columns": 6,
-  "corrections": 387,
+  "corrections": 6,
   "by_task": {
-   "cea": 385,
+   "cea": 4,
    "cta": 1,
    "cpa": 1
   },
@@ -189,18 +183,16 @@
  {
   "table": "table2",
   "plan": [
-   "95820cabbd47a9b523d1334b",
-   "9161599dbbefe1e5887b7008",
-   "d65521efd4169f45bb71e57d"
+   "36e4fc878040a1696b81a1f2",
+   "d55fc6c952bafd97996eae02"
   ],
   "columns_inferred": {},
-  "cleaned": 0,
+  "cleaned": 1,
   "family": "CWE",
   "rows": 26,
   "columns": 5,
-  "corrections": 3,
+  "corrections": 2,
   "by_task": {
-   "cea": 1,
    "cta": 1,
    "cpa": 1
   },
@@ -211,40 +203,38 @@
  {
   "table": "table20",
   "plan": [
-   "8fb9bb3c3c2739ed572290a7",
-   "647eed12929c5dd6b4d2408f",
-   "278262792c5bb7d951158588"
+   "e7c9c475ba63962af3a19584",
+   "b6fc58b5cf87251fdbf070d2"
   ],
   "columns_inferred": {},
-  "cleaned": 0,
+  "cleaned": 21,
   "family": "CWE",
   "rows": 523,
   "columns": 9,
-  "corrections": 35,
+  "corrections": 18,
   "by_task": {
-   "cea": 33,
+   "cea": 16,
    "cta": 1,
    "cpa": 1
   },
-  "cea": 405,
+  "cea": 396,
   "cta": 3,
   "cpa": 5
  },
  {
   "table": "table21",
   "plan": [
-   "95820cabbd47a9b523d1334b",
-   "9161599dbbefe1e5887b7008",
-   "d65521efd4169f45bb71e57d"
+   "4e2884d439b15eb4097b20f6",
+   "551729e092e105b5214a82f1"
   ],
   "columns_inferred": {},
-  "cleaned": 0,
+  "cleaned": 4,
   "family": "CWE",
   "rows": 50,
   "columns": 23,
-  "corrections": 8,
+  "corrections": 9,
   "by_task": {
-   "cea": 2,
+   "cea": 3,
    "cta": 2,
    "cpa": 4
   },
@@ -255,12 +245,11 @@
  {
   "table": "table22",
   "plan": [
-   "99900e26834c4376424b183e",
-   "28e0bc02f50624d54b5ce275",
-   "d56cd1b28c4fa3ed52e4bcdf"
+   "276e8ce41038503be19e7223",
+   "2f3f89ed57987c9922aa01c9"
   ],
   "columns_inferred": {},
-  "cleaned": 0,
+  "cleaned": 3,
   "family": "CWE",
   "rows": 50,
   "columns": 23,
@@ -277,12 +266,11 @@
  {
   "table": "table23",
   "plan": [
-   "95820cabbd47a9b523d1334b",
-   "9161599dbbefe1e5887b7008",
-   "d65521efd4169f45bb71e57d"
+   "e996e5f206cdcd015a6f6d15",
+   "791dfdb332fab7ae95661631"
   ],
   "columns_inferred": {},
-  "cleaned": 0,
+  "cleaned": 2,
   "family": "CWE",
   "rows": 100,
   "columns": 23,
@@ -299,18 +287,17 @@
  {
   "table": "table27",
   "plan": [
-   "95820cabbd47a9b523d1334b",
-   "9161599dbbefe1e5887b7008",
-   "d65521efd4169f45bb71e57d"
+   "4e2884d439b15eb4097b20f6",
+   "551729e092e105b5214a82f1"
   ],
   "columns_inferred": {},
-  "cleaned": 0,
+  "cleaned": 17,
   "family": "CWE",
   "rows": 130,
   "columns": 23,
-  "corrections": 14,
+  "corrections": 12,
   "by_task": {
-   "cea": 8,
+   "cea": 6,
    "cta": 2,
    "cpa": 4
   },
@@ -321,55 +308,53 @@
  {
   "table": "table28",
   "plan": [
-   "95820cabbd47a9b523d1334b",
-   "9161599dbbefe1e5887b7008",
-   "d65521efd4169f45bb71e57d"
+   "e996e5f206cdcd015a6f6d15",
+   "791dfdb332fab7ae95661631"
   ],
   "columns_inferred": {},
-  "cleaned": 0,
+  "cleaned": 24,
   "family": "CWE",
   "rows": 508,
   "columns": 23,
-  "corrections": 7,
+  "corrections": 8,
   "by_task": {
    "cea": 1,
-   "cta": 2,
+   "cta": 3,
    "cpa": 4
   },
   "cea": 31,
-  "cta": 7,
+  "cta": 6,
   "cpa": 15
  },
  {
   "table": "table29",
   "plan": [
-   "44337881cf8ac0b8ff3b07b4",
-   "364d57ec65bead15498f220b"
+   "22cac1c54fca2b1a08c2c2dd",
+   "de047b5a9306ad880501f3c4"
   ],
   "columns_inferred": {},
-  "cleaned": 0,
+  "cleaned": 114,
   "family": "CWE",
   "rows": 139,
   "columns": 23,
-  "corrections": 141,
+  "corrections": 8,
   "by_task": {
-   "cea": 135,
+   "cea": 2,
    "cta": 2,
    "cpa": 4
   },
-  "cea": 135,
+  "cea": 134,
   "cta": 7,
   "cpa": 15
  },
  {
   "table": "table30",
   "plan": [
-   "95820cabbd47a9b523d1334b",
-   "9161599dbbefe1e5887b7008",
-   "d65521efd4169f45bb71e57d"
+   "ddc6d553e680e9bd47063172",
+   "4c81262152801f05ef0c5e07"
   ],
   "columns_inferred": {},
-  "cleaned": 0,
+  "cleaned": 1,
   "family": "CWE",
   "rows": 20,
   "columns": 23,
@@ -385,40 +370,38 @@
  {
   "table": "table31",
   "plan": [
-   "7b7cfeba2509237a5148a895",
-   "f7963aa01ed0b41c00a19fd7",
-   "523b984860e03847bb230476"
+   "69211312daffa6cec7abb65b",
+   "36048863aad8e7e83044b100"
   ],
   "columns_inferred": {},
-  "cleaned": 0,
+  "cleaned": 5,
   "family": "CWE",
   "rows": 48,
   "columns": 23,
   "corrections": 11,
   "by_task": {
-   "cea": 5,
-   "cta": 2,
+   "cea": 4,
+   "cta": 3,
    "cpa": 4
   },
   "cea": 24,
-  "cta": 7,
+  "cta": 6,
   "cpa": 15
  },
  {
   "table": "table32",
   "plan": [
-   "99900e26834c4376424b183e",
-   "28e0bc02f50624d54b5ce275",
-   "d56cd1b28c4fa3ed52e4bcdf"
+   "9b6a81d910249ef68638a2aa",
+   "f7050ddef001df727b9fc1c0"
   ],
   "columns_inferred": {},
-  "cleaned": 0,
+  "cleaned": 4,
   "family": "CWE",
   "rows": 24,
   "columns": 23,
-  "corrections": 7,
+  "corrections": 6,
   "by_task": {
-   "cta": 3,
+   "cta": 2,
    "cpa": 4
   },
   "cea": 24,
@@ -428,11 +411,31 @@
  {
   "table": "table33",
   "plan": [
-   "44337881cf8ac0b8ff3b07b4",
-   "364d57ec65bead15498f220b"
+   "7bb29b92d36ab203e90fcf6c",
+   "a0283f96499cc499db5c4d84"
   ],
   "columns_inferred": {},
-  "cleaned": 0,
+  "cleaned": 19,
+  "family": "CWE",
+  "rows": 24,
+  "columns": 23,
+  "corrections": 6,
+  "by_task": {
+   "cta": 2,
+   "cpa": 4
+  },
+  "cea": 24,
+  "cta": 7,
+  "cpa": 15
+ },
+ {
+  "table": "table34",
+  "plan": [
+   "eb99b9a0acc22022200e6d3e",
+   "925fa5a4d10a78c4c26f630a"
+  ],
+  "columns_inferred": {},
+  "cleaned": 23,
   "family": "CWE",
   "rows": 24,
   "columns": 23,
@@ -447,41 +450,19 @@
   "cpa": 15
  },
  {
-  "table": "table34",
-  "plan": [
-   "44337881cf8ac0b8ff3b07b4",
-   "cc5c6439c45b4729e477d512"
-  ],
-  "columns_inferred": {},
-  "cleaned": 0,
-  "family": "CWE",
-  "rows": 24,
-  "columns": 23,
-  "corrections": 29,
-  "by_task": {
-   "cea": 23,
-   "cta": 2,
-   "cpa": 4
-  },
-  "cea": 24,
-  "cta": 7,
-  "cpa": 15
- },
- {
   "table": "table35",
   "plan": [
-   "44337881cf8ac0b8ff3b07b4",
-   "364d57ec65bead15498f220b"
+   "b6d3a372cd285b5a033ed5fb",
+   "378250006485f67ed078cbac"
   ],
   "columns_inferred": {},
-  "cleaned": 0,
+  "cleaned": 20,
   "family": "CWE",
   "rows": 24,
   "columns": 23,
-  "corrections": 30,
+  "corrections": 6,
   "by_task": {
-   "cea": 23,
-   "cta": 3,
+   "cta": 2,
    "cpa": 4
   },
   "cea": 23,
@@ -491,11 +472,11 @@
  {
   "table": "table36",
   "plan": [
-   "44337881cf8ac0b8ff3b07b4",
-   "364d57ec65bead15498f220b"
+   "f7691d1fa7819295c81f5d1b",
+   "3d326a7a11dc53d5579b1e9b"
   ],
   "columns_inferred": {},
-  "cleaned": 0,
+  "cleaned": 42,
   "family": "CWE",
   "rows": 44,
   "columns": 23,
@@ -512,18 +493,17 @@
  {
   "table": "table37",
   "plan": [
-   "99900e26834c4376424b183e",
-   "28e0bc02f50624d54b5ce275",
-   "d56cd1b28c4fa3ed52e4bcdf"
+   "c98320323761d1e3085d131e",
+   "e7310f85c9a7e585bfce893b"
   ],
   "columns_inferred": {},
-  "cleaned": 0,
+  "cleaned": 1,
   "family": "CWE",
   "rows": 39,
   "columns": 23,
-  "corrections": 7,
+  "corrections": 6,
   "by_task": {
-   "cta": 3,
+   "cta": 2,
    "cpa": 4
   },
   "cea": 39,
@@ -533,12 +513,11 @@
  {
   "table": "table38",
   "plan": [
-   "99900e26834c4376424b183e",
-   "28e0bc02f50624d54b5ce275",
-   "d56cd1b28c4fa3ed52e4bcdf"
+   "e7d87e657584fae8009d09e2",
+   "c9cbfe6d219134c08eb61caa"
   ],
   "columns_inferred": {},
-  "cleaned": 0,
+  "cleaned": 1,
   "family": "CWE",
   "rows": 39,
   "columns": 23,
@@ -554,18 +533,18 @@
  {
   "table": "table39",
   "plan": [
-   "44337881cf8ac0b8ff3b07b4",
-   "cc5c6439c45b4729e477d512"
+   "7bb29b92d36ab203e90fcf6c",
+   "b41fd3c7ab3175d97293d79f"
   ],
   "columns_inferred": {},
-  "cleaned": 0,
+  "cleaned": 40,
   "family": "CWE",
   "rows": 39,
   "columns": 23,
-  "corrections": 44,
+  "corrections": 7,
   "by_task": {
-   "cea": 37,
-   "cta": 3,
+   "cea": 1,
+   "cta": 2,
    "cpa": 4
   },
   "cea": 38,
@@ -575,59 +554,58 @@
  {
   "table": "table4",
   "plan": [
-   "219b26ea7565acdad4a46411",
-   "3580a696f800ad274d45719e"
+   "8a147db5706f1aae7268fb10",
+   "aec441143d64e36653bd256b"
   ],
   "columns_inferred": {},
-  "cleaned": 0,
+  "cleaned": 12,
   "family": "CWE",
   "rows": 13,
   "columns": 2,
-  "corrections": 6,
+  "corrections": 5,
   "by_task": {
-   "cea": 5,
+   "cea": 4,
    "cta": 1
   },
-  "cea": 5,
+  "cea": 4,
   "cta": 1,
   "cpa": 1
  },
  {
   "table": "table40",
   "plan": [
-   "44337881cf8ac0b8ff3b07b4",
-   "cc5c6439c45b4729e477d512"
+   "a7d776f7a9ee82039eaf3957",
+   "1849bdd151013addd6c21708"
   ],
   "columns_inferred": {},
-  "cleaned": 0,
+  "cleaned": 336,
   "family": "CWE",
   "rows": 419,
   "columns": 23,
-  "corrections": 410,
+  "corrections": 407,
   "by_task": {
-   "cea": 403,
-   "cta": 3,
+   "cea": 401,
+   "cta": 2,
    "cpa": 4
   },
-  "cea": 404,
+  "cea": 402,
   "cta": 7,
   "cpa": 15
  },
  {
   "table": "table41",
   "plan": [
-   "99900e26834c4376424b183e",
-   "28e0bc02f50624d54b5ce275",
-   "d56cd1b28c4fa3ed52e4bcdf"
+   "7794d3e72540533efac6cad6",
+   "925d429651c86047cecf20a6"
   ],
   "columns_inferred": {},
-  "cleaned": 0,
+  "cleaned": 3,
   "family": "CWE",
   "rows": 34,
   "columns": 23,
-  "corrections": 7,
+  "corrections": 6,
   "by_task": {
-   "cta": 3,
+   "cta": 2,
    "cpa": 4
   },
   "cea": 34,
@@ -637,34 +615,32 @@
  {
   "table": "table42",
   "plan": [
-   "7b7cfeba2509237a5148a895",
-   "f7963aa01ed0b41c00a19fd7",
-   "523b984860e03847bb230476"
+   "019d5a94e95ddaed51ce81d8",
+   "d24cd6ef3096e1a2bd4d3ae8"
   ],
   "columns_inferred": {},
-  "cleaned": 0,
+  "cleaned": 7,
   "family": "CWE",
   "rows": 34,
   "columns": 23,
-  "corrections": 11,
+  "corrections": 12,
   "by_task": {
    "cea": 5,
-   "cta": 2,
+   "cta": 3,
    "cpa": 4
   },
   "cea": 30,
-  "cta": 7,
+  "cta": 6,
   "cpa": 15
  },
  {
   "table": "table43",
   "plan": [
-   "99900e26834c4376424b183e",
-   "28e0bc02f50624d54b5ce275",
-   "d56cd1b28c4fa3ed52e4bcdf"
+   "0bd7e839af68cb45fa5f3f6b",
+   "9e26de4ae5bf78bce0fab603"
   ],
   "columns_inferred": {},
-  "cleaned": 0,
+  "cleaned": 1,
   "family": "CWE",
   "rows": 34,
   "columns": 23,
@@ -680,38 +656,37 @@
  {
   "table": "table44",
   "plan": [
-   "44337881cf8ac0b8ff3b07b4",
-   "cc5c6439c45b4729e477d512"
+   "780908d571b46598cf1125f4",
+   "5c9e9b4c9bd2d7d250599050"
   ],
   "columns_inferred": {},
-  "cleaned": 0,
+  "cleaned": 68,
   "family": "CWE",
   "rows": 68,
   "columns": 23,
-  "corrections": 38,
+  "corrections": 7,
   "by_task": {
-   "cea": 32,
-   "cta": 2,
+   "cta": 3,
    "cpa": 4
   },
   "cea": 32,
-  "cta": 7,
+  "cta": 6,
   "cpa": 15
  },
  {
   "table": "table45",
   "plan": [
-   "44337881cf8ac0b8ff3b07b4",
-   "cc5c6439c45b4729e477d512"
+   "c3afec46e922954106f48c72",
+   "cf5a36ee882b8b7907c9d093"
   ],
   "columns_inferred": {},
-  "cleaned": 0,
+  "cleaned": 37,
   "family": "CWE",
   "rows": 34,
   "columns": 23,
-  "corrections": 37,
+  "corrections": 7,
   "by_task": {
-   "cea": 31,
+   "cea": 1,
    "cta": 2,
    "cpa": 4
   },
@@ -722,12 +697,11 @@
  {
   "table": "table46",
   "plan": [
-   "99900e26834c4376424b183e",
-   "28e0bc02f50624d54b5ce275",
-   "d56cd1b28c4fa3ed52e4bcdf"
+   "e94fa6efad8fd196268bd80f",
+   "fbe97cf7fe74769d2c36a2c3"
   ],
   "columns_inferred": {},
-  "cleaned": 0,
+  "cleaned": 1,
   "family": "CWE",
   "rows": 34,
   "columns": 23,
@@ -743,39 +717,16 @@
  {
   "table": "table47",
   "plan": [
-   "44337881cf8ac0b8ff3b07b4",
-   "364d57ec65bead15498f220b"
+   "81fab5b899b14e8588e49322",
+   "d6ffb2d1c98037e449cc7649"
   ],
   "columns_inferred": {},
-  "cleaned": 0,
+  "cleaned": 37,
   "family": "CWE",
   "rows": 34,
   "columns": 23,
-  "corrections": 39,
+  "corrections": 6,
   "by_task": {
-   "cea": 33,
-   "cta": 2,
-   "cpa": 4
-  },
-  "cea": 33,
-  "cta": 7,
-  "cpa": 15
- },
- {
-  "table": "table48",
-  "plan": [
-   "7b7cfeba2509237a5148a895",
-   "f7963aa01ed0b41c00a19fd7",
-   "523b984860e03847bb230476"
-  ],
-  "columns_inferred": {},
-  "cleaned": 0,
-  "family": "CWE",
-  "rows": 34,
-  "columns": 23,
-  "corrections": 11,
-  "by_task": {
-   "cea": 5,
    "cta": 2,
    "cpa": 4
   },
@@ -784,19 +735,39 @@
   "cpa": 15
  },
  {
-  "table": "table49",
+  "table": "table48",
   "plan": [
-   "44337881cf8ac0b8ff3b07b4",
-   "364d57ec65bead15498f220b"
+   "9038b11c31a09c054d391c4e",
+   "6183a761c75cfeb7dba7f0f4"
   ],
   "columns_inferred": {},
-  "cleaned": 0,
+  "cleaned": 35,
   "family": "CWE",
   "rows": 34,
   "columns": 23,
-  "corrections": 40,
+  "corrections": 10,
   "by_task": {
-   "cea": 34,
+   "cea": 3,
+   "cta": 3,
+   "cpa": 4
+  },
+  "cea": 34,
+  "cta": 6,
+  "cpa": 15
+ },
+ {
+  "table": "table49",
+  "plan": [
+   "22cac1c54fca2b1a08c2c2dd",
+   "de047b5a9306ad880501f3c4"
+  ],
+  "columns_inferred": {},
+  "cleaned": 27,
+  "family": "CWE",
+  "rows": 34,
+  "columns": 23,
+  "corrections": 6,
+  "by_task": {
    "cta": 2,
    "cpa": 4
   },
@@ -807,12 +778,11 @@
  {
   "table": "table50",
   "plan": [
-   "95820cabbd47a9b523d1334b",
-   "9161599dbbefe1e5887b7008",
-   "d65521efd4169f45bb71e57d"
+   "4e2884d439b15eb4097b20f6",
+   "551729e092e105b5214a82f1"
   ],
   "columns_inferred": {},
-  "cleaned": 0,
+  "cleaned": 4,
   "family": "CWE",
   "rows": 34,
   "columns": 23,
@@ -829,55 +799,53 @@
  {
   "table": "table51",
   "plan": [
-   "95820cabbd47a9b523d1334b",
-   "9161599dbbefe1e5887b7008",
-   "d65521efd4169f45bb71e57d"
+   "e996e5f206cdcd015a6f6d15",
+   "791dfdb332fab7ae95661631"
   ],
   "columns_inferred": {},
-  "cleaned": 0,
+  "cleaned": 4,
   "family": "CWE",
   "rows": 68,
   "columns": 23,
-  "corrections": 9,
+  "corrections": 8,
   "by_task": {
    "cea": 3,
    "cta": 2,
-   "cpa": 4
+   "cpa": 3
   },
   "cea": 40,
   "cta": 7,
-  "cpa": 15
+  "cpa": 14
  },
  {
   "table": "table52",
   "plan": [
-   "44337881cf8ac0b8ff3b07b4",
-   "cc5c6439c45b4729e477d512"
+   "752c8212531295e9220e9334",
+   "5e643a1d5332801b5a8ecb1b"
   ],
   "columns_inferred": {},
-  "cleaned": 0,
+  "cleaned": 27,
   "family": "CWE",
   "rows": 34,
   "columns": 23,
-  "corrections": 41,
+  "corrections": 38,
   "by_task": {
-   "cea": 34,
-   "cta": 3,
-   "cpa": 4
+   "cea": 33,
+   "cta": 2,
+   "cpa": 3
   },
   "cea": 34,
   "cta": 7,
-  "cpa": 15
+  "cpa": 14
  },
  {
   "table": "table53",
   "plan": [
-   "95820cabbd47a9b523d1334b",
-   "9161599dbbefe1e5887b7008",
-   "d65521efd4169f45bb71e57d"
+   "46346ff5670b41026156b9f5",
+   "b9ac3f634c23bf9408a7d708"
   ],
   "columns_inferred": {},
-  "cleaned": 0,
+  "cleaned": 2,
   "family": "CWE",
   "rows": 23,
   "columns": 23,
@@ -893,18 +861,17 @@
  {
   "table": "table54",
   "plan": [
-   "95820cabbd47a9b523d1334b",
-   "9161599dbbefe1e5887b7008",
-   "d65521efd4169f45bb71e57d"
+   "7116b406b66c98611c703879",
+   "8779f4d9b400f07f618ffe36"
   ],
   "columns_inferred": {},
-  "cleaned": 0,
+  "cleaned": 51,
   "family": "CWE",
   "rows": 840,
   "columns": 23,
-  "corrections": 35,
+  "corrections": 36,
   "by_task": {
-   "cea": 29,
+   "cea": 30,
    "cta": 2,
    "cpa": 4
   },
@@ -915,60 +882,56 @@
  {
   "table": "table55",
   "plan": [
-   "2b184365e35ef75aec96240c",
-   "af1e895b977661a7497d04ee",
-   "eee9449f86850ce077d15a5a"
+   "22b860e964ce78987738c9d9",
+   "ca613828efe327ee237a0f33"
   ],
   "columns_inferred": {},
-  "cleaned": 0,
+  "cleaned": 34,
   "family": "CWE",
   "rows": 419,
   "columns": 2,
-  "corrections": 35,
+  "corrections": 27,
   "by_task": {
-   "cea": 34,
+   "cea": 26,
    "cta": 1
   },
-  "cea": 404,
+  "cea": 403,
   "cta": 1,
   "cpa": 1
  },
  {
   "table": "table57",
   "plan": [
-   "99900e26834c4376424b183e",
-   "28e0bc02f50624d54b5ce275",
-   "d56cd1b28c4fa3ed52e4bcdf"
+   "387c5e69152bdcdce9c6159d",
+   "45d4e4c8098c8363490c17c0"
   ],
   "columns_inferred": {},
-  "cleaned": 0,
+  "cleaned": 19,
   "family": "CWE",
   "rows": 614,
   "columns": 23,
-  "corrections": 8,
+  "corrections": 7,
   "by_task": {
-   "cea": 2,
-   "cta": 2,
+   "cta": 3,
    "cpa": 4
   },
   "cea": 614,
-  "cta": 7,
+  "cta": 6,
   "cpa": 15
  },
  {
   "table": "table58",
   "plan": [
-   "80a10d6ee32e66a0069fa265",
-   "66787a4cd3310fa2df12b222"
+   "23e009d17bdae1cdbe8a6f16",
+   "b6e2f1c67731fa13718eb843"
   ],
   "columns_inferred": {},
-  "cleaned": 0,
+  "cleaned": 4,
   "family": "CWE",
   "rows": 614,
   "columns": 2,
-  "corrections": 3,
+  "corrections": 1,
   "by_task": {
-   "cea": 2,
    "cta": 1
   },
   "cea": 614,
@@ -978,34 +941,33 @@
  {
   "table": "table59",
   "plan": [
-   "95820cabbd47a9b523d1334b",
-   "9161599dbbefe1e5887b7008",
-   "d65521efd4169f45bb71e57d"
+   "90e1f33e092e84c6b4831d4a",
+   "60bc7b57209f01e08d9ed739"
   ],
   "columns_inferred": {},
-  "cleaned": 0,
+  "cleaned": 505,
   "family": "CWE",
   "rows": 1228,
   "columns": 6,
-  "corrections": 52,
+  "corrections": 8,
   "by_task": {
-   "cea": 50,
+   "cea": 6,
    "cta": 1,
    "cpa": 1
   },
-  "cea": 612,
+  "cea": 613,
   "cta": 1,
   "cpa": 5
  },
  {
   "table": "table6",
   "plan": [
-   "15611064e03a9f92bdf7451c",
-   "6311e6aeff3113f0b927cdce",
-   "756e47e9f6ad014c6ff4d3be"
+   "700cb2d6c9a44128d79ec7ed",
+   "43bc0b0c2ef42c627d7ab720",
+   "c0afe7d27a2d9416769f5743"
   ],
   "columns_inferred": {},
-  "cleaned": 0,
+  "cleaned": 13,
   "family": "CWE",
   "rows": 13,
   "columns": 5,
@@ -1021,81 +983,78 @@
  {
   "table": "table60",
   "plan": [
-   "bb1fe188f8d295e365593edf",
-   "fd9ad9b762dd7f931045f0dc",
-   "c90e985c99ac66e83f63ee9f"
+   "16aa9e405f7257ec488c0d78",
+   "55884007ca37e8cb0049eebd"
   ],
   "columns_inferred": {},
-  "cleaned": 0,
+  "cleaned": 25,
   "family": "CWE",
   "rows": 614,
   "columns": 9,
-  "corrections": 42,
+  "corrections": 20,
   "by_task": {
-   "cea": 40,
+   "cea": 18,
    "cta": 1,
    "cpa": 1
   },
-  "cea": 604,
+  "cea": 597,
   "cta": 4,
   "cpa": 5
  },
  {
   "table": "table61",
   "plan": [
-   "219b26ea7565acdad4a46411",
-   "3580a696f800ad274d45719e"
+   "8a147db5706f1aae7268fb10",
+   "aec441143d64e36653bd256b"
   ],
   "columns_inferred": {},
-  "cleaned": 0,
+  "cleaned": 75,
   "family": "CWE",
   "rows": 99,
   "columns": 2,
-  "corrections": 80,
+  "corrections": 63,
   "by_task": {
-   "cea": 79,
+   "cea": 62,
    "cta": 1
   },
-  "cea": 79,
+  "cea": 62,
   "cta": 1,
   "cpa": 1
  },
  {
   "table": "table62",
   "plan": [
-   "2b184365e35ef75aec96240c",
-   "af1e895b977661a7497d04ee",
-   "eee9449f86850ce077d15a5a"
+   "0113c049ebeb7ddf67bfcc13",
+   "a79d358f795fce821dd6fcaf"
   ],
   "columns_inferred": {},
-  "cleaned": 0,
+  "cleaned": 21,
   "family": "CWE",
   "rows": 199,
   "columns": 2,
-  "corrections": 16,
+  "corrections": 14,
   "by_task": {
-   "cea": 15,
+   "cea": 13,
    "cta": 1
   },
-  "cea": 198,
+  "cea": 197,
   "cta": 1,
   "cpa": 1
  },
  {
   "table": "table63",
   "plan": [
-   "2b184365e35ef75aec96240c",
-   "af1e895b977661a7497d04ee",
-   "eee9449f86850ce077d15a5a"
+   "0113c049ebeb7ddf67bfcc13",
+   "a79d358f795fce821dd6fcaf"
   ],
   "columns_inferred": {},
-  "cleaned": 0,
+  "cleaned": 30,
   "family": "CWE",
   "rows": 316,
   "columns": 2,
-  "corrections": 24,
+  "corrections": 17,
   "by_task": {
-   "cea": 23,
+   "cea": 16,
    "cta": 1
   },
   "cea": 315,
@@ -1105,18 +1064,17 @@
  {
   "table": "table64",
   "plan": [
-   "2b184365e35ef75aec96240c",
-   "af1e895b977661a7497d04ee",
-   "eee9449f86850ce077d15a5a"
+   "0113c049ebeb7ddf67bfcc13",
+   "a79d358f795fce821dd6fcaf"
   ],
   "columns_inferred": {},
-  "cleaned": 0,
+  "cleaned": 17,
   "family": "CWE",
   "rows": 199,
   "columns": 2,
-  "corrections": 13,
+  "corrections": 9,
   "by_task": {
-   "cea": 12,
+   "cea": 8,
    "cta": 1
   },
   "cea": 197,
@@ -1126,18 +1084,16 @@
  {
   "table": "table65",
   "plan": [
-   "2b184365e35ef75aec96240c",
-   "af1e895b977661a7497d04ee",
-   "eee9449f86850ce077d15a5a"
+   "0113c049ebeb7ddf67bfcc13",
+   "a79d358f795fce821dd6fcaf"
   ],
   "columns_inferred": {},
-  "cleaned": 0,
+  "cleaned": 12,
   "family": "CWE",
   "rows": 234,
   "columns": 2,
-  "corrections": 2,
+  "corrections": 1,
   "by_task": {
-   "cea": 1,
    "cta": 1
   },
   "cea": 117,
@@ -1147,103 +1103,100 @@
  {
   "table": "table66",
   "plan": [
-   "44337881cf8ac0b8ff3b07b4",
-   "364d57ec65bead15498f220b"
+   "4a26455c95b09deff3d5ae20",
+   "78d52a9931857cacf52a96b3"
   ],
   "columns_inferred": {},
-  "cleaned": 0,
+  "cleaned": 254,
   "family": "CWE",
   "rows": 169,
   "columns": 6,
-  "corrections": 158,
+  "corrections": 7,
   "by_task": {
-   "cea": 156,
+   "cea": 5,
    "cta": 1,
    "cpa": 1
   },
-  "cea": 156,
+  "cea": 149,
   "cta": 1,
   "cpa": 5
  },
  {
   "table": "table67",
   "plan": [
-   "44337881cf8ac0b8ff3b07b4",
-   "364d57ec65bead15498f220b"
+   "c1c0670bcce7af6b927b2197",
+   "500f9df5416627593230a7d3"
   ],
   "columns_inferred": {},
-  "cleaned": 0,
+  "cleaned": 233,
   "family": "CWE",
   "rows": 167,
   "columns": 6,
-  "corrections": 162,
+  "corrections": 3,
   "by_task": {
-   "cea": 160,
+   "cea": 1,
    "cta": 1,
    "cpa": 1
   },
-  "cea": 160,
+  "cea": 158,
   "cta": 1,
   "cpa": 5
  },
  {
   "table": "table68",
   "plan": [
-   "95820cabbd47a9b523d1334b",
-   "9161599dbbefe1e5887b7008",
-   "d65521efd4169f45bb71e57d"
+   "fcc6369d8300ed5461fa8da6",
+   "066c51fa7fe35455355e0b5f"
   ],
   "columns_inferred": {},
-  "cleaned": 0,
+  "cleaned": 112,
   "family": "CWE",
   "rows": 322,
   "columns": 6,
-  "corrections": 11,
+  "corrections": 5,
   "by_task": {
-   "cea": 9,
+   "cea": 3,
    "cta": 1,
    "cpa": 1
   },
-  "cea": 160,
+  "cea": 159,
   "cta": 1,
   "cpa": 5
  },
  {
   "table": "table69",
   "plan": [
-   "44337881cf8ac0b8ff3b07b4",
-   "cc5c6439c45b4729e477d512"
+   "f162ea6a6ac6cd9bc95d7497",
+   "b204d70071469434ccbb8e4f"
   ],
   "columns_inferred": {},
-  "cleaned": 0,
+  "cleaned": 192,
   "family": "CWE",
   "rows": 117,
   "columns": 6,
-  "corrections": 110,
+  "corrections": 5,
   "by_task": {
-   "cea": 108,
+   "cea": 3,
    "cta": 1,
    "cpa": 1
   },
-  "cea": 109,
+  "cea": 106,
   "cta": 1,
   "cpa": 5
  },
  {
   "table": "table7",
   "plan": [
-   "7b7cfeba2509237a5148a895",
-   "f7963aa01ed0b41c00a19fd7",
-   "523b984860e03847bb230476"
+   "4cb22f7822b1fdcf7bc837ce",
+   "93a3082d8bfaa7f4b7c9ccac"
   ],
   "columns_inferred": {},
-  "cleaned": 0,
+  "cleaned": 5,
   "family": "CWE",
   "rows": 77,
   "columns": 23,
-  "corrections": 16,
+  "corrections": 6,
   "by_task": {
-   "cea": 10,
    "cta": 2,
    "cpa": 4
   },
@@ -1254,33 +1207,11 @@
  {
   "table": "table70",
   "plan": [
-   "44337881cf8ac0b8ff3b07b4",
-   "cc5c6439c45b4729e477d512"
+   "c69c1635759ef38ee95846a1",
+   "012a9186b53855c1480303d8"
   ],
   "columns_inferred": {},
-  "cleaned": 0,
-  "family": "CWE",
-  "rows": 39,
-  "columns": 23,
-  "corrections": 44,
-  "by_task": {
-   "cea": 38,
-   "cta": 2,
-   "cpa": 4
-  },
-  "cea": 39,
-  "cta": 7,
-  "cpa": 15
- },
- {
-  "table": "table71",
-  "plan": [
-   "99900e26834c4376424b183e",
-   "28e0bc02f50624d54b5ce275",
-   "d56cd1b28c4fa3ed52e4bcdf"
-  ],
-  "columns_inferred": {},
-  "cleaned": 0,
+  "cleaned": 29,
   "family": "CWE",
   "rows": 39,
   "columns": 23,
@@ -1289,19 +1220,38 @@
    "cta": 2,
    "cpa": 4
   },
-  "cea": 39,
+  "cea": 37,
   "cta": 7,
+  "cpa": 15
+ },
+ {
+  "table": "table71",
+  "plan": [
+   "433653b893908731fb6256ec",
+   "6bad2421af13a5344b9e3002"
+  ],
+  "columns_inferred": {},
+  "cleaned": 5,
+  "family": "CWE",
+  "rows": 39,
+  "columns": 23,
+  "corrections": 7,
+  "by_task": {
+   "cta": 3,
+   "cpa": 4
+  },
+  "cea": 39,
+  "cta": 6,
   "cpa": 15
  },
  {
   "table": "table72",
   "plan": [
-   "95820cabbd47a9b523d1334b",
-   "9161599dbbefe1e5887b7008",
-   "d65521efd4169f45bb71e57d"
+   "591109d56df5651cb0cd7eb0",
+   "fadb0e067fd444af0f661909"
   ],
   "columns_inferred": {},
-  "cleaned": 0,
+  "cleaned": 8,
   "family": "CWE",
   "rows": 39,
   "columns": 23,
@@ -1318,18 +1268,17 @@
  {
   "table": "table73",
   "plan": [
-   "95820cabbd47a9b523d1334b",
-   "9161599dbbefe1e5887b7008",
-   "d65521efd4169f45bb71e57d"
+   "174a7dfa6ff0901e862d20f2",
+   "8c0621f3a938481d86294df5"
   ],
   "columns_inferred": {},
-  "cleaned": 0,
+  "cleaned": 7,
   "family": "CWE",
   "rows": 79,
   "columns": 23,
-  "corrections": 10,
+  "corrections": 7,
   "by_task": {
-   "cea": 4,
+   "cea": 1,
    "cta": 2,
    "cpa": 4
   },
@@ -1340,12 +1289,11 @@
  {
   "table": "table74",
   "plan": [
-   "99900e26834c4376424b183e",
-   "28e0bc02f50624d54b5ce275",
-   "d56cd1b28c4fa3ed52e4bcdf"
+   "1f9ecbf7e8566ab2f9729a8b",
+   "41d7f20d1004f476b251fce2"
   ],
   "columns_inferred": {},
-  "cleaned": 0,
+  "cleaned": 1,
   "family": "CWE",
   "rows": 39,
   "columns": 23,
@@ -1361,17 +1309,16 @@
  {
   "table": "table75",
   "plan": [
-   "44337881cf8ac0b8ff3b07b4",
-   "cc5c6439c45b4729e477d512"
+   "330c53d725dc6e7e517e1c38",
+   "ba9e1ecdd8b7c090fa682935"
   ],
   "columns_inferred": {},
-  "cleaned": 0,
+  "cleaned": 27,
   "family": "CWE",
   "rows": 39,
   "columns": 23,
-  "corrections": 43,
+  "corrections": 6,
   "by_task": {
-   "cea": 37,
    "cta": 2,
    "cpa": 4
   },
@@ -1382,18 +1329,17 @@
  {
   "table": "table76",
   "plan": [
-   "99900e26834c4376424b183e",
-   "28e0bc02f50624d54b5ce275",
-   "d56cd1b28c4fa3ed52e4bcdf"
+   "ba9c826a96c3cdaa0c009aae",
+   "d8b748708a558a4fc6aad2d8"
   ],
   "columns_inferred": {},
-  "cleaned": 0,
+  "cleaned": 1,
   "family": "CWE",
   "rows": 39,
   "columns": 23,
-  "corrections": 7,
+  "corrections": 6,
   "by_task": {
-   "cta": 3,
+   "cta": 2,
    "cpa": 4
   },
   "cea": 39,
@@ -1403,9 +1349,8 @@
  {
   "table": "table77",
   "plan": [
-   "99900e26834c4376424b183e",
-   "28e0bc02f50624d54b5ce275",
-   "d56cd1b28c4fa3ed52e4bcdf"
+   "f3fbbda16e89dc086a0229d8",
+   "17fbc29aa18f37c9224bbe64"
   ],
   "columns_inferred": {},
   "cleaned": 0,
@@ -1424,12 +1369,11 @@
  {
   "table": "table78",
   "plan": [
-   "7b7cfeba2509237a5148a895",
-   "f7963aa01ed0b41c00a19fd7",
-   "523b984860e03847bb230476"
+   "cf75bb1f4a375058acd9e978",
+   "b0080eb1cdc6fce1d5d0f3be"
   ],
   "columns_inferred": {},
-  "cleaned": 0,
+  "cleaned": 4,
   "family": "CWE",
   "rows": 79,
   "columns": 23,
@@ -1446,58 +1390,57 @@
  {
   "table": "table79",
   "plan": [
-   "44337881cf8ac0b8ff3b07b4",
-   "364d57ec65bead15498f220b"
+   "48dfb687b095ff7c93353596",
+   "4b43158dcf92e2b9c7c14a1c"
   ],
   "columns_inferred": {},
-  "cleaned": 0,
+  "cleaned": 30,
   "family": "CWE",
   "rows": 39,
   "columns": 23,
-  "corrections": 45,
+  "corrections": 7,
   "by_task": {
-   "cea": 39,
+   "cea": 1,
    "cta": 2,
    "cpa": 4
   },
-  "cea": 39,
+  "cea": 38,
   "cta": 7,
   "cpa": 15
  },
  {
   "table": "table8",
   "plan": [
-   "219b26ea7565acdad4a46411",
-   "2b2d0862d8825fb0273f4d93"
+   "8a147db5706f1aae7268fb10",
+   "1908796d522a0f528d44006a"
   ],
   "columns_inferred": {},
-  "cleaned": 0,
+  "cleaned": 53,
   "family": "CWE",
   "rows": 78,
   "columns": 2,
-  "corrections": 66,
+  "corrections": 52,
   "by_task": {
-   "cea": 65,
+   "cea": 51,
    "cta": 1
   },
-  "cea": 65,
+  "cea": 51,
   "cta": 1,
   "cpa": 1
  },
  {
   "table": "table80",
   "plan": [
-   "44337881cf8ac0b8ff3b07b4",
-   "364d57ec65bead15498f220b"
+   "51c77b5f864e377aeb6900f6",
+   "474769707b58da817ec7ee0f"
   ],
   "columns_inferred": {},
-  "cleaned": 0,
+  "cleaned": 36,
   "family": "CWE",
   "rows": 39,
   "columns": 23,
-  "corrections": 44,
+  "corrections": 6,
   "by_task": {
-   "cea": 38,
    "cta": 2,
    "cpa": 4
   },
@@ -1508,17 +1451,16 @@
  {
   "table": "table81",
   "plan": [
-   "44337881cf8ac0b8ff3b07b4",
-   "cc5c6439c45b4729e477d512"
+   "abc608b0f0303f044b8f6b47",
+   "ae70518d50ccafcf1818ecc3"
   ],
   "columns_inferred": {},
-  "cleaned": 0,
+  "cleaned": 30,
   "family": "CWE",
   "rows": 39,
   "columns": 23,
-  "corrections": 44,
+  "corrections": 6,
   "by_task": {
-   "cea": 38,
    "cta": 2,
    "cpa": 4
   },
@@ -1529,12 +1471,11 @@
  {
   "table": "table82",
   "plan": [
-   "95820cabbd47a9b523d1334b",
-   "9161599dbbefe1e5887b7008",
-   "d65521efd4169f45bb71e57d"
+   "90e1f33e092e84c6b4831d4a",
+   "60bc7b57209f01e08d9ed739"
   ],
   "columns_inferred": {},
-  "cleaned": 0,
+  "cleaned": 5,
   "family": "CWE",
   "rows": 78,
   "columns": 23,
@@ -1551,34 +1492,11 @@
  {
   "table": "table83",
   "plan": [
-   "95820cabbd47a9b523d1334b",
-   "9161599dbbefe1e5887b7008",
-   "d65521efd4169f45bb71e57d"
+   "ddc6d553e680e9bd47063172",
+   "4c81262152801f05ef0c5e07"
   ],
   "columns_inferred": {},
-  "cleaned": 0,
-  "family": "CWE",
-  "rows": 78,
-  "columns": 23,
-  "corrections": 9,
-  "by_task": {
-   "cea": 3,
-   "cta": 2,
-   "cpa": 4
-  },
-  "cea": 39,
-  "cta": 7,
-  "cpa": 15
- },
- {
-  "table": "table84",
-  "plan": [
-   "95820cabbd47a9b523d1334b",
-   "9161599dbbefe1e5887b7008",
-   "d65521efd4169f45bb71e57d"
-  ],
-  "columns_inferred": {},
-  "cleaned": 0,
+  "cleaned": 4,
   "family": "CWE",
   "rows": 78,
   "columns": 23,
@@ -1593,20 +1511,39 @@
   "cpa": 15
  },
  {
-  "table": "table9",
+  "table": "table84",
   "plan": [
-   "95820cabbd47a9b523d1334b",
-   "9161599dbbefe1e5887b7008",
-   "d65521efd4169f45bb71e57d"
+   "6f5426a991118338d9f99072",
+   "bdce41600f874a745c95daee"
   ],
   "columns_inferred": {},
-  "cleaned": 0,
+  "cleaned": 50,
+  "family": "CWE",
+  "rows": 78,
+  "columns": 23,
+  "corrections": 12,
+  "by_task": {
+   "cea": 5,
+   "cta": 3,
+   "cpa": 4
+  },
+  "cea": 39,
+  "cta": 6,
+  "cpa": 15
+ },
+ {
+  "table": "table9",
+  "plan": [
+   "e3871aacdab4fd58d7c7a338",
+   "14c2909d5fdf519d553c0a68"
+  ],
+  "columns_inferred": {},
+  "cleaned": 5,
   "family": "CWE",
   "rows": 78,
   "columns": 4,
-  "corrections": 7,
+  "corrections": 2,
   "by_task": {
-   "cea": 5,
    "cta": 1,
    "cpa": 1
   },

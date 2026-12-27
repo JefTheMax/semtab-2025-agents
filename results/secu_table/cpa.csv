@@ -88,7 +88,6 @@ table15.csv,0,13,http://w3id.org/sepses/vocab/ref/cwe#likelihoodOfExploit,likeli
 table15.csv,0,14,http://w3id.org/sepses/vocab/ref/cwe#hasCommonConsequence,hasCommonConsequence
 table15.csv,0,15,http://w3id.org/sepses/vocab/ref/cwe#hasDetectionMethod,hasDetectionMethod
 table15.csv,0,16,http://w3id.org/sepses/vocab/ref/cwe#hasPotentialMitigation,hasPotentialMitigation
-table15.csv,0,21,http://w3id.org/sepses/vocab/ref/cwe#hasCAPEC,hasCAPEC
 table16.csv,0,1,http://w3id.org/sepses/vocab/ref/cwe#name,name
 table16.csv,0,2,http://w3id.org/sepses/vocab/ref/cwe#abstraction,abstraction
 table16.csv,0,3,http://w3id.org/sepses/vocab/ref/cwe#status,status
@@ -539,7 +538,6 @@ table51.csv,0,13,http://w3id.org/sepses/vocab/ref/cwe#likelihoodOfExploit,likeli
 table51.csv,0,14,http://w3id.org/sepses/vocab/ref/cwe#hasCommonConsequence,hasCommonConsequence
 table51.csv,0,15,http://w3id.org/sepses/vocab/ref/cwe#hasDetectionMethod,hasDetectionMethod
 table51.csv,0,16,http://w3id.org/sepses/vocab/ref/cwe#hasPotentialMitigation,hasPotentialMitigation
-table51.csv,0,21,http://w3id.org/sepses/vocab/ref/cwe#hasCAPEC,hasCAPEC
 table52.csv,0,1,http://w3id.org/sepses/vocab/ref/cwe#name,name
 table52.csv,0,2,http://w3id.org/sepses/vocab/ref/cwe#abstraction,abstraction
 table52.csv,0,3,http://w3id.org/sepses/vocab/ref/cwe#status,status
@@ -554,7 +552,6 @@ table52.csv,0,13,http://w3id.org/sepses/vocab/ref/cwe#likelihoodOfExploit,likeli
 table52.csv,0,14,http://w3id.org/sepses/vocab/ref/cwe#hasCommonConsequence,hasCommonConsequence
 table52.csv,0,15,http://w3id.org/sepses/vocab/ref/cwe#hasDetectionMethod,hasDetectionMethod
 table52.csv,0,16,http://w3id.org/sepses/vocab/ref/cwe#hasPotentialMitigation,hasPotentialMitigation
-table52.csv,0,21,http://w3id.org/sepses/vocab/ref/cwe#hasCAPEC,hasCAPEC
 table53.csv,0,1,http://w3id.org/sepses/vocab/ref/cwe#name,name
 table53.csv,0,2,http://w3id.org/sepses/vocab/ref/cwe#abstraction,abstraction
 table53.csv,0,3,http://w3id.org/sepses/vocab/ref/cwe#status,status

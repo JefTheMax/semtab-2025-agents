@@ -31,7 +31,11 @@ def spelling_dictionary():
     p = Path("graphs/sepses/cwe.zip")
     with zipfile.ZipFile(p) as z:
         root = ET.fromstring(z.read(z.namelist()[0]))
-    return sorted({e.get("Name") for e in root.findall("./{*}Weaknesses/{*}Weakness")})
+    names = {e.get("Name") for e in root.findall("./{*}Weaknesses/{*}Weakness")}
+    with zipfile.ZipFile(p.with_name("cwe-2025.zip")) as z:
+        historic = ET.fromstring(z.read(z.namelist()[0]))
+    names.update(e.get("Name") for e in historic.findall("./{*}Weaknesses/{*}Weakness"))
+    return sorted(names)
 
 
 def fix_spelling(table, dictionary):
@@ -47,6 +51,8 @@ def fix_spelling(table, dictionary):
         text = row[column]
         # Не менять короткие строки и неоднозначные результаты.
         clean_name = re.sub(r"[!@#$%^*?|]", "", text)
+        if text in dictionary:
+            continue
         if clean_name in dictionary:
             value = clean_name
         else:
@@ -55,7 +61,7 @@ def fix_spelling(table, dictionary):
             )
             if (
                 not candidates
-                or candidates[0][1] < 94
+                or candidates[0][1] < 96
                 or (len(candidates) > 1 and candidates[0][1] - candidates[1][1] < 4)
             ):
                 continue
@@ -148,3 +154,21 @@ def clean_record(table, dictionary):
                     counts["category"] += 1
     counts["spelling"] = fix_spelling(table, dictionary)
     return counts
+
+
+def record_changes(track, table, original):
+    """Полные значения остаются на компьютере. В Git попадает лишь статистика."""
+    import json
+    from pathlib import Path
+
+    dest = Path("data/cleaning", track)
+    dest.mkdir(parents=True, exist_ok=True)
+    changes = []
+    for i, (before, after) in enumerate(zip(original, table["rows"], strict=True)):
+        for j, (x, y) in enumerate(zip(before, after, strict=True)):
+            if x != y:
+                changes.append([i, j, x, y])
+    (dest / (table["name"] + ".json")).write_text(
+        json.dumps(changes, ensure_ascii=False), encoding="utf8"
+    )
+    return len(changes)

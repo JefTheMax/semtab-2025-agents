@@ -8,6 +8,8 @@ data/raw/
 data/ground_truth/
 data/targets/
 data/prepared/
+data/cleaning/
+portable/
 results/cache/
 *.log
 ~$*

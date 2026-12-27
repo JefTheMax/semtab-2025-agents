@@ -44,6 +44,9 @@ def audit(track):
             c["first_position"] += a["action"] == "A"
             c["other_position"] += a["action"] != "A"
             c["changed"] += row["before"] != row["after"]
+            c["graph_resolved"] += (
+                row["reason"] == "unique compatible term with observed graph instances"
+            )
             c["adjudication"] += "tie_break" in row
             c["confirmed"] += (
                 row.get("tie_break") is not None

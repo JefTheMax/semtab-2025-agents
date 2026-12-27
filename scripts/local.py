@@ -14,13 +14,36 @@ def run():
     p = argparse.ArgumentParser()
     p.add_argument(
         "mode",
-        choices=["verify", "evaluate", "resume", "fresh"],
+        choices=["verify", "evaluate", "resume", "fresh", "smoke", "report"],
         nargs="?",
         default="verify",
     )
     args = p.parse_args()
     check()
-    if args.mode in ("resume", "fresh"):
+    if args.mode == "report":
+        import runpy
+
+        runpy.run_module("scripts.report", run_name="__main__")
+        return
+    if args.mode == "smoke":
+        from scripts.start_model import running, settings
+        from src.llm import Model
+        from src.tools.sparql import LocalGraph
+
+        cfg = settings()
+        for folder in cfg["graphs"].values():
+            assert len(LocalGraph(folder).store) > 0
+        with running():
+            llm = Model(cfg)
+            for role in ("annotator", "reviewer"):
+                out = llm.choose(
+                    role,
+                    "Check an ambiguous label. L=label search S=SPARQL P=properties",
+                    "LSP",
+                )
+                print(role, out["action"], out["input"] + out["output"], "tokens")
+        return
+    if args.mode in ("resume", "fresh", "smoke", "report"):
         from main import experiment
 
         experiment(argparse.Namespace(fresh=args.mode == "fresh", track="all"))

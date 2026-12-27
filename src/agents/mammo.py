@@ -3,6 +3,7 @@
 from src.agents.reviewer import review
 from src.tasks.cea import column_profile, ranked
 from src.tools.properties import properties
+from src.tools.search import norm
 from src.tools.sparql import WD
 
 
@@ -87,6 +88,18 @@ def decide(session, index, coords, text, context, topic, classes, pool, initial)
 
     candidates = [r for r in pool if r[1] >= 90 or r[2] >= 100][:2]
     if not candidates:
+        session.record(
+            "cea",
+            coords,
+            initial,
+            initial,
+            "no compatible local label after expanded search",
+            [],
+            alternatives=[],
+            neighbors=context[:80],
+            topic=topic,
+            verified=False,
+        )
         return initial
     prompt = (
         "CEA "
@@ -119,7 +132,19 @@ def decide(session, index, coords, text, context, topic, classes, pool, initial)
                 signals.append("found" if hit else "missing")
             elif action == "P":
                 props = properties(index.graph, WD + q)
-                signals.append("rich" if len(props) > 6 else "few properties")
+                features = sorted(
+                    {
+                        p["property"].split("/")[-1]
+                        for p in props
+                        if "/prop/direct/" in p["property"]
+                    }
+                )
+                signals.append(
+                    "fields "
+                    + ",".join(features[:6])
+                    + " "
+                    + describe((q, sim, score))[-45:]
+                )
             else:
                 types = list(
                     index.graph.query(
@@ -138,6 +163,11 @@ def decide(session, index, coords, text, context, topic, classes, pool, initial)
     answers = {k: r[0] for k, r in zip("AB", candidates)}
     options["N"] = "no convincing match"
     answers["N"] = "NIL"
+    typed = [
+        q
+        for q, _, _ in candidates
+        if any(("P31", v) in classes for v in index.links[q].get("P31", ()))
+    ]
     return review(
         session,
         "cea",
@@ -147,7 +177,7 @@ def decide(session, index, coords, text, context, topic, classes, pool, initial)
         probe,
         lambda: options,
         lambda: answers,
-        dict(alternatives=candidates, topic=topic, neighbors=context[:80]),
+        dict(alternatives=candidates, topic=topic, neighbors=context[:80], typed=typed),
     )
 
 
@@ -172,8 +202,16 @@ def annotate_cells(session, index, t, out, before, isolated=False):
             exact = ranked(index, text, context, topic, False, classes)
             first = exact[0][0] if exact else "NIL"
             final = first
-            if len(exact) > 1 or (
-                not exact and len(text) >= 5 and any(c.isalpha() for c in text)
+            suspect = (
+                len(exact) == 1
+                and exact[0][2] < 108
+                and norm(text) != norm(index.items[first][0])
+                and any(c.isalpha() for c in text)
+            )
+            if (
+                suspect
+                or len(exact) > 1
+                or (not exact and len(text) >= 3 and any(c.isalpha() for c in text))
             ):
                 alternatives = ranked(index, text, context, topic, True, classes)
                 final = decide(

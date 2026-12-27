@@ -9,7 +9,7 @@ from pyoxigraph import NamedNode as N
 from pyoxigraph import Quad, RdfFormat
 
 from scripts.cve_index import DCT, FOLDER, SUBJECT, VOCAB
-from src.tools.sparql import CWE, LABEL, TYPE
+from src.tools.sparql import ALT, CWE, LABEL, TYPE
 
 BASE = "http://w3id.org/sepses/resource/cwe/"
 DOMAIN = "http://www.w3.org/2000/01/rdf-schema#domain"
@@ -17,6 +17,16 @@ RANGE = "http://www.w3.org/2000/01/rdf-schema#range"
 
 
 def extend(graph, root):
+    import zipfile
+    from xml.etree import ElementTree as ET
+
+    with zipfile.ZipFile(FOLDER.parent / "cwe-2025.zip") as z:
+        legacy = ET.fromstring(z.read(z.namelist()[0]))
+    names = {
+        r.get("ID"): r.get("Name")
+        for r in legacy.findall("./{*}Weaknesses/{*}Weakness")
+    }
+    shared = renamed = 0
     ids = set((FOLDER / "ids.txt").read_text().splitlines())
     graph.load(path=FOLDER / "CVE.ttl", format=RdfFormat.TURTLE)
     # Dublin Core для описания записи в локальной проекции.
@@ -55,6 +65,20 @@ def extend(graph, root):
         def put(a, p, b):
             rows.append(Quad(a, N(p), b))
 
+        old = names.get(item.get("ID"))
+        if old:
+            shared += 1
+            put(
+                s,
+                DCT + "source",
+                N("https://cwe.mitre.org/data/xml/cwec_v4.17.xml.zip"),
+            )
+            if old != item.get("Name"):
+                renamed += 1
+                put(s, ALT, L(old))
+        for term in item.findall("{*}Alternate_Terms/{*}Alternate_Term/{*}Term"):
+            if term.text and len(term.text.strip()) >= 5:
+                put(s, ALT, L(term.text.strip()))
         put(s, DCT + "identifier", L(code))
         put(s, DCT + "title", L(item.get("Name")))
         for link in item.findall("{*}References/{*}Reference"):
@@ -121,11 +145,33 @@ def extend(graph, root):
                     put(v, TYPE, N(VOCAB + "CVE"))
                     put(v, LABEL, L(c))
                     put(v, VOCAB + "hasCWE", s)
+                    # Библиографическая ссылка указывает на каталог, который упоминает код.
+                    ref = N(BASE + "citation/" + code)
+                    put(v, VOCAB + "hasReference", ref)
+                    put(ref, TYPE, N(VOCAB + "Reference"))
+                    put(
+                        ref,
+                        VOCAB + "referenceSource",
+                        L("MITRE CWE " + root.get("Version")),
+                    )
+                    put(
+                        ref,
+                        VOCAB + "referenceUrl",
+                        L(
+                            "https://cwe.mitre.org/data/definitions/"
+                            + item.get("ID")
+                            + ".html"
+                        ),
+                    )
+                    put(ref, DCT + "subject", s)
         graph.extend(rows)
     body = f"?record <{VOCAB}hasCWE> ?class . ?class <{CWE}hasRelatedWeakness> ?node . ?node <{CWE}relatedCWE> ?other"
     counts = {}
     for p in [
         VOCAB + "hasCWE",
+        VOCAB + "hasReference",
+        VOCAB + "referenceUrl",
+        ALT,
         CWE + "hasRelatedWeakness",
         CWE + "hasApplicablePlatform",
         CWE + "hasCAPEC",
@@ -156,6 +202,22 @@ def extend(graph, root):
         )
         if broken:
             raise ValueError(prop)
-    info.update(references=len(references), registry=len(ids), checked_relations=3)
+    for pred, cls in [("hasReference", VOCAB + "Reference"), ("hasCWE", CWE + "CWE")]:
+        if graph.query(
+            f"ASK {{ ?s <{VOCAB + pred}> ?o . FILTER NOT EXISTS {{ ?o <{TYPE}> <{cls}> }} }}"
+        ):
+            raise ValueError(pred)
+    info.update(
+        legacy=dict(
+            version=legacy.get("Version"),
+            date=legacy.get("Date"),
+            entries=len(names),
+            shared=shared,
+            renamed=renamed,
+        ),
+        references=len(references),
+        registry=len(ids),
+        checked_relations=5,
+    )
     print(info)
     Path("results/taxonomy.json").write_text(json.dumps(info, indent=2))

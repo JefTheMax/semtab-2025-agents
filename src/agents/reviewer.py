@@ -45,29 +45,53 @@ def review(session, task, coords, question, initial, probe, choices, answers, ev
     final = values[x] if agree else initial
     reason = candidates[x] if agree else "order disagreement: preserve proposal"
     repeated = session.steps[-1]
-    # При единственном кандидате и разногласии запрашиваем ещё одну проверку
-    # его типа и доказательств. Для конфликтов двух сущностей сохраняем исходную.
-    if not agree and task == "cea" and len(candidates) == 2 and not initial:
+    if not agree:
         fact = probe("S")
-        proof = (
-            question
-            + " SPARQL: "
-            + fact
-            + ". The ID cell is missing or noisy. Does the catalog support the only candidate "
-            + candidates["A"]
-            + "?"
-        )
-        verdict = session.ask(
-            "reviewer",
-            proof,
-            dict(Y="yes, supported", U="unknown", F="no, contradicted"),
-        )
-        evidence["tie_break"] = session.steps[-1]
-        if verdict == "Y":
-            final = values["A"]
-            reason = "corroborated by repeat graph check"
-        else:
-            reason = "no independent confirmation"
+        evidence["extra_sparql"] = fact
+        if (
+            not initial
+            and evidence.get("graph_choice")
+            and evidence["graph_choice"] in (values[x], values[y])
+        ):
+            final = evidence["graph_choice"]
+            reason = "unique compatible term with observed graph instances"
+        if len(evidence.get("typed", [])) == 1:
+            supported = evidence["typed"][0]
+            if supported in (values[x], values[y]) and supported != initial:
+                chosen = next(
+                    row for row in evidence["alternatives"] if row[0] == supported
+                )
+                if chosen[1] >= 95 and chosen[2] >= 106:
+                    final = supported
+                    reason = "SPARQL type and column consensus"
+        if task == "cea" and "strong" in evidence and not evidence["original"]:
+            proof = (
+                question
+                + " SPARQL "
+                + fact
+                + ". Is this the same entry? Type alone is insufficient. Reject weak matches."
+            )
+            verdict = session.ask(
+                "reviewer", proof, dict(U="uncertain", F="conflict", Y="same entry")
+            )
+            evidence["tie_break"] = session.steps[-1]
+            confirmed = verdict == "Y" or (
+                verdict == "U" and evidence.get("independent", False)
+            )
+            final = (
+                values["A"]
+                if confirmed and evidence["strong"] and "typed=1" in fact
+                else ""
+            )
+            reason = (
+                "supported independent evidence" if final else "insufficient evidence"
+            )
+    if evidence.get("preserve_key"):
+        final = evidence["original"]
+        reason = "retain exact key without two independent contradictory fields"
+    if evidence.get("strong") is False and not evidence.get("original"):
+        final = ""
+        reason = "weak match without independent evidence"
     session.record(
         task,
         coords,

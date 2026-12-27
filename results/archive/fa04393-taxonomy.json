@@ -1,0 +1,19 @@
+{
+  "version": "5.1",
+  "date": "2026-12-16",
+  "triples": 57243,
+  "counts": {
+    "http://w3id.org/sepses/vocab/ref/cve#hasCWE": 3153,
+    "http://w3id.org/sepses/vocab/ref/cwe#hasRelatedWeakness": 1630,
+    "http://w3id.org/sepses/vocab/ref/cwe#hasApplicablePlatform": 985,
+    "http://w3id.org/sepses/vocab/ref/cwe#hasCAPEC": 1210,
+    "http://w3id.org/sepses/vocab/ref/cwe#hasReference": 2130,
+    "http://purl.org/dc/terms/identifier": 985,
+    "http://w3id.org/sepses/vocab/ref/cwe#isRelatedWeaknessOf": 1630
+  },
+  "query": "SELECT * WHERE { ?record <http://w3id.org/sepses/vocab/ref/cve#hasCWE> ?class . ?class <http://w3id.org/sepses/vocab/ref/cwe#hasRelatedWeakness> ?node . ?node <http://w3id.org/sepses/vocab/ref/cwe#relatedCWE> ?other }",
+  "paths": 7604,
+  "references": 1083,
+  "registry": 334782,
+  "checked_relations": 3
+}

@@ -47,6 +47,8 @@ def verify_history():
                 raise ValueError(q)
             if row["status"] != "ok":
                 continue
+            if row.get("fields_version") != 25:
+                raise ValueError("Incomplete historical property set " + q)
             expected = set(facts(row))
             if not all(quad in graph.store for quad in expected):
                 raise ValueError("Triple mismatch: " + q)
@@ -68,6 +70,7 @@ def inputs():
             "graphs/wikidata/local.nq",
             "graphs/sepses/local.nq",
             "graphs/sepses/cwe.zip",
+            "graphs/sepses/cwe-2025.zip",
             "graphs/sepses/cve/local.nq",
             "data/raw/secu_table/secutable.zip",
             "data/mammotab_sample.csv",
@@ -82,8 +85,7 @@ def inputs():
         )
     ]
     for base in (
-        "models",
-        "runtime",
+        "runtime/vulkan",
         "data/ground_truth",
         "data/targets",
         "data/prepared/population",
@@ -92,6 +94,9 @@ def inputs():
         "offline/wheels",
     ):
         paths.extend(sorted(p for p in Path(base).rglob("*") if p.is_file()))
+    from scripts.runtime_setup import FILES
+
+    paths.extend(Path("models", name) for name, _, _ in FILES)
     return paths
 
 
@@ -103,7 +108,17 @@ def check(write=False):
         if not paths()[0].is_file() or not paths()[1].is_file():
             raise FileNotFoundError("runtime/llama-server.exe")
         manifest = {p.as_posix(): digest(p) for p in inputs()}
+        from scripts.runtime_setup import FILES
+
+        for name, size, sha in FILES:
+            if manifest["models/" + name] != sha:
+                raise ValueError("Unexpected weight file " + name)
+        dest.parent.mkdir(exist_ok=True)
         dest.write_text(json.dumps(manifest, indent=2))
+    if not dest.exists():
+        raise FileNotFoundError(
+            "Run python -m scripts.verify --record after installation"
+        )
     if dest.exists():
         manifest = json.loads(dest.read_text())
         files = {p.as_posix(): p for p in inputs()}

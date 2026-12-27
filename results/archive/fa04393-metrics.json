@@ -1,0 +1,54 @@
+{
+  "mammotab_cea": {
+    "correct": 6967,
+    "submitted": 13177,
+    "targets": 13177,
+    "precision": 0.5287242923275404,
+    "recall": 0.5287242923275404,
+    "f1": 0.5287242923275404,
+    "tables": 500,
+    "raw_gold": 13177,
+    "duplicates": 0,
+    "unscored": 42309,
+    "predictions": 55486
+  },
+  "secu_table_cea": {
+    "correct": 7934,
+    "submitted": 8785,
+    "targets": 8922,
+    "precision": 0.9031303357996585,
+    "recall": 0.8892624971979377,
+    "f1": 0.8961427683966793,
+    "tables": 76,
+    "raw_gold": 8922,
+    "duplicates": 0,
+    "unscored": 0,
+    "predictions": 8785
+  },
+  "secu_table_cta": {
+    "correct": 352,
+    "submitted": 403,
+    "targets": 406,
+    "precision": 0.8734491315136477,
+    "recall": 0.8669950738916257,
+    "f1": 0.8702101359703337,
+    "tables": 75,
+    "raw_gold": 407,
+    "duplicates": 1,
+    "unscored": 8,
+    "predictions": 411
+  },
+  "secu_table_cpa": {
+    "correct": 754,
+    "submitted": 754,
+    "targets": 754,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "tables": 74,
+    "raw_gold": 758,
+    "duplicates": 4,
+    "unscored": 129,
+    "predictions": 883
+  }
+}

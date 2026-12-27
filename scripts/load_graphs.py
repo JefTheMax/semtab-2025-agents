@@ -25,6 +25,7 @@ def sepses(folder):
             "CWE-2019.ttl",
             "https://raw.githubusercontent.com/sepses/cyber-kg-converter/1bb8268da/src/main/resources/owl/CWE.ttl",
         ),
+        ("cwe-2025.zip", "https://cwe.mitre.org/data/xml/cwec_v4.17.xml.zip"),
         ("cwe.zip", "https://cwe.mitre.org/data/xml/cwec_v5.1.xml.zip"),
     ]:
         if not (folder / name).exists():

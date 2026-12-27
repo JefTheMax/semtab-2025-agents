@@ -1,6 +1,13 @@
 @echo off
 setlocal
 cd /d "%~dp0"
+if exist "portable\python.exe" (
+  "portable\python.exe" -X utf8 -m scripts.local %*
+  if errorlevel 1 goto fail
+  echo OK
+  if "%~1"=="" pause
+  exit /b 0
+)
 if not exist ".venv\Scripts\python.exe" (
   python -m venv .venv
   if errorlevel 1 goto fail

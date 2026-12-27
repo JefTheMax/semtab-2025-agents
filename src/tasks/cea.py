@@ -114,5 +114,22 @@ def weakness(index, headers, row, tool):
             if score >= 92:
                 match = best
                 break
-    first = (match or code) if tool == "D" else code
+    if not match and hints:
+        from rapidfuzz import fuzz, process
+
+        # Независимый повторный поиск без фильтра по первым двум буквам.
+        best = process.extract(
+            norm(hints[0]),
+            index.names.keys(),
+            scorer=fuzz.ratio,
+            score_cutoff=89,
+            limit=3,
+        )
+        if (
+            best
+            and len(set(index.names[best[0][0]])) == 1
+            and (len(best) == 1 or best[0][1] - best[1][1] >= 4)
+        ):
+            match = index.names[best[0][0]][0]
+    first = (code or match) if tool == "D" else code
     return first, match, code

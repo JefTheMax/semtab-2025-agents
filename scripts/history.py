@@ -122,7 +122,13 @@ def parse(q, page):
     label = (obj.get("labels") or {}).get("en", {}).get("value", title)
     desc = (obj.get("descriptions") or {}).get("en", {}).get("value", "")
     aliases = [i["value"] for i in (obj.get("aliases") or {}).get("en", [])]
+    # Варианты из того же исторического документа, без современных меток.
+    for lang in ("de", "fr", "es", "it", "pt", "ru"):
+        other = (obj.get("labels") or {}).get(lang, {}).get("value")
+        if other and other != label and other not in aliases:
+            aliases.append(other)
     return dict(
+        fields_version=25,
         **meta,
         status="ok" if label else "no_en_label",
         label=label,

@@ -59,6 +59,25 @@ class Index:
                 self.items[q] = (r["name"], r["description"])
                 self.names[norm(r["name"])].append(q)
                 self.names[norm(r["description"][:120])].append(q)
+            for r in graph.query(
+                f"?s <{CWE}hasApplicablePlatform> ?id ; <{ALT}> ?alias ."
+            ):
+                if r["id"] in self.items:
+                    self.names[norm(r["alias"])].append(r["id"])
+                    self.by_words[tuple(sorted(norm(r["alias"]).split()))].add(r["id"])
+        self.suffix = defaultdict(list)
+        self.compact = defaultdict(set)
+        if track == "mammotab":
+            import unicodedata
+
+            for key in sorted(self.names):
+                if len(key) >= 5:
+                    self.suffix[key[-3:]].append(key)
+                compact = "".join(
+                    c for c in unicodedata.normalize("NFKD", key) if c.isalnum()
+                )
+                if len(compact) >= 3:
+                    self.compact[compact].update(self.names[key])
         for key in sorted(self.names):
             self.buckets[key[:2]].append(key)
 
@@ -73,6 +92,27 @@ class Index:
                 key, self.buckets[key[:2]], scorer=fuzz.ratio, limit=3, score_cutoff=84
             ):
                 result.extend((q, score) for q in self.names[s])
+        if approx and self.compact and len(key) >= 3:
+            import unicodedata
+
+            compact = "".join(
+                c for c in unicodedata.normalize("NFKD", key) if c.isalnum()
+            )
+            result.extend((q, 98) for q in self.compact.get(compact, ()))
+            if not result and len(key) >= 6 and key[0].isalpha():
+                for s, score, _ in process.extract(
+                    key,
+                    self.suffix.get(key[-3:], ()),
+                    scorer=fuzz.ratio,
+                    limit=3,
+                    score_cutoff=87,
+                ):
+                    result.extend((q, score) for q in self.names[s])
+            if not result:
+                # Поиск основного названия без примечания или должности в скобках.
+                principal = norm(re.split(r"\s*\(|,\s+|\s+\|\s+", text, 1)[0])
+                if len(principal) >= 4 and principal != key:
+                    result.extend((q, 90) for q in self.names.get(principal, ()))
         unique = {}
         for q, score in result:
             unique[q] = max(score, unique.get(q, 0))

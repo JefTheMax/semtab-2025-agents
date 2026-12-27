@@ -10,7 +10,7 @@ from pathlib import Path
 
 import yaml
 
-from src.preprocessing import clean_record, prepare, spelling_dictionary
+from src.preprocessing import clean_record, prepare, record_changes, spelling_dictionary
 
 csv.field_size_limit(10000000)
 
@@ -69,7 +69,7 @@ def secu():
                     dict(name=name, headers=rows[0], rows=rows[1:]),
                 )
                 detail = clean_record(table, dictionary)
-                changes[name] = sum(detail.values())
+                changes[name] = record_changes("secu_table", table, rows[1:])
                 totals.update(detail)
                 save(
                     Path("data/prepared/secu_table") / (name + ".json"),

@@ -61,7 +61,7 @@ def control(track):
                             False,
                             profile.get(j) if mode == "rules" else None,
                         )
-                        if not pool and len(v) >= 5 and any(c.isalpha() for c in v):
+                        if not pool and len(v) >= 3 and any(c.isalpha() for c in v):
                             pool = [
                                 r
                                 for r in ranked(
