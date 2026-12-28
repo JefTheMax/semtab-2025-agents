@@ -1,0 +1,140 @@
+{
+  "secu_table": {
+    "checked": 8753,
+    "aligned": 8753
+  },
+  "secu_test": {
+    "checked": 6475,
+    "aligned": 6475
+  },
+  "platforms": 985,
+  "external": {
+    "known": 339,
+    "nil": 25,
+    "covered": 178
+  },
+  "cve_review": {
+    "exact": 1395,
+    "no_candidate": 1371,
+    "tables": 1399
+  },
+  "legacy_cta": {
+    "correct": 398,
+    "submitted": 403,
+    "targets": 406,
+    "precision": 0.9875930521091811,
+    "recall": 0.9802955665024631,
+    "f1": 0.9839307787391842,
+    "tables": 75,
+    "raw_gold": 407,
+    "duplicates": 1,
+    "unscored": 8,
+    "predictions": 411
+  },
+  "scopes": {
+    "mammotab_cea": {
+      "known": {
+        "correct": 7178,
+        "submitted": 13177,
+        "targets": 13177,
+        "precision": 0.5447370418152843,
+        "recall": 0.5447370418152843,
+        "f1": 0.5447370418152843
+      },
+      "submission": {
+        "correct": 7178,
+        "submitted": 21161,
+        "targets": 13177,
+        "precision": 0.339208922073626,
+        "recall": 0.5447370418152843,
+        "f1": 0.41807909604519783
+      },
+      "full": {
+        "correct": 7178,
+        "submitted": 55486,
+        "targets": 13177,
+        "precision": 0.12936596618966947,
+        "recall": 0.5447370418152843,
+        "f1": 0.20907912558437589
+      }
+    },
+    "secu_table_cea": {
+      "known": {
+        "correct": 7931,
+        "submitted": 8753,
+        "targets": 8922,
+        "precision": 0.9060893407974409,
+        "recall": 0.8889262497197937,
+        "f1": 0.8974257425742574
+      },
+      "submission": {
+        "correct": 7931,
+        "submitted": 8753,
+        "targets": 8922,
+        "precision": 0.9060893407974409,
+        "recall": 0.8889262497197937,
+        "f1": 0.8974257425742574
+      },
+      "full": {
+        "correct": 7931,
+        "submitted": 8753,
+        "targets": 8922,
+        "precision": 0.9060893407974409,
+        "recall": 0.8889262497197937,
+        "f1": 0.8974257425742574
+      }
+    },
+    "secu_table_cta": {
+      "known": {
+        "correct": 345,
+        "submitted": 403,
+        "targets": 406,
+        "precision": 0.8560794044665012,
+        "recall": 0.8497536945812808,
+        "f1": 0.8529048207663782
+      },
+      "submission": {
+        "correct": 345,
+        "submitted": 403,
+        "targets": 406,
+        "precision": 0.8560794044665012,
+        "recall": 0.8497536945812808,
+        "f1": 0.8529048207663782
+      },
+      "full": {
+        "correct": 345,
+        "submitted": 411,
+        "targets": 406,
+        "precision": 0.8394160583941606,
+        "recall": 0.8497536945812808,
+        "f1": 0.8445532435740514
+      }
+    },
+    "secu_table_cpa": {
+      "known": {
+        "correct": 754,
+        "submitted": 754,
+        "targets": 754,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "submission": {
+        "correct": 754,
+        "submitted": 754,
+        "targets": 754,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "full": {
+        "correct": 754,
+        "submitted": 880,
+        "targets": 754,
+        "precision": 0.8568181818181818,
+        "recall": 1.0,
+        "f1": 0.9228886168910648
+      }
+    }
+  }
+}

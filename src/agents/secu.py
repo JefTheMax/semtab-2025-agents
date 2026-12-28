@@ -369,7 +369,9 @@ def annotate(session, t, index, ontology, family, targets, output, before):
                         uri(value),
                         value
                         if is_cve
-                        else value.split("/")[-1] + " applicable platform",
+                        else next(index.graph.query(f"<{value}> <{LABEL}> ?label"))[
+                            "label"
+                        ],
                     ]
                 )
     return plan

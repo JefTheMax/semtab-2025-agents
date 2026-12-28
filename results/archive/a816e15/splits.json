@@ -1,0 +1,1 @@
+{"development": {"tables": 320, "known": 8733, "nil": 1442, "median_rows": 12.0, "median_columns": 4.0}, "holdout": {"tables": 180, "known": 4444, "nil": 416, "median_rows": 11.0, "median_columns": 4.0}}

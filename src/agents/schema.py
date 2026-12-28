@@ -135,6 +135,7 @@ def annotate(session, ont, t, family, output, before):
             # Варианты одного класса не должны конкурировать в меню.
             if task == "cta" and any(n == "ApplicablePlatform" for _, n, _ in pool):
                 pool = [r for r in pool if r[1] != "AplicablePlatform"]
+                lexical = [r for r in lexical if r[1] != "AplicablePlatform"]
 
             def candidates(retry):
                 return [

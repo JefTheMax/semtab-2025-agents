@@ -1,0 +1,15 @@
+{
+  "input": 0,
+  "output": 0,
+  "seconds": 0,
+  "tokens": 0,
+  "calls": 0,
+  "restored_calls": 0,
+  "prior_elapsed": 0,
+  "cached_tokens": 102341,
+  "reuse": 0,
+  "cache_hits": 493,
+  "reviews": 517,
+  "elapsed_seconds": 6.6560000000026776,
+  "tables": 20
+}

@@ -1,4 +1,4 @@
-"""Отдельная выборка после фиксации алгоритма. Не участвует в поиске кандидатов."""
+"""Отдельная выборка. В расширенной версии тексты включены в подготовку графа."""
 
 import csv
 import json
@@ -95,7 +95,9 @@ def run(model, fresh):
         result.extend([[session.table + ".csv", *row] for row in out["cea"]])
     export(OUT, "cea", result)
     stats = session.save()
-    stats.update(elapsed_seconds=time.monotonic() - start, tables=20)
+    stats.update(
+        elapsed_seconds=time.monotonic() - start + stats["prior_elapsed"], tables=20
+    )
     (OUT / "usage.json").write_text(json.dumps(stats, indent=2))
     return stats
 

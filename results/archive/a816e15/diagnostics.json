@@ -1,0 +1,712 @@
+{
+  "mammotab": {
+    "all": {
+      "targets": 13177,
+      "correct": 7178,
+      "nil": 1858,
+      "possible": 8782,
+      "reviewed": 2404,
+      "reviewed_false_nil": 35,
+      "tables": 500,
+      "median_rows": 11.5,
+      "median_columns": 4.0,
+      "f1": 0.5447370418152843,
+      "ceiling": 0.6664642938453366,
+      "macro": 0.560709370177812
+    },
+    "deciles": {
+      "1": {
+        "targets": 313,
+        "correct": 136,
+        "nil": 9,
+        "possible": 145,
+        "reviewed": 26,
+        "reviewed_false_nil": 0,
+        "tables": 50,
+        "median_rows": 5.0,
+        "median_columns": 3.0,
+        "f1": 0.43450479233226835,
+        "ceiling": 0.46325878594249204,
+        "macro": 0.46575396825396825
+      },
+      "2": {
+        "targets": 375,
+        "correct": 171,
+        "nil": 58,
+        "possible": 198,
+        "reviewed": 38,
+        "reviewed_false_nil": 1,
+        "tables": 50,
+        "median_rows": 6.0,
+        "median_columns": 4.0,
+        "f1": 0.456,
+        "ceiling": 0.528,
+        "macro": 0.4810299422799423
+      },
+      "3": {
+        "targets": 503,
+        "correct": 255,
+        "nil": 57,
+        "possible": 299,
+        "reviewed": 68,
+        "reviewed_false_nil": 2,
+        "tables": 50,
+        "median_rows": 8.5,
+        "median_columns": 4.0,
+        "f1": 0.5069582504970179,
+        "ceiling": 0.5944333996023857,
+        "macro": 0.5756858500976147
+      },
+      "4": {
+        "targets": 559,
+        "correct": 361,
+        "nil": 35,
+        "possible": 377,
+        "reviewed": 49,
+        "reviewed_false_nil": 2,
+        "tables": 50,
+        "median_rows": 10.0,
+        "median_columns": 4.0,
+        "f1": 0.6457960644007156,
+        "ceiling": 0.6744186046511628,
+        "macro": 0.6423146660128084
+      },
+      "5": {
+        "targets": 682,
+        "correct": 400,
+        "nil": 51,
+        "possible": 434,
+        "reviewed": 82,
+        "reviewed_false_nil": 5,
+        "tables": 50,
+        "median_rows": 11.0,
+        "median_columns": 4.0,
+        "f1": 0.5865102639296188,
+        "ceiling": 0.6363636363636364,
+        "macro": 0.5929983574790076
+      },
+      "6": {
+        "targets": 761,
+        "correct": 423,
+        "nil": 77,
+        "possible": 472,
+        "reviewed": 63,
+        "reviewed_false_nil": 4,
+        "tables": 50,
+        "median_rows": 12.0,
+        "median_columns": 4.0,
+        "f1": 0.5558475689881734,
+        "ceiling": 0.6202365308804205,
+        "macro": 0.5702511528309615
+      },
+      "7": {
+        "targets": 1074,
+        "correct": 599,
+        "nil": 111,
+        "possible": 660,
+        "reviewed": 89,
+        "reviewed_false_nil": 5,
+        "tables": 50,
+        "median_rows": 16.0,
+        "median_columns": 5.0,
+        "f1": 0.5577281191806331,
+        "ceiling": 0.6145251396648045,
+        "macro": 0.5707579443095048
+      },
+      "8": {
+        "targets": 1396,
+        "correct": 653,
+        "nil": 69,
+        "possible": 707,
+        "reviewed": 229,
+        "reviewed_false_nil": 4,
+        "tables": 50,
+        "median_rows": 21.0,
+        "median_columns": 4.5,
+        "f1": 0.4677650429799427,
+        "ceiling": 0.5064469914040115,
+        "macro": 0.5068349009046129
+      },
+      "9": {
+        "targets": 1722,
+        "correct": 1015,
+        "nil": 75,
+        "possible": 1155,
+        "reviewed": 245,
+        "reviewed_false_nil": 5,
+        "tables": 50,
+        "median_rows": 32.0,
+        "median_columns": 5.0,
+        "f1": 0.5894308943089431,
+        "ceiling": 0.6707317073170732,
+        "macro": 0.5854947625539763
+      },
+      "10": {
+        "targets": 5792,
+        "correct": 3165,
+        "nil": 1316,
+        "possible": 4335,
+        "reviewed": 1515,
+        "reviewed_false_nil": 7,
+        "tables": 50,
+        "median_rows": 56.0,
+        "median_columns": 5.0,
+        "f1": 0.5464433701657458,
+        "ceiling": 0.7484461325966851,
+        "macro": 0.6159721570557227
+      }
+    }
+  },
+  "cta": {
+    "strict": {
+      "correct": 345,
+      "submitted": 403,
+      "targets": 406,
+      "precision": 0.8560794044665012,
+      "recall": 0.8497536945812808,
+      "f1": 0.8529048207663782
+    },
+    "spelling_only": {
+      "correct": 398,
+      "submitted": 403,
+      "targets": 406,
+      "precision": 0.9875930521091811,
+      "recall": 0.9802955665024631,
+      "f1": 0.9839307787391842
+    },
+    "mismatches": [
+      {
+        "table": "table1",
+        "column": 8,
+        "header": "Applicable Platforms",
+        "expected": "http://w3id.org/sepses/vocab/ref/cwe#AplicablePlatform",
+        "actual": "http://w3id.org/sepses/vocab/ref/cwe#ApplicablePlatform",
+        "equivalent": true
+      },
+      {
+        "table": "table7",
+        "column": 8,
+        "header": "Applicable Platforms",
+        "expected": "http://w3id.org/sepses/vocab/ref/cwe#AplicablePlatform",
+        "actual": "http://w3id.org/sepses/vocab/ref/cwe#ApplicablePlatform",
+        "equivalent": true
+      },
+      {
+        "table": "table11",
+        "column": 8,
+        "header": "Applicable Platforms",
+        "expected": "http://w3id.org/sepses/vocab/ref/cwe#AplicablePlatform",
+        "actual": "http://w3id.org/sepses/vocab/ref/cwe#ApplicablePlatform",
+        "equivalent": true
+      },
+      {
+        "table": "table12",
+        "column": 8,
+        "header": "Applicable Platforms",
+        "expected": "http://w3id.org/sepses/vocab/ref/cwe#AplicablePlatform",
+        "actual": "http://w3id.org/sepses/vocab/ref/cwe#ApplicablePlatform",
+        "equivalent": true
+      },
+      {
+        "table": "table13",
+        "column": 8,
+        "header": "Applicable Platforms",
+        "expected": "http://w3id.org/sepses/vocab/ref/cwe#AplicablePlatform",
+        "actual": "http://w3id.org/sepses/vocab/ref/cwe#ApplicablePlatform",
+        "equivalent": true
+      },
+      {
+        "table": "table14",
+        "column": 7,
+        "header": "Weakness Ordinalities",
+        "expected": "http://w3id.org/sepses/vocab/ref/cwe#AplicablePlatform",
+        "actual": null,
+        "equivalent": false
+      },
+      {
+        "table": "table14",
+        "column": 10,
+        "header": "Alternate Terms",
+        "expected": "http://w3id.org/sepses/vocab/ref/cwe#ModeOfIntroduction",
+        "actual": null,
+        "equivalent": false
+      },
+      {
+        "table": "table14",
+        "column": 13,
+        "header": "Likelihood of Exploit",
+        "expected": "http://w3id.org/sepses/vocab/ref/cwe#CommonConsequence",
+        "actual": null,
+        "equivalent": false
+      },
+      {
+        "table": "table14",
+        "column": 14,
+        "header": "Common Consequences",
+        "expected": "http://w3id.org/sepses/vocab/ref/cwe#DetectionMethod",
+        "actual": "http://w3id.org/sepses/vocab/ref/cwe#CommonConsequence",
+        "equivalent": false
+      },
+      {
+        "table": "table14",
+        "column": 15,
+        "header": "Detection Methods",
+        "expected": "http://w3id.org/sepses/vocab/ref/cwe#PotentialMitigation",
+        "actual": "http://w3id.org/sepses/vocab/ref/cwe#DetectionMethod",
+        "equivalent": false
+      },
+      {
+        "table": "table15",
+        "column": 8,
+        "header": "Applicable Platforms",
+        "expected": "http://w3id.org/sepses/vocab/ref/cwe#AplicablePlatform",
+        "actual": "http://w3id.org/sepses/vocab/ref/cwe#ApplicablePlatform",
+        "equivalent": true
+      },
+      {
+        "table": "table16",
+        "column": 8,
+        "header": "Applicable Platforms",
+        "expected": "http://w3id.org/sepses/vocab/ref/cwe#AplicablePlatform",
+        "actual": "http://w3id.org/sepses/vocab/ref/cwe#ApplicablePlatform",
+        "equivalent": true
+      },
+      {
+        "table": "table21",
+        "column": 8,
+        "header": "Applicable Platforms",
+        "expected": "http://w3id.org/sepses/vocab/ref/cwe#AplicablePlatform",
+        "actual": "http://w3id.org/sepses/vocab/ref/cwe#ApplicablePlatform",
+        "equivalent": true
+      },
+      {
+        "table": "table22",
+        "column": 8,
+        "header": "Applicable Platforms",
+        "expected": "http://w3id.org/sepses/vocab/ref/cwe#AplicablePlatform",
+        "actual": "http://w3id.org/sepses/vocab/ref/cwe#ApplicablePlatform",
+        "equivalent": true
+      },
+      {
+        "table": "table23",
+        "column": 8,
+        "header": "Applicable Platforms",
+        "expected": "http://w3id.org/sepses/vocab/ref/cwe#AplicablePlatform",
+        "actual": "http://w3id.org/sepses/vocab/ref/cwe#ApplicablePlatform",
+        "equivalent": true
+      },
+      {
+        "table": "table27",
+        "column": 8,
+        "header": "Applicable Platforms",
+        "expected": "http://w3id.org/sepses/vocab/ref/cwe#AplicablePlatform",
+        "actual": "http://w3id.org/sepses/vocab/ref/cwe#ApplicablePlatform",
+        "equivalent": true
+      },
+      {
+        "table": "table28",
+        "column": 8,
+        "header": "Applicable Platforms",
+        "expected": "http://w3id.org/sepses/vocab/ref/cwe#AplicablePlatform",
+        "actual": "http://w3id.org/sepses/vocab/ref/cwe#ApplicablePlatform",
+        "equivalent": true
+      },
+      {
+        "table": "table29",
+        "column": 8,
+        "header": "Applicable Platforms",
+        "expected": "http://w3id.org/sepses/vocab/ref/cwe#AplicablePlatform",
+        "actual": "http://w3id.org/sepses/vocab/ref/cwe#ApplicablePlatform",
+        "equivalent": true
+      },
+      {
+        "table": "table30",
+        "column": 8,
+        "header": "Applicable Platforms",
+        "expected": "http://w3id.org/sepses/vocab/ref/cwe#AplicablePlatform",
+        "actual": "http://w3id.org/sepses/vocab/ref/cwe#ApplicablePlatform",
+        "equivalent": true
+      },
+      {
+        "table": "table31",
+        "column": 8,
+        "header": "Applicable Platforms",
+        "expected": "http://w3id.org/sepses/vocab/ref/cwe#AplicablePlatform",
+        "actual": "http://w3id.org/sepses/vocab/ref/cwe#ApplicablePlatform",
+        "equivalent": true
+      },
+      {
+        "table": "table32",
+        "column": 8,
+        "header": "Applicable Platforms",
+        "expected": "http://w3id.org/sepses/vocab/ref/cwe#AplicablePlatform",
+        "actual": "http://w3id.org/sepses/vocab/ref/cwe#ApplicablePlatform",
+        "equivalent": true
+      },
+      {
+        "table": "table33",
+        "column": 8,
+        "header": "Applicable Platforms",
+        "expected": "http://w3id.org/sepses/vocab/ref/cwe#AplicablePlatform",
+        "actual": "http://w3id.org/sepses/vocab/ref/cwe#ApplicablePlatform",
+        "equivalent": true
+      },
+      {
+        "table": "table34",
+        "column": 8,
+        "header": "Applicable Platforms",
+        "expected": "http://w3id.org/sepses/vocab/ref/cwe#AplicablePlatform",
+        "actual": "http://w3id.org/sepses/vocab/ref/cwe#ApplicablePlatform",
+        "equivalent": true
+      },
+      {
+        "table": "table35",
+        "column": 8,
+        "header": "Applicable Platforms",
+        "expected": "http://w3id.org/sepses/vocab/ref/cwe#AplicablePlatform",
+        "actual": "http://w3id.org/sepses/vocab/ref/cwe#ApplicablePlatform",
+        "equivalent": true
+      },
+      {
+        "table": "table36",
+        "column": 8,
+        "header": "Applicable Platforms",
+        "expected": "http://w3id.org/sepses/vocab/ref/cwe#AplicablePlatform",
+        "actual": "http://w3id.org/sepses/vocab/ref/cwe#ApplicablePlatform",
+        "equivalent": true
+      },
+      {
+        "table": "table37",
+        "column": 8,
+        "header": "Applicable Platforms",
+        "expected": "http://w3id.org/sepses/vocab/ref/cwe#AplicablePlatform",
+        "actual": "http://w3id.org/sepses/vocab/ref/cwe#ApplicablePlatform",
+        "equivalent": true
+      },
+      {
+        "table": "table38",
+        "column": 8,
+        "header": "Applicable Platforms",
+        "expected": "http://w3id.org/sepses/vocab/ref/cwe#AplicablePlatform",
+        "actual": "http://w3id.org/sepses/vocab/ref/cwe#ApplicablePlatform",
+        "equivalent": true
+      },
+      {
+        "table": "table39",
+        "column": 8,
+        "header": "Applicable Platforms",
+        "expected": "http://w3id.org/sepses/vocab/ref/cwe#AplicablePlatform",
+        "actual": "http://w3id.org/sepses/vocab/ref/cwe#ApplicablePlatform",
+        "equivalent": true
+      },
+      {
+        "table": "table40",
+        "column": 8,
+        "header": "Applicable Platforms",
+        "expected": "http://w3id.org/sepses/vocab/ref/cweAplicablePlatform",
+        "actual": "http://w3id.org/sepses/vocab/ref/cwe#ApplicablePlatform",
+        "equivalent": false
+      },
+      {
+        "table": "table41",
+        "column": 8,
+        "header": "Applicable Platforms",
+        "expected": "http://w3id.org/sepses/vocab/ref/cwe#AplicablePlatform",
+        "actual": "http://w3id.org/sepses/vocab/ref/cwe#ApplicablePlatform",
+        "equivalent": true
+      },
+      {
+        "table": "table41",
+        "column": 14,
+        "header": "Common Consequences",
+        "expected": "http://w3id.org/sepses/vocab/ref/cweCommonConsequence",
+        "actual": "http://w3id.org/sepses/vocab/ref/cwe#CommonConsequence",
+        "equivalent": false
+      },
+      {
+        "table": "table42",
+        "column": 8,
+        "header": "Applicable Platforms",
+        "expected": "http://w3id.org/sepses/vocab/ref/cwe#AplicablePlatform",
+        "actual": "http://w3id.org/sepses/vocab/ref/cwe#ApplicablePlatform",
+        "equivalent": true
+      },
+      {
+        "table": "table43",
+        "column": 8,
+        "header": "Applicable Platforms",
+        "expected": "http://w3id.org/sepses/vocab/ref/cwe#AplicablePlatform",
+        "actual": "http://w3id.org/sepses/vocab/ref/cwe#ApplicablePlatform",
+        "equivalent": true
+      },
+      {
+        "table": "table44",
+        "column": 8,
+        "header": "Applicable Platforms",
+        "expected": "http://w3id.org/sepses/vocab/ref/cwe#AplicablePlatform",
+        "actual": "http://w3id.org/sepses/vocab/ref/cwe#ApplicablePlatform",
+        "equivalent": true
+      },
+      {
+        "table": "table45",
+        "column": 8,
+        "header": "Applicable Platforms",
+        "expected": "http://w3id.org/sepses/vocab/ref/cwe#AplicablePlatform",
+        "actual": "http://w3id.org/sepses/vocab/ref/cwe#ApplicablePlatform",
+        "equivalent": true
+      },
+      {
+        "table": "table46",
+        "column": 8,
+        "header": "Applicable Platforms",
+        "expected": "http://w3id.org/sepses/vocab/ref/cwe#AplicablePlatform",
+        "actual": "http://w3id.org/sepses/vocab/ref/cwe#ApplicablePlatform",
+        "equivalent": true
+      },
+      {
+        "table": "table47",
+        "column": 8,
+        "header": "Applicable Platforms",
+        "expected": "http://w3id.org/sepses/vocab/ref/cwe#AplicablePlatform",
+        "actual": "http://w3id.org/sepses/vocab/ref/cwe#ApplicablePlatform",
+        "equivalent": true
+      },
+      {
+        "table": "table48",
+        "column": 8,
+        "header": "Applicable Platforms",
+        "expected": "http://w3id.org/sepses/vocab/ref/cwe#AplicablePlatform",
+        "actual": "http://w3id.org/sepses/vocab/ref/cwe#ApplicablePlatform",
+        "equivalent": true
+      },
+      {
+        "table": "table49",
+        "column": 6,
+        "header": "Related Weaknesses",
+        "expected": "http://w3id.org/sepses/vocab/ref/cwe#hRelatedWeakness",
+        "actual": "http://w3id.org/sepses/vocab/ref/cwe#RelatedWeakness",
+        "equivalent": false
+      },
+      {
+        "table": "table49",
+        "column": 8,
+        "header": "Applicable Platforms",
+        "expected": "http://w3id.org/sepses/vocab/ref/cwe#AplicablePlatform",
+        "actual": "http://w3id.org/sepses/vocab/ref/cwe#ApplicablePlatform",
+        "equivalent": true
+      },
+      {
+        "table": "table50",
+        "column": 8,
+        "header": "Applicable Platforms",
+        "expected": "http://w3id.org/sepses/vocab/ref/cwe#AplicablePlatform",
+        "actual": "http://w3id.org/sepses/vocab/ref/cwe#ApplicablePlatform",
+        "equivalent": true
+      },
+      {
+        "table": "table51",
+        "column": 8,
+        "header": "Applicable Platforms",
+        "expected": "http://w3id.org/sepses/vocab/ref/cwe#AplicablePlatform",
+        "actual": "http://w3id.org/sepses/vocab/ref/cwe#ApplicablePlatform",
+        "equivalent": true
+      },
+      {
+        "table": "table52",
+        "column": 8,
+        "header": "Applicable Platforms",
+        "expected": "http://w3id.org/sepses/vocab/ref/cwe#AplicablePlatform",
+        "actual": "http://w3id.org/sepses/vocab/ref/cwe#ApplicablePlatform",
+        "equivalent": true
+      },
+      {
+        "table": "table53",
+        "column": 8,
+        "header": "Applicable Platforms",
+        "expected": "http://w3id.org/sepses/vocab/ref/cwe#AplicablePlatform",
+        "actual": "http://w3id.org/sepses/vocab/ref/cwe#ApplicablePlatform",
+        "equivalent": true
+      },
+      {
+        "table": "table54",
+        "column": 8,
+        "header": "Applicable Platforms",
+        "expected": "http://w3id.org/sepses/vocab/ref/cwe#AplicablePlatform",
+        "actual": "http://w3id.org/sepses/vocab/ref/cwe#ApplicablePlatform",
+        "equivalent": true
+      },
+      {
+        "table": "table57",
+        "column": 8,
+        "header": "Applicable Platforms",
+        "expected": "http://w3id.org/sepses/vocab/ref/cwe#AplicablePlatform",
+        "actual": "http://w3id.org/sepses/vocab/ref/cwe#ApplicablePlatform",
+        "equivalent": true
+      },
+      {
+        "table": "table70",
+        "column": 8,
+        "header": "Applicable Platforms",
+        "expected": "http://w3id.org/sepses/vocab/ref/cwe#AplicablePlatform",
+        "actual": "http://w3id.org/sepses/vocab/ref/cwe#ApplicablePlatform",
+        "equivalent": true
+      },
+      {
+        "table": "table71",
+        "column": 8,
+        "header": "Applicable Platforms",
+        "expected": "http://w3id.org/sepses/vocab/ref/cwe#AplicablePlatform",
+        "actual": "http://w3id.org/sepses/vocab/ref/cwe#ApplicablePlatform",
+        "equivalent": true
+      },
+      {
+        "table": "table72",
+        "column": 8,
+        "header": "Applicable Platforms",
+        "expected": "http://w3id.org/sepses/vocab/ref/cwe#AplicablePlatform",
+        "actual": "http://w3id.org/sepses/vocab/ref/cwe#ApplicablePlatform",
+        "equivalent": true
+      },
+      {
+        "table": "table73",
+        "column": 8,
+        "header": "Applicable Platforms",
+        "expected": "http://w3id.org/sepses/vocab/ref/cwe#AplicablePlatform",
+        "actual": "http://w3id.org/sepses/vocab/ref/cwe#ApplicablePlatform",
+        "equivalent": true
+      },
+      {
+        "table": "table74",
+        "column": 8,
+        "header": "Applicable Platforms",
+        "expected": "http://w3id.org/sepses/vocab/ref/cwe#AplicablePlatform",
+        "actual": "http://w3id.org/sepses/vocab/ref/cwe#ApplicablePlatform",
+        "equivalent": true
+      },
+      {
+        "table": "table75",
+        "column": 8,
+        "header": "Applicable Platforms",
+        "expected": "http://w3id.org/sepses/vocab/ref/cwe#AplicablePlatform",
+        "actual": "http://w3id.org/sepses/vocab/ref/cwe#ApplicablePlatform",
+        "equivalent": true
+      },
+      {
+        "table": "table76",
+        "column": 8,
+        "header": "Applicable Platforms",
+        "expected": "http://w3id.org/sepses/vocab/ref/cwe#AplicablePlatform",
+        "actual": "http://w3id.org/sepses/vocab/ref/cwe#ApplicablePlatform",
+        "equivalent": true
+      },
+      {
+        "table": "table77",
+        "column": 8,
+        "header": "Applicable Platforms",
+        "expected": "http://w3id.org/sepses/vocab/ref/cwe#AplicablePlatform",
+        "actual": "http://w3id.org/sepses/vocab/ref/cwe#ApplicablePlatform",
+        "equivalent": true
+      },
+      {
+        "table": "table78",
+        "column": 8,
+        "header": "Applicable Platforms",
+        "expected": "http://w3id.org/sepses/vocab/ref/cwe#AplicablePlatform",
+        "actual": "http://w3id.org/sepses/vocab/ref/cwe#ApplicablePlatform",
+        "equivalent": true
+      },
+      {
+        "table": "table79",
+        "column": 8,
+        "header": "Applicable Platforms",
+        "expected": "http://w3id.org/sepses/vocab/ref/cwe#AplicablePlatform",
+        "actual": "http://w3id.org/sepses/vocab/ref/cwe#ApplicablePlatform",
+        "equivalent": true
+      },
+      {
+        "table": "table80",
+        "column": 8,
+        "header": "Applicable Platforms",
+        "expected": "http://w3id.org/sepses/vocab/ref/cwe#AplicablePlatform",
+        "actual": "http://w3id.org/sepses/vocab/ref/cwe#ApplicablePlatform",
+        "equivalent": true
+      },
+      {
+        "table": "table81",
+        "column": 8,
+        "header": "Applicable Platforms",
+        "expected": "http://w3id.org/sepses/vocab/ref/cwe#AplicablePlatform",
+        "actual": "http://w3id.org/sepses/vocab/ref/cwe#ApplicablePlatform",
+        "equivalent": true
+      },
+      {
+        "table": "table82",
+        "column": 8,
+        "header": "Applicable Platforms",
+        "expected": "http://w3id.org/sepses/vocab/ref/cwe#AplicablePlatform",
+        "actual": "http://w3id.org/sepses/vocab/ref/cwe#ApplicablePlatform",
+        "equivalent": true
+      },
+      {
+        "table": "table83",
+        "column": 8,
+        "header": "Applicable Platforms",
+        "expected": "http://w3id.org/sepses/vocab/ref/cwe#AplicablePlatform",
+        "actual": "http://w3id.org/sepses/vocab/ref/cwe#ApplicablePlatform",
+        "equivalent": true
+      },
+      {
+        "table": "table84",
+        "column": 8,
+        "header": "Applicable Platforms",
+        "expected": "http://w3id.org/sepses/vocab/ref/cwe#AplicablePlatform",
+        "actual": "http://w3id.org/sepses/vocab/ref/cwe#ApplicablePlatform",
+        "equivalent": true
+      }
+    ]
+  },
+  "secu_table": {
+    "gaps": {},
+    "no_link_gaps": {},
+    "compatible": {
+      "typed_pairs": 335
+    },
+    "strategies": {
+      "D": 29,
+      "E": 47
+    },
+    "evidence": {
+      "key_protected": 128,
+      "rechecked": 57,
+      "accepted": 19,
+      "correct": 14
+    },
+    "modified_cells": 3733
+  },
+  "secu_test": {
+    "gaps": {
+      "other": 23217,
+      "reserved": 85489,
+      "rejected": 916,
+      "empty_key": 3852
+    },
+    "no_link_gaps": {
+      "reserved": 482,
+      "empty_key": 10
+    },
+    "compatible": {
+      "typed_pairs": 1755,
+      "reference_pairs": 1399
+    },
+    "strategies": {
+      "D": 285,
+      "E": 1193
+    },
+    "evidence": {
+      "key_protected": 235,
+      "rechecked": 59,
+      "accepted": 5
+    },
+    "modified_cells": 380724
+  }
+}

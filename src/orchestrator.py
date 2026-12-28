@@ -150,7 +150,7 @@ def annotate(model, track, fresh=True, raw=False, isolated=False):
         model=model.cfg["model"],
         tables=len(logs),
         corrections=sum(r["corrections"] for r in logs),
-        elapsed_seconds=time.monotonic() - start,
+        elapsed_seconds=time.monotonic() - start + stats["prior_elapsed"],
     )
     (session.folder / "usage.json").write_text(json.dumps(stats, indent=2))
     return stats

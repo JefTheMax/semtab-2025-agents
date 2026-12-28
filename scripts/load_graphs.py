@@ -61,7 +61,17 @@ def sepses(folder):
                 Quad(s, N(CWE + "description"), L(desc)),
                 Quad(s, N(CWE + "hasApplicablePlatform"), platform),
                 Quad(platform, N(TYPE), N(CWE + "ApplicablePlatform")),
-                Quad(platform, N(LABEL), L(code + " applicable platform")),
+                Quad(
+                    platform,
+                    N(LABEL),
+                    L(
+                        "Applicable platform for "
+                        + node.get("Name")
+                        + " ("
+                        + code
+                        + ")"
+                    ),
+                ),
             ]
         )
     from scripts.taxonomy import extend

@@ -1,0 +1,173 @@
+{
+  "manual": {
+    "cea": {
+      "correct": 9,
+      "submitted": 9,
+      "targets": 9,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tables": 9,
+      "raw_gold": 9,
+      "duplicates": 0,
+      "unscored": 0,
+      "predictions": 9
+    },
+    "cta": {
+      "correct": 19,
+      "submitted": 19,
+      "targets": 19,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tables": 10,
+      "raw_gold": 19,
+      "duplicates": 0,
+      "unscored": 0,
+      "predictions": 19
+    },
+    "cpa": {
+      "correct": 9,
+      "submitted": 9,
+      "targets": 9,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tables": 9,
+      "raw_gold": 9,
+      "duplicates": 0,
+      "unscored": 0,
+      "predictions": 9
+    }
+  },
+  "sample": {
+    "interval": [
+      0.4828304549425442,
+      0.6129189320782277
+    ],
+    "replicates": 2000,
+    "themes": {
+      "1": {
+        "O": 50,
+        "G": 8,
+        "S": 24,
+        "P": 9
+      },
+      "2": {
+        "O": 62,
+        "S": 48,
+        "P": 9,
+        "G": 7
+      },
+      "3": {
+        "S": 43,
+        "O": 70,
+        "P": 8,
+        "G": 8
+      },
+      "4": {
+        "O": 67,
+        "S": 51,
+        "P": 8,
+        "G": 3
+      },
+      "5": {
+        "O": 85,
+        "P": 9,
+        "S": 61,
+        "G": 6
+      },
+      "6": {
+        "O": 127,
+        "S": 55,
+        "G": 5,
+        "P": 12
+      },
+      "7": {
+        "S": 69,
+        "O": 108,
+        "G": 6,
+        "P": 8
+      },
+      "8": {
+        "S": 67,
+        "O": 136,
+        "G": 9,
+        "P": 12
+      },
+      "9": {
+        "O": 124,
+        "P": 9,
+        "G": 11,
+        "S": 59
+      },
+      "10": {
+        "S": 70,
+        "O": 133,
+        "P": 7,
+        "G": 12
+      }
+    },
+    "macro": 0.560709370177812,
+    "rows": [
+      8.0,
+      11.5,
+      22.75
+    ],
+    "columns": [
+      3.0,
+      4.0,
+      6.0
+    ]
+  },
+  "cost": {
+    "secu_table": {
+      "tokens": 173,
+      "cached_tokens": 726258,
+      "attempts": 1,
+      "elapsed": 10.203999999997905,
+      "calls": 1,
+      "cached": 3440
+    },
+    "secu_table/uncleaned": {
+      "tokens": 173,
+      "cached_tokens": 1474761,
+      "attempts": 1,
+      "elapsed": 11.906000000002678,
+      "calls": 1,
+      "cached": 7078
+    },
+    "secu_test": {
+      "tokens": 345,
+      "cached_tokens": 1604871,
+      "attempts": 1,
+      "elapsed": 42.328999999997905,
+      "calls": 2,
+      "cached": 7501
+    },
+    "mammotab": {
+      "tokens": 0,
+      "cached_tokens": 7775774,
+      "attempts": 1,
+      "elapsed": 83.32800000000134,
+      "calls": 0,
+      "cached": 35250
+    },
+    "mammotab/blind": {
+      "tokens": 0,
+      "cached_tokens": 2684190,
+      "attempts": 1,
+      "elapsed": 33.93800000000192,
+      "calls": 0,
+      "cached": 13520
+    },
+    "external": {
+      "tokens": 102439,
+      "cached_tokens": 0,
+      "attempts": 1,
+      "elapsed": 56.51499999999942,
+      "calls": 493,
+      "cached": 0
+    }
+  }
+}

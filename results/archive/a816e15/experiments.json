@@ -1,0 +1,491 @@
+{
+  "mammotab_cea": {
+    "before": {
+      "correct": 7159,
+      "submitted": 13177,
+      "targets": 13177,
+      "precision": 0.5432951354633073,
+      "recall": 0.5432951354633073,
+      "f1": 0.5432951354633073,
+      "tables": 500,
+      "raw_gold": 13177,
+      "duplicates": 0,
+      "unscored": 42309,
+      "predictions": 55486
+    },
+    "controls": {
+      "rules": {
+        "correct": 7168,
+        "submitted": 13177,
+        "targets": 13177,
+        "precision": 0.5439781437352964,
+        "recall": 0.5439781437352964,
+        "f1": 0.5439781437352964,
+        "tables": 500,
+        "raw_gold": 13177,
+        "duplicates": 0,
+        "unscored": 42309,
+        "predictions": 55486
+      },
+      "isolated": {
+        "correct": 7010,
+        "submitted": 13177,
+        "targets": 13177,
+        "precision": 0.5319875540714882,
+        "recall": 0.5319875540714882,
+        "f1": 0.5319875540714882,
+        "tables": 500,
+        "raw_gold": 13177,
+        "duplicates": 0,
+        "unscored": 42309,
+        "predictions": 55486
+      },
+      "blind": {
+        "correct": 7014,
+        "submitted": 13177,
+        "targets": 13177,
+        "precision": 0.5322911133034833,
+        "recall": 0.5322911133034833,
+        "f1": 0.5322911133034833,
+        "tables": 500,
+        "raw_gold": 13177,
+        "duplicates": 0,
+        "unscored": 42309,
+        "predictions": 55486
+      }
+    },
+    "official_coordinates": 21161,
+    "including_unknown": {
+      "correct": 7178,
+      "submitted": 21161,
+      "targets": 13177,
+      "precision": 0.339208922073626,
+      "recall": 0.5447370418152843,
+      "f1": 0.41807909604519783
+    },
+    "after": {
+      "correct": 7178,
+      "submitted": 13177,
+      "targets": 13177,
+      "precision": 0.5447370418152843,
+      "recall": 0.5447370418152843,
+      "f1": 0.5447370418152843,
+      "tables": 500,
+      "raw_gold": 13177,
+      "duplicates": 0,
+      "unscored": 42309,
+      "predictions": 55486
+    },
+    "fixed": 38,
+    "regressed": 19,
+    "all_rows": {
+      "correct": 7178,
+      "submitted": 55486,
+      "targets": 13177,
+      "precision": 0.12936596618966947,
+      "recall": 0.5447370418152843,
+      "f1": 0.20907912558437589
+    }
+  },
+  "secu_table_cea": {
+    "before": {
+      "correct": 7439,
+      "submitted": 7985,
+      "targets": 8922,
+      "precision": 0.9316217908578585,
+      "recall": 0.8337816633041919,
+      "f1": 0.8799905364641865,
+      "tables": 76,
+      "raw_gold": 8922,
+      "duplicates": 0,
+      "unscored": 0,
+      "predictions": 7985
+    },
+    "controls": {
+      "rules": {
+        "correct": 8056,
+        "submitted": 8880,
+        "targets": 8922,
+        "precision": 0.9072072072072072,
+        "recall": 0.9029365613091235,
+        "f1": 0.9050668464217504,
+        "tables": 76,
+        "raw_gold": 8922,
+        "duplicates": 0,
+        "unscored": 0,
+        "predictions": 8880
+      },
+      "uncleaned": {
+        "correct": 7893,
+        "submitted": 8680,
+        "targets": 8922,
+        "precision": 0.909331797235023,
+        "recall": 0.8846671149966375,
+        "f1": 0.896829905692535,
+        "tables": 76,
+        "raw_gold": 8922,
+        "duplicates": 0,
+        "unscored": 0,
+        "predictions": 8680
+      }
+    },
+    "official_coordinates": 8753,
+    "including_unknown": {
+      "correct": 7931,
+      "submitted": 8753,
+      "targets": 8922,
+      "precision": 0.9060893407974409,
+      "recall": 0.8889262497197937,
+      "f1": 0.8974257425742574
+    },
+    "after": {
+      "correct": 7931,
+      "submitted": 8753,
+      "targets": 8922,
+      "precision": 0.9060893407974409,
+      "recall": 0.8889262497197937,
+      "f1": 0.8974257425742574,
+      "tables": 76,
+      "raw_gold": 8922,
+      "duplicates": 0,
+      "unscored": 0,
+      "predictions": 8753
+    },
+    "fixed": 497,
+    "regressed": 5,
+    "all_rows": {
+      "correct": 7931,
+      "submitted": 8753,
+      "targets": 8922,
+      "precision": 0.9060893407974409,
+      "recall": 0.8889262497197937,
+      "f1": 0.8974257425742574
+    }
+  },
+  "secu_table_cta": {
+    "before": {
+      "correct": 217,
+      "submitted": 274,
+      "targets": 406,
+      "precision": 0.791970802919708,
+      "recall": 0.5344827586206896,
+      "f1": 0.638235294117647,
+      "tables": 75,
+      "raw_gold": 407,
+      "duplicates": 1,
+      "unscored": 6,
+      "predictions": 280
+    },
+    "controls": {
+      "rules": {
+        "correct": 345,
+        "submitted": 403,
+        "targets": 406,
+        "precision": 0.8560794044665012,
+        "recall": 0.8497536945812808,
+        "f1": 0.8529048207663782,
+        "tables": 75,
+        "raw_gold": 407,
+        "duplicates": 1,
+        "unscored": 8,
+        "predictions": 411
+      },
+      "uncleaned": {
+        "correct": 345,
+        "submitted": 403,
+        "targets": 406,
+        "precision": 0.8560794044665012,
+        "recall": 0.8497536945812808,
+        "f1": 0.8529048207663782,
+        "tables": 75,
+        "raw_gold": 407,
+        "duplicates": 1,
+        "unscored": 8,
+        "predictions": 411
+      }
+    },
+    "official_coordinates": 403,
+    "including_unknown": {
+      "correct": 345,
+      "submitted": 403,
+      "targets": 406,
+      "precision": 0.8560794044665012,
+      "recall": 0.8497536945812808,
+      "f1": 0.8529048207663782
+    },
+    "after": {
+      "correct": 345,
+      "submitted": 403,
+      "targets": 406,
+      "precision": 0.8560794044665012,
+      "recall": 0.8497536945812808,
+      "f1": 0.8529048207663782,
+      "tables": 75,
+      "raw_gold": 407,
+      "duplicates": 1,
+      "unscored": 8,
+      "predictions": 411
+    },
+    "fixed": 128,
+    "regressed": 0,
+    "all_rows": {
+      "correct": 345,
+      "submitted": 411,
+      "targets": 406,
+      "precision": 0.8394160583941606,
+      "recall": 0.8497536945812808,
+      "f1": 0.8445532435740514
+    }
+  },
+  "secu_table_cpa": {
+    "before": {
+      "correct": 582,
+      "submitted": 582,
+      "targets": 754,
+      "precision": 1.0,
+      "recall": 0.7718832891246684,
+      "f1": 0.87125748502994,
+      "tables": 74,
+      "raw_gold": 758,
+      "duplicates": 4,
+      "unscored": 70,
+      "predictions": 652
+    },
+    "controls": {
+      "rules": {
+        "correct": 754,
+        "submitted": 754,
+        "targets": 754,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tables": 74,
+        "raw_gold": 758,
+        "duplicates": 4,
+        "unscored": 129,
+        "predictions": 883
+      },
+      "uncleaned": {
+        "correct": 754,
+        "submitted": 754,
+        "targets": 754,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tables": 74,
+        "raw_gold": 758,
+        "duplicates": 4,
+        "unscored": 126,
+        "predictions": 880
+      }
+    },
+    "official_coordinates": 754,
+    "including_unknown": {
+      "correct": 754,
+      "submitted": 754,
+      "targets": 754,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "after": {
+      "correct": 754,
+      "submitted": 754,
+      "targets": 754,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tables": 74,
+      "raw_gold": 758,
+      "duplicates": 4,
+      "unscored": 126,
+      "predictions": 880
+    },
+    "fixed": 172,
+    "regressed": 0,
+    "all_rows": {
+      "correct": 754,
+      "submitted": 880,
+      "targets": 754,
+      "precision": 0.8568181818181818,
+      "recall": 1.0,
+      "f1": 0.9228886168910648
+    }
+  },
+  "development": {
+    "before": {
+      "correct": 4618,
+      "submitted": 8733,
+      "targets": 8733,
+      "precision": 0.5287988091148517,
+      "recall": 0.5287988091148517,
+      "f1": 0.5287988091148517,
+      "tables": 320,
+      "raw_gold": 8733,
+      "duplicates": 0,
+      "unscored": 29185,
+      "predictions": 37918
+    },
+    "controls": {
+      "rules": {
+        "correct": 4631,
+        "submitted": 8733,
+        "targets": 8733,
+        "precision": 0.5302874155502119,
+        "recall": 0.5302874155502119,
+        "f1": 0.5302874155502119,
+        "tables": 320,
+        "raw_gold": 8733,
+        "duplicates": 0,
+        "unscored": 29185,
+        "predictions": 37918
+      },
+      "isolated": {
+        "correct": 4539,
+        "submitted": 8733,
+        "targets": 8733,
+        "precision": 0.5197526623153556,
+        "recall": 0.5197526623153556,
+        "f1": 0.5197526623153556,
+        "tables": 320,
+        "raw_gold": 8733,
+        "duplicates": 0,
+        "unscored": 29185,
+        "predictions": 37918
+      },
+      "blind": {
+        "correct": 4541,
+        "submitted": 8733,
+        "targets": 8733,
+        "precision": 0.5199816786900263,
+        "recall": 0.5199816786900263,
+        "f1": 0.5199816786900263,
+        "tables": 320,
+        "raw_gold": 8733,
+        "duplicates": 0,
+        "unscored": 29185,
+        "predictions": 37918
+      }
+    },
+    "official_coordinates": 14179,
+    "including_unknown": {
+      "correct": 4632,
+      "submitted": 14179,
+      "targets": 8733,
+      "precision": 0.32668030185485575,
+      "recall": 0.5304019237375472,
+      "f1": 0.4043296089385475
+    },
+    "after": {
+      "correct": 4632,
+      "submitted": 8733,
+      "targets": 8733,
+      "precision": 0.5304019237375472,
+      "recall": 0.5304019237375472,
+      "f1": 0.5304019237375472,
+      "tables": 320,
+      "raw_gold": 8733,
+      "duplicates": 0,
+      "unscored": 29185,
+      "predictions": 37918
+    },
+    "fixed": 25,
+    "regressed": 11,
+    "all_rows": {
+      "correct": 4632,
+      "submitted": 37918,
+      "targets": 8733,
+      "precision": 0.122158341684688,
+      "recall": 0.5304019237375472,
+      "f1": 0.1985809521768022
+    }
+  },
+  "holdout": {
+    "before": {
+      "correct": 2541,
+      "submitted": 4444,
+      "targets": 4444,
+      "precision": 0.5717821782178217,
+      "recall": 0.5717821782178217,
+      "f1": 0.5717821782178217,
+      "tables": 180,
+      "raw_gold": 4444,
+      "duplicates": 0,
+      "unscored": 13124,
+      "predictions": 17568
+    },
+    "controls": {
+      "rules": {
+        "correct": 2537,
+        "submitted": 4444,
+        "targets": 4444,
+        "precision": 0.5708820882088209,
+        "recall": 0.5708820882088209,
+        "f1": 0.5708820882088209,
+        "tables": 180,
+        "raw_gold": 4444,
+        "duplicates": 0,
+        "unscored": 13124,
+        "predictions": 17568
+      },
+      "isolated": {
+        "correct": 2471,
+        "submitted": 4444,
+        "targets": 4444,
+        "precision": 0.556030603060306,
+        "recall": 0.556030603060306,
+        "f1": 0.556030603060306,
+        "tables": 180,
+        "raw_gold": 4444,
+        "duplicates": 0,
+        "unscored": 13124,
+        "predictions": 17568
+      },
+      "blind": {
+        "correct": 2473,
+        "submitted": 4444,
+        "targets": 4444,
+        "precision": 0.5564806480648065,
+        "recall": 0.5564806480648065,
+        "f1": 0.5564806480648065,
+        "tables": 180,
+        "raw_gold": 4444,
+        "duplicates": 0,
+        "unscored": 13124,
+        "predictions": 17568
+      }
+    },
+    "official_coordinates": 6982,
+    "including_unknown": {
+      "correct": 2546,
+      "submitted": 6982,
+      "targets": 4444,
+      "precision": 0.36465196218848467,
+      "recall": 0.5729072907290729,
+      "f1": 0.44565027131104495
+    },
+    "after": {
+      "correct": 2546,
+      "submitted": 4444,
+      "targets": 4444,
+      "precision": 0.5729072907290729,
+      "recall": 0.5729072907290729,
+      "f1": 0.5729072907290729,
+      "tables": 180,
+      "raw_gold": 4444,
+      "duplicates": 0,
+      "unscored": 13124,
+      "predictions": 17568
+    },
+    "fixed": 13,
+    "regressed": 8,
+    "all_rows": {
+      "correct": 2546,
+      "submitted": 17568,
+      "targets": 4444,
+      "precision": 0.14492258652094717,
+      "recall": 0.5729072907290729,
+      "f1": 0.23132836634562967
+    }
+  }
+}

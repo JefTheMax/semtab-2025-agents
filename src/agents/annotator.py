@@ -17,6 +17,10 @@ class Session:
         self.cache = Path("results/cache/loops") / track
         self.cache.mkdir(parents=True, exist_ok=True)
         self.fresh = fresh
+        from src.ledger import Ledger
+
+        self.ledger = Ledger(self.folder, fresh)
+        self.restored = 0
         self.calls = {}
         self.reused = 0
         self.steps = []
@@ -33,14 +37,27 @@ class Session:
         if key in self.calls:
             self.reused += 1
         else:
-            if not self.fresh and p.exists():
+            if key in self.ledger.previous:
+                result = self.ledger.previous[key]
+                self.restored += 1
+            elif not self.fresh and p.exists():
                 result = json.loads(p.read_text())
-                result.update(input=0, output=0, seconds=0, cached=True)
+                result.update(
+                    source_tokens=result["input"] + result["output"],
+                    input=0,
+                    output=0,
+                    seconds=0,
+                    cached=True,
+                )
             else:
+                self.ledger.write("request", key=key, role=role)
                 result = self.model.choose(role, msg, "".join(options))
+                self.ledger.write("call", key=key, role=role, result=result)
                 tmp = p.with_suffix(".tmp")
                 tmp.write_text(json.dumps(result))
                 tmp.replace(p)
+            if result.get("cached") and key not in self.ledger.previous:
+                self.ledger.write("call", key=key, role=role, result=result)
             self.calls[key] = dict(role=role, message=msg, **result)
         self.steps.append(key)
         return self.calls[key]["action"]
@@ -84,8 +101,12 @@ class Session:
             for row in self.trace:
                 f.write(json.dumps(row, separators=(",", ":")) + "\n")
         stats = summarize([r for r in self.calls.values() if not r.get("cached")])
+        self.ledger.finish()
         return dict(
             **stats,
+            restored_calls=self.restored,
+            prior_elapsed=self.ledger.elapsed,
+            cached_tokens=sum(r.get("source_tokens", 0) for r in self.calls.values()),
             reuse=self.reused,
             cache_hits=sum("cached" in r for r in self.calls.values()),
             reviews=len(self.trace),

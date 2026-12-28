@@ -118,6 +118,9 @@ def main():
 
     reconcile()
     independent()
+    from scripts.robustness import main as robustness
+
+    robustness()
 
 
 if __name__ == "__main__":

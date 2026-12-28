@@ -75,6 +75,11 @@ def secu():
                     Path("data/prepared/secu_table") / (name + ".json"),
                     table,
                 )
+        from scripts.secu_test import inputs
+
+        for t in inputs():
+            clean_record(t, dictionary)
+            record_changes("secu_test", t, t.pop("original"))
         save(Path("results/secu_table/cleaned.json"), changes)
         save(Path("results/secu_table/preprocessing.json"), totals)
         for task in ("cea", "cta", "cpa"):

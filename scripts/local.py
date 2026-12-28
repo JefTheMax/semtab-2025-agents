@@ -14,12 +14,20 @@ def run():
     p = argparse.ArgumentParser()
     p.add_argument(
         "mode",
-        choices=["verify", "evaluate", "resume", "fresh", "smoke", "report"],
+        choices=["ready", "verify", "evaluate", "resume", "fresh", "smoke", "report"],
         nargs="?",
         default="verify",
     )
     args = p.parse_args()
     check()
+    if args.mode == "ready":
+        from scripts.portable import members
+
+        logs = {p for p in members() if p.startswith("data/cleaning/")}
+        if len(logs) != 1554:
+            raise RuntimeError("Выполните python -m scripts.prepare_data secu")
+        print("Local inputs OK", len(logs))
+        return
     if args.mode == "report":
         import runpy
 
