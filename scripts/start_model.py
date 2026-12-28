@@ -27,6 +27,8 @@ def paths():
 
 
 def device(server):
+    if settings()["accelerator"] == "CPU":
+        return ["--device", "none", "-ngl", "0"]
     import re
 
     res = subprocess.run(
@@ -66,7 +68,9 @@ def command(server, model):
         "128",
         *device(server),
         "-t",
-        "6",
+        "2",
+        "-tb",
+        "2",
         "-np",
         "1",
     ]
@@ -92,6 +96,10 @@ def running():
                 return False
 
         if ready():
+            if settings()["accelerator"] == "CPU":
+                raise RuntimeError(
+                    "Порт занят. Нельзя подтвердить режим CPU существующего сервера."
+                )
             yield
             return
         Path("results").mkdir(exist_ok=True)

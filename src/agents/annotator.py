@@ -20,6 +20,11 @@ class Session:
         from src.ledger import Ledger
 
         self.ledger = Ledger(self.folder, fresh)
+        # Продолжать серию без дискового кэша в исходном режиме.
+        if self.ledger.previous and not any(
+            r.get("cached") for r in self.ledger.previous.values()
+        ):
+            self.fresh = True
         self.restored = 0
         self.calls = {}
         self.reused = 0

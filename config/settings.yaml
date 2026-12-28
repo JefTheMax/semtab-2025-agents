@@ -6,5 +6,5 @@ max_retries: 2
 graphs:
   wikidata: graphs/wikidata
   sepses: graphs/sepses
-accelerator: NVIDIA
+accelerator: CPU
 context: 2048

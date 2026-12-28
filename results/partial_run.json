@@ -1,0 +1,21 @@
+{
+  "mammotab": {
+    "completed": false,
+    "calls": 33571,
+    "tokens": 7393659,
+    "seconds": 4613.030000000004,
+    "unconfirmed": 3
+  },
+  "secu_table": {
+    "completed": true,
+    "calls": 3440,
+    "tokens": 726137,
+    "seconds": 331.17199999999866
+  },
+  "secu_raw": {
+    "completed": true,
+    "calls": 7081,
+    "tokens": 1475434,
+    "seconds": 703.6100000000006
+  }
+}
