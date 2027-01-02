@@ -23,18 +23,18 @@
     "correct_nil": 6367
   },
   "after": {
-    "correct": 8929,
+    "correct": 8962,
     "submitted": 14975,
     "targets": 14975,
-    "precision": 0.5962604340567613,
-    "recall": 0.5962604340567613,
-    "f1": 0.5962604340567613,
+    "precision": 0.5984641068447413,
+    "recall": 0.5984641068447413,
+    "f1": 0.5984641068447413,
     "tables": 500,
     "raw_gold": 14975,
     "duplicates": 0,
     "unscored": 0,
     "predictions": 14975,
-    "correct_nil": 6344
+    "correct_nil": 6377
   },
   "reviewer": {
     "correct": 8803,
@@ -43,6 +43,19 @@
     "precision": 0.5878464106844741,
     "recall": 0.5878464106844741,
     "f1": 0.5878464106844741,
+    "tables": 500,
+    "raw_gold": 14975,
+    "duplicates": 0,
+    "unscored": 0,
+    "predictions": 14975
+  },
+  "exact": {
+    "correct": 8929,
+    "submitted": 14975,
+    "targets": 14975,
+    "precision": 0.5962604340567613,
+    "recall": 0.5962604340567613,
+    "f1": 0.5962604340567613,
     "tables": 500,
     "raw_gold": 14975,
     "duplicates": 0,
@@ -77,13 +90,26 @@
         "unscored": 0,
         "predictions": 6245
       },
-      "after": {
+      "exact": {
         "correct": 4452,
         "submitted": 6245,
         "targets": 6245,
         "precision": 0.7128903122497998,
         "recall": 0.7128903122497998,
         "f1": 0.7128903122497998,
+        "tables": 150,
+        "raw_gold": 6245,
+        "duplicates": 0,
+        "unscored": 0,
+        "predictions": 6245
+      },
+      "after": {
+        "correct": 4478,
+        "submitted": 6245,
+        "targets": 6245,
+        "precision": 0.7170536429143315,
+        "recall": 0.7170536429143315,
+        "f1": 0.7170536429143315,
         "tables": 150,
         "raw_gold": 6245,
         "duplicates": 0,
@@ -118,7 +144,7 @@
         "unscored": 0,
         "predictions": 8730
       },
-      "after": {
+      "exact": {
         "correct": 4477,
         "submitted": 8730,
         "targets": 8730,
@@ -130,10 +156,32 @@
         "duplicates": 0,
         "unscored": 0,
         "predictions": 8730
+      },
+      "after": {
+        "correct": 4484,
+        "submitted": 8730,
+        "targets": 8730,
+        "precision": 0.513631156930126,
+        "recall": 0.513631156930126,
+        "f1": 0.513631156930126,
+        "tables": 350,
+        "raw_gold": 8730,
+        "duplicates": 0,
+        "unscored": 0,
+        "predictions": 8730
       }
     }
   },
   "retained": 368,
-  "fixed": 6,
-  "regressed": 24
+  "table_delta": {
+    "improved": 5,
+    "worse": 2,
+    "same": 493
+  },
+  "context_rules": {
+    "unconfirmed_person": 19,
+    "place_in_team_slot": 23
+  },
+  "fixed": 25,
+  "regressed": 10
 }

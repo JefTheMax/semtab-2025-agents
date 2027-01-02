@@ -1,15 +1,12 @@
 """Target-only CEA on the fully annotated sample. Gold is read only in scoring."""
 
-import gzip
 import json
 import re
 import time
 from collections import Counter, defaultdict
 
-from scripts.complete_graph import PACK
-from scripts.guard import apply
+from scripts.guard import apply, index
 from scripts.complete_sample import DEST, ROOT, TARGET
-from scripts.snapshot import facts, validate
 from scripts.start_model import contextual_settings as settings
 from scripts.start_model import running
 from src.agents.annotator import Session
@@ -18,18 +15,8 @@ from src.export import export
 from src.llm import Model
 from src.offline import local_only
 from src.tasks.cea import CUES, column_profile, ranked
-from src.tools.search import Index, norm
-from src.tools.sparql import WD, LocalGraph
-
-
-def index():
-    graph = LocalGraph("graphs/wikidata")
-    with gzip.open(PACK, "rt", encoding="utf8") as f:
-        for row in map(json.loads, f):
-            validate(row)
-            if row["status"] == "ok":
-                graph.store.extend(list(facts(row)))
-    return Index(graph, "mammotab")
+from src.tools.search import norm
+from src.tools.sparql import WD
 
 
 def context_kind(rows, j):
@@ -198,7 +185,7 @@ def experiment(fresh=True):
         export(ROOT / "reviewer", "cea", after)
         (ROOT / "decisions.json").write_text(json.dumps(plans, indent=1))
         stats = session.save()
-        apply()
+        apply(idx=idx)
     stats.update(
         elapsed_seconds=time.monotonic() - start + stats["prior_elapsed"],
         device="CPU",

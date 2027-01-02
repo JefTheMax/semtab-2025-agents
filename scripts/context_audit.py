@@ -4,7 +4,7 @@ import json
 from collections import Counter
 
 from scripts.complete_sample import ROOT
-from scripts.guard import resolve
+from scripts.guard import conflict, index, resolve
 from scripts.validation import R, W, predictions
 from src.agents.contextual import snippet
 
@@ -15,6 +15,11 @@ def inspect(folder):
     primary = predictions(folder / "before")
     final = predictions(folder)
     raw = predictions(folder / "reviewer") if folder == ROOT else final
+    if folder == ROOT:
+        idx = index()
+        exact = predictions(folder / "exact")
+        if exact.keys() != primary.keys():
+            raise ValueError("Exact stage coverage")
     sequences = set()
     decisions = Counter()
     counts = Counter()
@@ -38,12 +43,15 @@ def inspect(folder):
     with (folder / "reviews.jsonl").open(encoding="utf8") as f:
         for r in map(json.loads, f):
             k = (r["table"], *r["coords"])
+            if folder == ROOT:
+                mid = resolve(r["before"], r["after"], r["candidates"])
+                expected = "NIL" if conflict(r, mid, plans, idx) else mid
+                if mid != exact[k]["entity_id"] or expected != final[k]["entity_id"]:
+                    raise ValueError(("Context mismatch", k))
             if (
                 k in seen
                 or r["before"] != primary[k]["entity_id"]
                 or r["after"] != raw[k]["entity_id"]
-                or (folder == ROOT and resolve(r["before"], r["after"], r["candidates"])
-                    != final[k]["entity_id"])
             ):
                 raise ValueError(("Mismatch", k))
             seen.add(k)
