@@ -1,0 +1,1039 @@
+table,row,column,raw,cleaned,modified,reviewed,before,after,expected,correct_before,correct_after
+table1,0,0,CWE-ID,CWE-ID,0,1,Q28721661,Q2682392,Q28721661,1,0
+table1,0,1,Name,Name,0,1,Q41588186,Q82799,Q82799,0,1
+table1,1,1,Improper Input Validation,Improper Input Validation,0,1,Q6007765,Q359176,Q6007765,1,0
+table1,2,1,Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal'),Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal'),0,0,Q442856,Q442856,Q442856,1,1
+table1,5,1,Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting'),Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting'),0,1,Q371199,Q115045640,Q371199,1,0
+table1,6,1,Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection'),Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection'),0,1,NIL,Q506059,Q506059,0,1
+table1,7,1,Improper Control of Generation of Code ('Code Injection'),Improper Control of Generation of Code ('Code Injection'),0,1,NIL,Q2920753,Q2920753,0,1
+table1,8,1,Improper Restriction of Operations within the Bounds of a Memory Buffer,Improper Restriction of Operations within the Bounds of a Memory Buffer,0,1,Q19423,Q15633715,Q19423,1,0
+table1,10,1,Exposure of Sensitive Information to an Unauthorized Actor,Exposure of Sensitive Information to an Unauthorized Actor,0,1,Q67123584,Q33999,Q2904148,0,0
+table1,12,1,Cross-Site Request Forgery (CSRF),Cross-Site Request Forgery (CSRF),0,1,Q15401472,Q30271083,Q15401472,1,0
+table1,13,1,Concurrent Execution using Shared Resource with Improper Synchronization ('Race Condition'),Concurrent Execution using Shared Resource with Improper Synchronization ('Race Condition'),0,1,NIL,Q616554,Q616554,0,1
+table1,0,2,Weakness Abstraction,Weakness Abstraction,0,1,NIL,Q673661,Q133286903,0,0
+table1,0,3,Status,Status,0,1,Q813912,Q170174,Q813912,1,0
+table1,0,4,Description,Description,0,1,Q1200750,Q11916953,Q1200750,1,0
+table11,0,0,CWE-ID,CWE-ID,0,1,Q28721661,Q2682392,Q28721661,1,0
+table11,0,1,Name,Name,0,1,Q41588186,Q82799,Q82799,0,1
+table11,0,2,Weakness Abstraction,Weakness Abstraction,0,1,NIL,Q673661,Q133286903,0,0
+table11,0,3,Status,Status,0,1,Q813912,Q170174,Q813912,1,0
+table11,0,4,Description,Description,0,1,Q1200750,Q11916953,Q1200750,1,0
+table12,0,0,CWE-ID,CWE-ID,0,1,Q28721661,Q2682392,Q28721661,1,0
+table12,0,1,Name,Name,0,1,Q41588186,Q82799,Q82799,0,1
+table12,6,1,Concurrent Execution using Shared Resource with Improper Synchronization ('Race Condition'),Concurrent Execution using Shared Resource with Improper Synchronization ('Race Condition'),0,1,NIL,Q616554,Q616554,0,1
+table12,0,2,Weakness Abstraction,Weakness Abstraction,0,1,NIL,Q673661,Q133286903,0,0
+table12,0,3,Status,Status,0,1,Q813912,Q170174,Q813912,1,0
+table12,0,4,Description,Description,0,1,Q1200750,Q11916953,Q1200750,1,0
+table13,0,0,CWE-ID,CWE-ID,0,1,Q28721661,Q2682392,Q28721661,1,0
+table13,0,1,Name,Name,0,1,Q41588186,Q82799,Q82799,0,1
+table13,0,2,Weakness Abstraction,Weakness Abstraction,0,1,NIL,Q673661,Q133286903,0,0
+table13,0,3,Status,Status,0,1,Q813912,Q170174,Q813912,1,0
+table13,0,4,Description,Description,0,1,Q1200750,Q11916953,Q1200750,1,0
+table14,0,0,CWE-ID,CWE-ID,0,1,Q28721661,Q2682392,Q28721661,1,0
+table14,0,1,Name,Name,0,1,Q41588186,Q82799,Q82799,0,1
+table14,0,2,Weakness Abstraction,Weakness Abstraction,0,1,NIL,Q673661,Q133286903,0,0
+table14,0,3,Status,Status,0,1,Q813912,Q170174,Q813912,1,0
+table14,0,4,Description,Description,0,1,Q1200750,Q11916953,Q1200750,1,0
+table15,0,0,CWE-ID,CWE-ID,0,1,Q28721661,Q2682392,Q28721661,1,0
+table15,0,1,Name,Name,0,1,Q41588186,Q82799,Q82799,0,1
+table15,6,1,Double-Checked Locking,Double-Checked Locking,0,1,Q2712542,Q2132258,Q2712542,1,0
+table15,0,2,Weakness Abstraction,Weakness Abstraction,0,1,NIL,Q673661,Q133286903,0,0
+table15,0,3,Status,Status,0,1,Q813912,Q170174,Q813912,1,0
+table15,0,4,Description,Description,0,1,Q1200750,Q11916953,Q1200750,1,0
+table16,0,0,CWE-ID,CWE-ID,0,1,Q28721661,Q2682392,Q28721661,1,0
+table16,0,1,Name,Name,0,1,Q41588186,Q82799,Q82799,0,1
+table16,2,1,Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal'),Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal'),0,0,Q442856,Q442856,Q442856,1,1
+table16,4,1,Absolute Path Traversal,Absolute Path Traversal,0,1,Q125510064,Q952933,Q125510064,1,0
+table16,5,1,Improper Resolution of Path Equivalence,Improper Resolution of Path Equivalence,0,1,Q125510083,Q220433,Q125510083,1,0
+table16,8,1,External Control of File Name or Path,External Control of File Name or Path,0,1,Q125510140,Q5004679,Q125510140,1,0
+table16,11,1,Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting'),Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting'),0,1,Q371199,Q115045640,Q371199,1,0
+table16,13,1,Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection'),Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection'),0,1,NIL,Q506059,Q506059,0,1
+table16,14,1,Improper Neutralization of Special Elements used in an LDAP Query ('LDAP Injection'),Improper Neutralization of Special Elements used in an LDAP Query ('LDAP Injection'),0,1,NIL,Q28456473,Q28456473,0,1
+table16,15,1,XML Injection (aka Blind XPath Injection),XML Injection (aka Blind XPath Injection),0,0,NIL,NIL,Q106811032,0,0
+table16,16,1,Improper Neutralization of CRLF Sequences ('CRLF Injection'),Improper Neutralization of CRLF Sequences ('CRLF Injection'),0,1,NIL,Q107342898,Q107342898,0,1
+table16,17,1,Improper Control of Generation of Code ('Code Injection'),Improper Control of Generation of Code ('Code Injection'),0,1,NIL,Q2920753,Q2920753,0,1
+table16,22,1,Buffer Copy without Checking Size of Input ('Classic Buffer Overflow'),Buffer Copy without Checking Size of Input ('Classic Buffer Overflow'),0,0,NIL,NIL,Q19423,0,0
+table16,24,1,Buffer Underwrite ('Buffer Underflow'),Buffer Underwrite ('Buffer Underflow'),0,1,NIL,Q1002151,Q1002151,0,1
+table16,26,1,Wrap-around Error,Wrap-around Error,0,1,Q669163,Q15808581,Q669163,1,0
+table16,27,1,Improper Handling of Length Parameter Inconsistency,Improper Handling of Length Parameter Inconsistency,0,1,NIL,Q127419422,Q16244272,0,0
+table16,43,1,Integer Overflow or Wraparound,Integer Overflow or Wraparound,0,1,NIL,Q10609591,Q1423448,0,0
+table16,45,1,Off-by-one Error,Off-by-one Error,0,1,Q1439356,Q29485,Q1439356,1,0
+table16,49,1,Observable Discrepancy,Observable Discrepancy,0,1,Q2267081,Q108685493,Q2267081,1,0
+table16,93,1,Authentication Bypass by Spoofing,Authentication Bypass by Spoofing,0,1,NIL,Q11081100,Q133287139,0,0
+table16,137,1,Divide By Zero,Divide By Zero,0,1,Q28452454,Q16282884,Q848539,0,0
+table16,165,1,Uncontrolled Search Path Element,Uncontrolled Search Path Element,0,1,Q1154490,Q11344,Q1154490,1,0
+table16,207,1,Trojan Horse,Trojan Horse,0,1,Q14639,Q1490750,Q14639,1,0
+table16,210,1,Trapdoor,Trapdoor,0,1,Q112125540,Q1666492,Q14639,0,0
+table16,212,1,Spyware,Spyware,0,1,Q14644,Q3618796,Q14644,1,0
+table16,224,1,Dead Code,Dead Code,0,1,Q1770035,Q37141227,Q1770035,1,0
+table16,239,1,Double-Checked Locking,Double-Checked Locking,0,1,Q2712542,Q2132258,Q2712542,1,0
+table16,240,1,Improper Restriction of XML External Entity Reference,Improper Restriction of XML External Entity Reference,0,1,Q8045328,Q121769,Q8045328,1,0
+table16,253,1,Weak Password Recovery Mechanism for Forgotten Password,Weak Password Recovery Mechanism for Forgotten Password,0,1,NIL,Q161157,Q128484491,0,0
+table16,281,1,Improper Restriction of Recursive Entity References in DTDs ('XML Entity Expansion'),Improper Restriction of Recursive Entity References in DTDs ('XML Entity Expansion'),0,0,Q3570419,Q3570419,Q3570419,1,1
+table16,286,1,Out-of-bounds Write,Out-of-bounds Write,0,1,NIL,Q36180,Q2910881,0,0
+table16,299,1,Expired Pointer Dereference,Expired Pointer Dereference,0,1,Q1642293,Q5261748,Q1642293,1,0
+table16,305,1,Deadlock,Deadlock,0,1,Q117599423,Q126042383,Q623276,0,0
+table16,322,1,Server-Side Request Forgery (SSRF),Server-Side Request Forgery (SSRF),0,1,NIL,Q56064107,Q56064107,0,1
+table16,330,1,Improper Restriction of Rendered UI Layers or Frames,Improper Restriction of Rendered UI Layers or Frames,0,1,Q163231,Q2746770,Q163231,1,0
+table16,510,1,Inefficient Regular Expression Complexity,Inefficient Regular Expression Complexity,0,1,Q7300006,Q5156624,Q7300006,1,0
+table16,517,1,Information Exposure through Microarchitectural State after Transient Execution,Information Exposure through Microarchitectural State after Transient Execution,0,1,NIL,Q3966286,Q65045107,0,0
+table16,0,2,Weakness Abstraction,Weakness Abstraction,0,1,NIL,Q673661,Q133286903,0,0
+table16,0,3,Status,Status,0,1,Q813912,Q170174,Q813912,1,0
+table16,0,4,Description,Description,0,1,Q1200750,Q11916953,Q1200750,1,0
+table18,0,0,CWE-ID,CWE-ID,0,1,Q28721661,Q2682392,Q28721661,1,0
+table18,0,1,Name,Name,0,1,Q41588186,Q82799,Q82799,0,1
+table18,2,1,Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal'),Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal'),0,0,Q442856,Q442856,Q442856,1,1
+table18,4,1,Absolute Path Traversal,Absolute Path Traversal,0,1,Q125510064,Q952933,Q125510064,1,0
+table18,5,1,Improper Resolution of Path Equivalence,Improper Resolution of Path Equivalence,0,1,Q125510083,Q220433,Q125510083,1,0
+table18,8,1,External Control of File Name or Path,External Control of File Name or Path,0,1,Q125510140,Q5004679,Q125510140,1,0
+table18,11,1,Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting'),Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting'),0,1,Q371199,Q115045640,Q371199,1,0
+table18,13,1,Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection'),Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection'),0,1,NIL,Q506059,Q506059,0,1
+table18,14,1,Improper Neutralization of Special Elements used in an LDAP Query ('LDAP Injection'),Improper Neutralization of Special Elements used in an LDAP Query ('LDAP Injection'),0,1,NIL,Q28456473,Q28456473,0,1
+table18,15,1,XML Injection (aka Blind XPath Injection),XML Injection (aka Blind XPath Injection),0,0,NIL,NIL,Q106811032,0,0
+table18,16,1,Improper Neutralization of CRLF Sequences ('CRLF Injection'),Improper Neutralization of CRLF Sequences ('CRLF Injection'),0,1,NIL,Q107342898,Q107342898,0,1
+table18,17,1,Improper Control of Generation of Code ('Code Injection'),Improper Control of Generation of Code ('Code Injection'),0,1,NIL,Q2920753,Q2920753,0,1
+table18,22,1,Buffer Copy without Checking Size of Input ('Classic Buffer Overflow'),Buffer Copy without Checking Size of Input ('Classic Buffer Overflow'),0,0,NIL,NIL,Q19423,0,0
+table18,24,1,Buffer Underwrite ('Buffer Underflow'),Buffer Underwrite ('Buffer Underflow'),0,1,NIL,Q1002151,Q1002151,0,1
+table18,26,1,Wrap-around Error,Wrap-around Error,0,1,Q669163,Q15808581,Q669163,1,0
+table18,27,1,Improper Handling of Length Parameter Inconsistency,Improper Handling of Length Parameter Inconsistency,0,1,NIL,Q127419422,Q16244272,0,0
+table18,43,1,Integer Overflow or Wraparound,Integer Overflow or Wraparound,0,1,NIL,Q8037591,Q1423448,0,0
+table18,45,1,Off-by-one Error,Off-by-one Error,0,1,Q1439356,Q15808581,Q1439356,1,0
+table18,49,1,Observable Discrepancy,Observable Discrepancy,0,1,Q2267081,Q108685493,Q2267081,1,0
+table18,93,1,Authentication Bypass by Spoofing,Authentication Bypass by Spoofing,0,1,NIL,Q11081100,Q133287139,0,0
+table18,137,1,Divide By Zero,Divide By Zero,0,1,Q28452454,Q16282884,Q848539,0,0
+table18,165,1,Uncontrolled Search Path Element,Uncontrolled Search Path Element,0,1,Q1154490,Q11344,Q1154490,1,0
+table18,207,1,Trojan Horse,Trojan Horse,0,1,Q14639,Q1490750,Q14639,1,0
+table18,210,1,Trapdoor,Trapdoor,0,1,Q112125540,Q1666492,Q14639,0,0
+table18,212,1,Spyware,Spyware,0,1,Q14644,Q3618796,Q14644,1,0
+table18,224,1,Dead Code,Dead Code,0,1,Q1770035,Q37141227,Q1770035,1,0
+table18,239,1,Double-Checked Locking,Double-Checked Locking,0,1,Q2712542,Q2132258,Q2712542,1,0
+table18,240,1,Improper Restriction of XML External Entity Reference,Improper Restriction of XML External Entity Reference,0,1,Q8045328,Q121769,Q8045328,1,0
+table18,253,1,Weak Password Recovery Mechanism for Forgotten Password,Weak Password Recovery Mechanism for Forgotten Password,0,1,NIL,Q161157,Q128484491,0,0
+table18,281,1,Improper Restriction of Recursive Entity References in DTDs ('XML Entity Expansion'),Improper Restriction of Recursive Entity References in DTDs ('XML Entity Expansion'),0,0,Q3570419,Q3570419,Q3570419,1,1
+table18,286,1,Out-of-bounds Write,Out-of-bounds Write,0,1,NIL,Q36180,Q2910881,0,0
+table18,299,1,Expired Pointer Dereference,Expired Pointer Dereference,0,1,Q1642293,Q5261748,Q1642293,1,0
+table18,305,1,Deadlock,Deadlock,0,1,Q117599423,Q126042383,Q623276,0,0
+table18,322,1,Server-Side Request Forgery (SSRF),Server-Side Request Forgery (SSRF),0,1,NIL,Q56064107,Q56064107,0,1
+table18,330,1,Improper Restriction of Rendered UI Layers or Frames,Improper Restriction of Rendered UI Layers or Frames,0,1,Q163231,Q2746770,Q163231,1,0
+table18,510,1,Inefficient Regular Expression Complexity,Inefficient Regular Expression Complexity,0,1,Q7300006,Q5156624,Q7300006,1,0
+table18,517,1,Information Exposure through Microarchitectural State after Transient Execution,Information Exposure through Microarchitectural State after Transient Execution,0,1,NIL,Q3966286,Q65045107,0,0
+table19,0,0,CWE-ID,CWE-ID,0,1,Q28721661,Q2682392,Q28721661,1,0
+table19,0,1,Name,Name,0,1,Q41588186,Q82799,Q82799,0,1
+table19,2,1,Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal'),Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal'),0,0,Q442856,Q442856,Q442856,1,1
+table19,4,1,Absolute Path Traversal,Absolute Path Traversal,0,1,Q125510064,Q952933,Q125510064,1,0
+table19,5,1,Improper Resolution of Path Equivalence,Improper Resolution of Path Equivalence,0,1,Q125510083,Q220433,Q125510083,1,0
+table19,8,1,External Control of File Name or Path,External Control of File Name or Path,0,1,Q125510140,Q5004679,Q125510140,1,0
+table19,11,1,Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting'),Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting'),0,1,Q371199,Q115045640,Q371199,1,0
+table19,13,1,Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection'),Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection'),0,1,NIL,Q506059,Q506059,0,1
+table19,14,1,Improper Neutralization of Special Elements used in an LDAP Query ('LDAP Injection'),Improper Neutralization of Special Elements used in an LDAP Query ('LDAP Injection'),0,1,NIL,Q28456473,Q28456473,0,1
+table19,15,1,XML Injection (aka Blind XPath Injection),XML Injection (aka Blind XPath Injection),0,0,NIL,NIL,Q106811032,0,0
+table19,16,1,Improper Neutralization of CRLF Sequences ('CRLF Injection'),Improper Neutralization of CRLF Sequences ('CRLF Injection'),0,1,NIL,Q107342898,Q107342898,0,1
+table19,17,1,Improper Control of Generation of Code ('Code Injection'),Improper Control of Generation of Code ('Code Injection'),0,1,NIL,Q2920753,Q2920753,0,1
+table19,22,1,Buffer Copy without Checking Size of Input ('Classic Buffer Overflow'),Buffer Copy without Checking Size of Input ('Classic Buffer Overflow'),0,0,NIL,NIL,Q19423,0,0
+table19,24,1,Buffer Underwrite ('Buffer Underflow'),Buffer Underwrite ('Buffer Underflow'),0,1,NIL,Q1002151,Q1002151,0,1
+table19,26,1,Wrap-around Error,Wrap-around Error,0,1,Q669163,Q15808581,Q669163,1,0
+table19,27,1,Improper Handling of Length Parameter Inconsistency,Improper Handling of Length Parameter Inconsistency,0,1,NIL,Q127419422,Q16244272,0,0
+table19,43,1,Integer Overflow or Wraparound,Integer Overflow or Wraparound,0,1,NIL,Q10609591,Q1423448,0,0
+table19,45,1,Off-by-one Error,Off-by-one Error,0,1,Q1439356,Q29485,Q1439356,1,0
+table19,49,1,Observable Discrepancy,Observable Discrepancy,0,1,Q2267081,Q108685493,Q2267081,1,0
+table19,93,1,Authentication Bypass by Spoofing,Authentication Bypass by Spoofing,0,1,NIL,Q11081100,Q133287139,0,0
+table19,137,1,Divide By Zero,Divide By Zero,0,1,Q28452454,Q16282884,Q848539,0,0
+table19,165,1,Uncontrolled Search Path Element,Uncontrolled Search Path Element,0,1,Q1154490,Q11344,Q1154490,1,0
+table19,207,1,Trojan Horse,Trojan Horse,0,1,Q14639,Q1490750,Q14639,1,0
+table19,210,1,Trapdoor,Trapdoor,0,1,Q112125540,Q1666492,Q14639,0,0
+table19,212,1,Spyware,Spyware,0,1,Q14644,Q3618796,Q14644,1,0
+table19,224,1,Dead Code,Dead Code,0,1,Q1770035,Q37141227,Q1770035,1,0
+table19,239,1,Double-Checked Locking,Double-Checked Locking,0,1,Q2712542,Q2132258,Q2712542,1,0
+table19,240,1,Improper Restriction of XML External Entity Reference,Improper Restriction of XML External Entity Reference,0,1,Q8045328,Q121769,Q8045328,1,0
+table19,253,1,Weak Password Recovery Mechanism for Forgotten Password,Weak Password Recovery Mechanism for Forgotten Password,0,1,NIL,Q161157,Q128484491,0,0
+table19,281,1,Improper Restriction of Recursive Entity References in DTDs ('XML Entity Expansion'),Improper Restriction of Recursive Entity References in DTDs ('XML Entity Expansion'),0,0,Q3570419,Q3570419,Q3570419,1,1
+table19,286,1,Out-of-bounds Write,Out-of-bounds Write,0,1,NIL,Q36180,Q2910881,0,0
+table19,299,1,Expired Pointer Dereference,Expired Pointer Dereference,0,1,Q1642293,Q5261748,Q1642293,1,0
+table19,305,1,Deadlock,Deadlock,0,1,Q117599423,Q126042383,Q623276,0,0
+table19,322,1,Server-Side Request Forgery (SSRF),Server-Side Request Forgery (SSRF),0,1,NIL,Q56064107,Q56064107,0,1
+table19,330,1,Improper Restriction of Rendered UI Layers or Frames,Improper Restriction of Rendered UI Layers or Frames,0,1,Q163231,Q2746770,Q163231,1,0
+table19,510,1,Inefficient Regular Expression Complexity,Inefficient Regular Expression Complexity,0,1,Q7300006,Q5156624,Q7300006,1,0
+table19,517,1,Information Exposure through Microarchitectural State after Transient Execution,Information Exposure through Microarchitectural State after Transient Execution,0,1,NIL,Q3966286,Q65045107,0,0
+table19,0,2,Weakness Abstraction,Weakness Abstraction,0,1,NIL,Q673661,Q133286903,0,0
+table19,0,3,Status,Status,0,1,Q813912,Q170174,Q813912,1,0
+table19,0,4,Description,Description,0,1,Q1200750,Q11916953,Q1200750,1,0
+table2,0,0,CWE-ID,CWE-ID,0,1,Q28721661,Q2682392,Q28721661,1,0
+table2,0,1,Name,Name,0,1,Q41588186,Q82799,Q82799,0,1
+table2,2,1,Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal'),Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal'),0,0,Q442856,Q442856,Q442856,1,1
+table2,5,1,Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting'),Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting'),0,1,Q371199,Q115045640,Q371199,1,0
+table2,6,1,Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection'),Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection'),0,1,NIL,Q506059,Q506059,0,1
+table2,7,1,Improper Control of Generation of Code ('Code Injection'),Improper Control of Generation of Code ('Code Injection'),0,1,NIL,Q2920753,Q2920753,0,1
+table2,8,1,Improper Restriction of Operations within the Bounds of a Memory Buffer,Improper Restriction of Operations within the Bounds of a Memory Buffer,0,1,Q19423,Q15633715,Q19423,1,0
+table2,10,1,Exposure of Sensitive Information to an Unauthorized Actor,Exposure of Sensitive Information to an Unauthorized Actor,0,1,Q67123584,Q33999,Q2904148,0,0
+table2,12,1,Cross-Site Request Forgery (CSRF),Cross-Site Request Forgery (CSRF),0,1,Q15401472,Q30271083,Q15401472,1,0
+table2,13,1,Concurrent Execution using Shared Resource with Improper Synchronization ('Race Condition'),Concurrent Execution using Shared Resource with Improper Synchronization ('Race Condition'),0,1,NIL,Q616554,Q616554,0,1
+table2,0,2,Weakness Abstraction,Weakness Abstraction,0,1,NIL,Q673661,Q133286903,0,0
+table2,0,3,Status,Status,0,1,Q813912,Q170174,Q813912,1,0
+table2,0,4,Description,Description,0,1,Q1200750,Q11916953,Q1200750,1,0
+table20,0,0,CWE-ID,CWE-ID,0,1,Q28721661,Q2682392,Q28721661,1,0
+table20,0,1,Description,Description,0,1,Q1200750,Q11916953,Q1200750,1,0
+table21,0,0,CWE-ID,CWE-ID,0,1,Q28721661,Q2682392,Q28721661,1,0
+table21,0,1,Name,Name,0,1,Q41588186,Q82799,Q82799,0,1
+table21,12,1,Improper Restriction of Recursive Entity References in DTDs ('XML Entity Expansion'),Improper Restriction of Recursive Entity References in DTDs ('XML Entity Expansion'),0,0,Q3570419,Q3570419,Q3570419,1,1
+table21,17,1,Out-of-bounds Write,Out-of-bounds Write,0,1,NIL,Q36180,Q2910881,0,0
+table21,30,1,Expired Pointer Dereference,Expired Pointer Dereference,0,1,Q1642293,Q5261748,Q1642293,1,0
+table21,36,1,Deadlock,Deadlock,0,1,Q117599423,Q126042383,Q623276,0,0
+table21,0,2,Weakness Abstraction,Weakness Abstraction,0,1,NIL,Q673661,Q133286903,0,0
+table21,0,3,Status,Status,0,1,Q813912,Q170174,Q813912,1,0
+table21,0,4,Description,Description,0,1,Q1200750,Q11916953,Q1200750,1,0
+table22,0,0,CWE-ID,CWE-ID,0,1,Q28721661,Q2682392,Q28721661,1,0
+table22,0,1,Name,Name,0,1,Q41588186,Q82799,Q82799,0,1
+table22,3,1,Server-Side Request Forgery (SSRF),Server-Side Request Forgery (SSRF),0,1,NIL,Q56064107,Q56064107,0,1
+table22,11,1,Improper Restriction of Rendered UI Layers or Frames,Improper Restriction of Rendered UI Layers or Frames,0,1,Q163231,Q2746770,Q163231,1,0
+table22,0,2,Weakness Abstraction,Weakness Abstraction,0,1,NIL,Q673661,Q133286903,0,0
+table22,0,3,Status,Status,0,1,Q813912,Q170174,Q813912,1,0
+table22,0,4,Description,Description,0,1,Q1200750,Q11916953,Q1200750,1,0
+table23,0,0,CWE-ID,CWE-ID,0,1,Q28721661,Q2682392,Q28721661,1,0
+table23,0,1,Name,Name,0,1,Q41588186,Q82799,Q82799,0,1
+table23,0,2,Weakness Abstraction,Weakness Abstraction,0,1,NIL,Q673661,Q133286903,0,0
+table23,0,3,Status,Status,0,1,Q813912,Q170174,Q813912,1,0
+table23,0,4,Description,Description,0,1,Q1200750,Q11916953,Q1200750,1,0
+table27,0,0,CWE-ID,CWE-ID,0,1,Q28721661,Q2682392,Q28721661,1,0
+table27,0,1,Name,Name,0,1,Q41588186,Q82799,Q82799,0,1
+table27,2,1,Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal'),Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal'),0,0,Q442856,Q442856,Q442856,1,1
+table27,4,1,Absolute Path Traversal,Absolute Path Traversal,0,1,Q125510064,Q952933,Q125510064,1,0
+table27,5,1,Improper Resolution of Path Equivalence,Improper Resolution of Path Equivalence,0,1,Q125510083,Q220433,Q125510083,1,0
+table27,8,1,External Control of File Name or Path,External Control of File Name or Path,0,1,Q125510140,Q5004679,Q125510140,1,0
+table27,11,1,Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting'),Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting'),0,1,Q371199,Q115045640,Q371199,1,0
+table27,13,1,Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection'),Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection'),0,1,NIL,Q506059,Q506059,0,1
+table27,14,1,Improper Neutralization of Special Elements used in an LDAP Query ('LDAP Injection'),Improper Neutralization of Special Elements used in an LDAP Query ('LDAP Injection'),0,1,NIL,Q28456473,Q28456473,0,1
+table27,15,1,XML Injection (aka Blind XPath Injection),XML Injection (aka Blind XPath Injection),0,0,NIL,NIL,Q106811032,0,0
+table27,16,1,Improper Neutralization of CRLF Sequences ('CRLF Injection'),Improper Neutralization of CRLF Sequences ('CRLF Injection'),0,1,NIL,Q107342898,Q107342898,0,1
+table27,17,1,Improper Control of Generation of Code ('Code Injection'),Improper Control of Generation of Code ('Code Injection'),0,1,NIL,Q2920753,Q2920753,0,1
+table27,22,1,Buffer Copy without Checking ize of Input ('Classic Buffer Overflow'),Buffer Copy without Checking Size of Input ('Classic Buffer Overflow'),1,0,NIL,NIL,Q19423,0,0
+table27,24,1,Buffer Underwrite ('Buffer Underflow'),Buffer Underwrite ('Buffer Underflow'),0,1,NIL,Q1002151,Q1002151,0,1
+table27,26,1,Error Wrap-around,Wrap-around Error,1,1,Q669163,Q15808581,Q669163,1,0
+table27,27,1,Improper Handling of Length Parameter Inconsistency,Improper Handling of Length Parameter Inconsistency,0,1,NIL,Q127419422,Q16244272,0,0
+table27,43,1,Integer Overflow or Wraparound,Integer Overflow or Wraparound,0,1,NIL,Q10609591,Q1423448,0,0
+table27,45,1,Off-by-one Error,Off-by-one Error,0,1,Q1439356,Q29485,Q1439356,1,0
+table27,49,1,,,0,0,NIL,NIL,Q2267081,0,0
+table27,93,1,Authentication Bypass by Spoofig,Authentication Bypass by Spoofing,1,1,NIL,Q11081100,Q133287139,0,0
+table27,94,1,Authentication Bypass by Capture-replay,Authentication Bypass by Capture-replay,0,1,NIL,Q1756025,Q1756025,0,1
+table27,0,2,Weakness Abstraction,Weakness Abstraction,0,1,NIL,Q673661,Q133286903,0,0
+table27,0,3,Status,Status,0,1,Q813912,Q170174,Q813912,1,0
+table27,0,4,Description,Description,0,1,Q1200750,Q11916953,Q1200750,1,0
+table27,0,21,Related Attack Patterns,Related Attack Patterns,0,1,NIL,Q4818019,Q4818019,0,1
+table28,0,0,CWE-ID,CWE-ID,0,1,Q28721661,Q2682392,Q28721661,1,0
+table28,0,1,Name,Name,0,1,Q41588186,Q82799,Q82799,0,1
+table28,12,1,Improper Restriction of Recursive Entity References in DTDs ('XML Entity Expansion'),Improper Restriction of Recursive Entity References in DTDs ('XML Entity Expansion'),0,0,Q3570419,Q3570419,Q3570419,1,1
+table28,17,1,Out-of-bounds Write,Out-of-bounds Write,0,1,NIL,Q36180,Q25394260,0,0
+table28,30,1,Expired Pointer Dereference,Expired Pointer Dereference,0,1,Q1642293,Q5261748,Q1642293,1,0
+table28,35,1,Unlock of a Resource that is not Locked,Unlock of a Resource that is not Locked,0,1,NIL,Q122365895,Q623276,0,0
+table28,53,1,Server-Side Request Forgery (SSRF),Server-Side Request Forgery (SSRF),0,1,NIL,Q56064107,Q56064107,0,1
+table28,61,1,Improper Restriction of Rendered UI Layers or Frames,Improper Restriction of Rendered UI Layers or Frames,0,1,Q163231,Q2746770,Q163231,1,0
+table28,241,1,Inefficient Re$ular Expression |omplexity,Inefficient Regular Expression Complexity,1,1,Q7300006,Q5156624,Q7300006,1,0
+table28,248,1,Information Exposure through Microarchitectural State after Transient Execution,Information Exposure through Microarchitectural State after Transient Execution,0,1,NIL,Q3966286,Q65045107,0,0
+table28,0,2,Weakness Abstraction,Weakness Abstraction,0,1,NIL,Q673661,Q133286903,0,0
+table28,0,3,Status,Status,0,1,Q813912,Q170174,Q813912,1,0
+table28,0,4,Description,Description,0,1,Q1200750,Q11916953,Q1200750,1,0
+table28,0,21,Related Attack Patterns,Related Attack Patterns,0,1,NIL,Q4818019,Q4818019,0,1
+table29,0,0,CWE-ID,CWE-ID,0,1,Q28721661,Q2682392,Q28721661,1,0
+table29,0,1,Name,Name,0,1,Q41588186,Q82799,Q82799,0,1
+table29,7,1,D$ivide #By Zer!o*,Divide By Zero,1,1,Q28452454,Q16282884,Q848539,0,0
+table29,35,1,UncontrolledSearchPathElement,UncontrolledSearchPathElement,0,0,NIL,NIL,Q1154490,0,0
+table29,77,1,Trojan Hor|e,Trojan Hor|e,0,0,NIL,NIL,Q14639,0,0
+table29,80,1,T!#r#%apdoor,Trapdoor,1,1,Q112125540,Q1666492,Q1666492,0,1
+table29,82,1,Spyware,Spyware,0,1,Q14644,Q3618796,Q14644,1,0
+table29,94,1,DeadCode,DeadCode,0,0,NIL,NIL,Q1770035,0,0
+table29,109,1,D?uble-Checked Locking,Double-Checked Locking,1,1,Q2712542,Q2132258,Q2712542,1,0
+table29,110,1,Improper Restrictio?n o!f XML External Entity Referenc@e,Improper Restriction of XML External Entity Reference,1,1,Q8045328,Q121769,Q8045328,1,0
+table29,123,1,Weak Password% Recov!ery M%echanism for Forgotten Passwor#d,Weak Password Recovery Mechanism for Forgotten Password,1,1,NIL,Q161157,Q128484491,0,0
+table29,0,2,Weakness Abstraction,Weakness Abstraction,0,1,NIL,Q673661,Q133286903,0,0
+table29,0,3,Status,Status,0,1,Q813912,Q170174,Q813912,1,0
+table29,0,4,Description,Description,0,1,Q1200750,Q11916953,Q1200750,1,0
+table29,0,21,Related Attack Patterns,Related Attack Patterns,0,1,NIL,Q4818019,Q4818019,0,1
+table30,0,0,CWE-ID,CWE-ID,0,1,Q28721661,Q2682392,Q28721661,1,0
+table30,0,1,Name,Name,0,1,Q41588186,Q82799,Q82799,0,1
+table30,0,2,Weakness Abstraction,Weakness Abstraction,0,1,NIL,Q673661,Q133286903,0,0
+table30,0,3,Status,Status,0,1,Q813912,Q170174,Q813912,1,0
+table30,0,4,Description,Description,0,1,Q1200750,Q11916953,Q1200750,1,0
+table30,0,21,Related Attack Patterns,Related Attack Patterns,0,1,NIL,Q4818019,Q4818019,0,1
+table31,0,0,CWE-ID,CWE-ID,0,1,Q28721661,Q2682392,Q28721661,1,0
+table31,0,1,Name,Name,0,1,Q41588186,Q82799,Q82799,0,1
+table31,2,1,Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal'),Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal'),0,0,Q442856,Q442856,Q442856,1,1
+table31,4,1,Absolute Path Traversal,Absolute Path Traversal,0,1,Q125510064,Q952933,Q125510064,1,0
+table31,5,1,Improper Resolution of Path Equivalence,Improper Resolution of Path Equivalence,0,1,Q125510083,Q220433,Q125510083,1,0
+table31,8,1,External Control of File Name or Path,External Control of File Name or Path,0,1,Q125510140,Q5004679,Q125510140,1,0
+table31,11,1,Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting'),Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting'),0,1,Q371199,Q115045640,Q371199,1,0
+table31,13,1,Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection'),Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection'),0,1,NIL,Q506059,Q506059,0,1
+table31,14,1,Improper Neutralization of Special Elements used in an LDAP Query ('LDAP Injection'),Improper Neutralization of Special Elements used in an LDAP Query ('LDAP Injection'),0,1,NIL,Q28456473,Q28456473,0,1
+table31,15,1,,,0,0,NIL,NIL,Q106811032,0,0
+table31,16,1,Impr|per Neutralization of CRLF Sequences ('CRLF Injection*),Improper Neutralization of CRLF Sequences ('CRLF Injection'),1,1,NIL,Q107342898,Q107342898,0,1
+table31,17,1,Improper Control of Generation of Code ('Code Injection'),Improper Control of Generation of Code ('Code Injection'),0,1,NIL,Q2920753,Q2920753,0,1
+table31,22,1,Buffer Copy without Checking Size of Input ('Classic Buffer Overflow'),Buffer Copy without Checking Size of Input ('Classic Buffer Overflow'),0,0,NIL,NIL,Q19423,0,0
+table31,24,1,,,0,0,NIL,NIL,Q1002151,0,0
+table31,0,2,Weakness Abstraction,Weakness Abstraction,0,1,NIL,Q673661,Q133286903,0,0
+table31,0,3,Status,Status,0,1,Q813912,Q170174,Q813912,1,0
+table31,0,4,Description,Description,0,1,Q1200750,Q11916953,Q1200750,1,0
+table31,0,21,Related Attack Patterns,Related Attack Patterns,0,1,NIL,Q4818019,Q4818019,0,1
+table32,0,0,CWE-ID,CWE-ID,0,1,Q28721661,Q2682392,Q28721661,1,0
+table32,0,1,Name,Name,0,1,Q41588186,Q82799,Q82799,0,1
+table32,3,1,Improper Handling of Length Parameter Inconsistency,Improper Handling of Length Parameter Inconsistency,0,1,NIL,Q127419422,Q669163,0,0
+table32,4,1,Incorrect Calculation of Buffer Size,Incorrect Calculation of Buffer Size,0,1,NIL,Q16861180,Q16244272,0,0
+table32,19,1,Integer Overflow or Wraparound,Integer Overflow or Wraparound,0,1,NIL,Q10609591,Q1423448,0,0
+table32,21,1,Off-by-one Error,Off-by-one Error,0,1,Q1439356,Q29485,Q1439356,1,0
+table32,0,2,Weakness Abstraction,Weakness Abstraction,0,1,NIL,Q673661,Q133286903,0,0
+table32,0,3,Status,Status,0,1,Q813912,Q170174,Q813912,1,0
+table32,0,4,Description,Description,0,1,Q1200750,Q11916953,Q1200750,1,0
+table32,0,21,Related Attack Patterns,Related Attack Patterns,0,1,NIL,Q4818019,Q4818019,0,1
+table33,0,0,CWE-ID,CWE-ID,0,1,Q28721661,Q2682392,Q28721661,1,0
+table33,0,1,Name,Name,0,1,Q41588186,Q82799,Q82799,0,1
+table33,1,1,O%bs?ervable@ Discrepan$cy,Observable Discrepancy,1,1,Q2267081,Q108685493,Q2267081,1,0
+table33,0,2,Weakness Abstraction,Weakness Abstraction,0,1,NIL,Q673661,Q133286903,0,0
+table33,0,3,Status,Status,0,1,Q813912,Q170174,Q813912,1,0
+table33,0,4,Description,Description,0,1,Q1200750,Q11916953,Q1200750,1,0
+table33,0,21,Related Attack Patterns,Related Attack Patterns,0,1,NIL,Q4818019,Q4818019,0,1
+table34,0,0,CWE-ID,CWE-ID,0,1,Q28721661,Q2682392,Q28721661,1,0
+table34,0,1,Name,Name,0,1,Q41588186,Q82799,Q82799,0,1
+table34,21,1,Authentication Bypass by Spoofing,Authentication Bypass by Spoofing,0,1,NIL,Q11081100,Q133287139,0,0
+table34,22,1,Authentication Bypass by Capture-replay,Authentication Bypass by Capture-replay,0,1,NIL,Q1756025,Q1756025,0,1
+table34,0,2,Weakness Abstraction,Weakness Abstraction,0,1,NIL,Q673661,Q133286903,0,0
+table34,0,3,Status,Status,0,1,Q813912,Q170174,Q813912,1,0
+table34,0,4,Description,Description,0,1,Q1200750,Q11916953,Q1200750,1,0
+table34,0,21,Related Attack Patterns,Related Attack Patterns,0,1,NIL,Q4818019,Q4818019,0,1
+table35,0,0,CWE-ID,CWE-ID,0,1,Q28721661,Q2682392,Q28721661,1,0
+table35,0,1,Name,Name,0,1,Q41588186,Q82799,Q82799,0,1
+table35,0,2,Weakness Abstraction,Weakness Abstraction,0,1,NIL,Q673661,Q133286903,0,0
+table35,0,3,Status,Status,0,1,Q813912,Q170174,Q813912,1,0
+table35,0,4,Description,Description,0,1,Q1200750,Q11916953,Q1200750,1,0
+table35,0,21,Related Attack Patterns,Related Attack Patterns,0,1,NIL,Q4818019,Q4818019,0,1
+table36,0,0,CWE-ID,CWE-ID,0,1,Q28721661,Q2682392,Q28721661,1,0
+table36,0,1,Name,Name,0,1,Q41588186,Q82799,Q82799,0,1
+table36,6,1,Weak Password Recovery Mechanism for Forgotten Password,Weak Password Recovery Mechanism for Forgotten Password,0,1,NIL,Q161157,Q128484491,0,0
+table36,0,2,Weakness Abstraction,Weakness Abstraction,0,1,NIL,Q673661,Q133286903,0,0
+table36,0,3,Status,Status,0,1,Q813912,Q170174,Q813912,1,0
+table36,0,4,Description,Description,0,1,Q1200750,Q11916953,Q1200750,1,0
+table36,0,21,Related Attack Patterns,Related Attack Patterns,0,1,NIL,Q4818019,Q4818019,0,1
+table38,0,0,CWE-ID,CWE-ID,0,1,Q28721661,Q2682392,Q28721661,1,0
+table38,0,1,Name,Name,0,1,Q41588186,Q82799,Q82799,0,1
+table38,38,1,Trojan Horse,Trojan Horse,0,1,Q14639,Q1490750,Q14639,1,0
+table38,0,2,Weakness Abstraction,Weakness Abstraction,0,1,NIL,Q673661,Q133286903,0,0
+table38,0,3,Status,Status,0,1,Q813912,Q170174,Q813912,1,0
+table38,0,4,Description,Description,0,1,Q1200750,Q11916953,Q1200750,1,0
+table38,0,21,Related Attack Patterns,Related Attack Patterns,0,1,NIL,Q4818019,Q4818019,0,1
+table39,0,0,CWE-ID,CWE-ID,0,1,Q28721661,Q2682392,Q28721661,1,0
+table39,0,1,Name,Name,0,1,Q41588186,Q82799,Q82799,0,1
+table39,7,1,Divide By Zero,Divide By Zero,0,1,Q28452454,Q16282884,Q848539,0,0
+table39,35,1,Uncontrolled Search Path Element,Uncontrolled Search Path Element,0,1,Q1154490,Q11344,Q1154490,1,0
+table39,0,2,Weakness Abstraction,Weakness Abstraction,0,1,NIL,Q673661,Q133286903,0,0
+table39,0,3,Status,Status,0,1,Q813912,Q170174,Q813912,1,0
+table39,0,4,Description,Description,0,1,Q1200750,Q11916953,Q1200750,1,0
+table39,0,21,Related Attack Patterns,Related Attack Patterns,0,1,NIL,Q4818019,Q4818019,0,1
+table4,0,0,CWE-ID,CWE-ID,0,1,Q28721661,Q2682392,Q28721661,1,0
+table4,0,1,Name,Name,0,1,Q41588186,Q82799,Q82799,0,1
+table4,1,1,Validation Input Improper,Improper Input Validation,1,1,Q6007765,Q106425867,Q6007765,1,0
+table4,2,1,Improper Limitation of a Pathna*me to a Restricted Directory! ('Path Trav#ersal'),Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal'),1,0,Q442856,Q442856,Q442856,1,1
+table4,5,1,Improper Netralization of Input During Web Page Generation ('Cross-site Scripting'),Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting'),1,1,Q371199,Q115045640,Q371199,1,0
+table4,6,1,Improper Neutralization of Special Elements used in Command SQL an ('SQL Injection'),Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection'),1,1,NIL,Q506059,Q506059,0,1
+table4,7,1,?Improper Control$ of Generation of Code ('Code Inj|ect?ion'),Improper Control of Generation of Code ('Code Injection'),1,1,NIL,Q2920753,Q2920753,0,1
+table4,8,1,ImproperRestrictionofOperationswithintheBoundsofaMemoryBuffer,ImproperRestrictionofOperationswithintheBoundsofaMemoryBuffer,0,0,NIL,NIL,Q19423,0,0
+table4,10,1,Exposure of Sensitive Infomation to an Unauthorized Actor,Exposure of Sensitive Information to an Unauthorized Actor,1,1,Q67123584,Q33999,Q2904148,0,0
+table4,12,1,Cross-Site Request (CSRF) Forgery,Cross-Site Request Forgery (CSRF),1,1,Q15401472,Q30271083,Q15401472,1,0
+table4,13,1,Shared Execution using Concurrent Resource with Improper Synchronization ('Race Condition'),Concurrent Execution using Shared Resource with Improper Synchronization ('Race Condition'),1,1,NIL,Q616554,Q616554,0,1
+table40,0,0,CWE-ID,CWE-ID,0,1,Q28721661,Q2682392,Q28721661,1,0
+table40,0,1,Name,Name,0,1,Q41588186,Q82799,Q82799,0,1
+table40,3,1,Absolute Path Taversal,Absolute Path Traversal,1,1,Q125510064,Q952933,Q125510064,1,0
+table40,4,1,Improper esolution of Path Equivalence,Improper Resolution of Path Equivalence,1,1,Q125510083,Q220433,Q125510083,1,0
+table40,7,1,E!xternal Control* of File Na?m*e or Path,External Control of File Name or Path,1,1,Q125510140,Q5004679,Q125510140,1,0
+table40,10,1,Impr%per Neu?ralization of Input During Web Page Generation ('Cross-site Scripting'),Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting'),1,1,Q371199,Q115045640,Q371199,1,0
+table40,12,1,Improper Neutralization of Special Elements used in an SQL Command (SQL Injection'),Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection'),1,1,NIL,Q506059,Q506059,0,1
+table40,13,1,Improper Neutralization of Special Eements used in an LDAP Query ('LDAP Injection'),Improper Neutralization of Special Elements used in an LDAP Query ('LDAP Injection'),1,1,NIL,Q28456473,Q28456473,0,1
+table40,14,1,XML ?njection (aka Blind XPath Injection!,XML Injection (aka Blind XPath Injection),1,0,NIL,NIL,Q106811032,0,0
+table40,15,1,ImproperNeutralizationofCRLFSequences('CRLFInjection'),ImproperNeutralizationofCRLFSequences('CRLFInjection'),0,0,NIL,NIL,Q107342898,0,0
+table40,16,1,Improper Control of Generation of Coe ('Code Injection'),Improper Control of Generation of Code ('Code Injection'),1,1,NIL,Q2920753,Q2920753,0,1
+table40,21,1,Buffer Size without Checking Copy of Input ('Classic Buffer Overflow'),Buffer Copy without Checking Size of Input ('Classic Buffer Overflow'),1,0,NIL,NIL,Q19423,0,0
+table40,23,1,Bffer Underwrite ('Buffer Underflow'),Buffer Underwrite ('Buffer Underflow'),1,1,NIL,Q1002151,Q1002151,0,1
+table40,25,1,Wra?-around Er!or,Wra?-around Er!or,0,0,NIL,NIL,Q1002151,0,0
+table40,27,1,ImproperHandlingofLengthParameterInconsistency,ImproperHandlingofLengthParameterInconsistency,0,0,NIL,NIL,Q16244272,0,0
+table40,43,1,Integer Oerflow or Wraparound,Integer Overflow or Wraparound,1,1,NIL,Q10609591,Q16244272,0,0
+table40,46,1,@ff-by-one Error,Off-by-one Error,1,1,Q1439356,Q29485,Q1439356,1,0
+table40,66,1,Use #f Inherently Dangerous Fun?tion,Use of Inherently Dangerous Function,1,1,NIL,Q11348,Q1439356,0,0
+table40,68,1,Uncaught xception,Uncaught Exception,1,1,NIL,Q11198534,Q133458066,0,0
+table40,70,1,Uncheced Return Value,Unchecked Return Value,1,1,NIL,Q194112,Q133457933,0,0
+table40,93,1,AuthenticationBypassbySpoofing,AuthenticationBypassbySpoofing,0,0,NIL,NIL,Q133287139,0,0
+table40,94,1,AuthenticationBypassbyCapture-replay,Authentication Bypass by Capture-replay,1,1,NIL,Q1756025,Q1756025,0,1
+table40,136,1,Divde By Zero,Divide By Zero,1,1,Q28452454,Q16282884,Q848539,0,0
+table40,164,1,Element Search Path Uncontrolled,Uncontrolled Search Path Element,1,1,Q1154490,Q11344,Q1154490,1,0
+table40,220,1,De|d Code,De|d Code,0,1,NIL,Q37141227,Q1770035,0,0
+table40,241,1,Double-Cecked Locking,Double-Checked Locking,1,1,Q2712542,Q2132258,Q2712542,1,0
+table40,242,1,ImproperRestrictionofXMLExternalEntityReference,ImproperRestrictionofXMLExternalEntityReference,0,0,NIL,NIL,Q8045328,0,0
+table40,255,1,WeakPasswordRecoveryMechanismforForgottenPassword,WeakPasswordRecoveryMechanismforForgottenPassword,0,0,NIL,NIL,Q128484491,0,0
+table40,280,1,Improper Restriction of Recursive Entity References Expansion') DTDs ('XML Entity in,Improper Restriction of Recursive Entity References in DTDs ('XML Entity Expansion'),1,0,Q3570419,Q3570419,Q3570419,1,1
+table40,285,1,Out-ofbounds Write,Out-of-bounds Write,1,1,NIL,Q36180,Q2910881,0,0
+table40,297,1,ExpiredPointerDereference,Expired Pointer Dereference,1,1,Q1642293,Q5261748,Q1642293,1,0
+table40,303,1,Deadlock,Deadlock,0,1,Q117599423,Q126042383,Q623276,0,0
+table40,327,1,Improper Restriction of R!endered UI Layers o*r Fr#ames|,Improper Restriction of Rendered UI Layers or Frames,1,1,Q163231,Q2746770,Q163231,1,0
+table40,0,2,Weakness Abstraction,Weakness Abstraction,0,1,NIL,Q673661,Q133286903,0,0
+table40,0,3,Status,Status,0,1,Q813912,Q170174,Q813912,1,0
+table40,0,4,Description,Description,0,1,Q1200750,Q11916953,Q1200750,1,0
+table40,0,21,Related Attack Patterns,Related Attack Patterns,0,1,NIL,Q4818019,Q4818019,0,1
+table41,0,0,CWE-ID,CWE-ID,0,1,Q28721661,Q2682392,Q28721661,1,0
+table41,0,1,Name,Name,0,1,Q41588186,Q82799,Q82799,0,1
+table41,3,1,Absolute Path Traversal,Absolute Path Traversal,0,1,Q125510064,Q952933,Q125510242,0,0
+table41,4,1,Improper Resolution of Path Equivalence,Improper Resolution of Path Equivalence,0,1,Q125510083,Q220433,Q125510083,1,0
+table41,7,1,External Control of File Name or Path,External Control of File Name or Path,0,1,Q125510140,Q5004679,Q125510140,1,0
+table41,10,1,Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting'),Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting'),0,1,Q371199,Q115045640,Q371199,1,0
+table41,12,1,Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection'),Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection'),0,1,NIL,Q506059,Q506059,0,1
+table41,13,1,Improper Neutralization of Special Elements used in an LDAP Query ('LDAP Injection'),Improper Neutralization of Special Elements used in an LDAP Query ('LDAP Injection'),0,1,NIL,Q28456473,Q28456473,0,1
+table41,14,1,XML Injection (aka Blind XPath Injection),XML Injection (aka Blind XPath Injection),0,0,NIL,NIL,Q106811032,0,0
+table41,15,1,Improper Neutralization of CRLF Sequences ('CRLF Injection'),Improper Neutralization of CRLF Sequences ('CRLF Injection'),0,1,NIL,Q107342898,Q107342898,0,1
+table41,16,1,Improper Control of Generation of Code ('Code Injection'),Improper Control of Generation of Code ('Code Injection'),0,1,NIL,Q2920753,Q2920753,0,1
+table41,21,1,Buffer Copy without Checking Size of Input ('Classic Buffer Overflow'),Buffer Copy without Checking Size of Input ('Classic Buffer Overflow'),0,0,NIL,NIL,Q19423,0,0
+table41,23,1,Buffer Underwrite ('Buffer Underflow'),Buffer Underwrite ('Buffer Underflow'),0,1,NIL,Q1002151,Q1002151,0,1
+table41,25,1,Wrap-around Error,Wrap-around Error,0,1,Q669163,Q15808581,Q1002151,0,0
+table41,27,1,Improper Handling of Length Parameter Inconsistency,Improper Handling of Length Parameter Inconsistency,0,1,NIL,Q127419422,Q16244272,0,0
+table41,0,2,Weakness Abstraction,Weakness Abstraction,0,1,NIL,Q673661,Q133286903,0,0
+table41,0,3,Status,Status,0,1,Q813912,Q170174,Q813912,1,0
+table41,0,4,Description,Description,0,1,Q1200750,Q11916953,Q1200750,1,0
+table41,0,21,Related Attack Patterns,Related Attack Patterns,0,1,NIL,Q4818019,Q4818019,0,1
+table42,0,0,CWE-ID,CWE-ID,0,1,Q28721661,Q2682392,Q28721661,1,0
+table42,0,1,Name,Name,0,1,Q41588186,Q82799,Q82799,0,1
+table42,9,1,Integer Overflow or Wraparound,Integer Overflow or Wraparound,0,1,NIL,Q10609591,Q1423448,0,0
+table42,12,1,Off-by-one Error,Off-by-one Error,0,1,Q1439356,Q29485,Q1439356,1,0
+table42,32,1,Use of Inherently Dangerous Funct*on,Use of Inherently Dangerous Function,1,1,NIL,Q11348,Q133457818,0,0
+table42,34,1,Uncaught Exception,Uncaught Exception,0,1,NIL,Q11198534,Q133458066,0,0
+table42,0,2,Weakness Abstraction,Weakness Abstraction,0,1,NIL,Q673661,Q133286903,0,0
+table42,0,3,Status,Status,0,1,Q813912,Q170174,Q813912,1,0
+table42,0,4,Description,Description,0,1,Q1200750,Q11916953,Q1200750,1,0
+table42,0,21,Related Attack Patterns,Related Attack Patterns,0,1,NIL,Q4818019,Q4818019,0,1
+table43,0,0,CWE-ID,CWE-ID,0,1,Q28721661,Q2682392,Q28721661,1,0
+table43,0,1,Name,Name,0,1,Q41588186,Q82799,Q82799,0,1
+table43,2,1,Unchecked Return Value,Unchecked Return Value,0,1,NIL,Q194112,Q133457933,0,0
+table43,25,1,Authentication Bypass by Spoofing,Authentication Bypass by Spoofing,0,1,NIL,Q11081100,Q133287139,0,0
+table43,26,1,Authentication Bypass by Capture-replay,Authentication Bypass by Capture-replay,0,1,NIL,Q1756025,Q1756025,0,1
+table43,0,2,Weakness Abstraction,Weakness Abstraction,0,1,NIL,Q673661,Q133286903,0,0
+table43,0,3,Status,Status,0,1,Q813912,Q170174,Q813912,1,0
+table43,0,4,Description,Description,0,1,Q1200750,Q11916953,Q1200750,1,0
+table43,0,21,Related Attack Patterns,Related Attack Patterns,0,1,NIL,Q4818019,Q4818019,0,1
+table44,0,0,CWE-ID,CWE-ID,0,1,Q28721661,Q2682392,Q28721661,1,0
+table44,0,1,Name,Name,0,1,Q41588186,Q82799,Q82799,0,1
+table44,34,1,Di*i$e By Zero,Di*i$e By Zero,0,1,NIL,Q16282884,Q848539,0,0
+table44,0,2,Weakness Abstraction,Weakness Abstraction,0,1,NIL,Q673661,Q133286903,0,0
+table44,0,3,Status,Status,0,1,Q813912,Q170174,Q813912,1,0
+table44,0,4,Description,Description,0,1,Q1200750,Q11916953,Q1200750,1,0
+table44,0,21,Related Attack Patterns,Related Attack Patterns,0,1,NIL,Q4818019,Q4818019,0,1
+table45,0,0,CWE-ID,CWE-ID,0,1,Q28721661,Q2682392,Q28721661,1,0
+table45,0,1,Name,Name,0,1,Q41588186,Q82799,Q82799,0,1
+table45,28,1,Uncontrolled Search Path Element,Uncontrolled Search Path Element,0,1,Q1154490,Q11344,Q1154490,1,0
+table45,0,2,Weakness Abstraction,Weakness Abstraction,0,1,NIL,Q673661,Q133286903,0,0
+table45,0,3,Status,Status,0,1,Q813912,Q170174,Q813912,1,0
+table45,0,4,Description,Description,0,1,Q1200750,Q11916953,Q1200750,1,0
+table45,0,21,Related Attack Patterns,Related Attack Patterns,0,1,NIL,Q4818019,Q4818019,0,1
+table46,0,0,CWE-ID,CWE-ID,0,1,Q28721661,Q2682392,Q28721661,1,0
+table46,0,1,Name,Name,0,1,Q41588186,Q82799,Q82799,0,1
+table46,0,2,Weakness Abstraction,Weakness Abstraction,0,1,NIL,Q673661,Q133286903,0,0
+table46,0,3,Status,Status,0,1,Q813912,Q170174,Q813912,1,0
+table46,0,4,Description,Description,0,1,Q1200750,Q11916953,Q1200750,1,0
+table46,0,21,Related Attack Patterns,Related Attack Patterns,0,1,NIL,Q4818019,Q4818019,0,1
+table47,0,0,CWE-ID,CWE-ID,0,1,Q28721661,Q2682392,Q28721661,1,0
+table47,0,1,Name,Name,0,1,Q41588186,Q82799,Q82799,0,1
+table47,16,1,Dead Code,Dead Code,0,1,Q1770035,Q37141227,Q1770035,1,0
+table47,0,2,Weakness Abstraction,Weakness Abstraction,0,1,NIL,Q673661,Q133286903,0,0
+table47,0,3,Status,Status,0,1,Q813912,Q170174,Q813912,1,0
+table47,0,4,Description,Description,0,1,Q1200750,Q11916953,Q1200750,1,0
+table47,0,21,Related Attack Patterns,Related Attack Patterns,0,1,NIL,Q4818019,Q4818019,0,1
+table48,0,0,CWE-ID,CWE-ID,0,1,Q28721661,Q2682392,Q28721661,1,0
+table48,0,1,Name,Name,0,1,Q41588186,Q82799,Q82799,0,1
+table48,3,1,Double-Checked Lockin,Double-Checked Locking,1,1,Q2712542,Q2132258,Q2712542,1,0
+table48,4,1,Imprper Restriction of XML External Entity Reference,Improper Restriction of XML External Entity Reference,1,1,Q8045328,Q121769,Q8045328,1,0
+table48,17,1,WeakPasswordRecoveryMechanismforForgottenPassword,WeakPasswordRecoveryMechanismforForgottenPassword,0,0,NIL,NIL,Q128484491,0,0
+table48,0,2,Weakness Abstraction,Weakness Abstraction,0,1,NIL,Q673661,Q133286903,0,0
+table48,0,3,Status,Status,0,1,Q813912,Q170174,Q813912,1,0
+table48,0,4,Description,Description,0,1,Q1200750,Q11916953,Q1200750,1,0
+table48,0,21,Related Attack Patterns,Related Attack Patterns,0,1,NIL,Q4818019,Q4818019,0,1
+table49,0,0,CWE-ID,CWE-ID,0,1,Q28721661,Q2682392,Q28721661,1,0
+table49,0,1,Name,Name,0,1,Q41588186,Q82799,Q82799,0,1
+table49,8,1,Im!proper Restriction of Recur@sive Enti@ty References in DTDs ('XML Entity Expansion'),Improper Restriction of Recursive Entity References in DTDs ('XML Entity Expansion'),1,0,Q3570419,Q3570419,Q3570419,1,1
+table49,13,1,O@ut%-o#f-b!ounds Write,Out-of-bounds Write,1,1,NIL,Q36180,Q2910881,0,0
+table49,25,1,Expired|Pointer Dereference,Expired Pointer Dereference,1,1,Q1642293,Q5261748,Q1642293,1,0
+table49,31,1,Deadlock,Deadlock,0,1,Q117599423,Q126042383,Q623276,0,0
+table49,0,2,Weakness Abstraction,Weakness Abstraction,0,1,NIL,Q673661,Q133286903,0,0
+table49,0,3,Status,Status,0,1,Q813912,Q170174,Q813912,1,0
+table49,0,4,Description,Description,0,1,Q1200750,Q11916953,Q1200750,1,0
+table49,0,21,Related Attack Patterns,Related Attack Patterns,0,1,NIL,Q4818019,Q4818019,0,1
+table50,0,0,CWE-ID,CWE-ID,0,1,Q28721661,Q2682392,Q28721661,1,0
+table50,0,1,Name,Name,0,1,Q41588186,Q82799,Q82799,0,1
+table50,21,1,Improper Restriction of Rendered UI Layers or Frames,Improper Restriction of Rendered UI Layers or Frames,0,1,Q163231,Q2746770,Q163231,1,0
+table50,0,2,Weakness Abstraction,Weakness Abstraction,0,1,NIL,Q673661,Q133286903,0,0
+table50,0,3,Status,Status,0,1,Q813912,Q170174,Q813912,1,0
+table50,0,4,Description,Description,0,1,Q1200750,Q11916953,Q1200750,1,0
+table50,0,21,Related Attack Patterns,Related Attack Patterns,0,1,NIL,Q4818019,Q4818019,0,1
+table51,0,0,CWE-ID,CWE-ID,0,1,Q28721661,Q2682392,Q28721661,1,0
+table51,0,1,Name,Name,0,1,Q41588186,Q82799,Q82799,0,1
+table51,0,2,Weakness Abstraction,Weakness Abstraction,0,1,NIL,Q673661,Q133286903,0,0
+table51,0,3,Status,Status,0,1,Q813912,Q170174,Q813912,1,0
+table51,0,4,Description,Description,0,1,Q1200750,Q11916953,Q1200750,1,0
+table51,0,21,Related Attack Patterns,Related Attack Patterns,0,1,NIL,Q4818019,Q4818019,0,1
+table52,0,0,CWE-ID,CWE-ID,0,1,Q28721661,Q2682392,Q28721661,1,0
+table52,0,1,Name,Name,0,1,Q41588186,Q82799,Q82799,0,1
+table52,0,2,Weakness Abstraction,Weakness Abstraction,0,1,NIL,Q673661,Q133286903,0,0
+table52,0,3,Status,Status,0,1,Q813912,Q170174,Q813912,1,0
+table52,0,4,Description,Description,0,1,Q1200750,Q11916953,Q1200750,1,0
+table52,0,21,Related Attack Patterns,Related Attack Patterns,0,1,NIL,Q4818019,Q4818019,0,1
+table53,0,0,CWE-ID,CWE-ID,0,1,Q28721661,Q2682392,Q28721661,1,0
+table53,0,1,Name,Name,0,1,Q41588186,Q82799,Q82799,0,1
+table53,0,2,Weakness Abstraction,Weakness Abstraction,0,1,NIL,Q673661,Q133286903,0,0
+table53,0,3,Status,Status,0,1,Q813912,Q170174,Q813912,1,0
+table53,0,4,Description,Description,0,1,Q1200750,Q11916953,Q1200750,1,0
+table53,0,21,Related Attack Patterns,Related Attack Patterns,0,1,NIL,Q4818019,Q4818019,0,1
+table54,0,0,CWE-ID,CWE-ID,0,1,Q28721661,Q2682392,Q28721661,1,0
+table54,0,1,Name,Name,0,1,Q41588186,Q82799,Q82799,0,1
+table54,3,1,Absolute Path Traversal,Absolute Path Traversal,0,1,Q125510064,Q952933,Q125510064,1,0
+table54,4,1,,,0,0,NIL,NIL,Q125510083,0,0
+table54,7,1,External Control o$ File Name or Path,External Control of File Name or Path,1,1,Q125510140,Q5004679,Q125510140,1,0
+table54,10,1,Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting'),Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting'),0,1,Q371199,Q115045640,Q371199,1,0
+table54,12,1,Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection'),Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection'),0,1,NIL,Q506059,Q506059,0,1
+table54,13,1,Improper Neutralization of Special Elements used in an LDAP Query ('LDAP Injection'),Improper Neutralization of Special Elements used in an LDAP Query ('LDAP Injection'),0,1,NIL,Q28456473,Q28456473,0,1
+table54,14,1,XML Injection (aka Blind XPath Injection),XML Injection (aka Blind XPath Injection),0,0,NIL,NIL,Q106811032,0,0
+table54,15,1,,,0,0,NIL,NIL,Q107342898,0,0
+table54,16,1,Improper Control of Generation of Code ('Code Injection'),Improper Control of Generation of Code ('Code Injection'),0,1,NIL,Q2920753,Q2920753,0,1
+table54,21,1,Buffer Copy without Checking Size of Input ('Classic Buffer Overflow'),Buffer Copy without Checking Size of Input ('Classic Buffer Overflow'),0,0,NIL,NIL,Q19423,0,0
+table54,23,1,Buf||fer U?nderwrite ('Buffer Underflow'),Buffer Underwrite ('Buffer Underflow'),1,1,NIL,Q1002151,Q1002151,0,1
+table54,25,1,Wrap-around Error,Wrap-around Error,0,1,Q669163,Q15808581,Q1002151,0,0
+table54,27,1,Improper Handling of Length Parameter Inconsistency,Improper Handling of Length Parameter Inconsistency,0,1,NIL,Q127419422,Q16244272,0,0
+table54,43,1,Integer Overflow or Wraparound,Integer Overflow or Wraparound,0,1,NIL,Q10609591,Q16244272,0,0
+table54,46,1,Off-by-one Error,Off-by-one Error,0,1,Q1439356,Q29485,Q1439356,1,0
+table54,66,1,,,0,0,NIL,NIL,Q1439356,0,0
+table54,68,1,Uncaught Exception,Uncaught Exception,0,1,NIL,Q11198534,Q133458066,0,0
+table54,70,1,,,0,0,NIL,NIL,Q133457933,0,0
+table54,93,1,Authentication Bypass by Spoofing,Authentication Bypass by Spoofing,0,1,NIL,Q11081100,Q133287139,0,0
+table54,94,1,Authentication Bypass by Capture-replay,Authentication Bypass by Capture-replay,0,1,NIL,Q1756025,Q1756025,0,1
+table54,136,1,Divide By Zero,Divide By Zero,0,1,Q28452454,Q16282884,Q848539,0,0
+table54,164,1,Uncontrolled Search Path Element,Uncontrolled Search Path Element,0,1,Q1154490,Q11344,Q1154490,1,0
+table54,220,1,Dead Code,Dead Code,0,1,Q1770035,Q37141227,Q1770035,1,0
+table54,241,1,,,0,0,NIL,NIL,Q2712542,0,0
+table54,242,1,Improper Restriction of XML External Entity Reference,Improper Restriction of XML External Entity Reference,0,1,Q8045328,Q121769,Q8045328,1,0
+table54,255,1,Weak Password Recovery Mechanism for Forgotten Password,Weak Password Recovery Mechanism for Forgotten Password,0,1,NIL,Q161157,Q128484491,0,0
+table54,280,1,Improper Restriction of Recursive Entity References in DTDs ('XML Entity Expansion'),Improper Restriction of Recursive Entity References in DTDs ('XML Entity Expansion'),0,0,Q3570419,Q3570419,Q3570419,1,1
+table54,285,1,Out-of-bounds Write,Out-of-bounds Write,0,1,NIL,Q36180,Q2910881,0,0
+table54,297,1,ExpiredPointer Dereference,Expired Pointer Dereference,1,1,Q1642293,Q5261748,Q1642293,1,0
+table54,303,1,Deadlock,Deadlock,0,1,Q117599423,Q126042383,Q623276,0,0
+table54,327,1,Improper Restriction of Rendered UI Layers or Frames,Improper Restriction of Rendered UI Layers or Frames,0,1,Q163231,Q2746770,Q163231,1,0
+table54,0,2,Weakness Abstraction,Weakness Abstraction,0,1,NIL,Q673661,Q133286903,0,0
+table54,0,3,Status,Status,0,1,Q813912,Q170174,Q813912,1,0
+table54,0,4,Description,Description,0,1,Q1200750,Q11916953,Q1200750,1,0
+table54,0,21,Related Attack Patterns,Related Attack Patterns,0,1,NIL,Q4818019,Q4818019,0,1
+table55,0,0,CWE-ID,CWE-ID,0,1,Q28721661,Q2682392,Q28721661,1,0
+table55,0,1,Name,Name,0,1,Q41588186,Q82799,Q82799,0,1
+table55,3,1,AbsolutePathTraversal,AbsolutePathTraversal,0,0,NIL,NIL,Q125510064,0,0
+table55,4,1,Improper Resolution of Path Equivalence,Improper Resolution of Path Equivalence,0,1,Q125510083,Q220433,Q125510083,1,0
+table55,7,1,External Control of File Name or Path,External Control of File Name or Path,0,1,Q125510140,Q5004679,Q125510140,1,0
+table55,10,1,Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting'),Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting'),0,1,Q371199,Q115045640,Q371199,1,0
+table55,12,1,,,0,0,NIL,NIL,Q506059,0,0
+table55,13,1,Improper Neutralization of Special Elements used in an LDAP Query ('LDAP Injection'),Improper Neutralization of Special Elements used in an LDAP Query ('LDAP Injection'),0,1,NIL,Q28456473,Q28456473,0,1
+table55,14,1,,,0,0,NIL,NIL,Q106811032,0,0
+table55,15,1,Improper Neutralization of CRLF Sequences ('CRLF Injection'),Improper Neutralization of CRLF Sequences ('CRLF Injection'),0,1,NIL,Q107342898,Q107342898,0,1
+table55,16,1,Improper Control of Generation of Code ('Code Injection'),Improper Control of Generation of Code ('Code Injection'),0,1,NIL,Q2920753,Q2920753,0,1
+table55,21,1,Buffer Copy without Checking Size of Input ('Classic Buffer Overflow'),Buffer Copy without Checking Size of Input ('Classic Buffer Overflow'),0,0,NIL,NIL,Q19423,0,0
+table55,23,1,Buffer Underwrite ('Buffer Underflow'),Buffer Underwrite ('Buffer Underflow'),0,1,NIL,Q1002151,Q1002151,0,1
+table55,25,1,Wrap-around Error,Wrap-around Error,0,1,Q669163,Q15808581,Q1002151,0,0
+table55,27,1,Improper Handling of Length Parameter Inconsistency,Improper Handling of Length Parameter Inconsistency,0,1,NIL,Q127419422,Q16244272,0,0
+table55,43,1,Integer Overflow or Wraparound,Integer Overflow or Wraparound,0,1,NIL,Q8037591,Q16244272,0,0
+table55,46,1,Off-by-one Error,Off-by-one Error,0,1,Q1439356,Q15808581,Q1439356,1,0
+table55,66,1,Use of Inherently Dangerous Function,Use of Inherently Dangerous Function,0,1,NIL,Q11348,Q1439356,0,0
+table55,68,1,Uncaught Exception,Uncaught Exception,0,1,NIL,Q11198534,Q133458066,0,0
+table55,70,1,Unchecked Return Value,Unchecked Return Value,0,1,NIL,Q194112,Q133457933,0,0
+table55,93,1,Authentication Bypass by Spoofing,Authentication Bypass by Spoofing,0,1,NIL,Q11081100,Q133287139,0,0
+table55,94,1,Authentication Bypass by Capture-replay,Authentication Bypass by Capture-replay,0,1,NIL,Q1756025,Q1756025,0,1
+table55,136,1,Divide By Zero,Divide By Zero,0,1,Q28452454,Q16282884,Q848539,0,0
+table55,164,1,Uncontrolled Search Path Element,Uncontrolled Search Path Element,0,1,Q1154490,Q11344,Q1154490,1,0
+table55,220,1,DeadCode,DeadCode,0,0,NIL,NIL,Q1770035,0,0
+table55,241,1,Double-Checked Locking,Double-Checked Locking,0,1,Q2712542,Q2132258,Q2712542,1,0
+table55,242,1,Improper Restriction of XML External Entity Reference,Improper Restriction of XML External Entity Reference,0,1,Q8045328,Q121769,Q8045328,1,0
+table55,255,1,Weak Password Recovery Mechanism for Forgotten Password,Weak Password Recovery Mechanism for Forgotten Password,0,1,NIL,Q161157,Q128484491,0,0
+table55,280,1,Improper Restriction of Recursive Entity References in DTDs ('XML Entity Expansion'),Improper Restriction of Recursive Entity References in DTDs ('XML Entity Expansion'),0,0,Q3570419,Q3570419,Q3570419,1,1
+table55,285,1,Out-of-bounds Write,Out-of-bounds Write,0,1,NIL,Q36180,Q2910881,0,0
+table55,297,1,,,0,0,NIL,NIL,Q1642293,0,0
+table55,303,1,Deadlock,Deadlock,0,1,Q117599423,Q126042383,Q623276,0,0
+table55,327,1,Improper Restriction of Rendered UI Layers or Frames,Improper Restriction of Rendered UI Layers or Frames,0,1,Q163231,Q2746770,Q163231,1,0
+table57,0,0,CWE-ID,CWE-ID,0,1,Q28721661,Q2682392,Q28721661,1,0
+table57,0,1,Name,Name,0,1,Q41588186,Q82799,Q82799,0,1
+table57,12,1,Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal'),Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal'),0,0,Q442856,Q442856,Q442856,1,1
+table57,26,1,Absolute Path Traversal,Absolute Path Traversal,0,1,Q125510064,Q952933,Q125510064,1,0
+table57,31,1,Improper Resolution of Path Equivalence,Improper Resolution of Path Equivalence,0,1,Q125510083,Q220433,Q125510083,1,0
+table57,51,1,Windows Shortcut Following (.LNK),Windows Shortcut Following (.LNK),0,1,Q646197,Q29000599,Q646197,1,0
+table57,57,1,External Control of File Name or Path,External Control of File Name or Path,0,1,Q125510140,Q5004679,Q125510140,1,0
+table57,63,1,Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting'),Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting'),0,1,Q371199,Q115045640,Q371199,1,0
+table57,73,1,Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection'),Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection'),0,1,NIL,Q506059,Q506059,0,1
+table57,74,1,Improper Neutralization of Special Elements used in an LDAP Query ('LDAP Injection'),Improper Neutralization of Special Elements used in an LDAP Query ('LDAP Injection'),0,1,NIL,Q28456473,Q28456473,0,1
+table57,75,1,XML Injection (aka Blind XPath Injection),XML Injection (aka Blind XPath Injection),0,0,NIL,NIL,Q106811032,0,0
+table57,76,1,Improper Neutralization of CRLF Sequences ('CRLF Injection'),Improper Neutralization of CRLF Sequences ('CRLF Injection'),0,1,NIL,Q107342898,Q107342898,0,1
+table57,77,1,Improper Control of Generation of Code ('Code Injection'),Improper Control of Generation of Code ('Code Injection'),0,1,NIL,Q2920753,Q107342898,0,0
+table57,81,1,Improper Control of Resource Identifiers ('Resource Injection'),Improper Control of Resource Identifiers ('Resource Injection'),0,0,NIL,NIL,Q104792366,0,0
+table57,93,1,Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Request/Response Splitting'),Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Request/Response Splitting'),0,0,NIL,NIL,Q627797,0,0
+table57,94,1,Process Control,Process Control,0,1,Q1649571,Q1142922,Q1649571,1,0
+table57,99,1,Improper Restriction of Operations within the Bounds of a Memory Buffer,Improper Restriction of Operations within the Bounds of a Memory Buffer,0,1,Q19423,Q15633715,Q19423,1,0
+table57,100,1,Buffer Copy without Checking Size of Input ('Classic Buffer Overflow'),Buffer Copy without Checking Size of Input ('Classic Buffer Overflow'),0,0,NIL,NIL,Q19423,0,0
+table57,101,1,Stack-based Buffer Overflow,Stack-based Buffer Overflow,0,1,Q1343128,Q7113650,Q1343128,1,0
+table57,102,1,Heap-based Buffer Overflow,Heap-based Buffer Overflow,0,1,NIL,Q7113650,Q775289,0,0
+table57,104,1,Buffer Underwrite ('Buffer Underflow'),Buffer Underwrite ('Buffer Underflow'),0,1,NIL,Q1002151,Q1002151,0,1
+table57,106,1,Buffer Over-read,Buffer Over-read,0,0,Q16848739,Q16848739,Q16848739,1,1
+table57,108,1,Wrap-around Error,Wrap-around Error,0,1,Q669163,Q15808581,Q669163,1,0
+table57,110,1,Improper Handling of Length Parameter Inconsistency,Improper Handling of Length Parameter Inconsistency,0,1,NIL,Q127419422,Q16244272,0,0
+table57,162,1,Integer Overflow or Wraparound,Integer Overflow or Wraparound,0,1,NIL,Q10609591,Q1423448,0,0
+table57,164,1,Off-by-one Error,Off-by-one Error,0,1,Q1439356,Q29485,Q1439356,1,0
+table57,170,1,Exposure of Sensitive Information to an Unauthorized Actor,Exposure of Sensitive Information to an Unauthorized Actor,0,1,Q67123584,Q33999,Q2904148,0,0
+table57,173,1,Observable Discrepancy,Observable Discrepancy,0,1,Q2267081,Q108685493,Q2267081,1,0
+table57,207,1,Use of Inherently Dangerous Function,Use of Inherently Dangerous Function,0,1,NIL,Q11348,Q133457818,0,0
+table57,212,1,Uncaught Exception,Uncaught Exception,0,1,NIL,Q11198534,Q133458066,0,0
+table57,214,1,Unchecked Return Value,Unchecked Return Value,0,1,NIL,Q194112,Q133457933,0,0
+table57,219,1,Use of Hard-coded Password,Use of Hard-coded Password,0,1,NIL,Q161157,Q133458117,0,0
+table57,247,1,Authentication Bypass by Spoofing,Authentication Bypass by Spoofing,0,1,NIL,Q11081100,Q133287139,0,0
+table57,248,1,Using Referer Field for Authentication,Using Referer Field for Authentication,0,1,Q936009,Q212108,Q936009,1,0
+table57,249,1,Authentication Bypass by Capture-replay,Authentication Bypass by Capture-replay,0,1,NIL,Q1756025,Q1756025,0,1
+table57,254,1,Channel Accessible by Non-Endpoint,Channel Accessible by Non-Endpoint,0,0,Q554830,Q554830,Q1707950,0,0
+table57,279,1,Use of a Broken or Risky Cryptographic Algorithm,Use of a Broken or Risky Cryptographic Algorithm,0,1,NIL,Q124062879,Q124289691,0,0
+table57,311,1,Concurrent Execution using Shared Resource with Improper Synchronization ('Race Condition'),Concurrent Execution using Shared Resource with Improper Synchronization ('Race Condition'),0,1,NIL,Q616554,Q616554,0,1
+table57,317,1,Divide By Zero,Divide By Zero,0,1,Q28452454,Q16282884,Q848539,0,0
+table57,337,1,Uncontrolled Resource Consumption,Uncontrolled Resource Consumption,0,1,Q22908283,Q192270,Q22908283,1,0
+table57,338,1,Missing Release of Memory after Effective Lifetime,Missing Release of Memory after Effective Lifetime,0,1,Q751740,Q1319610,Q751740,1,0
+table57,339,1,Transmission of Private Resources into a New Sphere ('Resource Leak'),Transmission of Private Resources into a New Sphere ('Resource Leak'),0,0,Q7315829,Q7315829,Q7315829,1,1
+table57,351,1,Double Free,Double Free,0,1,Q1554165,Q16870019,Q1554165,1,0
+table57,352,1,Use After Free,Use After Free,0,1,Q1642293,Q16870019,Q1642293,1,0
+table57,359,1,Uncontrolled Search Path Element,Uncontrolled Search Path Element,0,1,Q1154490,Q11344,Q1154490,1,0
+table57,370,1,Unintended Proxy or Intermediary ('Confused Deputy'),Unintended Proxy or Intermediary ('Confused Deputy'),0,0,Q5160310,Q5160310,Q5160310,1,1
+table57,423,1,Embedded Malicious Code,Embedded Malicious Code,0,1,Q125226307,Q37141227,Q125226307,1,0
+table57,424,1,Trojan Horse,Trojan Horse,0,1,Q14639,Q1490750,Q14639,1,0
+table57,427,1,Trapdoor,Trapdoor,0,1,Q112125540,Q1666492,Q1666492,0,1
+table57,429,1,Spyware,Spyware,0,1,Q14644,Q3618796,Q14644,1,0
+table57,430,1,Covert Channel,Covert Channel,0,1,Q1476964,Q1210950,Q1476964,1,0
+table57,467,1,Dead Code,Dead Code,0,1,Q1770035,Q37141227,Q1770035,1,0
+table57,511,1,Double-Checked Locking,Double-Checked Locking,0,1,Q2712542,Q2132258,Q2712542,1,0
+table57,513,1,Improper Restriction of XML External Entity Reference,Improper Restriction of XML External Entity Reference,0,1,Q8045328,Q121769,Q8045328,1,0
+table57,535,1,Weak Password Recovery Mechanism for Forgotten Password,Weak Password Recovery Mechanism for Forgotten Password,0,1,NIL,Q161157,Q128484491,0,0
+table57,0,2,Weakness Abstraction,Weakness Abstraction,0,1,NIL,Q673661,Q133286903,0,0
+table57,0,3,Status,Status,0,1,Q813912,Q170174,Q813912,1,0
+table57,0,4,Description,Description,0,1,Q1200750,Q11916953,Q1200750,1,0
+table57,0,21,Related Attack Patterns,Related Attack Patterns,0,1,NIL,Q4818019,Q4818019,0,1
+table58,0,0,CWE-ID,CWE-ID,0,1,Q28721661,Q2682392,Q28721661,1,0
+table58,0,1,Name,Name,0,1,Q41588186,Q82799,Q82799,0,1
+table58,12,1,Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal'),Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal'),0,0,Q442856,Q442856,Q442856,1,1
+table58,26,1,Absolute Path Traversal,Absolute Path Traversal,0,1,Q125510064,Q952933,Q125510064,1,0
+table58,31,1,Improper Resolution of Path Equivalence,Improper Resolution of Path Equivalence,0,1,Q125510083,Q220433,Q125510083,1,0
+table58,51,1,Windows Shortcut Following (.LNK),Windows Shortcut Following (.LNK),0,1,Q646197,Q29000599,Q646197,1,0
+table58,57,1,External Control of File Name or Path,External Control of File Name or Path,0,1,Q125510140,Q5004679,Q125510140,1,0
+table58,63,1,Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting'),Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting'),0,1,Q371199,Q115045640,Q371199,1,0
+table58,73,1,Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection'),Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection'),0,1,NIL,Q506059,Q506059,0,1
+table58,74,1,Improper Neutralization of Special Elements used in an LDAP Query ('LDAP Injection'),Improper Neutralization of Special Elements used in an LDAP Query ('LDAP Injection'),0,1,NIL,Q28456473,Q28456473,0,1
+table58,75,1,XML Injection (aka Blind XPath Injection),XML Injection (aka Blind XPath Injection),0,0,NIL,NIL,Q106811032,0,0
+table58,76,1,Improper Neutralization of CRLF Sequences ('CRLF Injection'),Improper Neutralization of CRLF Sequences ('CRLF Injection'),0,1,NIL,Q107342898,Q107342898,0,1
+table58,77,1,Improper Control of Generation of Code ('Code Injection'),Improper Control of Generation of Code ('Code Injection'),0,1,NIL,Q2920753,Q107342898,0,0
+table58,81,1,Improper Control of Resource Identifiers ('Resource Injection'),Improper Control of Resource Identifiers ('Resource Injection'),0,0,NIL,NIL,Q104792366,0,0
+table58,93,1,Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Request/Response Splitting'),Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Request/Response Splitting'),0,0,NIL,NIL,Q627797,0,0
+table58,94,1,Process Control,Process Control,0,1,Q1649571,Q1142922,Q1649571,1,0
+table58,99,1,Improper Restriction of Operations within the Bounds of a Memory Buffer,Improper Restriction of Operations within the Bounds of a Memory Buffer,0,1,Q19423,Q15633715,Q19423,1,0
+table58,100,1,Buffer Copy without Checking Size of Input ('Classic Buffer Overflow'),Buffer Copy without Checking Size of Input ('Classic Buffer Overflow'),0,0,NIL,NIL,Q19423,0,0
+table58,101,1,Stack-based Buffer Overflow,Stack-based Buffer Overflow,0,1,Q1343128,Q7113650,Q1343128,1,0
+table58,102,1,Heap-based Buffer Overflow,Heap-based Buffer Overflow,0,1,NIL,Q7113650,Q775289,0,0
+table58,104,1,Buffer Underwrite ('Buffer Underflow'),Buffer Underwrite ('Buffer Underflow'),0,1,NIL,Q1002151,Q1002151,0,1
+table58,106,1,Buffer Over-read,Buffer Over-read,0,0,Q16848739,Q16848739,Q16848739,1,1
+table58,108,1,Wrap-around Error,Wrap-around Error,0,1,Q669163,Q15808581,Q669163,1,0
+table58,110,1,Improper Handling of Length Parameter Inconsistency,Improper Handling of Length Parameter Inconsistency,0,1,NIL,Q127419422,Q16244272,0,0
+table58,162,1,Integer Overflow or Wraparound,Integer Overflow or Wraparound,0,1,NIL,Q8037591,Q1423448,0,0
+table58,164,1,Off-by-one Error,Off-by-one Error,0,1,Q1439356,Q15808581,Q1439356,1,0
+table58,170,1,Exposure of Sensitive Information to an Unauthorized Actor,Exposure of Sensitive Information to an Unauthorized Actor,0,1,Q67123584,Q33999,Q2904148,0,0
+table58,173,1,Observable Discrepancy,Observable Discrepancy,0,1,Q2267081,Q108685493,Q2267081,1,0
+table58,207,1,Use of Inherently Dangerous Function,Use of Inherently Dangerous Function,0,1,NIL,Q11348,Q133457818,0,0
+table58,212,1,Uncaught Exception,Uncaught Exception,0,1,NIL,Q11198534,Q133458066,0,0
+table58,214,1,Unchecked Return Value,Unchecked Return Value,0,1,NIL,Q194112,Q133457933,0,0
+table58,219,1,Use of Hard-coded Password,Use of Hard-coded Password,0,1,NIL,Q161157,Q133458117,0,0
+table58,247,1,Authentication Bypass by Spoofing,Authentication Bypass by Spoofing,0,1,NIL,Q11081100,Q133287139,0,0
+table58,248,1,Using Referer Field for Authentication,Using Referer Field for Authentication,0,1,Q936009,Q212108,Q936009,1,0
+table58,249,1,Authentication Bypass by Capture-replay,Authentication Bypass by Capture-replay,0,1,NIL,Q1756025,Q1756025,0,1
+table58,254,1,Channel Accessible by Non-Endpoint,Channel Accessible by Non-Endpoint,0,0,Q554830,Q554830,Q1707950,0,0
+table58,279,1,Use of a Broken or Risky Cryptographic Algorithm,Use of a Broken or Risky Cryptographic Algorithm,0,1,NIL,Q124062879,Q124289691,0,0
+table58,311,1,Concurrent Execution using Shared Resource with Improper Synchronization ('Race Condition'),Concurrent Execution using Shared Resource with Improper Synchronization ('Race Condition'),0,1,NIL,Q616554,Q616554,0,1
+table58,317,1,Divide By Zero,Divide By Zero,0,1,Q28452454,Q16282884,Q848539,0,0
+table58,337,1,Uncontrolled Resource Consumption,Uncontrolled Resource Consumption,0,1,Q22908283,Q192270,Q22908283,1,0
+table58,338,1,Missing Release of Memory after Effective Lifetime,Missing Release of Memory after Effective Lifetime,0,1,Q751740,Q1319610,Q751740,1,0
+table58,339,1,Transmission of Private Resources into a New Sphere ('Resource Leak'),Transmission of Private Resources into a New Sphere ('Resource Leak'),0,0,Q7315829,Q7315829,Q7315829,1,1
+table58,351,1,Double Free,Double Free,0,1,Q1554165,Q16870019,Q1554165,1,0
+table58,352,1,Use After Free,Use After Free,0,1,Q1642293,Q16870019,Q1642293,1,0
+table58,359,1,Uncontrolled Search Path Element,Uncontrolled Search Path Element,0,1,Q1154490,Q11344,Q1154490,1,0
+table58,370,1,Unintended Proxy or Intermediary ('Confused Deputy'),Unintended Proxy or Intermediary ('Confused Deputy'),0,0,Q5160310,Q5160310,Q5160310,1,1
+table58,423,1,Embedded Malicious Code,Embedded Malicious Code,0,1,Q125226307,Q37141227,Q125226307,1,0
+table58,424,1,Trojan Horse,Trojan Horse,0,1,Q14639,Q1490750,Q14639,1,0
+table58,427,1,Trapdoor,Trapdoor,0,1,Q112125540,Q1666492,Q1666492,0,1
+table58,429,1,Spyware,Spyware,0,1,Q14644,Q3618796,Q14644,1,0
+table58,430,1,Covert Channel,Covert Channel,0,1,Q1476964,Q1210950,Q1476964,1,0
+table58,467,1,Dead Code,Dead Code,0,1,Q1770035,Q37141227,Q1770035,1,0
+table58,511,1,Double-Checked Locking,Double-Checked Locking,0,1,Q2712542,Q2132258,Q2712542,1,0
+table58,513,1,Improper Restriction of XML External Entity Reference,Improper Restriction of XML External Entity Reference,0,1,Q8045328,Q121769,Q8045328,1,0
+table58,535,1,Weak Password Recovery Mechanism for Forgotten Password,Weak Password Recovery Mechanism for Forgotten Password,0,1,NIL,Q161157,Q128484491,0,0
+table59,0,0,CWE-ID,CWE-ID,0,1,Q28721661,Q2682392,Q28721661,1,0
+table59,0,1,Name,Name,0,1,Q41588186,Q82799,Q82799,0,1
+table59,12,1,Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal'),Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal'),0,0,Q442856,Q442856,Q442856,1,1
+table59,26,1,AbsolutePathTraversal,AbsolutePathTraversal,0,0,NIL,NIL,Q125510064,0,0
+table59,31,1,Improper Resolution of Path Equivalence,Improper Resolution of Path Equivalence,0,1,Q125510083,Q220433,Q125510083,1,0
+table59,51,1,Windows Shortcut Following (.LNK),Windows Shortcut Following (.LNK),0,1,Q646197,Q29000599,Q646197,1,0
+table59,57,1,External Control of File Name or Path,External Control of File Name or Path,0,1,Q125510140,Q5004679,Q125510140,1,0
+table59,63,1,Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting'),Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting'),0,1,Q371199,Q115045640,Q371199,1,0
+table59,73,1,Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection'),Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection'),0,1,NIL,Q506059,Q506059,0,1
+table59,74,1,used Neutralization of Special Elements Improper in an LDAP Query ('LDAP Injection'),Improper Neutralization of Special Elements used in an LDAP Query ('LDAP Injection'),1,1,NIL,Q28456473,Q28456473,0,1
+table59,75,1,XML Injection (aka Blind XPath Injection),XML Injection (aka Blind XPath Injection),0,0,NIL,NIL,Q106811032,0,0
+table59,76,1,Improper Neutralization of CRLF Sequences ('CRLF Injection'),Improper Neutralization of CRLF Sequences ('CRLF Injection'),0,1,NIL,Q107342898,Q107342898,0,1
+table59,77,1,Improper Control of Generation of Code ('Code Injection'),Improper Control of Generation of Code ('Code Injection'),0,1,NIL,Q2920753,Q107342898,0,0
+table59,81,1,Improper Control of Resource Identifiers ('Resource Injection'),Improper Control of Resource Identifiers ('Resource Injection'),0,0,NIL,NIL,Q104792366,0,0
+table59,93,1,Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Request/Response Splitting'),Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Request/Response Splitting'),0,0,NIL,NIL,Q627797,0,0
+table59,94,1,Process Control,Process Control,0,1,Q1649571,Q1142922,Q1649571,1,0
+table59,99,1,Improper Restriction of Operations within the Bounds of a Memory Buffer,Improper Restriction of Operations within the Bounds of a Memory Buffer,0,1,Q19423,Q15633715,Q19423,1,0
+table59,100,1,Buffer Copy without Checking Size of Input ('Classic Buffer Overflow'),Buffer Copy without Checking Size of Input ('Classic Buffer Overflow'),0,0,NIL,NIL,Q19423,0,0
+table59,101,1,Stack-based Buffer Overflow,Stack-based Buffer Overflow,0,1,Q1343128,Q7113650,Q1343128,1,0
+table59,102,1,Heap-based Overflow Buffer,Heap-based Buffer Overflow,1,1,NIL,Q7113650,Q775289,0,0
+table59,104,1,Buffer Underwrite ('Buffer Underflow'),Buffer Underwrite ('Buffer Underflow'),0,1,NIL,Q1002151,Q1002151,0,1
+table59,106,1,Buffer Over-read,Buffer Over-read,0,0,Q16848739,Q16848739,Q16848739,1,1
+table59,108,1,Wrap-around Error,Wrap-around Error,0,1,Q669163,Q15808581,Q669163,1,0
+table59,110,1,,,0,0,NIL,NIL,Q16244272,0,0
+table59,162,1,Integer Overflow or Wraparound,Integer Overflow or Wraparound,0,1,NIL,Q10609591,Q1423448,0,0
+table59,164,1,Off-by-one Error,Off-by-one Error,0,1,Q1439356,Q29485,Q1439356,1,0
+table59,170,1,Exposure of Sensitive Information to an Unauthorized Actor,Exposure of Sensitive Information to an Unauthorized Actor,0,1,Q67123584,Q33999,Q2904148,0,0
+table59,173,1,Observable Discrepancy,Observable Discrepancy,0,1,Q2267081,Q108685493,Q2267081,1,0
+table59,207,1,Use of Inherently Dangerous Function,Use of Inherently Dangerous Function,0,1,NIL,Q11348,Q133457818,0,0
+table59,212,1,Uncaught Exception,Uncaught Exception,0,1,NIL,Q11198534,Q133458066,0,0
+table59,214,1,Unchecked Return Value,Unchecked Return Value,0,1,NIL,Q194112,Q133457933,0,0
+table59,219,1,Use of Hard-coded Password,Use of Hard-coded Password,0,1,NIL,Q161157,Q133458117,0,0
+table59,247,1,Authentication Bypass by Spoofing,Authentication Bypass by Spoofing,0,1,NIL,Q11081100,Q133287139,0,0
+table59,248,1,Using Referer Field for Authentication,Using Referer Field for Authentication,0,1,Q936009,Q212108,Q936009,1,0
+table59,249,1,Authentication Bypass by Capture-replay,Authentication Bypass by Capture-replay,0,1,NIL,Q1756025,Q1756025,0,1
+table59,254,1,Channel Accessible by Non-Endpoint,Channel Accessible by Non-Endpoint,0,0,Q554830,Q554830,Q554830,1,1
+table59,279,1,Use of a Broken or Risky Cryptographic Algorithm,Use of a Broken or Risky Cryptographic Algorithm,0,1,NIL,Q124062879,Q124289691,0,0
+table59,311,1,Concurrent Execution using Shared Resource with Improper Synchrnization ('Race Condition'),Concurrent Execution using Shared Resource with Improper Synchronization ('Race Condition'),1,1,NIL,Q616554,Q616554,0,1
+table59,317,1,Divide By Zero,Divide By Zero,0,1,Q28452454,Q16282884,Q848539,0,0
+table59,337,1,Uncontrolled Resource Consumption,Uncontrolled Resource Consumption,0,1,Q22908283,Q192270,Q22908283,1,0
+table59,338,1,Missing Release of Memory after Effective Lifetime,Missing Release of Memory after Effective Lifetime,0,1,Q751740,Q1319610,Q751740,1,0
+table59,339,1,Transmission of Private Resources into a New Sphere ('Resource Leak'),Transmission of Private Resources into a New Sphere ('Resource Leak'),0,0,Q7315829,Q7315829,Q7315829,1,1
+table59,351,1,Double Free,Double Free,0,1,Q1554165,Q16870019,Q1554165,1,0
+table59,352,1,Use After Fre,Use After Free,1,1,Q1642293,Q16870019,Q1642293,1,0
+table59,359,1,Uncontrolled Search Path Element,Uncontrolled Search Path Element,0,1,Q1154490,Q11344,Q1154490,1,0
+table59,370,1,Unintended Proxy or Intermediary ('Confused Deputy'),Unintended Proxy or Intermediary ('Confused Deputy'),0,0,Q5160310,Q5160310,Q5160310,1,1
+table59,423,1,Embedded Malicious Code,Embedded Malicious Code,0,1,Q125226307,Q37141227,Q125226307,1,0
+table59,424,1,Trojan Horse,Trojan Horse,0,1,Q14639,Q1490750,Q14639,1,0
+table59,427,1,Trapdoor,Trapdoor,0,1,Q112125540,Q1666492,Q1666492,0,1
+table59,429,1,Spyware,Spyware,0,1,Q14644,Q3618796,Q14644,1,0
+table59,430,1,Covert Channel,Covert Channel,0,1,Q1476964,Q1210950,Q1476964,1,0
+table59,467,1,Dead Code,Dead Code,0,1,Q1770035,Q37141227,Q1770035,1,0
+table59,511,1,Double-Checked Locking,Double-Checked Locking,0,1,Q2712542,Q2132258,Q2712542,1,0
+table59,513,1,Improper Restriction of XML External Entity Reference,Improper Restriction of XML External Entity Reference,0,1,Q8045328,Q121769,Q8045328,1,0
+table59,535,1,Weak Password Recovery Mechanism for Forgotten Password,Weak Password Recovery Mechanism for Forgotten Password,0,1,NIL,Q161157,Q128484491,0,0
+table59,0,2,Weakness Abstraction,Weakness Abstraction,0,1,NIL,Q673661,Q133286903,0,0
+table59,0,3,Status,Status,0,1,Q813912,Q170174,Q813912,1,0
+table59,0,4,Description,Description,0,1,Q1200750,Q11916953,Q1200750,1,0
+table6,0,0,CWE-ID,CWE-ID,0,1,Q28721661,Q2682392,Q28721661,1,0
+table60,0,0,CWE-ID,CWE-ID,0,1,Q28721661,Q2682392,Q28721661,1,0
+table60,0,1,Description,Description,0,1,Q1200750,Q11916953,Q1200750,1,0
+table60,0,7,Related Attack Patterns,Related Attack Patterns,0,1,NIL,Q4818019,Q4818019,0,1
+table61,0,0,CWE-ID,CWE-ID,0,1,Q28721661,Q2682392,Q28721661,1,0
+table61,0,1,Name,Name,0,1,Q41588186,Q82799,Q82799,0,1
+table61,12,1,Improper Limitation of a Pathname to a Restr%cted Directory ('Path Traversa%'),Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal'),1,0,Q442856,Q442856,Q442856,1,1
+table61,26,1,Path Absolute Traversal,Absolute Path Traversal,1,1,Q125510064,Q952933,Q125510064,1,0
+table61,31,1,Improper Resolution of Path %Equiva|len*ce,Improper Resolution of Path Equivalence,1,1,Q125510083,Q220433,Q125510083,1,0
+table61,51,1,Windows Sortcut Following (.LNK),Windows Shortcut Following (.LNK),1,1,Q646197,Q29000599,Q646197,1,0
+table61,57,1,External Control of ile Name or Path,External Control of File Name or Path,1,1,Q125510140,Q5004679,Q125510140,1,0
+table61,63,1,Improper During of Input Neutralization Web Page Generation ('Cross-site Scripting'),Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting'),1,1,Q371199,Q115045640,Q371199,1,0
+table61,73,1,Improper Neutraliza$tion of Special Elements? used in an S!QL Command ('SQL Injecti#on'),Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection'),1,1,NIL,Q506059,Q506059,0,1
+table61,74,1,Improper Neutralization of used Elements Special in an LDAP Query ('LDAP Injection'),Improper Neutralization of Special Elements used in an LDAP Query ('LDAP Injection'),1,1,NIL,Q28456473,Q28456473,0,1
+table61,75,1,XML Injection (aka XPath Blind Injection),XML Injection (aka Blind XPath Injection),1,0,NIL,NIL,Q106811032,0,0
+table61,76,1,ImproperNeutralizationofCRLFSequences('CRLFInjection'),ImproperNeutralizationofCRLFSequences('CRLFInjection'),0,0,NIL,NIL,Q107342898,0,0
+table61,77,1,Improper Control f Generation of Code ('Code Injection'),Improper Control of Generation of Code ('Code Injection'),1,1,NIL,Q2920753,Q107342898,0,0
+table61,81,1,ImproperControlofResourceIdentifiers('ResourceInjection'),ImproperControlofResourceIdentifiers('ResourceInjection'),0,0,NIL,NIL,Q104792366,0,0
+table61,93,1,Improper Netralization of CRLF Sequences in HTTP Headers ('HTTP Request/Response Splitting'),Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Request/Response Splitting'),1,0,NIL,NIL,Q627797,0,0
+table61,94,1,Proess Control,Process Control,1,1,Q1649571,Q1142922,Q1649571,1,0
+table61,99,1,Improper Restr%ction of Operations within t@e Bounds of a Memory Buffer,Improper Restriction of Operations within the Bounds of a Memory Buffer,1,1,Q19423,Q15633715,Q19423,1,0
+table62,0,0,CWE-ID,CWE-ID,0,1,Q28721661,Q2682392,Q28721661,1,0
+table62,0,1,Name,Name,0,1,Q41588186,Q82799,Q82799,0,1
+table62,1,1,Buffer Copy%without Checking Size of Input ('Classic Buffer Ov*rflow'),Buffer Copy without Checking Size of Input ('Classic Buffer Overflow'),1,0,NIL,NIL,Q19423,0,0
+table62,2,1,Stack-based Buffer Overflow,Stack-based Buffer Overflow,0,1,Q1343128,Q7113650,Q1343128,1,0
+table62,3,1,Heap-based Buffer Overflow,Heap-based Buffer Overflow,0,1,NIL,Q7113650,Q775289,0,0
+table62,5,1,Buffer Underwrite ('Buffer Underflow'),Buffer Underwrite ('Buffer Underflow'),0,1,NIL,Q1002151,Q1002151,0,1
+table62,7,1,Buffer Over-read,Buffer Over-read,0,0,Q16848739,Q16848739,Q16848739,1,1
+table62,9,1,,,0,0,NIL,NIL,Q669163,0,0
+table62,11,1,Improper Handling of Length Parameter Inconsistency,Improper Handling of Length Parameter Inconsistency,0,1,NIL,Q127419422,Q16244272,0,0
+table62,63,1,Wraparound Overflow or Integer,Integer Overflow or Wraparound,1,1,NIL,Q8037591,Q1423448,0,0
+table62,65,1,Off-by-one Error,Off-by-one Error,0,1,Q1439356,Q15808581,Q1439356,1,0
+table62,71,1,Exposure of Sensitive Information to an Unauthorized Actor,Exposure of Sensitive Information to an Unauthorized Actor,0,1,Q67123584,Q33999,Q2904148,0,0
+table62,74,1,Observable Discrepancy,Observable Discrepancy,0,1,Q2267081,Q108685493,Q2267081,1,0
+table62,108,1,Use of Inherently Dangerous Function,Use of Inherently Dangerous Function,0,1,NIL,Q11348,Q133457818,0,0
+table62,113,1,Uncaught Exception,Uncaught Exception,0,1,NIL,Q11198534,Q133458066,0,0
+table62,115,1,Unchecked Return Value,Unchecked Return Value,0,1,NIL,Q194112,Q133457933,0,0
+table62,120,1,Use of Hard-coded Password,Use of Hard-coded Password,0,1,NIL,Q161157,Q133458117,0,0
+table62,148,1,Authentication Bypass by Spoofing,Authentication Bypass by Spoofing,0,1,NIL,Q11081100,Q133287139,0,0
+table62,149,1,Using Referer Field for Authentication,Using Referer Field for Authentication,0,1,Q936009,Q212108,Q936009,1,0
+table62,150,1,Authentication Bypass by Capture-replay,Authentication Bypass by Capture-replay,0,1,NIL,Q1756025,Q1756025,0,1
+table62,155,1,Channel Accessible by Non-Endpoint,Channel Accessible by Non-Endpoint,0,0,Q554830,Q554830,Q1707950,0,0
+table62,180,1,Use of a Broken or Risky Cryptographic Algorithm,Use of a Broken or Risky Cryptographic Algorithm,0,1,NIL,Q124062879,Q124289691,0,0
+table63,0,0,CWE-ID,CWE-ID,0,1,Q28721661,Q2682392,Q28721661,1,0
+table63,0,1,Name,Name,0,1,Q41588186,Q82799,Q82799,0,1
+table63,13,1,Concurrent Execution using Shared Resource with Improper Synchronization ('Race Condition'),Concurrent Execution using Shared Resource with Improper Synchronization ('Race Condition'),0,1,NIL,Q616554,Q616554,0,1
+table63,19,1,Divide By*Zero,Divide By Zero,1,1,Q28452454,Q16282884,Q848539,0,0
+table63,39,1,Uncontrolled Resource Consumption,Uncontrolled Resource Consumption,0,1,Q22908283,Q192270,Q22908283,1,0
+table63,40,1,,,0,0,NIL,NIL,Q751740,0,0
+table63,41,1,Transmission of Private Resources into a New Sphere ('Resource Leak'),Transmission of Private Resources into a New Sphere ('Resource Leak'),0,0,Q7315829,Q7315829,Q7315829,1,1
+table63,53,1,Double Free,Double Free,0,1,Q1554165,Q16870019,Q1554165,1,0
+table63,54,1,,,0,0,NIL,NIL,Q1642293,0,0
+table63,61,1,Uncontrolled SearchPath Element,Uncontrolled Search Path Element,1,1,Q1154490,Q11344,Q1154490,1,0
+table63,72,1,Unintended Proxy or Intermediary ('Confused Deputy'),Unintended Proxy or Intermediary ('Confused Deputy'),0,0,Q5160310,Q5160310,Q5160310,1,1
+table63,125,1,Embedded Malicious Code,Embedded Malicious Code,0,1,Q125226307,Q37141227,Q125226307,1,0
+table63,126,1,Trojan Horse,Trojan Horse,0,1,Q14639,Q1490750,Q14639,1,0
+table63,129,1,Trapdoor,Trapdoor,0,1,Q112125540,Q1666492,Q1666492,0,1
+table63,131,1,Spyware,Spyware,0,1,Q14644,Q3618796,Q14644,1,0
+table63,132,1,,,0,0,NIL,NIL,Q1476964,0,0
+table63,169,1,Dead Code,Dead Code,0,1,Q1770035,Q37141227,Q1770035,1,0
+table63,213,1,Double-Checked Locking,Double-Checked Locking,0,1,Q2712542,Q2132258,Q2712542,1,0
+table63,215,1,ImproperRestrictionofXMLExternalEntityReference,ImproperRestrictionofXMLExternalEntityReference,0,0,NIL,NIL,Q8045328,0,0
+table63,237,1,Weak Password Recovery Mechanism for Forgotten Password,Weak Password Recovery Mechanism for Forgotten Password,0,1,NIL,Q161157,Q128484491,0,0
+table64,0,0,CWE-ID,CWE-ID,0,1,Q28721661,Q2682392,Q28721661,1,0
+table64,0,1,Name,Name,0,1,Q41588186,Q82799,Q82799,0,1
+table64,13,1,Concurrent Execution using Shred Resource with Improper Synchronization ('Race Condition'),Concurrent Execution using Shared Resource with Improper Synchronization ('Race Condition'),1,1,NIL,Q616554,Q616554,0,1
+table64,19,1,Divide By Zero,Divide By Zero,0,1,Q28452454,Q16282884,Q848539,0,0
+table64,39,1,UncontrolledResourceConsumption,Uncontrolled Resource Consumption,1,1,Q22908283,Q192270,Q22908283,1,0
+table64,40,1,Missing Release of Memory after Effective Lifetime,Missing Release of Memory after Effective Lifetime,0,1,Q751740,Q1319610,Q751740,1,0
+table64,41,1,Transmission of Private Resources into a New Sphere ('Resource Leak'),Transmission of Private Resources into a New Sphere ('Resource Leak'),0,0,Q7315829,Q7315829,Q7315829,1,1
+table64,53,1,Double Free,Double Free,0,1,Q1554165,Q16870019,Q1554165,1,0
+table64,54,1,Use After Free,Use After Free,0,1,Q1642293,Q16870019,Q1642293,1,0
+table64,61,1,Uncontrolled Search Path Element,Uncontrolled Search Path Element,0,1,Q1154490,Q11344,Q1154490,1,0
+table64,72,1,Unintended Proxy or Intermediary ('Confused Deputy'),Unintended Proxy or Intermediary ('Confused Deputy'),0,0,Q5160310,Q5160310,Q5160310,1,1
+table64,125,1,Embedded Malicious Code,Embedded Malicious Code,0,1,Q125226307,Q37141227,Q125226307,1,0
+table64,126,1,Trojan Horse,Trojan Horse,0,1,Q14639,Q1490750,Q14639,1,0
+table64,129,1,Trapdoor,Trapdoor,0,1,Q112125540,Q1666492,Q1666492,0,1
+table64,131,1,Spywre,Spywre,0,0,NIL,NIL,Q14644,0,0
+table64,132,1,Channel Covert,Covert Channel,1,1,Q1476964,Q1210950,Q1476964,1,0
+table64,169,1,Dead Code,Dead Code,0,1,Q1770035,Q37141227,Q1770035,1,0
+table65,14,1,Doubl-Checked Locking,Double-Checked Locking,1,1,Q2712542,Q2132258,Q2712542,1,0
+table65,16,1,Improper Restriction of XML External Entity Reference,Improper Restriction of XML External Entity Reference,0,1,Q8045328,Q121769,Q8045328,1,0
+table65,38,1,Weak Password Recovery Mechanism for Forgotten Password,Weak Password Recovery Mechanism for Forgotten Password,0,1,NIL,Q161157,Q128484491,0,0
+table66,0,0,CWE-ID,CWE-ID,0,1,Q28721661,Q2682392,Q28721661,1,0
+table66,0,1,Name,Name,0,1,Q41588186,Q82799,Q82799,0,1
+table66,12,1,Improper Limitaion of a Pathname to a Restricted Directory ('Path Traversal'),Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal'),1,0,Q442856,Q442856,Q442856,1,1
+table66,26,1,Traversal Path Absolute,Absolute Path Traversal,1,1,Q125510064,Q952933,Q125510064,1,0
+table66,31,1,Improper Equivalence of Path Resolution,Improper Resolution of Path Equivalence,1,1,Q125510083,Q220433,Q125510083,1,0
+table66,51,1,WindowsShortcutFollowing(.LNK),WindowsShortcutFollowing(.LNK),0,1,NIL,Q29000599,Q646197,0,0
+table66,57,1,Exteral Control of File Name or Path,External Control of File Name or Path,1,1,Q125510140,Q5004679,Q125510140,1,0
+table66,63,1,Improper Neutralization ('Cross-site Input During Web Page Generation of Scripting'),Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting'),1,1,Q371199,Q115045640,Q371199,1,0
+table66,73,1,ImproperNeutralizationofSpecialElementsusedinanSQLCommand('SQLInjection'),ImproperNeutralizationofSpecialElementsusedinanSQLCommand('SQLInjection'),0,0,NIL,NIL,Q506059,0,0
+table66,74,1,Improper Neutralization of Specia Elements used in an LDAP Query ('LDAP Injection'),Improper Neutralization of Special Elements used in an LDAP Query ('LDAP Injection'),1,1,NIL,Q28456473,Q28456473,0,1
+table66,75,1,XML Injection (aka Blind XPath Injetion),XML Injection (aka Blind XPath Injection),1,0,NIL,NIL,Q106811032,0,0
+table66,76,1,ImproperNeutralizationofCRLFSequences('CRLFInjection'),ImproperNeutralizationofCRLFSequences('CRLFInjection'),0,0,NIL,NIL,Q107342898,0,0
+table66,77,1,Improper Control Injection') Generation of Code ('Code of,Improper Control of Generation of Code ('Code Injection'),1,1,NIL,Q2920753,Q107342898,0,0
+table66,81,1,Improper Control f Resource Identifiers ('Resource Injection'),Improper Control of Resource Identifiers ('Resource Injection'),1,0,NIL,NIL,Q104792366,0,0
+table66,93,1,ImproperNeutralizationofCRLFSequencesinHTTPHeaders('HTTPRequest/ResponseSplitting'),ImproperNeutralizationofCRLFSequencesinHTTPHeaders('HTTPRequest/ResponseSplitting'),0,0,NIL,NIL,Q627797,0,0
+table66,94,1,Process ontrol,Process Control,1,1,Q1649571,Q1142922,Q1649571,1,0
+table66,99,1,ImproperRestrictionofOperationswithintheBoundsofaMemoryBuffer,ImproperRestrictionofOperationswithintheBoundsofaMemoryBuffer,0,0,NIL,NIL,Q19423,0,0
+table66,100,1,Buffer Copy without Checking Size of Input ('Classic Buffer Overflo'),Buffer Copy without Checking Size of Input ('Classic Buffer Overflow'),1,0,NIL,NIL,Q19423,0,0
+table66,101,1,Stack-baed Buffer Overflow,Stack-based Buffer Overflow,1,1,Q1343128,Q7113650,Q1343128,1,0
+table66,102,1,Overflow Buffer Heap-based,Heap-based Buffer Overflow,1,1,NIL,Q7113650,Q775289,0,0
+table66,104,1,Buffer Undrwrite ('Buffer Underflow'),Buffer Underwrite ('Buffer Underflow'),1,1,NIL,Q1002151,Q1002151,0,1
+table66,106,1,Over-read Buffer,Buffer Over-read,1,0,Q16848739,Q16848739,Q16848739,1,1
+table66,108,1,!Wr|ap-around E$rror,Wrap-around Error,1,1,Q669163,Q15808581,Q669163,1,0
+table66,110,1,Improper Handling Parameter Length of Inconsistency,Improper Handling of Length Parameter Inconsistency,1,1,NIL,Q127419422,Q16244272,0,0
+table66,162,1,Int#eger Overf*low or Wrapa!round,Integer Overflow or Wraparound,1,1,NIL,Q10609591,Q1423448,0,0
+table66,164,1,O$ff-by-one Err?o!r,Off-by-one Error,1,1,Q1439356,Q29485,Q1439356,1,0
+table66,0,2,Weakness Abstraction,Weakness Abstraction,0,1,NIL,Q673661,Q133286903,0,0
+table66,0,3,Status,Status,0,1,Q813912,Q170174,Q813912,1,0
+table66,0,4,Description,Description,0,1,Q1200750,Q11916953,Q1200750,1,0
+table67,0,0,CWE-ID,CWE-ID,0,1,Q28721661,Q2682392,Q28721661,1,0
+table67,0,1,Name,Name,0,1,Q41588186,Q82799,Q82799,0,1
+table67,1,1,ExposureofSensitiveInformationtoanUnauthorizedActor,ExposureofSensitiveInformationtoanUnauthorizedActor,0,0,NIL,NIL,Q2904148,0,0
+table67,4,1,Discrepancy Observable,Observable Discrepancy,1,1,Q2267081,Q108685493,Q2267081,1,0
+table67,38,1,Use o%f Inheren%tly $Dangerous Function,Use of Inherently Dangerous Function,1,1,NIL,Q11348,Q133457818,0,0
+table67,43,1,?Uncaught Ex#cept$ion,Uncaught Exception,1,1,NIL,Q11198534,Q133458066,0,0
+table67,45,1,UncheckedReturnValue,UncheckedReturnValue,0,0,NIL,NIL,Q133457933,0,0
+table67,50,1,Use Password Hard-coded of,Use of Hard-coded Password,1,1,NIL,Q161157,Q133458117,0,0
+table67,78,1,Authentication Bypass by poofing,Authentication Bypass by Spoofing,1,1,NIL,Q11081100,Q133287139,0,0
+table67,79,1,Using Referer Authentication for Field,Using Referer Field for Authentication,1,1,Q936009,Q212108,Q936009,1,0
+table67,80,1,AuthenticationBypassbyCapture-replay,Authentication Bypass by Capture-replay,1,1,NIL,Q1756025,Q1756025,0,1
+table67,85,1,Cha%nnel Accessibl|e by Non-En$dp%oint,Channel Accessible by Non-Endpoint,1,0,Q554830,Q554830,Q554830,1,1
+table67,110,1,Use of a Broken or Risky Cryptograhic Algorithm,Use of a Broken or Risky Cryptographic Algorithm,1,1,NIL,Q124062879,Q124289691,0,0
+table67,142,1,Concurrent Execution using Shared Resource with Improper ynchronization ('Race Condition'),Concurrent Execution using Shared Resource with Improper Synchronization ('Race Condition'),1,1,NIL,Q616554,Q616554,0,1
+table67,148,1,Dvide By Zero,Divide By Zero,1,1,Q28452454,Q16282884,Q848539,0,0
+table67,0,2,Weakness Abstraction,Weakness Abstraction,0,1,NIL,Q673661,Q133286903,0,0
+table67,0,3,Status,Status,0,1,Q813912,Q170174,Q813912,1,0
+table67,0,4,Description,Description,0,1,Q1200750,Q11916953,Q1200750,1,0
+table68,0,0,CWE-ID,CWE-ID,0,1,Q28721661,Q2682392,Q28721661,1,0
+table68,0,1,Name,Name,0,1,Q41588186,Q82799,Q82799,0,1
+table68,1,1,Uncontrolled Resource Consumption,Uncontrolled Resource Consumption,0,1,Q22908283,Q192270,Q22908283,1,0
+table68,2,1,Missing Release of Memory after Effective Lifetime,Missing Release of Memory after Effective Lifetime,0,1,Q751740,Q1319610,Q751740,1,0
+table68,3,1,Transmission of Private Resources into a New Sphere ('Resource Leak'),Transmission of Private Resources into a New Sphere ('Resource Leak'),0,0,Q7315829,Q7315829,Q7315829,1,1
+table68,15,1,Double Free,Double Free,0,1,Q1554165,Q16870019,Q1554165,1,0
+table68,16,1,Use After Free,Use After Free,0,1,Q1642293,Q16870019,Q1642293,1,0
+table68,23,1,Uncontrolled Search Path Element,Uncontrolled Search Path Element,0,1,Q1154490,Q11344,Q1154490,1,0
+table68,34,1,Unintended Proxy or Intermediary ('Confused Deputy'),Unintended Proxy or Intermediary ('Confused Deputy'),0,0,Q5160310,Q5160310,Q5160310,1,1
+table68,87,1,Embedded M?*icious Code,Embedded M?*icious Code,0,1,NIL,Q37141227,Q125226307,0,0
+table68,88,1,Trojan Horse,Trojan Horse,0,1,Q14639,Q1490750,Q14639,1,0
+table68,91,1,Trapdoor,Trapdoor,0,1,Q112125540,Q1666492,Q1666492,0,1
+table68,93,1,Spyware,Spyware,0,1,Q14644,Q3618796,Q14644,1,0
+table68,94,1,Covert Channel,Covert Channel,0,1,Q1476964,Q1210950,Q1476964,1,0
+table68,131,1,DeadCode,DeadCode,0,0,NIL,NIL,Q1770035,0,0
+table68,0,2,Weakness Abstraction,Weakness Abstraction,0,1,NIL,Q673661,Q133286903,0,0
+table68,0,3,Status,Status,0,1,Q813912,Q170174,Q813912,1,0
+table68,0,4,Description,Description,0,1,Q1200750,Q11916953,Q1200750,1,0
+table69,0,0,CWE-ID,CWE-ID,0,1,Q28721661,Q2682392,Q28721661,1,0
+table69,0,1,Name,Name,0,1,Q41588186,Q82799,Q82799,0,1
+table69,14,1,Locking Double-Checked,Double-Checked Locking,1,1,Q2712542,Q2132258,Q2712542,1,0
+table69,16,1,Improper Restriction of XML External Entity Referenc,Improper Restriction of XML External Entity Reference,1,1,Q8045328,Q121769,Q8045328,1,0
+table69,38,1,Weak Password Recovery Mechanism Password Forgotten for,Weak Password Recovery Mechanism for Forgotten Password,1,1,NIL,Q161157,Q128484491,0,0
+table69,0,2,Weakness Abstraction,Weakness Abstraction,0,1,NIL,Q673661,Q133286903,0,0
+table69,0,3,Status,Status,0,1,Q813912,Q170174,Q813912,1,0
+table69,0,4,Description,Description,0,1,Q1200750,Q11916953,Q1200750,1,0
+table7,0,0,CWE-ID,CWE-ID,0,1,Q28721661,Q2682392,Q28721661,1,0
+table7,0,1,Name,Name,0,1,Q41588186,Q82799,Q82799,0,1
+table7,22,1,ConcurrentExecutionusingSharedResourcewithImproperSynchronization('RaceCondition'),ConcurrentExecutionusingSharedResourcewithImproperSynchronization('RaceCondition'),0,0,NIL,NIL,Q616554,0,0
+table7,70,1,Double-Checked Locking,Double-Checked Locking,0,1,Q2712542,Q2132258,Q2712542,1,0
+table7,0,2,Weakness Abstraction,Weakness Abstraction,0,1,NIL,Q673661,Q133286903,0,0
+table7,0,3,Status,Status,0,1,Q813912,Q170174,Q813912,1,0
+table7,0,4,Description,Description,0,1,Q1200750,Q11916953,Q1200750,1,0
+table70,0,0,CWE-ID,CWE-ID,0,1,Q28721661,Q2682392,Q28721661,1,0
+table70,0,1,Name,Name,0,1,Q41588186,Q82799,Q82799,0,1
+table70,12,1,Improper Limitation to a Pathname of a Restricted Directory ('Path Traversal'),Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal'),1,0,Q442856,Q442856,Q442856,1,1
+table70,26,1,Absolute P*ath !T!r?aversal,Absolute Path Traversal,1,1,Q125510064,Q952933,Q125510064,1,0
+table70,31,1,Improper of Resolution Path Equivalence,Improper Resolution of Path Equivalence,1,1,Q125510083,Q220433,Q125510083,1,0
+table70,0,2,Weakness Abstraction,Weakness Abstraction,0,1,NIL,Q673661,Q133286903,0,0
+table70,0,3,Status,Status,0,1,Q813912,Q170174,Q813912,1,0
+table70,0,4,Description,Description,0,1,Q1200750,Q11916953,Q1200750,1,0
+table70,0,21,Related Attack Patterns,Related Attack Patterns,0,1,NIL,Q4818019,Q4818019,0,1
+table71,0,0,CWE-ID,CWE-ID,0,1,Q28721661,Q2682392,Q28721661,1,0
+table71,0,1,Name,Name,0,1,Q41588186,Q82799,Q82799,0,1
+table71,12,1,Windows Shortcut Following (.LNK),Windows Shortcut Following (.LNK),0,1,Q646197,Q29000599,Q646197,1,0
+table71,18,1,External Control of File Name or Path,External Control of File Name or Path,0,1,Q125510140,Q5004679,Q125510140,1,0
+table71,24,1,Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting'),Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting'),0,1,Q371199,Q115045640,Q371199,1,0
+table71,34,1,Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection'),Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection'),0,1,NIL,Q506059,Q506059,0,1
+table71,35,1,Improper Neutralization of Special Elements used in an LDAP Query ('LDAP Injection'),Improper Neutralization of Special Elements used in an LDAP Query ('LDAP Injection'),0,1,NIL,Q28456473,Q28456473,0,1
+table71,36,1,XML Injection (aka Blind XPath Injection),XML Injection (aka Blind XPath Injection),0,0,NIL,NIL,Q106811032,0,0
+table71,37,1,Improper Neutralization of CRLF Sequences ('CRLF Injection'),Improper Neutralization of CRLF Sequences ('CRLF Injection'),0,1,NIL,Q107342898,Q107342898,0,1
+table71,38,1,Improper Control of Generation of Code ('Code Injection'),Improper Control of Generation of Code ('Code Injection'),0,1,NIL,Q2920753,Q107342898,0,0
+table71,0,2,Weakness Abstraction,Weakness Abstraction,0,1,NIL,Q673661,Q133286903,0,0
+table71,0,3,Status,Status,0,1,Q813912,Q170174,Q813912,1,0
+table71,0,4,Description,Description,0,1,Q1200750,Q11916953,Q1200750,1,0
+table71,0,21,Related Attack Patterns,Related Attack Patterns,0,1,NIL,Q4818019,Q4818019,0,1
+table72,0,0,CWE-ID,CWE-ID,0,1,Q28721661,Q2682392,Q28721661,1,0
+table72,0,1,Name,Name,0,1,Q41588186,Q82799,Q82799,0,1
+table72,3,1,Improper Control of Resource Identifiers ('Resource Injection'),Improper Control of Resource Identifiers ('Resource Injection'),0,0,NIL,NIL,Q104792366,0,0
+table72,15,1,,,0,0,NIL,NIL,Q627797,0,0
+table72,16,1,Control Process,Process Control,1,1,Q1649571,Q1142922,Q1649571,1,0
+table72,22,1,Buffer Copy without Checking Size of Input ('Classic Buffer Overflow'),Buffer Copy without Checking Size of Input ('Classic Buffer Overflow'),0,0,NIL,NIL,Q19423,0,0
+table72,23,1,Stack-based Buffer Overflow,Stack-based Buffer Overflow,0,1,Q1343128,Q7113650,Q19423,0,0
+table72,24,1,Heap-based Buffer Overflow,Heap-based Buffer Overflow,0,1,NIL,Q7113650,Q1343128,0,0
+table72,26,1,Buffer Underwrite ('Buffe%r U!nde*rflow'),Buffer Underwrite ('Buffer Underflow'),1,1,NIL,Q1002151,Q775289,0,0
+table72,27,1,Out-of-bounds Read,Out-of-bounds Read,0,1,NIL,Q16881915,Q1002151,0,0
+table72,28,1,Buffer Over-read,Buffer Over-read,0,0,Q16848739,Q16848739,Q16848739,1,1
+table72,30,1,Wrap-around Error,Wrap-around Error,0,1,Q669163,Q15808581,Q669163,1,0
+table72,32,1,Improper Handling of Length Parameter Inconsistency,Improper Handling of Length Parameter Inconsistency,0,1,NIL,Q127419422,Q16244272,0,0
+table72,0,2,Weakness Abstraction,Weakness Abstraction,0,1,NIL,Q673661,Q133286903,0,0
+table72,0,3,Status,Status,0,1,Q813912,Q170174,Q813912,1,0
+table72,0,4,Description,Description,0,1,Q1200750,Q11916953,Q1200750,1,0
+table72,0,21,Related Attack Patterns,Related Attack Patterns,0,1,NIL,Q4818019,Q4818019,0,1
+table73,0,0,CWE-ID,CWE-ID,0,1,Q28721661,Q2682392,Q28721661,1,0
+table73,0,1,Name,Name,0,1,Q41588186,Q82799,Q82799,0,1
+table73,0,2,Weakness Abstraction,Weakness Abstraction,0,1,NIL,Q673661,Q133286903,0,0
+table73,0,3,Status,Status,0,1,Q813912,Q170174,Q813912,1,0
+table73,0,4,Description,Description,0,1,Q1200750,Q11916953,Q1200750,1,0
+table73,0,21,Related Attack Patterns,Related Attack Patterns,0,1,NIL,Q4818019,Q4818019,0,1
+table74,0,0,CWE-ID,CWE-ID,0,1,Q28721661,Q2682392,Q28721661,1,0
+table74,0,1,Name,Name,0,1,Q41588186,Q82799,Q82799,0,1
+table74,6,1,Integer Overflow or Wraparound,Integer Overflow or Wraparound,0,1,NIL,Q10609591,Q1423448,0,0
+table74,8,1,Off-by-one Error,Off-by-one Error,0,1,Q1439356,Q29485,Q1439356,1,0
+table74,14,1,Exposure of Sensitive Information to an Unauthorized Actor,Exposure of Sensitive Information to an Unauthorized Actor,0,1,Q67123584,Q33999,Q2904148,0,0
+table74,17,1,Observable Discrepancy,Observable Discrepancy,0,1,Q2267081,Q108685493,Q2267081,1,0
+table74,0,2,Weakness Abstraction,Weakness Abstraction,0,1,NIL,Q673661,Q133286903,0,0
+table74,0,3,Status,Status,0,1,Q813912,Q170174,Q813912,1,0
+table74,0,4,Description,Description,0,1,Q1200750,Q11916953,Q1200750,1,0
+table74,0,21,Related Attack Patterns,Related Attack Patterns,0,1,NIL,Q4818019,Q4818019,0,1
+table75,0,0,CWE-ID,CWE-ID,0,1,Q28721661,Q2682392,Q28721661,1,0
+table75,0,1,Name,Name,0,1,Q41588186,Q82799,Q82799,0,1
+table75,12,1,UseofInherentlyDangerousFunction,UseofInherentlyDangerousFunction,0,0,NIL,NIL,Q133457818,0,0
+table75,17,1,UncaughtException,Uncaught Exception,1,1,NIL,Q11198534,Q133458066,0,0
+table75,19,1,Unchecked Rturn Value,Unchecked Return Value,1,1,NIL,Q194112,Q133457933,0,0
+table75,24,1,Use of Hard-codedPassword,Use of Hard-coded Password,1,1,NIL,Q161157,Q133458117,0,0
+table75,0,2,Weakness Abstraction,Weakness Abstraction,0,1,NIL,Q673661,Q133286903,0,0
+table75,0,3,Status,Status,0,1,Q813912,Q170174,Q813912,1,0
+table75,0,4,Description,Description,0,1,Q1200750,Q11916953,Q1200750,1,0
+table75,0,21,Related Attack Patterns,Related Attack Patterns,0,1,NIL,Q4818019,Q4818019,0,1
+table76,0,0,CWE-ID,CWE-ID,0,1,Q28721661,Q2682392,Q28721661,1,0
+table76,0,1,Name,Name,0,1,Q41588186,Q82799,Q82799,0,1
+table76,13,1,Authentication Bypass by Spoofing,Authentication Bypass by Spoofing,0,1,NIL,Q11081100,Q133287139,0,0
+table76,14,1,Using Referer Field for Authentication,Using Referer Field for Authentication,0,1,Q936009,Q212108,Q936009,1,0
+table76,15,1,Authentication Bypass by Capture-replay,Authentication Bypass by Capture-replay,0,1,NIL,Q1756025,Q1756025,0,1
+table76,20,1,Channel Accessible by Non-Endpoint,Channel Accessible by Non-Endpoint,0,0,Q554830,Q554830,Q554830,1,1
+table76,0,2,Weakness Abstraction,Weakness Abstraction,0,1,NIL,Q673661,Q133286903,0,0
+table76,0,3,Status,Status,0,1,Q813912,Q170174,Q813912,1,0
+table76,0,4,Description,Description,0,1,Q1200750,Q11916953,Q1200750,1,0
+table76,0,21,Related Attack Patterns,Related Attack Patterns,0,1,NIL,Q4818019,Q4818019,0,1
+table77,0,0,CWE-ID,CWE-ID,0,1,Q28721661,Q2682392,Q28721661,1,0
+table77,0,1,Name,Name,0,1,Q41588186,Q82799,Q82799,0,1
+table77,6,1,Use of a Broken or Risky Cryptographic Algorithm,Use of a Broken or Risky Cryptographic Algorithm,0,1,NIL,Q124062879,Q124289691,0,0
+table77,38,1,Concurrent Execution using Shared Resource with Improper Synchronization ('Race Condition'),Concurrent Execution using Shared Resource with Improper Synchronization ('Race Condition'),0,1,NIL,Q616554,Q616554,0,1
+table77,0,2,Weakness Abstraction,Weakness Abstraction,0,1,NIL,Q673661,Q133286903,0,0
+table77,0,3,Status,Status,0,1,Q813912,Q170174,Q813912,1,0
+table77,0,4,Description,Description,0,1,Q1200750,Q11916953,Q1200750,1,0
+table77,0,21,Related Attack Patterns,Related Attack Patterns,0,1,NIL,Q4818019,Q4818019,0,1
+table78,0,0,CWE-ID,CWE-ID,0,1,Q28721661,Q2682392,Q28721661,1,0
+table78,0,1,Name,Name,0,1,Q41588186,Q82799,Q82799,0,1
+table78,5,1,Divide By Zero,Divide By Zero,0,1,Q28452454,Q16282884,Q848539,0,0
+table78,25,1,Uncontrolled Resource Consumption,Uncontrolled Resource Consumption,0,1,Q22908283,Q192270,Q22908283,1,0
+table78,26,1,Missing Release of Memory after Effective Lifetime,Missing Release of Memory after Effective Lifetime,0,1,Q751740,Q1319610,Q751740,1,0
+table78,27,1,Transmission of Private Resources into a New Sphere ('Resource Leak'),Transmission of Private Resources into a New Sphere ('Resource Leak'),0,0,Q7315829,Q7315829,Q7315829,1,1
+table78,39,1,Double Free,Double Free,0,1,Q1554165,Q16870019,Q1554165,1,0
+table78,0,2,Weakness Abstraction,Weakness Abstraction,0,1,NIL,Q673661,Q133286903,0,0
+table78,0,3,Status,Status,0,1,Q813912,Q170174,Q813912,1,0
+table78,0,4,Description,Description,0,1,Q1200750,Q11916953,Q1200750,1,0
+table78,0,21,Related Attack Patterns,Related Attack Patterns,0,1,NIL,Q4818019,Q4818019,0,1
+table79,0,0,CWE-ID,CWE-ID,0,1,Q28721661,Q2682392,Q28721661,1,0
+table79,0,1,Name,Name,0,1,Q41588186,Q82799,Q82799,0,1
+table79,1,1,Use After Fre,Use After Free,1,1,Q1642293,Q16870019,Q1642293,1,0
+table79,8,1,UncontrolledSearchPathElement,UncontrolledSearchPathElement,0,0,NIL,NIL,Q1154490,0,0
+table79,19,1,Unintended Proxy or Interme*diary ('Con*fu?sed Deputy'),Unintended Proxy or Intermediary ('Confused Deputy'),1,0,Q5160310,Q5160310,Q5160310,1,1
+table79,0,2,Weakness Abstraction,Weakness Abstraction,0,1,NIL,Q673661,Q133286903,0,0
+table79,0,3,Status,Status,0,1,Q813912,Q170174,Q813912,1,0
+table79,0,4,Description,Description,0,1,Q1200750,Q11916953,Q1200750,1,0
+table79,0,21,Related Attack Patterns,Related Attack Patterns,0,1,NIL,Q4818019,Q4818019,0,1
+table8,0,0,CWE-ID,CWE-ID,0,1,Q28721661,Q2682392,Q28721661,1,0
+table8,0,1,Name,Name,0,1,Q41588186,Q82799,Q82799,0,1
+table8,22,1,Concurrent Exection using Shared Resource with Improper Synchronization ('Race Condition'),Concurrent Execution using Shared Resource with Improper Synchronization ('Race Condition'),1,1,NIL,Q616554,Q616554,0,1
+table80,0,0,CWE-ID,CWE-ID,0,1,Q28721661,Q2682392,Q28721661,1,0
+table80,0,1,Name,Name,0,1,Q41588186,Q82799,Q82799,0,1
+table80,33,1,Malicious Embedded Code,Embedded Malicious Code,1,1,Q125226307,Q37141227,Q125226307,1,0
+table80,34,1,TrojanHorse,TrojanHorse,0,0,NIL,NIL,Q14639,0,0
+table80,37,1,Trapdoo,Trapdoo,0,0,NIL,NIL,Q1666492,0,0
+table80,39,1,Spyware,Spyware,0,1,Q14644,Q3618796,Q14644,1,0
+table80,0,2,Weakness Abstraction,Weakness Abstraction,0,1,NIL,Q673661,Q133286903,0,0
+table80,0,3,Status,Status,0,1,Q813912,Q170174,Q813912,1,0
+table80,0,4,Description,Description,0,1,Q1200750,Q11916953,Q1200750,1,0
+table80,0,21,Related Attack Patterns,Related Attack Patterns,0,1,NIL,Q4818019,Q4818019,0,1
+table81,0,0,CWE-ID,CWE-ID,0,1,Q28721661,Q2682392,Q28721661,1,0
+table81,0,1,Name,Name,0,1,Q41588186,Q82799,Q82799,0,1
+table81,1,1,Channel Covert,Covert Channel,1,1,Q1476964,Q1210950,Q1476964,1,0
+table81,38,1,DeadCode,DeadCode,0,0,NIL,NIL,Q1770035,0,0
+table81,0,2,Weakness Abstraction,Weakness Abstraction,0,1,NIL,Q673661,Q133286903,0,0
+table81,0,3,Status,Status,0,1,Q813912,Q170174,Q813912,1,0
+table81,0,4,Description,Description,0,1,Q1200750,Q11916953,Q1200750,1,0
+table81,0,21,Related Attack Patterns,Related Attack Patterns,0,1,NIL,Q4818019,Q4818019,0,1
+table82,0,0,CWE-ID,CWE-ID,0,1,Q28721661,Q2682392,Q28721661,1,0
+table82,0,1,Name,Name,0,1,Q41588186,Q82799,Q82799,0,1
+table82,0,2,Weakness Abstraction,Weakness Abstraction,0,1,NIL,Q673661,Q133286903,0,0
+table82,0,3,Status,Status,0,1,Q813912,Q170174,Q813912,1,0
+table82,0,4,Description,Description,0,1,Q1200750,Q11916953,Q1200750,1,0
+table82,0,21,Related Attack Patterns,Related Attack Patterns,0,1,NIL,Q4818019,Q4818019,0,1
+table83,0,0,CWE-ID,CWE-ID,0,1,Q28721661,Q2682392,Q28721661,1,0
+table83,0,1,Name,Name,0,1,Q41588186,Q82799,Q82799,0,1
+table83,4,1,Double-Checked Locking,Double-Checked Locking,0,1,Q2712542,Q2132258,Q2712542,1,0
+table83,6,1,Improper Restriction of XML External Entity Reference,Improper Restriction of XML External Entity Reference,0,1,Q8045328,Q121769,Q8045328,1,0
+table83,28,1,Weak Password Recovery Mechanism for Forgotten Password,Weak Password Recovery Mechanism for Forgotten Password,0,1,NIL,Q161157,Q128484491,0,0
+table83,0,2,Weakness Abstraction,Weakness Abstraction,0,1,NIL,Q673661,Q133286903,0,0
+table83,0,3,Status,Status,0,1,Q813912,Q170174,Q813912,1,0
+table83,0,4,Description,Description,0,1,Q1200750,Q11916953,Q1200750,1,0
+table83,0,21,Related Attack Patterns,Related Attack Patterns,0,1,NIL,Q4818019,Q4818019,0,1
+table84,0,0,CWE-ID,CWE-ID,0,1,Q28721661,Q2682392,Q28721661,1,0
+table84,0,1,Name,Name,0,1,Q41588186,Q82799,Q82799,0,1
+table84,0,2,Weakness Abstraction,Weakness Abstraction,0,1,NIL,Q673661,Q133286903,0,0
+table84,0,3,Status,Status,0,1,Q813912,Q170174,Q813912,1,0
+table84,0,4,Description,Description,0,1,Q1200750,Q11916953,Q1200750,1,0
+table84,0,21,Related Attack Patterns,Related Attack Patterns,0,1,NIL,Q4818019,Q4818019,0,1
+table9,0,0,CWE-ID,CWE-ID,0,1,Q28721661,Q2682392,Q28721661,1,0
+table9,0,1,Name,Name,0,1,Q41588186,Q82799,Q82799,0,1
+table9,22,1,Concurrent Execution using Shared Resource with Improper Synchronization ('Race Condition'),Concurrent Execution using Shared Resource with Improper Synchronization ('Race Condition'),0,1,NIL,Q616554,Q616554,0,1
+table9,0,2,Weakness Abstraction,Weakness Abstraction,0,1,NIL,Q673661,Q133286903,0,0
+table9,0,3,Status,Status,0,1,Q813912,Q170174,Q813912,1,0

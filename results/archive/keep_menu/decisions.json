@@ -1,0 +1,2533 @@
+{
+  "table1": {
+    "initial": "A",
+    "steps": [
+      "ed146b78ba0447618cc489c3",
+      "1b9e0c2cdc25e47b1410237d"
+    ],
+    "count": 14,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description",
+      "Extended Description",
+      "Related Weaknesses",
+      "Weakness Ordinalities",
+      "Applicable Platforms",
+      "Background Details",
+      "Alternate Terms",
+      "Modes Of Introduction",
+      "Exploitation Factors",
+      "Likelihood of Exploit",
+      "Common Consequences",
+      "Detection Methods",
+      "Potential Mitigations",
+      "Observed Examples",
+      "Functional Areas",
+      "Affected Resources",
+      "Taxonomy Mappings",
+      "Related Attack Patterns",
+      "Notes"
+    ],
+    "samples": [
+      "20 | Improper Input Validation | The product receives input or data, but it does not validate or inc\u2026",
+      "20 | twenty | natural number",
+      "362 | three hundred and sixty-two | natural number"
+    ],
+    "missing": 331
+  },
+  "table11": {
+    "initial": "A",
+    "steps": [
+      "94b50dc6819a0982521a1c11",
+      "35b3ad63e4b1d41ed21f5b41"
+    ],
+    "count": 5,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description",
+      "Extended Description",
+      "Related Weaknesses",
+      "Weakness Ordinalities",
+      "Applicable Platforms",
+      "Background Details",
+      "Alternate Terms",
+      "Modes Of Introduction",
+      "Exploitation Factors",
+      "Likelihood of Exploit",
+      "Common Consequences",
+      "Detection Methods",
+      "Potential Mitigations",
+      "Observed Examples",
+      "Functional Areas",
+      "Affected Resources",
+      "Taxonomy Mappings",
+      "Related Attack Patterns",
+      "Notes"
+    ],
+    "samples": [
+      "5 | J2EE Misconfiguration: Data Transmission Without Encryption | Information sent over a network can be compromised while in transit\u2026",
+      "106 | Struts: Plug-in Framework not in Use | When an application does not use an input validation framework such\u2026",
+      "192 | Integer Coercion Error | Integer coercion refers to a set of flaws pertaining to the type ca\u2026"
+    ],
+    "missing": 156
+  },
+  "table12": {
+    "initial": "A",
+    "steps": [
+      "50ea500cdb2face9ca591998",
+      "1c7a26366cd631584f221fb8"
+    ],
+    "count": 6,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description",
+      "Extended Description",
+      "Related Weaknesses",
+      "Weakness Ordinalities",
+      "Applicable Platforms",
+      "Background Details",
+      "Alternate Terms",
+      "Modes Of Introduction",
+      "Exploitation Factors",
+      "Likelihood of Exploit",
+      "Common Consequences",
+      "Detection Methods",
+      "Potential Mitigations",
+      "Observed Examples",
+      "Functional Areas",
+      "Affected Resources",
+      "Taxonomy Mappings",
+      "Related Attack Patterns",
+      "Notes"
+    ],
+    "samples": [
+      "197 | Numeric Truncation Error | Truncation errors occur when a primitive is cast to a primitive of \u2026",
+      "375 | Returning a Mutable Object to an Untrusted Caller | Sending non-cloned mutable data as a return value may result in tha\u2026",
+      "462 | Duplicate Key in Associative List (Alist) | Duplicate keys in associative lists can lead to non-unique keys bei\u2026"
+    ],
+    "missing": 164
+  },
+  "table13": {
+    "initial": "A",
+    "steps": [
+      "e28d5b0f8dcc88a556993b16",
+      "f5054b490af55e596b554767"
+    ],
+    "count": 5,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description",
+      "Extended Description",
+      "Related Weaknesses",
+      "Weakness Ordinalities",
+      "Applicable Platforms",
+      "Background Details",
+      "Alternate Terms",
+      "Modes Of Introduction",
+      "Exploitation Factors",
+      "Likelihood of Exploit",
+      "Common Consequences",
+      "Detection Methods",
+      "Potential Mitigations",
+      "Observed Examples",
+      "Functional Areas",
+      "Affected Resources",
+      "Taxonomy Mappings",
+      "Related Attack Patterns",
+      "Notes"
+    ],
+    "samples": [
+      " | UseofExternally-ControlledInputtoSelectClassesorCode('UnsafeReflection') | The product uses external input with reflection to select which cla\u2026",
+      " | Use of Inner Class Containing Sensitive Data | Inner classes are translated into classes that are accessible at pa\u2026",
+      "5020 | Deserialization of Untrusted Data | The product deserializes untrusted data without sufficiently verify\u2026"
+    ],
+    "missing": 176
+  },
+  "table14": {
+    "initial": "A",
+    "steps": [
+      "da2feae254fe486c06b331bf",
+      "b8c675a004b9d134ee0d07f0"
+    ],
+    "count": 5,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description",
+      "Extended Description",
+      "Related Weaknesses",
+      "Weakness Ordinalities",
+      "Applicable Platforms",
+      "Background Details",
+      "Alternate Terms",
+      "Modes Of Introduction",
+      "Exploitation Factors",
+      "Likelihood of Exploit",
+      "Common Consequences",
+      "Detection Methods",
+      "Potential Mitigations",
+      "Observed Examples",
+      "Functional Areas",
+      "Affected Resources",
+      "Taxonomy Mappings",
+      "Related Attack Patterns",
+      "Notes"
+    ],
+    "samples": [
+      "537 | Java Runtime Error Message Containing Sensitive Information | In many cases, an attacker can leverage the conditions that cause u\u2026",
+      "577 | EJB Bad Practices: Use of Sockets | The product violates the Enterprise JavaBeans (EJB) specification b\u2026",
+      "585 | Empty Synchronized Block | The product contains an empty synchronized block."
+    ],
+    "missing": 173
+  },
+  "table15": {
+    "initial": "A",
+    "steps": [
+      "88554c7c6286172b83aed7ed",
+      "d9127e46f08a4d123dc13876"
+    ],
+    "count": 6,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description",
+      "Extended Description",
+      "Related Weaknesses",
+      "Weakness Ordinalities",
+      "Applicable Platforms",
+      "Background Details",
+      "Alternate Terms",
+      "Modes Of Introduction",
+      "Exploitation Factors",
+      "Likelihood of Exploit",
+      "Common Consequences",
+      "Detection Methods",
+      "Potential Mitigations",
+      "Observed Examples",
+      "Functional Areas",
+      "Affected Resources",
+      "Taxonomy Mappings",
+      "Related Attack Patterns",
+      "Notes"
+    ],
+    "samples": [
+      "580 | Explicit Call to Finalize() | The product makes an explicit call to the finalize() method from ou\u2026",
+      "660 | Critical Data Element Declared Public | The product declares a critical variable, field, or member to be pu\u2026",
+      " | Multiple Releases of Same Resource or Handle | The product attempts to close or release a resource or handle more \u2026"
+    ],
+    "missing": 134
+  },
+  "table16": {
+    "initial": "A",
+    "steps": [
+      "88711aabc4b8c55553587a5c",
+      "0aa25beb9667dde90fd28b2d"
+    ],
+    "count": 40,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description",
+      "Extended Description",
+      "Related Weaknesses",
+      "Weakness Ordinalities",
+      "Applicable Platforms",
+      "Background Details",
+      "Alternate Terms",
+      "Modes Of Introduction",
+      "Exploitation Factors",
+      "Likelihood of Exploit",
+      "Common Consequences",
+      "Detection Methods",
+      "Potential Mitigations",
+      "Observed Examples",
+      "Functional Areas",
+      "Affected Resources",
+      "Taxonomy Mappings",
+      "Related Attack Patterns",
+      "Notes"
+    ],
+    "samples": [
+      "15 | External Control of System or Configuration Setting | One or more system settings or configuration elements can be extern\u2026",
+      "655 | Insufficient Psychological Acceptability | The product has a protection mechanism that is too difficult or inc\u2026",
+      "1394 | Use of Default Cryptographic Key | The product uses a default cryptographic key for potentially critic\u2026"
+    ],
+    "missing": 5446
+  },
+  "table18": {
+    "initial": "A",
+    "steps": [
+      "f931fc7857ad92abc5ec9992",
+      "12624343d7fd5241f426768b"
+    ],
+    "count": 37,
+    "headers": [
+      "CWE-ID",
+      "Name"
+    ],
+    "samples": [
+      "15 | External Control of System or Configuration Setting | ",
+      "655 | Insufficient Psychological Acceptability | ",
+      "1394 | Use of Default Cryptographic Key | "
+    ],
+    "missing": 0
+  },
+  "table19": {
+    "initial": "A",
+    "steps": [
+      "e675ce97b5bfabba8d972f44",
+      "9cc03fa08ad3276a86ed1d03"
+    ],
+    "count": 40,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description",
+      "Extended Description"
+    ],
+    "samples": [
+      "150 | External Control of System or Configuration Setting | One or more system settings or configuration elements can be extern\u2026",
+      "6560 | Reliance on Security Through Obscurity | The product uses a protection mechanism whose strength depends heav\u2026",
+      " |  | "
+    ],
+    "missing": 34
+  },
+  "table2": {
+    "initial": "A",
+    "steps": [
+      "86d0341781fa2c6d7a2d7174",
+      "eaae65b2bfbc268fdcc48c27"
+    ],
+    "count": 13,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description"
+    ],
+    "samples": [
+      "20 | Improper Input Validation | The product receives input or data",
+      "20 | twenty | year",
+      "362 | three hundred and sixty-two | year"
+    ],
+    "missing": 29
+  },
+  "table20": {
+    "initial": "A",
+    "steps": [
+      "902d340bd645c3a2007f84bd",
+      "3e47dcb7792e6ea6cb7546f2"
+    ],
+    "count": 2,
+    "headers": [
+      "CWE-ID",
+      "Description",
+      "Background Details",
+      "Modes Of Introduction",
+      "Exploitation Factors",
+      "Detection Methods",
+      "Functional Areas",
+      "Affected Resources",
+      "Related Attack Patterns"
+    ],
+    "samples": [
+      "15 |  | One or more system settings or configuration elements can be extern\u2026",
+      "655 |  | The product has a protection mechanism that is too difficult or inc\u2026",
+      "1394 |  | The product uses a default cryptographic key for potentially critic\u2026"
+    ],
+    "missing": 2937
+  },
+  "table21": {
+    "initial": "A",
+    "steps": [
+      "3b537aacdc177d627fef58cf",
+      "5944a0b780b760644e186b21"
+    ],
+    "count": 9,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description",
+      "Extended Description",
+      "Related Weaknesses",
+      "Weakness Ordinalities",
+      "Applicable Platforms",
+      "Background Details",
+      "Alternate Terms",
+      "Modes Of Introduction",
+      "Exploitation Factors",
+      "Likelihood of Exploit",
+      "Common Consequences",
+      "Detection Methods",
+      "Potential Mitigations",
+      "Observed Examples",
+      "Functional Areas",
+      "Affected Resources",
+      "Taxonomy Mappings",
+      "Related Attack Patterns",
+      "Notes"
+    ],
+    "samples": [
+      "708 | Incorrect Ownership Assignment | The product assigns an owner to a resource, but the owner is outsid\u2026",
+      "821 | Incorrect Synchronization | The product utilizes a shared resource in a concurrent manner, but \u2026",
+      "915 | Improperly Controlled Modification of Dynamically-Determined Object Att\u2026 | The product receives input from an upstream component that specifie\u2026"
+    ],
+    "missing": 555
+  },
+  "table22": {
+    "initial": "A",
+    "steps": [
+      "5007a49e59b3f71539111a45",
+      "98639a0ac9e863a35569c7a5"
+    ],
+    "count": 7,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description",
+      "Extended Description",
+      "Related Weaknesses",
+      "Weakness Ordinalities",
+      "Applicable Platforms",
+      "Background Details",
+      "Alternate Terms",
+      "Modes Of Introduction",
+      "Exploitation Factors",
+      "Likelihood of Exploit",
+      "Common Consequences",
+      "Detection Methods",
+      "Potential Mitigations",
+      "Observed Examples",
+      "Functional Areas",
+      "Affected Resources",
+      "Taxonomy Mappings",
+      "Related Attack Patterns",
+      "Notes"
+    ],
+    "samples": [
+      "916 | Use of Password Hash With Insufficient Computational Effort | The product generates a hash for a password, but it uses a scheme t\u2026",
+      "104 | Invocation of a Control Element at an Unnecessarily Deep Horizontal Lay\u2026 | The code at one architectural layer invokes code that resides at a \u2026",
+      "1084 | Invokable Control Element with Excessive File or Data Access Operations | A function or method contains too many operations that utilize a da\u2026"
+    ],
+    "missing": 610
+  },
+  "table23": {
+    "initial": "A",
+    "steps": [
+      "9c8fb181df2ba5c249b45b8f",
+      "82254c2bc12870bb0d7abe8a"
+    ],
+    "count": 5,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description",
+      "Extended Description",
+      "Related Weaknesses",
+      "Weakness Ordinalities",
+      "Applicable Platforms",
+      "Background Details",
+      "Alternate Terms",
+      "Modes Of Introduction",
+      "Exploitation Factors",
+      "Likelihood of Exploit",
+      "Common Consequences",
+      "Detection Methods",
+      "Potential Mitigations",
+      "Observed Examples",
+      "Functional Areas",
+      "Affected Resources",
+      "Taxonomy Mappings",
+      "Related Attack Patterns",
+      "Notes"
+    ],
+    "samples": [
+      "1085 | Invokable Control Element with Excessive Volume of Commented-out Code | A function, method, procedure, etc. contains an excessive amount of\u2026",
+      "1085 | one thousand and eighty-five | Year",
+      "1221 | one thousand two hundred and twenty-one | Year"
+    ],
+    "missing": 1665
+  },
+  "table27": {
+    "initial": "A",
+    "steps": [
+      "c07c6f4672076d310cab4d6c",
+      "b76b9dd2222a572ee3f268b2"
+    ],
+    "count": 25,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description",
+      "Extended Description",
+      "Related Weaknesses",
+      "Weakness Ordinalities",
+      "Applicable Platforms",
+      "Background Details",
+      "Alternate Terms",
+      "Modes Of Introduction",
+      "Exploitation Factors",
+      "Likelihood of Exploit",
+      "Common Consequences",
+      "Detection Methods",
+      "Potential Mitigations",
+      "Observed Examples",
+      "Functional Areas",
+      "Affected Resources",
+      "Taxonomy Mappings",
+      "Related Attack Patterns",
+      "Notes"
+    ],
+    "samples": [
+      "15 | External Control of System or Configuration Setting | One or more system settings or configuration elements can be extern\u2026",
+      "237 | Improper Handling of Structural Elements | The product does not handle or incorrectly handles inputs that are \u2026",
+      "359 | Exposure of Private Personal Information to an Unauthorized Actor | The product does not properly prevent a person's private, personal \u2026"
+    ],
+    "missing": 1196
+  },
+  "table28": {
+    "initial": "A",
+    "steps": [
+      "e1733d47137be2798e81f981",
+      "8f8e0fadbce84826df00c0a3"
+    ],
+    "count": 14,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description",
+      "Extended Description",
+      "Related Weaknesses",
+      "Weakness Ordinalities",
+      "Applicable Platforms",
+      "Background Details",
+      "Alternate Terms",
+      "Modes Of Introduction",
+      "Exploitation Factors",
+      "Likelihood of Exploit",
+      "Common Consequences",
+      "Detection Methods",
+      "Potential Mitigations",
+      "Observed Examples",
+      "Functional Areas",
+      "Affected Resources",
+      "Taxonomy Mappings",
+      "Related Attack Patterns",
+      "Notes"
+    ],
+    "samples": [
+      "708 | Incorrect Ownership Assignment | The product assigns an owner to a resource, but the owner is outsid\u2026",
+      "708 | seven hundred and eight | natural number",
+      "1394 | one thousand three hundred and ninety-four | natural number"
+    ],
+    "missing": 7987
+  },
+  "table29": {
+    "initial": "A",
+    "steps": [
+      "d1955d38116a3c9189c762fc",
+      "4fc578943c32d355faceb95e"
+    ],
+    "count": 15,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description",
+      "Extended Description",
+      "Related Weaknesses",
+      "Weakness Ordinalities",
+      "Applicable Platforms",
+      "Background Details",
+      "Alternate Terms",
+      "Modes Of Introduction",
+      "Exploitation Factors",
+      "Likelihood of Exploit",
+      "Common Consequences",
+      "Detection Methods",
+      "Potential Mitigations",
+      "Observed Examples",
+      "Functional Areas",
+      "Affected Resources",
+      "Taxonomy Mappings",
+      "Related Attack Patterns",
+      "Notes"
+    ],
+    "samples": [
+      " | Trust of System Event Data | Security based on event locations are insecure and can be spoofed.",
+      " | Reliance on Package-level Scope | Java packages are not inherently closed; therefore, relying on them\u2026",
+      "980 | Execution After Redirect (EAR) | The web application sends a redirect to another location, but inste\u2026"
+    ],
+    "missing": 1540
+  },
+  "table30": {
+    "initial": "A",
+    "steps": [
+      "af0c2f2e366c63c5850caba8",
+      "cdd89ca0f5a142f4a5a677d2"
+    ],
+    "count": 6,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description",
+      "Extended Description",
+      "Related Weaknesses",
+      "Weakness Ordinalities",
+      "Applicable Platforms",
+      "Background Details",
+      "Alternate Terms",
+      "Modes Of Introduction",
+      "Exploitation Factors",
+      "Likelihood of Exploit",
+      "Common Consequences",
+      "Detection Methods",
+      "Potential Mitigations",
+      "Observed Examples",
+      "Functional Areas",
+      "Affected Resources",
+      "Taxonomy Mappings",
+      "Related Attack Patterns",
+      "Notes"
+    ],
+    "samples": [
+      "347 | Improper Verification of Cryptographic Signature | The product does not verify, or incorrectly verifies, the cryptogra\u2026",
+      "347 | three hundred and forty-seven | natural number",
+      "359 | three hundred and fifty-nine | natural number"
+    ],
+    "missing": 306
+  },
+  "table31": {
+    "initial": "A",
+    "steps": [
+      "29130761a08b23a431f0f088",
+      "25ee95747ed93a943bcd39d8"
+    ],
+    "count": 18,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description",
+      "Extended Description",
+      "Related Weaknesses",
+      "Weakness Ordinalities",
+      "Applicable Platforms",
+      "Background Details",
+      "Alternate Terms",
+      "Modes Of Introduction",
+      "Exploitation Factors",
+      "Likelihood of Exploit",
+      "Common Consequences",
+      "Detection Methods",
+      "Potential Mitigations",
+      "Observed Examples",
+      "Functional Areas",
+      "Affected Resources",
+      "Taxonomy Mappings",
+      "Related Attack Patterns",
+      "Notes"
+    ],
+    "samples": [
+      "15 | External Control of System or Configuration Setting | One or more system settings or configuration elements can be extern\u2026",
+      "15 | fifteen | year",
+      "124 | one hundred and twenty-four | year"
+    ],
+    "missing": 665
+  },
+  "table32": {
+    "initial": "A",
+    "steps": [
+      "76f0cfbf4d4708680f122ee7",
+      "3402144696447d199c9a3ae0"
+    ],
+    "count": 10,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description",
+      "Extended Description",
+      "Related Weaknesses",
+      "Weakness Ordinalities",
+      "Applicable Platforms",
+      "Background Details",
+      "Alternate Terms",
+      "Modes Of Introduction",
+      "Exploitation Factors",
+      "Likelihood of Exploit",
+      "Common Consequences",
+      "Detection Methods",
+      "Potential Mitigations",
+      "Observed Examples",
+      "Functional Areas",
+      "Affected Resources",
+      "Taxonomy Mappings",
+      "Related Attack Patterns",
+      "Notes"
+    ],
+    "samples": [
+      "125 | Out-of-bounds Read | The product reads data past the end, or before the beginning, of th\u2026",
+      "179 | Incorrect Behavior Order: Early Validation | The product validates input before applying protection mechanisms t\u2026",
+      "201 | Insertion of Sensitive Information Into Sent Data | The code transmits data to another actor, but a portion of the data\u2026"
+    ],
+    "missing": 212
+  },
+  "table33": {
+    "initial": "A",
+    "steps": [
+      "f79ddaae873e157ec37da59f",
+      "a60228219c158b152006bb32"
+    ],
+    "count": 7,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description",
+      "Extended Description",
+      "Related Weaknesses",
+      "Weakness Ordinalities",
+      "Applicable Platforms",
+      "Background Details",
+      "Alternate Terms",
+      "Modes Of Introduction",
+      "Exploitation Factors",
+      "Likelihood of Exploit",
+      "Common Consequences",
+      "Detection Methods",
+      "Potential Mitigations",
+      "Observed Examples",
+      "Functional Areas",
+      "Affected Resources",
+      "Taxonomy Mappings",
+      "Related Attack Patterns",
+      "Notes"
+    ],
+    "samples": [
+      " | Observable Discrepancy | The product behaves differently or sends different responses under \u2026",
+      " | Omission of Security-relevant Information | The product does not record or display information that would be im\u2026",
+      "2520 | Unchecked Return Value | The product does not check the return value from a method or functi\u2026"
+    ],
+    "missing": 260
+  },
+  "table34": {
+    "initial": "A",
+    "steps": [
+      "d42b6ebaa1778a6a464f2594",
+      "47580c4031bd2d7b4e485641"
+    ],
+    "count": 8,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description",
+      "Extended Description",
+      "Related Weaknesses",
+      "Weakness Ordinalities",
+      "Applicable Platforms",
+      "Background Details",
+      "Alternate Terms",
+      "Modes Of Introduction",
+      "Exploitation Factors",
+      "Likelihood of Exploit",
+      "Common Consequences",
+      "Detection Methods",
+      "Potential Mitigations",
+      "Observed Examples",
+      "Functional Areas",
+      "Affected Resources",
+      "Taxonomy Mappings",
+      "Related Attack Patterns",
+      "Notes"
+    ],
+    "samples": [
+      "250 | Incorrect Check of Function Return Value | The product incorrectly checks a return value from a function, whic\u2026",
+      "2730 | Improper Check for Dropped Privileges | The product attempts to drop privileges but does not check or incor\u2026",
+      " | Improper Following of a Certificate's Chain of Trust | The product does not follow, or incorrectly follows, the chain of t\u2026"
+    ],
+    "missing": 229
+  },
+  "table35": {
+    "initial": "A",
+    "steps": [
+      "c109c9bd610d0576e821fe40",
+      "76afabe0cbe69b0331c02e20"
+    ],
+    "count": 6,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description",
+      "Extended Description",
+      "Related Weaknesses",
+      "Weakness Ordinalities",
+      "Applicable Platforms",
+      "Background Details",
+      "Alternate Terms",
+      "Modes Of Introduction",
+      "Exploitation Factors",
+      "Likelihood of Exploit",
+      "Common Consequences",
+      "Detection Methods",
+      "Potential Mitigations",
+      "Observed Examples",
+      "Functional Areas",
+      "Affected Resources",
+      "Taxonomy Mappings",
+      "Related Attack Patterns",
+      "Notes"
+    ],
+    "samples": [
+      " | Improper Check for Certificate Revocation | The product does not check or incorrectly checks the revocation sta\u2026",
+      " | Key Exchange without Entity Authentication | The product performs a key exchange with an actor without verifying\u2026",
+      "3440 | Use of Invariant Value in Dynamically Changing Context | The product uses a constant value, name, or reference, but this val\u2026"
+    ],
+    "missing": 252
+  },
+  "table36": {
+    "initial": "A",
+    "steps": [
+      "3b2f22aa73b05070e07ebd01",
+      "2b767df855431bedeac48d9e"
+    ],
+    "count": 7,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description",
+      "Extended Description",
+      "Related Weaknesses",
+      "Weakness Ordinalities",
+      "Applicable Platforms",
+      "Background Details",
+      "Alternate Terms",
+      "Modes Of Introduction",
+      "Exploitation Factors",
+      "Likelihood of Exploit",
+      "Common Consequences",
+      "Detection Methods",
+      "Potential Mitigations",
+      "Observed Examples",
+      "Functional Areas",
+      "Affected Resources",
+      "Taxonomy Mappings",
+      "Related Attack Patterns",
+      "Notes"
+    ],
+    "samples": [
+      "6240 | Executable Regular Expression Error | The product uses a regular expression that either (1) contains an e\u2026",
+      "6240 | six hundred and twenty-four | natural number",
+      "6980 |  | natural number"
+    ],
+    "missing": 659
+  },
+  "table38": {
+    "initial": "A",
+    "steps": [
+      "8534cbb4c31f228916574983",
+      "ac56b139e2c50689ae511db9"
+    ],
+    "count": 7,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description",
+      "Extended Description",
+      "Related Weaknesses",
+      "Weakness Ordinalities",
+      "Applicable Platforms",
+      "Background Details",
+      "Alternate Terms",
+      "Modes Of Introduction",
+      "Exploitation Factors",
+      "Likelihood of Exploit",
+      "Common Consequences",
+      "Detection Methods",
+      "Potential Mitigations",
+      "Observed Examples",
+      "Functional Areas",
+      "Affected Resources",
+      "Taxonomy Mappings",
+      "Related Attack Patterns",
+      "Notes"
+    ],
+    "samples": [
+      "434 | Unrestricted Upload of File with Dangerous Type | The product allows the attacker to upload or transfer files of dang\u2026",
+      "470 | Use of Externally-Controlled Input to Select Classes or Code ('Unsafe R\u2026 | The product uses external input with reflection to select which cla\u2026",
+      "508 | Non-Replicating Malicious Code | Non-replicating malicious code only resides on the target system or\u2026"
+    ],
+    "missing": 382
+  },
+  "table39": {
+    "initial": "A",
+    "steps": [
+      "db932c69ea6562ef57bf4ce7",
+      "0df427402b38cc5ce3ca884b"
+    ],
+    "count": 8,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description",
+      "Extended Description",
+      "Related Weaknesses",
+      "Weakness Ordinalities",
+      "Applicable Platforms",
+      "Background Details",
+      "Alternate Terms",
+      "Modes Of Introduction",
+      "Exploitation Factors",
+      "Likelihood of Exploit",
+      "Common Consequences",
+      "Detection Methods",
+      "Potential Mitigations",
+      "Observed Examples",
+      "Functional Areas",
+      "Affected Resources",
+      "Taxonomy Mappings",
+      "Related Attack Patterns",
+      "Notes"
+    ],
+    "samples": [
+      "3600 | Trust of System Event Data | Security based on event locations are insecure and can be spoofed.",
+      "3950 | Use of NullPointerException Catch to Detect NULL Pointer Dereference | Catching NullPointerException should not be used as an alternative \u2026",
+      "4320 | Dangerous Signal Handler not Disabled During Sensitive Operations | The product uses a signal handler that shares state with other sign\u2026"
+    ],
+    "missing": 393
+  },
+  "table4": {
+    "initial": "A",
+    "steps": [
+      "11c3bdb0a75f75dc06b6ee6e",
+      "e4108b1cef396c574785873f"
+    ],
+    "count": 11,
+    "headers": [
+      "CWE-ID",
+      "Name"
+    ],
+    "samples": [
+      " | Improper Input Validation | ",
+      " | Improper Control of Generation of Code ('Code Injection') | ",
+      "3620 | Concurrent Execution using Shared Resource with Improper Synchronizatio\u2026 | "
+    ],
+    "missing": 12
+  },
+  "table40": {
+    "initial": "A",
+    "steps": [
+      "79ca04edeed5d9ef66c66fa9",
+      "6ebb16dc8af0868a5399c7ab"
+    ],
+    "count": 37,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description",
+      "Extended Description",
+      "Related Weaknesses",
+      "Weakness Ordinalities",
+      "Applicable Platforms",
+      "Background Details",
+      "Alternate Terms",
+      "Modes Of Introduction",
+      "Exploitation Factors",
+      "Likelihood of Exploit",
+      "Common Consequences",
+      "Detection Methods",
+      "Potential Mitigations",
+      "Observed Examples",
+      "Functional Areas",
+      "Affected Resources",
+      "Taxonomy Mappings",
+      "Related Attack Patterns",
+      "Notes"
+    ],
+    "samples": [
+      " | External Control of System or Configuration Setting | One or more system settings or configuration elements can be extern\u2026",
+      " | Weak Password Requirements | The product does not require that users should have strong password\u2026",
+      "1389 | Incorrect Parsing of Numbers with Different Radices | The product parses numeric input assuming base 10 (decimal) values,\u2026"
+    ],
+    "missing": 4827
+  },
+  "table41": {
+    "initial": "A",
+    "steps": [
+      "c732c80c8d59b0e231bac905",
+      "0514cad688de7cc74d5cab1f"
+    ],
+    "count": 19,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description",
+      "Extended Description",
+      "Related Weaknesses",
+      "Weakness Ordinalities",
+      "Applicable Platforms",
+      "Background Details",
+      "Alternate Terms",
+      "Modes Of Introduction",
+      "Exploitation Factors",
+      "Likelihood of Exploit",
+      "Common Consequences",
+      "Detection Methods",
+      "Potential Mitigations",
+      "Observed Examples",
+      "Functional Areas",
+      "Affected Resources",
+      "Taxonomy Mappings",
+      "Related Attack Patterns",
+      "Notes"
+    ],
+    "samples": [
+      "15 | External Control of System or Configuration Setting | One or more system settings or configuration elements can be extern\u2026",
+      "112 | Missing XML Validation | The product accepts XML from an untrusted source but does not valid\u2026",
+      "168 | Improper Handling of Inconsistent Special Elements | The product does not properly handle input in which an inconsistenc\u2026"
+    ],
+    "missing": 270
+  },
+  "table42": {
+    "initial": "A",
+    "steps": [
+      "ea8bb2762bc3fbb72b91147a",
+      "c8a347d0bbceeeb7598b7271"
+    ],
+    "count": 10,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description",
+      "Extended Description",
+      "Related Weaknesses",
+      "Weakness Ordinalities",
+      "Applicable Platforms",
+      "Background Details",
+      "Alternate Terms",
+      "Modes Of Introduction",
+      "Exploitation Factors",
+      "Likelihood of Exploit",
+      "Common Consequences",
+      "Detection Methods",
+      "Potential Mitigations",
+      "Observed Examples",
+      "Functional Areas",
+      "Affected Resources",
+      "Taxonomy Mappings",
+      "Related Attack Patterns",
+      "Notes"
+    ],
+    "samples": [
+      "170 | Improper Null Termination | The product does not terminate or incorrectly terminates a string o\u2026",
+      "208 | Observable Timing Discrepancy | Two separate operations in a product require different amounts of t\u2026",
+      "248 | Uncaught Exception | An exception is thrown from a function, but it is not caught."
+    ],
+    "missing": 326
+  },
+  "table43": {
+    "initial": "A",
+    "steps": [
+      "c50e36fe9cb1fb4edb7121cc",
+      "0841f1892908b017631eb19e"
+    ],
+    "count": 9,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description",
+      "Extended Description",
+      "Related Weaknesses",
+      "Weakness Ordinalities",
+      "Applicable Platforms",
+      "Background Details",
+      "Alternate Terms",
+      "Modes Of Introduction",
+      "Exploitation Factors",
+      "Likelihood of Exploit",
+      "Common Consequences",
+      "Detection Methods",
+      "Potential Mitigations",
+      "Observed Examples",
+      "Functional Areas",
+      "Affected Resources",
+      "Taxonomy Mappings",
+      "Related Attack Patterns",
+      "Notes"
+    ],
+    "samples": [
+      "250 | Execution with Unnecessary Privileges | The product performs an operation at a privilege level that is high\u2026",
+      "277 | Insecure Inherited Permissions | A product defines a set of insecure permissions that are inherited \u2026",
+      "307 | Improper Restriction of Excessive Authentication Attempts | The product does not implement sufficient measures to prevent multi\u2026"
+    ],
+    "missing": 320
+  },
+  "table44": {
+    "initial": "A",
+    "steps": [
+      "b4fc2e427e6e80be99068d52",
+      "0bb10f71218d8dc5f2a3c892"
+    ],
+    "count": 7,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description",
+      "Extended Description",
+      "Related Weaknesses",
+      "Weakness Ordinalities",
+      "Applicable Platforms",
+      "Background Details",
+      "Alternate Terms",
+      "Modes Of Introduction",
+      "Exploitation Factors",
+      "Likelihood of Exploit",
+      "Common Consequences",
+      "Detection Methods",
+      "Potential Mitigations",
+      "Observed Examples",
+      "Functional Areas",
+      "Affected Resources",
+      "Taxonomy Mappings",
+      "Related Attack Patterns",
+      "Notes"
+    ],
+    "samples": [
+      "80 | Use of Single-factor Authentication | The use of single-factor authentication can lead to unnecessary ris\u2026",
+      "3080 | Three hundred and eight | year",
+      "3690 |  | year"
+    ],
+    "missing": 1017
+  },
+  "table45": {
+    "initial": "A",
+    "steps": [
+      "c289278dc23014efb77e4c40",
+      "b288a5f244a62ebdb6e54b3e"
+    ],
+    "count": 7,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description",
+      "Extended Description",
+      "Related Weaknesses",
+      "Weakness Ordinalities",
+      "Applicable Platforms",
+      "Background Details",
+      "Alternate Terms",
+      "Modes Of Introduction",
+      "Exploitation Factors",
+      "Likelihood of Exploit",
+      "Common Consequences",
+      "Detection Methods",
+      "Potential Mitigations",
+      "Observed Examples",
+      "Functional Areas",
+      "Affected Resources",
+      "Taxonomy Mappings",
+      "Related Attack Patterns",
+      "Notes"
+    ],
+    "samples": [
+      "3720 | Incomplete Internal State Distinction | The product does not properly determine which state it is in, causi\u2026",
+      "4090 | Improper Handling of Highly Compressed Data (Data Amplification) | The product does not handle or incorrectly handles a compressed inp\u2026",
+      "4340 | Unrestricted Upload of File with Dangerous Type | The product allows the attacker to upload or transfer files of dang\u2026"
+    ],
+    "missing": 339
+  },
+  "table46": {
+    "initial": "A",
+    "steps": [
+      "da77b1ba3d9c31512b251425",
+      "f5748e32ab402d162cc32179"
+    ],
+    "count": 6,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description",
+      "Extended Description",
+      "Related Weaknesses",
+      "Weakness Ordinalities",
+      "Applicable Platforms",
+      "Background Details",
+      "Alternate Terms",
+      "Modes Of Introduction",
+      "Exploitation Factors",
+      "Likelihood of Exploit",
+      "Common Consequences",
+      "Detection Methods",
+      "Potential Mitigations",
+      "Observed Examples",
+      "Functional Areas",
+      "Affected Resources",
+      "Taxonomy Mappings",
+      "Related Attack Patterns",
+      "Notes"
+    ],
+    "samples": [
+      "437 | Incomplete Model of Endpoint Features | A product acts as an intermediary or monitor between two or more en\u2026",
+      "468 | Incorrect Pointer Scaling | In C and C++, one may often accidentally refer to the wrong memory \u2026",
+      "489 | Active Debug Code | The product is deployed to unauthorized actors with debugging code \u2026"
+    ],
+    "missing": 338
+  },
+  "table47": {
+    "initial": "A",
+    "steps": [
+      "fe2ad4b3e522a855eb77d63f",
+      "ec03650c378a5e5167dbe89b"
+    ],
+    "count": 7,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description",
+      "Extended Description",
+      "Related Weaknesses",
+      "Weakness Ordinalities",
+      "Applicable Platforms",
+      "Background Details",
+      "Alternate Terms",
+      "Modes Of Introduction",
+      "Exploitation Factors",
+      "Likelihood of Exploit",
+      "Common Consequences",
+      "Detection Methods",
+      "Potential Mitigations",
+      "Observed Examples",
+      "Functional Areas",
+      "Affected Resources",
+      "Taxonomy Mappings",
+      "Related Attack Patterns",
+      "Notes"
+    ],
+    "samples": [
+      "4940 | Download of Code Without Integrity Check | The product downloads source code or an executable from a remote lo\u2026",
+      "5630 | Assignment to Variable without Use | The variable's value is assigned but never used, making it a dead s\u2026",
+      "6030 |  | A client/server product performs authentication within client code \u2026"
+    ],
+    "missing": 365
+  },
+  "table48": {
+    "initial": "A",
+    "steps": [
+      "472163f78b0bc539951bfec0",
+      "818fee5a3f80f089d2fa6c12"
+    ],
+    "count": 9,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description",
+      "Extended Description",
+      "Related Weaknesses",
+      "Weakness Ordinalities",
+      "Applicable Platforms",
+      "Background Details",
+      "Alternate Terms",
+      "Modes Of Introduction",
+      "Exploitation Factors",
+      "Likelihood of Exploit",
+      "Common Consequences",
+      "Detection Methods",
+      "Potential Mitigations",
+      "Observed Examples",
+      "Functional Areas",
+      "Affected Resources",
+      "Taxonomy Mappings",
+      "Related Attack Patterns",
+      "Notes"
+    ],
+    "samples": [
+      "605 | Multiple Binds to the Same Port | When multiple sockets are allowed to bind to the same port, other s\u2026",
+      "641 | Improper Restriction of Names for Files and Other Resources | The product constructs the name of a file or other resource using i\u2026",
+      "763 | Release of Invalid Pointer or Reference | The product attempts to return a memory resource to the system, but\u2026"
+    ],
+    "missing": 345
+  },
+  "table49": {
+    "initial": "A",
+    "steps": [
+      "a28173794a3665f94c27ef87",
+      "cd41cbdac6a1ae68f81f2424"
+    ],
+    "count": 10,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description",
+      "Extended Description",
+      "Related Weaknesses",
+      "Weakness Ordinalities",
+      "Applicable Platforms",
+      "Background Details",
+      "Alternate Terms",
+      "Modes Of Introduction",
+      "Exploitation Factors",
+      "Likelihood of Exploit",
+      "Common Consequences",
+      "Detection Methods",
+      "Potential Mitigations",
+      "Observed Examples",
+      "Functional Areas",
+      "Affected Resources",
+      "Taxonomy Mappings",
+      "Related Attack Patterns",
+      "Notes"
+    ],
+    "samples": [
+      " | Multiple Locks of a Critical Resource | The product locks a critical resource more times than intended, lea\u2026",
+      " | Guessable CAPTCHA | The product uses a CAPTCHA challenge, but the challenge can be gues\u2026",
+      "8370 | Improper Enforcement of a Single, Unique Action | The product requires that an actor should only be able to perform a\u2026"
+    ],
+    "missing": 414
+  },
+  "table50": {
+    "initial": "A",
+    "steps": [
+      "05753c679fe6b38229203268",
+      "77d3b29b95c249948f5133ef"
+    ],
+    "count": 7,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description",
+      "Extended Description",
+      "Related Weaknesses",
+      "Weakness Ordinalities",
+      "Applicable Platforms",
+      "Background Details",
+      "Alternate Terms",
+      "Modes Of Introduction",
+      "Exploitation Factors",
+      "Likelihood of Exploit",
+      "Common Consequences",
+      "Detection Methods",
+      "Potential Mitigations",
+      "Observed Examples",
+      "Functional Areas",
+      "Affected Resources",
+      "Taxonomy Mappings",
+      "Related Attack Patterns",
+      "Notes"
+    ],
+    "samples": [
+      "838 | Inappropriate Encoding for Output Context | The product uses or specifies an encoding when generating output to\u2026",
+      "940 | Improper Verification of Source of a Communication Channel | The product establishes a communication channel to handle an incomi\u2026",
+      "1051 | Initialization with Hard-Coded Network Resource Configuration Data | The product initializes data using hard-coded values that act as ne\u2026"
+    ],
+    "missing": 380
+  },
+  "table51": {
+    "initial": "A",
+    "steps": [
+      "f33a76681309baef33c4f1f3",
+      "ab64c70902a69187ab94d803"
+    ],
+    "count": 6,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description",
+      "Extended Description",
+      "Related Weaknesses",
+      "Weakness Ordinalities",
+      "Applicable Platforms",
+      "Background Details",
+      "Alternate Terms",
+      "Modes Of Introduction",
+      "Exploitation Factors",
+      "Likelihood of Exploit",
+      "Common Consequences",
+      "Detection Methods",
+      "Potential Mitigations",
+      "Observed Examples",
+      "Functional Areas",
+      "Affected Resources",
+      "Taxonomy Mappings",
+      "Related Attack Patterns",
+      "Notes"
+    ],
+    "samples": [
+      "1052 | Excessive Use of Hard-Coded Literals in Initialization | The product initializes a data element using a hard-coded literal t\u2026",
+      "1052 | one thousand fifty-two and | Year",
+      "1090 | one thousand and ninety | Year"
+    ],
+    "missing": 1135
+  },
+  "table52": {
+    "initial": "A",
+    "steps": [
+      "1814f4525d0e25d31b45aea8",
+      "5b2df861498b69d8eda51eef"
+    ],
+    "count": 6,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description",
+      "Extended Description",
+      "Related Weaknesses",
+      "Weakness Ordinalities",
+      "Applicable Platforms",
+      "Background Details",
+      "Alternate Terms",
+      "Modes Of Introduction",
+      "Exploitation Factors",
+      "Likelihood of Exploit",
+      "Common Consequences",
+      "Detection Methods",
+      "Potential Mitigations",
+      "Observed Examples",
+      "Functional Areas",
+      "Affected Resources",
+      "Taxonomy Mappings",
+      "Related Attack Patterns",
+      "Notes"
+    ],
+    "samples": [
+      " | Use of Object without Invoking Destructor Method | The product contains a method that accesses an object but does not \u2026",
+      " | Incomplete Design Documentation | The product's design documentation does not adequately describe con\u2026",
+      "1120 | CompilationwithInsufficientWarningsorErrors | The code is compiled without sufficient warnings enabled, which may\u2026"
+    ],
+    "missing": 509
+  },
+  "table53": {
+    "initial": "A",
+    "steps": [
+      "72951175f6870a89cf1133d4",
+      "1ed6449496bce678e067bea9"
+    ],
+    "count": 6,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description",
+      "Extended Description",
+      "Related Weaknesses",
+      "Weakness Ordinalities",
+      "Applicable Platforms",
+      "Background Details",
+      "Alternate Terms",
+      "Modes Of Introduction",
+      "Exploitation Factors",
+      "Likelihood of Exploit",
+      "Common Consequences",
+      "Detection Methods",
+      "Potential Mitigations",
+      "Observed Examples",
+      "Functional Areas",
+      "Affected Resources",
+      "Taxonomy Mappings",
+      "Related Attack Patterns",
+      "Notes"
+    ],
+    "samples": [
+      "1173 | Improper Use of Validation Framework | The product does not use, or incorrectly uses, an input validation \u2026",
+      "1173 | One thousand one hundred and seventy-three | Year",
+      " |  | Year"
+    ],
+    "missing": 361
+  },
+  "table54": {
+    "initial": "A",
+    "steps": [
+      "a2712b6da319c2767ab02b87",
+      "4e5ad83bffb5ce4d0737ac7a"
+    ],
+    "count": 37,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description",
+      "Extended Description",
+      "Related Weaknesses",
+      "Weakness Ordinalities",
+      "Applicable Platforms",
+      "Background Details",
+      "Alternate Terms",
+      "Modes Of Introduction",
+      "Exploitation Factors",
+      "Likelihood of Exploit",
+      "Common Consequences",
+      "Detection Methods",
+      "Potential Mitigations",
+      "Observed Examples",
+      "Functional Areas",
+      "Affected Resources",
+      "Taxonomy Mappings",
+      "Related Attack Patterns",
+      "Notes"
+    ],
+    "samples": [
+      "15 |  | One or more system settings or configuration elements can be extern\u2026",
+      "23 |  | year",
+      " |  | "
+    ],
+    "missing": 12926
+  },
+  "table55": {
+    "initial": "A",
+    "steps": [
+      "17a8853c0c941759bbeb0678",
+      "558b6702c777a4fb21a4f9c9"
+    ],
+    "count": 33,
+    "headers": [
+      "CWE-ID",
+      "Name"
+    ],
+    "samples": [
+      "15 | External Control of System or Configuration Setting | ",
+      " | Weak Password Requirements | ",
+      "1389 | Incorrect Parsing of Numbers with Different Radices | "
+    ],
+    "missing": 51
+  },
+  "table57": {
+    "initial": "A",
+    "steps": [
+      "bfecee0cfdd8da620a9f8a41",
+      "780a30415c14865400c05ab2"
+    ],
+    "count": 59,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description",
+      "Extended Description",
+      "Related Weaknesses",
+      "Weakness Ordinalities",
+      "Applicable Platforms",
+      "Background Details",
+      "Alternate Terms",
+      "Modes Of Introduction",
+      "Exploitation Factors",
+      "Likelihood of Exploit",
+      "Common Consequences",
+      "Detection Methods",
+      "Potential Mitigations",
+      "Observed Examples",
+      "Functional Areas",
+      "Affected Resources",
+      "Taxonomy Mappings",
+      "Related Attack Patterns",
+      "Notes"
+    ],
+    "samples": [
+      "5 | J2EE Misconfiguration: Data Transmission Without Encryption | Information sent over a network can be compromised while in transit\u2026",
+      "358 | Improperly Implemented Security Check for Standard | The product does not implement or incorrectly implements one or mor\u2026",
+      "785 | Use of Path Manipulation Function without Maximum-sized Buffer | The product invokes a function for normalizing paths or file names,\u2026"
+    ],
+    "missing": 6112
+  },
+  "table58": {
+    "initial": "A",
+    "steps": [
+      "33909545213649e1a56bfa45",
+      "9547e9b30711c6d24862869d"
+    ],
+    "count": 55,
+    "headers": [
+      "CWE-ID",
+      "Name"
+    ],
+    "samples": [
+      "5 | J2EE Misconfiguration: Data Transmission Without Encryption | ",
+      "358 | Improperly Implemented Security Check for Standard | ",
+      "785 | Use of Path Manipulation Function without Maximum-sized Buffer | "
+    ],
+    "missing": 0
+  },
+  "table59": {
+    "initial": "A",
+    "steps": [
+      "05649a8f5c8d91cb09ceb489",
+      "ca456fbed87e5841ceecf1ba"
+    ],
+    "count": 58,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description",
+      "Extended Description"
+    ],
+    "samples": [
+      "5 | J2EE Misconfiguration: Data Transmission Without Encryption | Information sent over a network can be compromised while in transit\u2026",
+      "5 | Five | natural number",
+      "785 | Seven hundred eighty-five | natural number"
+    ],
+    "missing": 2026
+  },
+  "table6": {
+    "initial": "A",
+    "steps": [
+      "49bcccfd52a5390b13b43e3b",
+      "1f4f21d43cc51cd94b56cb48"
+    ],
+    "count": 1,
+    "headers": [
+      "CWE-ID",
+      "Functional Areas",
+      "Affected Resources",
+      "Taxonomy Mappings",
+      "Related Attack Patterns"
+    ],
+    "samples": [
+      "200 |  | ",
+      "940 |  | ",
+      "3620 |  | "
+    ],
+    "missing": 17
+  },
+  "table60": {
+    "initial": "A",
+    "steps": [
+      "66e9e2855e952d1187a4cd1a",
+      "500ab2a74314da4fa58ee8fb"
+    ],
+    "count": 3,
+    "headers": [
+      "CWE-ID",
+      "Description",
+      "Alternate Terms",
+      "Modes Of Introduction",
+      "Common Consequences",
+      "Potential Mitigations",
+      "Taxonomy Mappings",
+      "Related Attack Patterns",
+      "Notes"
+    ],
+    "samples": [
+      "? |  | Information sent over a network can be compromised while in transit\u2026",
+      "358 |  | The product does not implement or incorrectly implements one or mor\u2026",
+      "785 |  | The product invokes a function for normalizing paths or file names,\u2026"
+    ],
+    "missing": 1579
+  },
+  "table61": {
+    "initial": "A",
+    "steps": [
+      "5923ae61e54ee277ef0f68f7",
+      "4b05b24e1420b9d56755afb5"
+    ],
+    "count": 17,
+    "headers": [
+      "CWE-ID",
+      "Name"
+    ],
+    "samples": [
+      " | J2EEMisconfiguration:DataTransmissionWithoutEncryption | ",
+      " | UNIX Hard Link | ",
+      "19 | Improper Restriction of Operations within the Bounds of a Memory Buffer | "
+    ],
+    "missing": 98
+  },
+  "table62": {
+    "initial": "A",
+    "steps": [
+      "a49a2dcc62852c36e69daaaa",
+      "8ea64697bf2d196e17bb6d9e"
+    ],
+    "count": 22,
+    "headers": [
+      "CWE-ID",
+      "Name"
+    ],
+    "samples": [
+      "120 | Buffer Copy without Checking Size of Input ('Classic Buffer Overflow') | ",
+      "234 | Failure to Handle Missing Parameter | ",
+      "346 | Origin Validation Error | "
+    ],
+    "missing": 16
+  },
+  "table63": {
+    "initial": "A",
+    "steps": [
+      "3bac4ca132f705aa9d7d3293",
+      "a568f0f624e47c9d9ab39126"
+    ],
+    "count": 20,
+    "headers": [
+      "CWE-ID",
+      "Name"
+    ],
+    "samples": [
+      "347 | Improper Verification of Cryptographic Signature | ",
+      "549 | Missing Password Field Masking | ",
+      "785 | Use of Path Manipulation Function without Maximum-sized Buffer | "
+    ],
+    "missing": 35
+  },
+  "table64": {
+    "initial": "A",
+    "steps": [
+      "439247e01adebb912d9dd005",
+      "3c9f2e279e65f116f56449ce"
+    ],
+    "count": 17,
+    "headers": [
+      "CWE-ID",
+      "Name"
+    ],
+    "samples": [
+      "347 | Improper Verification of Cryptographic Signature | ",
+      "476 | NULL Pointer Dereference | ",
+      "593 | Authentication Bypass: OpenSSL CTX Object Modified after SSL Objects ar\u2026 | "
+    ],
+    "missing": 17
+  },
+  "table65": {
+    "initial": "A",
+    "steps": [
+      "a9c4f94f63ae3462be36790d",
+      "fc1f04aa1ff827c90ec81b33"
+    ],
+    "count": 3,
+    "headers": [
+      "CWE-ID",
+      "Name"
+    ],
+    "samples": [
+      "594 | J2EE Framework: Saving Unserializable Objects to Disk | ",
+      "594 | Five hundred ninety-four | ",
+      "785 | Seven hundred eighty-five | "
+    ],
+    "missing": 7
+  },
+  "table66": {
+    "initial": "A",
+    "steps": [
+      "29e5cb6c0168dc56699f4ac1",
+      "a69cbec881fdb0bff033d2e2"
+    ],
+    "count": 29,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description",
+      "Extended Description"
+    ],
+    "samples": [
+      " | J2EEMisconfiguration:DataTransmissionWithoutEncryption | Information sent over a network can be compromised while in transit\u2026",
+      " | Struts:FormFieldWithoutValidator | The product has a form field that is not validated by a correspondi\u2026",
+      "980 | UseofIncorrectByteOrdering | The product receives input from an upstream component"
+    ],
+    "missing": 184
+  },
+  "table67": {
+    "initial": "A",
+    "steps": [
+      "c47b18c1c6d07102b1981a66",
+      "4dd47828245980ed55813880"
+    ],
+    "count": 18,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description",
+      "Extended Description"
+    ],
+    "samples": [
+      " | ExposureofSensitiveInformationtoanUnauthorizedActor | The product exposes sensitive information to an actor that is not e\u2026",
+      " | Improper Check for Certificate Revocation | The product does not check or incorrectly checks the revocation sta\u2026",
+      "3970 | Declaration of Throws for Generic Exception | Throwing overly broad exceptions promotes complex error handling co\u2026"
+    ],
+    "missing": 186
+  },
+  "table68": {
+    "initial": "A",
+    "steps": [
+      "12357cf614e7b504bbfc677d",
+      "f954d72bdd6a2392496ae039"
+    ],
+    "count": 18,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description",
+      "Extended Description"
+    ],
+    "samples": [
+      "400 | Uncontrolled Resource Consumption | The product does not properly control the allocation and maintenanc\u2026",
+      "400 | Four hundred | year",
+      "593 | Five hundred ninety-three | year"
+    ],
+    "missing": 530
+  },
+  "table69": {
+    "initial": "A",
+    "steps": [
+      "1886cd2f6ba4dbc558253e19",
+      "2d5fb7229351d312a39ff5e5"
+    ],
+    "count": 8,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description",
+      "Extended Description"
+    ],
+    "samples": [
+      " | J2EE Framework: Saving Unserializable Objects to Disk | When the J2EE container attempts to write unserializable objects to\u2026",
+      " | Improper Initialization | The product does not initialize or incorrectly initializes a resour\u2026",
+      "785 | Use of Path Manipulation Function without Maximum-sized Buffer | The product invokes a function for normalizing paths or file names"
+    ],
+    "missing": 121
+  },
+  "table7": {
+    "initial": "A",
+    "steps": [
+      "f3769a91357735c0d8f61e86",
+      "39294fc6eef08ca67afc4e94"
+    ],
+    "count": 7,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description",
+      "Extended Description",
+      "Related Weaknesses",
+      "Weakness Ordinalities",
+      "Applicable Platforms",
+      "Background Details",
+      "Alternate Terms",
+      "Modes Of Introduction",
+      "Exploitation Factors",
+      "Likelihood of Exploit",
+      "Common Consequences",
+      "Detection Methods",
+      "Potential Mitigations",
+      "Observed Examples",
+      "Functional Areas",
+      "Affected Resources",
+      "Taxonomy Mappings",
+      "Related Attack Patterns",
+      "Notes"
+    ],
+    "samples": [
+      "5 | J2EE Misconfiguration: Data Transmission Without Encryption | Information sent over a network can be compromised while in transit\u2026",
+      "487 | Reliance on Package-level Scope | Java packages are not inherently closed; therefore, relying on them\u2026",
+      "1341 | Multiple Releases of Same Resource or Handle | The product attempts to close or release a resource or handle more \u2026"
+    ],
+    "missing": 794
+  },
+  "table70": {
+    "initial": "A",
+    "steps": [
+      "01d839ee59fa3cc19cf5b913",
+      "bf4ddeedd5609d85682dab64"
+    ],
+    "count": 9,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description",
+      "Extended Description",
+      "Related Weaknesses",
+      "Weakness Ordinalities",
+      "Applicable Platforms",
+      "Background Details",
+      "Alternate Terms",
+      "Modes Of Introduction",
+      "Exploitation Factors",
+      "Likelihood of Exploit",
+      "Common Consequences",
+      "Detection Methods",
+      "Potential Mitigations",
+      "Observed Examples",
+      "Functional Areas",
+      "Affected Resources",
+      "Taxonomy Mappings",
+      "Related Attack Patterns",
+      "Notes"
+    ],
+    "samples": [
+      " | J2EE Misconfiguration: Data Transmission Without Encryption | Information sent over a network can be compromised while in transit\u2026",
+      " | Path Trav?ersal: 'dir.@.filen!ame' | The product uses external input to construct a pathname that should\u2026",
+      "49 | PathEquivalence:'filename/'(TrailingSlash) | The product accepts path input in the form of trailing slash ('file\u2026"
+    ],
+    "missing": 438
+  },
+  "table71": {
+    "initial": "A",
+    "steps": [
+      "72b9ef317ced5e88333a193f",
+      "d5910f1be58a62f0e1e9a14f"
+    ],
+    "count": 14,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description",
+      "Extended Description",
+      "Related Weaknesses",
+      "Weakness Ordinalities",
+      "Applicable Platforms",
+      "Background Details",
+      "Alternate Terms",
+      "Modes Of Introduction",
+      "Exploitation Factors",
+      "Likelihood of Exploit",
+      "Common Consequences",
+      "Detection Methods",
+      "Potential Mitigations",
+      "Observed Examples",
+      "Functional Areas",
+      "Affected Resources",
+      "Taxonomy Mappings",
+      "Related Attack Patterns",
+      "Notes"
+    ],
+    "samples": [
+      "50 | Path Equivalence: '//multiple/leading/slash' | The product accepts path input in the form of multiple leading slas\u2026",
+      "75 | Failure to Sanitize Special Elements into a Different Plane (Special El\u2026 | The product does not adequately filter user-controlled input for sp\u2026",
+      "95 | Improper Neutralization of Directives in Dynamically Evaluated Code ('E\u2026 | The product receives input from an upstream component, but it does \u2026"
+    ],
+    "missing": 336
+  },
+  "table72": {
+    "initial": "A",
+    "steps": [
+      "fce020befba98ab3622f1380",
+      "c37f3011e304f4b2c1b91035"
+    ],
+    "count": 17,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description",
+      "Extended Description",
+      "Related Weaknesses",
+      "Weakness Ordinalities",
+      "Applicable Platforms",
+      "Background Details",
+      "Alternate Terms",
+      "Modes Of Introduction",
+      "Exploitation Factors",
+      "Likelihood of Exploit",
+      "Common Consequences",
+      "Detection Methods",
+      "Potential Mitigations",
+      "Observed Examples",
+      "Functional Areas",
+      "Affected Resources",
+      "Taxonomy Mappings",
+      "Related Attack Patterns",
+      "Notes"
+    ],
+    "samples": [
+      " | Improper Neutralization of Directives in Statically Saved Code ('Static\u2026 | The product receives input from an upstream component, but it does \u2026",
+      "118 | Incorrect Access of Indexable Resource ('Range Error') | The product does not restrict or incorrectly restricts operations w\u2026",
+      "142 | Improper Neutralization of Value Delimiters | The product receives input from an upstream component, but it does \u2026"
+    ],
+    "missing": 336
+  },
+  "table73": {
+    "initial": "A",
+    "steps": [
+      "a48f4e1fa4044053d4e33649",
+      "551b78d340e1872fab79c283"
+    ],
+    "count": 6,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description",
+      "Extended Description",
+      "Related Weaknesses",
+      "Weakness Ordinalities",
+      "Applicable Platforms",
+      "Background Details",
+      "Alternate Terms",
+      "Modes Of Introduction",
+      "Exploitation Factors",
+      "Likelihood of Exploit",
+      "Common Consequences",
+      "Detection Methods",
+      "Potential Mitigations",
+      "Observed Examples",
+      "Functional Areas",
+      "Affected Resources",
+      "Taxonomy Mappings",
+      "Related Attack Patterns",
+      "Notes"
+    ],
+    "samples": [
+      "143 | Improper Neutralization of Record Delimiters | The product receives input from an upstream component, but it does \u2026",
+      "143 | One hundred forty-three | natural number",
+      " |  | natural number"
+    ],
+    "missing": 1188
+  },
+  "table74": {
+    "initial": "A",
+    "steps": [
+      "74e0492c2ffafb385bf0f982",
+      "9105ec7c7627a293dea9415f"
+    ],
+    "count": 10,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description",
+      "Extended Description",
+      "Related Weaknesses",
+      "Weakness Ordinalities",
+      "Applicable Platforms",
+      "Background Details",
+      "Alternate Terms",
+      "Modes Of Introduction",
+      "Exploitation Factors",
+      "Likelihood of Exploit",
+      "Common Consequences",
+      "Detection Methods",
+      "Potential Mitigations",
+      "Observed Examples",
+      "Functional Areas",
+      "Affected Resources",
+      "Taxonomy Mappings",
+      "Related Attack Patterns",
+      "Notes"
+    ],
+    "samples": [
+      "184 | Incomplete List of Disallowed Inputs | The product implements a protection mechanism that relies on a list\u2026",
+      "206 | Observable Internal Behavioral Discrepancy | The product performs multiple behaviors that are combined to produc\u2026",
+      "230 | Improper Handling of Missing Values | The product does not handle or incorrectly handles when a parameter\u2026"
+    ],
+    "missing": 368
+  },
+  "table75": {
+    "initial": "A",
+    "steps": [
+      "b6912f075105902273693e35",
+      "a1ccf6b81deea99ee529d097"
+    ],
+    "count": 10,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description",
+      "Extended Description",
+      "Related Weaknesses",
+      "Weakness Ordinalities",
+      "Applicable Platforms",
+      "Background Details",
+      "Alternate Terms",
+      "Modes Of Introduction",
+      "Exploitation Factors",
+      "Likelihood of Exploit",
+      "Common Consequences",
+      "Detection Methods",
+      "Potential Mitigations",
+      "Observed Examples",
+      "Functional Areas",
+      "Affected Resources",
+      "Taxonomy Mappings",
+      "Related Attack Patterns",
+      "Notes"
+    ],
+    "samples": [
+      " | Improper Handling of Extra Values | The product does not handle or incorrectly handles when more values\u2026",
+      " | IncorrectCheckofFunctionReturnValue | The product incorrectly checks a return value from a function, whic\u2026",
+      "270 | Insecure Inherited Permissions | A product defines a set of insecure permissions that are inherited \u2026"
+    ],
+    "missing": 427
+  },
+  "table76": {
+    "initial": "A",
+    "steps": [
+      "4b463f443b8e53b474b93ab2",
+      "ffba0afa4ea0fbadcc09e779"
+    ],
+    "count": 10,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description",
+      "Extended Description",
+      "Related Weaknesses",
+      "Weakness Ordinalities",
+      "Applicable Platforms",
+      "Background Details",
+      "Alternate Terms",
+      "Modes Of Introduction",
+      "Exploitation Factors",
+      "Likelihood of Exploit",
+      "Common Consequences",
+      "Detection Methods",
+      "Potential Mitigations",
+      "Observed Examples",
+      "Functional Areas",
+      "Affected Resources",
+      "Taxonomy Mappings",
+      "Related Attack Patterns",
+      "Notes"
+    ],
+    "samples": [
+      "278 | Insecure Preserved Inherited Permissions | A product inherits a set of insecure permissions for an object, e.g\u2026",
+      "300 | Channel Accessible by Non-Endpoint | The product does not adequately verify the identity of actors at bo\u2026",
+      "321 | Use of Hard-coded Cryptographic Key | The use of a hard-coded cryptographic key significantly increases t\u2026"
+    ],
+    "missing": 361
+  },
+  "table77": {
+    "initial": "A",
+    "steps": [
+      "cc2d4b1b5d38a0376ca517e2",
+      "bcf1401a60af89800604e161"
+    ],
+    "count": 8,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description",
+      "Extended Description",
+      "Related Weaknesses",
+      "Weakness Ordinalities",
+      "Applicable Platforms",
+      "Background Details",
+      "Alternate Terms",
+      "Modes Of Introduction",
+      "Exploitation Factors",
+      "Likelihood of Exploit",
+      "Common Consequences",
+      "Detection Methods",
+      "Potential Mitigations",
+      "Observed Examples",
+      "Functional Areas",
+      "Affected Resources",
+      "Taxonomy Mappings",
+      "Related Attack Patterns",
+      "Notes"
+    ],
+    "samples": [
+      "322 | Key Exchange without Entity Authentication | The product performs a key exchange with an actor without verifying\u2026",
+      "341 | Predictable from Observable State | A number or object is predictable based on observations that the at\u2026",
+      "363 | Race Condition Enabling Link Following | The product checks the status of a file or directory before accessi\u2026"
+    ],
+    "missing": 375
+  },
+  "table78": {
+    "initial": "A",
+    "steps": [
+      "6df432b28ee2e811e78a603a",
+      "e6dcfc63b89ae27d795e3ee8"
+    ],
+    "count": 11,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description",
+      "Extended Description",
+      "Related Weaknesses",
+      "Weakness Ordinalities",
+      "Applicable Platforms",
+      "Background Details",
+      "Alternate Terms",
+      "Modes Of Introduction",
+      "Exploitation Factors",
+      "Likelihood of Exploit",
+      "Common Consequences",
+      "Detection Methods",
+      "Potential Mitigations",
+      "Observed Examples",
+      "Functional Areas",
+      "Affected Resources",
+      "Taxonomy Mappings",
+      "Related Attack Patterns",
+      "Notes"
+    ],
+    "samples": [
+      "364 | Signal Handler Race Condition | The product uses a signal handler that introduces a race condition.",
+      "364 | Three hundred sixty-four | year",
+      " |  | year"
+    ],
+    "missing": 1197
+  },
+  "table79": {
+    "initial": "A",
+    "steps": [
+      "0b81e90f527da60b88043ccc",
+      "44beaaf8f4972ec30aef17ee"
+    ],
+    "count": 9,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description",
+      "Extended Description",
+      "Related Weaknesses",
+      "Weakness Ordinalities",
+      "Applicable Platforms",
+      "Background Details",
+      "Alternate Terms",
+      "Modes Of Introduction",
+      "Exploitation Factors",
+      "Likelihood of Exploit",
+      "Common Consequences",
+      "Detection Methods",
+      "Potential Mitigations",
+      "Observed Examples",
+      "Functional Areas",
+      "Affected Resources",
+      "Taxonomy Mappings",
+      "Related Attack Patterns",
+      "Notes"
+    ],
+    "samples": [
+      " | Use After Free | Referencing memory after it has been freed can cause a program to c\u2026",
+      " | Inconsistent Interpretation of HTTP Requests ('HTTP Request/Response Sm\u2026 | The product acts as an intermediary HTTP agent (such as a proxy or \u2026",
+      "4680 | Incorrect Pointer Scaling | In C and C++, one may often accidentally refer to the wrong memory \u2026"
+    ],
+    "missing": 425
+  },
+  "table8": {
+    "initial": "A",
+    "steps": [
+      "6a6e9bace412648abde5311d",
+      "5e4d04511d727c98ee815c05",
+      "bf5c01d8a3886d2c1ebd0eb8"
+    ],
+    "count": 3,
+    "headers": [
+      "CWE-ID",
+      "Name"
+    ],
+    "samples": [
+      " | J2EEMisconfiguration:DataTransmissionWithoutEncryption | ",
+      " | Public cloneable() Method Without Final ('Object Hijack') | ",
+      " |  | "
+    ],
+    "missing": 75
+  },
+  "table80": {
+    "initial": "A",
+    "steps": [
+      "3cca5aa83660a1b715f4b8b7",
+      "c57412ce1dc243bdf616e3f1"
+    ],
+    "count": 10,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description",
+      "Extended Description",
+      "Related Weaknesses",
+      "Weakness Ordinalities",
+      "Applicable Platforms",
+      "Background Details",
+      "Alternate Terms",
+      "Modes Of Introduction",
+      "Exploitation Factors",
+      "Likelihood of Exploit",
+      "Common Consequences",
+      "Detection Methods",
+      "Potential Mitigations",
+      "Observed Examples",
+      "Functional Areas",
+      "Affected Resources",
+      "Taxonomy Mappings",
+      "Related Attack Patterns",
+      "Notes"
+    ],
+    "samples": [
+      " | Use of Pointer Subtraction to Determine Size | The product subtracts one pointer from another in order to determin\u2026",
+      " | A|t?ve Debug Code | The product is deployed to unauthorized actors with debugging code \u2026",
+      "5120 | Spyware | The product collects personally identifiable information about a hu\u2026"
+    ],
+    "missing": 432
+  },
+  "table81": {
+    "initial": "A",
+    "steps": [
+      "a6059a26e297e4d016198127",
+      "cbf1804d7bdf8dd97b1ab16b"
+    ],
+    "count": 8,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description",
+      "Extended Description",
+      "Related Weaknesses",
+      "Weakness Ordinalities",
+      "Applicable Platforms",
+      "Background Details",
+      "Alternate Terms",
+      "Modes Of Introduction",
+      "Exploitation Factors",
+      "Likelihood of Exploit",
+      "Common Consequences",
+      "Detection Methods",
+      "Potential Mitigations",
+      "Observed Examples",
+      "Functional Areas",
+      "Affected Resources",
+      "Taxonomy Mappings",
+      "Related Attack Patterns",
+      "Notes"
+    ],
+    "samples": [
+      " | Covert Channel | A covert channel is a path that can be used to transfer information\u2026",
+      " | Use of Persistent Cookies Containing Sensitive Information | The web application uses persistent cookies, but the cookies contai\u2026",
+      "520 | Return of Stack Variable Address | A function returns the address of a stack variable, which will caus\u2026"
+    ],
+    "missing": 502
+  },
+  "table82": {
+    "initial": "A",
+    "steps": [
+      "8be97014f326658455efae8b",
+      "81bedc71ecdb27b75c9cf8a7"
+    ],
+    "count": 6,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description",
+      "Extended Description",
+      "Related Weaknesses",
+      "Weakness Ordinalities",
+      "Applicable Platforms",
+      "Background Details",
+      "Alternate Terms",
+      "Modes Of Introduction",
+      "Exploitation Factors",
+      "Likelihood of Exploit",
+      "Common Consequences",
+      "Detection Methods",
+      "Potential Mitigations",
+      "Observed Examples",
+      "Functional Areas",
+      "Affected Resources",
+      "Taxonomy Mappings",
+      "Related Attack Patterns",
+      "Notes"
+    ],
+    "samples": [
+      "563 | Assignment to Variable without Use | The variable's value is assigned but never used, making it a dead s\u2026",
+      "563 | Five hundred sixty-three | year",
+      "605 | Six hundred five | year"
+    ],
+    "missing": 1205
+  },
+  "table83": {
+    "initial": "A",
+    "steps": [
+      "3e54399e2321404f285cb645",
+      "a3f40481dc0129ea2da762f7"
+    ],
+    "count": 9,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description",
+      "Extended Description",
+      "Related Weaknesses",
+      "Weakness Ordinalities",
+      "Applicable Platforms",
+      "Background Details",
+      "Alternate Terms",
+      "Modes Of Introduction",
+      "Exploitation Factors",
+      "Likelihood of Exploit",
+      "Common Consequences",
+      "Detection Methods",
+      "Potential Mitigations",
+      "Observed Examples",
+      "Functional Areas",
+      "Affected Resources",
+      "Taxonomy Mappings",
+      "Related Attack Patterns",
+      "Notes"
+    ],
+    "samples": [
+      "66 | Unchecked Input for Loop Condition | The product does not properly check inputs that are used for loop c\u2026",
+      "606 | Six hundred six | natural number",
+      "651 | Six fifty-one hundred | natural number"
+    ],
+    "missing": 1178
+  },
+  "table84": {
+    "initial": "A",
+    "steps": [
+      "a5194310bc65ae49060027fe",
+      "0567595abd8e4ad135abfcbf"
+    ],
+    "count": 6,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description",
+      "Extended Description",
+      "Related Weaknesses",
+      "Weakness Ordinalities",
+      "Applicable Platforms",
+      "Background Details",
+      "Alternate Terms",
+      "Modes Of Introduction",
+      "Exploitation Factors",
+      "Likelihood of Exploit",
+      "Common Consequences",
+      "Detection Methods",
+      "Potential Mitigations",
+      "Observed Examples",
+      "Functional Areas",
+      "Affected Resources",
+      "Taxonomy Mappings",
+      "Related Attack Patterns",
+      "Notes"
+    ],
+    "samples": [
+      "652 | Improper Neutralization of Data within XQuery Expressions ('XQuery Inje\u2026 | The product uses external input to dynamically construct an XQuery \u2026",
+      "705 | main-belt asteroid | 2,461,313.2993498550.00001446 Julian day",
+      "704 | Incorrect Type Conversion or Cast | "
+    ],
+    "missing": 1185
+  },
+  "table9": {
+    "initial": "A",
+    "steps": [
+      "4d38417ba092320485849ba6",
+      "b4f38717c6b99d931e755706"
+    ],
+    "count": 5,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status"
+    ],
+    "samples": [
+      "5 | J2EE Misconfiguration: Data Transmission Without Encryption | ",
+      "491 | Public cloneable() Method Without Final ('Object Hijack') | ",
+      " |  | "
+    ],
+    "missing": 10
+  }
+}

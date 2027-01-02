@@ -1,0 +1,1039 @@
+table,row,column,entity_id,entity_name
+table1.csv,0,0,Q2682392,Common Weakness Enumeration
+table1.csv,0,1,Q82799,name
+table1.csv,1,1,Q359176,validation
+table1.csv,2,1,Q442856,directory traversal attack
+table1.csv,5,1,Q115045640,Cross-site Scripting Detection with Two-channel Feature Fusion Embedded in Self-Attention Mechanism
+table1.csv,6,1,Q506059,SQL injection
+table1.csv,7,1,Q2920753,code injection
+table1.csv,8,1,Q15633715,Buffer
+table1.csv,10,1,Q33999,actor
+table1.csv,12,1,Q30271083,Collaborative Spine Research Foundation
+table1.csv,13,1,Q616554,race condition
+table1.csv,0,2,Q673661,abstraction
+table1.csv,0,3,Q170174,Papal States
+table1.csv,0,4,Q11916953,archival description
+table11.csv,0,0,Q2682392,Common Weakness Enumeration
+table11.csv,0,1,Q82799,name
+table11.csv,0,2,Q673661,abstraction
+table11.csv,0,3,Q170174,Papal States
+table11.csv,0,4,Q11916953,archival description
+table12.csv,0,0,Q2682392,Common Weakness Enumeration
+table12.csv,0,1,Q82799,name
+table12.csv,6,1,Q616554,race condition
+table12.csv,0,2,Q673661,abstraction
+table12.csv,0,3,Q170174,Papal States
+table12.csv,0,4,Q11916953,archival description
+table13.csv,0,0,Q2682392,Common Weakness Enumeration
+table13.csv,0,1,Q82799,name
+table13.csv,0,2,Q673661,abstraction
+table13.csv,0,3,Q170174,Papal States
+table13.csv,0,4,Q11916953,archival description
+table14.csv,0,0,Q2682392,Common Weakness Enumeration
+table14.csv,0,1,Q82799,name
+table14.csv,0,2,Q673661,abstraction
+table14.csv,0,3,Q170174,Papal States
+table14.csv,0,4,Q11916953,archival description
+table15.csv,0,0,Q2682392,Common Weakness Enumeration
+table15.csv,0,1,Q82799,name
+table15.csv,6,1,Q2132258,Locking
+table15.csv,0,2,Q673661,abstraction
+table15.csv,0,3,Q170174,Papal States
+table15.csv,0,4,Q11916953,archival description
+table16.csv,0,0,Q2682392,Common Weakness Enumeration
+table16.csv,0,1,Q82799,name
+table16.csv,2,1,Q442856,directory traversal attack
+table16.csv,4,1,Q952933,prolative case
+table16.csv,5,1,Q220433,logical equivalence
+table16.csv,8,1,Q5004679,path
+table16.csv,11,1,Q115045640,Cross-site Scripting Detection with Two-channel Feature Fusion Embedded in Self-Attention Mechanism
+table16.csv,13,1,Q506059,SQL injection
+table16.csv,14,1,Q28456473,LDAP injection
+table16.csv,15,1,NIL,
+table16.csv,16,1,Q107342898,CRLF injection
+table16.csv,17,1,Q2920753,code injection
+table16.csv,22,1,NIL,
+table16.csv,24,1,Q1002151,buffer underrun
+table16.csv,26,1,Q15808581,Error
+table16.csv,27,1,Q127419422,inconsistency
+table16.csv,43,1,Q10609591,Wraparound
+table16.csv,45,1,Q29485,error
+table16.csv,49,1,Q108685493,Discrepancy
+table16.csv,93,1,Q11081100,spoofing attack
+table16.csv,137,1,Q16282884,Zero
+table16.csv,165,1,Q11344,chemical element
+table16.csv,207,1,Q1490750,Horse
+table16.csv,210,1,Q1666492,trapdoor
+table16.csv,212,1,Q3618796,antispyware
+table16.csv,224,1,Q37141227,Code
+table16.csv,239,1,Q2132258,Locking
+table16.csv,240,1,Q121769,reference
+table16.csv,253,1,Q161157,password
+table16.csv,281,1,Q3570419,billion laughs attack
+table16.csv,286,1,Q36180,writer
+table16.csv,299,1,Q5261748,dereference operator
+table16.csv,305,1,Q126042383,Deadlock
+table16.csv,322,1,Q56064107,server-side request forgery
+table16.csv,330,1,Q2746770,Frames
+table16.csv,510,1,Q5156624,Complexity
+table16.csv,517,1,Q3966286,execution
+table16.csv,0,2,Q673661,abstraction
+table16.csv,0,3,Q170174,Papal States
+table16.csv,0,4,Q11916953,archival description
+table18.csv,0,0,Q2682392,Common Weakness Enumeration
+table18.csv,0,1,Q82799,name
+table18.csv,2,1,Q442856,directory traversal attack
+table18.csv,4,1,Q952933,prolative case
+table18.csv,5,1,Q220433,logical equivalence
+table18.csv,8,1,Q5004679,path
+table18.csv,11,1,Q115045640,Cross-site Scripting Detection with Two-channel Feature Fusion Embedded in Self-Attention Mechanism
+table18.csv,13,1,Q506059,SQL injection
+table18.csv,14,1,Q28456473,LDAP injection
+table18.csv,15,1,NIL,
+table18.csv,16,1,Q107342898,CRLF injection
+table18.csv,17,1,Q2920753,code injection
+table18.csv,22,1,NIL,
+table18.csv,24,1,Q1002151,buffer underrun
+table18.csv,26,1,Q15808581,Error
+table18.csv,27,1,Q127419422,inconsistency
+table18.csv,43,1,Q8037591,wraparound
+table18.csv,45,1,Q15808581,Error
+table18.csv,49,1,Q108685493,Discrepancy
+table18.csv,93,1,Q11081100,spoofing attack
+table18.csv,137,1,Q16282884,Zero
+table18.csv,165,1,Q11344,chemical element
+table18.csv,207,1,Q1490750,Horse
+table18.csv,210,1,Q1666492,trapdoor
+table18.csv,212,1,Q3618796,antispyware
+table18.csv,224,1,Q37141227,Code
+table18.csv,239,1,Q2132258,Locking
+table18.csv,240,1,Q121769,reference
+table18.csv,253,1,Q161157,password
+table18.csv,281,1,Q3570419,billion laughs attack
+table18.csv,286,1,Q36180,writer
+table18.csv,299,1,Q5261748,dereference operator
+table18.csv,305,1,Q126042383,Deadlock
+table18.csv,322,1,Q56064107,server-side request forgery
+table18.csv,330,1,Q2746770,Frames
+table18.csv,510,1,Q5156624,Complexity
+table18.csv,517,1,Q3966286,execution
+table19.csv,0,0,Q2682392,Common Weakness Enumeration
+table19.csv,0,1,Q82799,name
+table19.csv,2,1,Q442856,directory traversal attack
+table19.csv,4,1,Q952933,prolative case
+table19.csv,5,1,Q220433,logical equivalence
+table19.csv,8,1,Q5004679,path
+table19.csv,11,1,Q115045640,Cross-site Scripting Detection with Two-channel Feature Fusion Embedded in Self-Attention Mechanism
+table19.csv,13,1,Q506059,SQL injection
+table19.csv,14,1,Q28456473,LDAP injection
+table19.csv,15,1,NIL,
+table19.csv,16,1,Q107342898,CRLF injection
+table19.csv,17,1,Q2920753,code injection
+table19.csv,22,1,NIL,
+table19.csv,24,1,Q1002151,buffer underrun
+table19.csv,26,1,Q15808581,Error
+table19.csv,27,1,Q127419422,inconsistency
+table19.csv,43,1,Q10609591,Wraparound
+table19.csv,45,1,Q29485,error
+table19.csv,49,1,Q108685493,Discrepancy
+table19.csv,93,1,Q11081100,spoofing attack
+table19.csv,137,1,Q16282884,Zero
+table19.csv,165,1,Q11344,chemical element
+table19.csv,207,1,Q1490750,Horse
+table19.csv,210,1,Q1666492,trapdoor
+table19.csv,212,1,Q3618796,antispyware
+table19.csv,224,1,Q37141227,Code
+table19.csv,239,1,Q2132258,Locking
+table19.csv,240,1,Q121769,reference
+table19.csv,253,1,Q161157,password
+table19.csv,281,1,Q3570419,billion laughs attack
+table19.csv,286,1,Q36180,writer
+table19.csv,299,1,Q5261748,dereference operator
+table19.csv,305,1,Q126042383,Deadlock
+table19.csv,322,1,Q56064107,server-side request forgery
+table19.csv,330,1,Q2746770,Frames
+table19.csv,510,1,Q5156624,Complexity
+table19.csv,517,1,Q3966286,execution
+table19.csv,0,2,Q673661,abstraction
+table19.csv,0,3,Q170174,Papal States
+table19.csv,0,4,Q11916953,archival description
+table2.csv,0,0,Q2682392,Common Weakness Enumeration
+table2.csv,0,1,Q82799,name
+table2.csv,2,1,Q442856,directory traversal attack
+table2.csv,5,1,Q115045640,Cross-site Scripting Detection with Two-channel Feature Fusion Embedded in Self-Attention Mechanism
+table2.csv,6,1,Q506059,SQL injection
+table2.csv,7,1,Q2920753,code injection
+table2.csv,8,1,Q15633715,Buffer
+table2.csv,10,1,Q33999,actor
+table2.csv,12,1,Q30271083,Collaborative Spine Research Foundation
+table2.csv,13,1,Q616554,race condition
+table2.csv,0,2,Q673661,abstraction
+table2.csv,0,3,Q170174,Papal States
+table2.csv,0,4,Q11916953,archival description
+table20.csv,0,0,Q2682392,Common Weakness Enumeration
+table20.csv,0,1,Q11916953,archival description
+table21.csv,0,0,Q2682392,Common Weakness Enumeration
+table21.csv,0,1,Q82799,name
+table21.csv,12,1,Q3570419,billion laughs attack
+table21.csv,17,1,Q36180,writer
+table21.csv,30,1,Q5261748,dereference operator
+table21.csv,36,1,Q126042383,Deadlock
+table21.csv,0,2,Q673661,abstraction
+table21.csv,0,3,Q170174,Papal States
+table21.csv,0,4,Q11916953,archival description
+table22.csv,0,0,Q2682392,Common Weakness Enumeration
+table22.csv,0,1,Q82799,name
+table22.csv,3,1,Q56064107,server-side request forgery
+table22.csv,11,1,Q2746770,Frames
+table22.csv,0,2,Q673661,abstraction
+table22.csv,0,3,Q170174,Papal States
+table22.csv,0,4,Q11916953,archival description
+table23.csv,0,0,Q2682392,Common Weakness Enumeration
+table23.csv,0,1,Q82799,name
+table23.csv,0,2,Q673661,abstraction
+table23.csv,0,3,Q170174,Papal States
+table23.csv,0,4,Q11916953,archival description
+table27.csv,0,0,Q2682392,Common Weakness Enumeration
+table27.csv,0,1,Q82799,name
+table27.csv,2,1,Q442856,directory traversal attack
+table27.csv,4,1,Q952933,prolative case
+table27.csv,5,1,Q220433,logical equivalence
+table27.csv,8,1,Q5004679,path
+table27.csv,11,1,Q115045640,Cross-site Scripting Detection with Two-channel Feature Fusion Embedded in Self-Attention Mechanism
+table27.csv,13,1,Q506059,SQL injection
+table27.csv,14,1,Q28456473,LDAP injection
+table27.csv,15,1,NIL,
+table27.csv,16,1,Q107342898,CRLF injection
+table27.csv,17,1,Q2920753,code injection
+table27.csv,22,1,NIL,
+table27.csv,24,1,Q1002151,buffer underrun
+table27.csv,26,1,Q15808581,Error
+table27.csv,27,1,Q127419422,inconsistency
+table27.csv,43,1,Q10609591,Wraparound
+table27.csv,45,1,Q29485,error
+table27.csv,49,1,NIL,
+table27.csv,93,1,Q11081100,spoofing attack
+table27.csv,94,1,Q1756025,replay attack
+table27.csv,0,2,Q673661,abstraction
+table27.csv,0,3,Q170174,Papal States
+table27.csv,0,4,Q11916953,archival description
+table27.csv,0,21,Q4818019,Attack patterns
+table28.csv,0,0,Q2682392,Common Weakness Enumeration
+table28.csv,0,1,Q82799,name
+table28.csv,12,1,Q3570419,billion laughs attack
+table28.csv,17,1,Q36180,writer
+table28.csv,30,1,Q5261748,dereference operator
+table28.csv,35,1,Q122365895,Locked
+table28.csv,53,1,Q56064107,server-side request forgery
+table28.csv,61,1,Q2746770,Frames
+table28.csv,241,1,Q5156624,Complexity
+table28.csv,248,1,Q3966286,execution
+table28.csv,0,2,Q673661,abstraction
+table28.csv,0,3,Q170174,Papal States
+table28.csv,0,4,Q11916953,archival description
+table28.csv,0,21,Q4818019,Attack patterns
+table29.csv,0,0,Q2682392,Common Weakness Enumeration
+table29.csv,0,1,Q82799,name
+table29.csv,7,1,Q16282884,Zero
+table29.csv,35,1,NIL,
+table29.csv,77,1,NIL,
+table29.csv,80,1,Q1666492,trapdoor
+table29.csv,82,1,Q3618796,antispyware
+table29.csv,94,1,NIL,
+table29.csv,109,1,Q2132258,Locking
+table29.csv,110,1,Q121769,reference
+table29.csv,123,1,Q161157,password
+table29.csv,0,2,Q673661,abstraction
+table29.csv,0,3,Q170174,Papal States
+table29.csv,0,4,Q11916953,archival description
+table29.csv,0,21,Q4818019,Attack patterns
+table30.csv,0,0,Q2682392,Common Weakness Enumeration
+table30.csv,0,1,Q82799,name
+table30.csv,0,2,Q673661,abstraction
+table30.csv,0,3,Q170174,Papal States
+table30.csv,0,4,Q11916953,archival description
+table30.csv,0,21,Q4818019,Attack patterns
+table31.csv,0,0,Q2682392,Common Weakness Enumeration
+table31.csv,0,1,Q82799,name
+table31.csv,2,1,Q442856,directory traversal attack
+table31.csv,4,1,Q952933,prolative case
+table31.csv,5,1,Q220433,logical equivalence
+table31.csv,8,1,Q5004679,path
+table31.csv,11,1,Q115045640,Cross-site Scripting Detection with Two-channel Feature Fusion Embedded in Self-Attention Mechanism
+table31.csv,13,1,Q506059,SQL injection
+table31.csv,14,1,Q28456473,LDAP injection
+table31.csv,15,1,NIL,
+table31.csv,16,1,Q107342898,CRLF injection
+table31.csv,17,1,Q2920753,code injection
+table31.csv,22,1,NIL,
+table31.csv,24,1,NIL,
+table31.csv,0,2,Q673661,abstraction
+table31.csv,0,3,Q170174,Papal States
+table31.csv,0,4,Q11916953,archival description
+table31.csv,0,21,Q4818019,Attack patterns
+table32.csv,0,0,Q2682392,Common Weakness Enumeration
+table32.csv,0,1,Q82799,name
+table32.csv,3,1,Q127419422,inconsistency
+table32.csv,4,1,Q16861180,Size
+table32.csv,19,1,Q10609591,Wraparound
+table32.csv,21,1,Q29485,error
+table32.csv,0,2,Q673661,abstraction
+table32.csv,0,3,Q170174,Papal States
+table32.csv,0,4,Q11916953,archival description
+table32.csv,0,21,Q4818019,Attack patterns
+table33.csv,0,0,Q2682392,Common Weakness Enumeration
+table33.csv,0,1,Q82799,name
+table33.csv,1,1,Q108685493,Discrepancy
+table33.csv,0,2,Q673661,abstraction
+table33.csv,0,3,Q170174,Papal States
+table33.csv,0,4,Q11916953,archival description
+table33.csv,0,21,Q4818019,Attack patterns
+table34.csv,0,0,Q2682392,Common Weakness Enumeration
+table34.csv,0,1,Q82799,name
+table34.csv,21,1,Q11081100,spoofing attack
+table34.csv,22,1,Q1756025,replay attack
+table34.csv,0,2,Q673661,abstraction
+table34.csv,0,3,Q170174,Papal States
+table34.csv,0,4,Q11916953,archival description
+table34.csv,0,21,Q4818019,Attack patterns
+table35.csv,0,0,Q2682392,Common Weakness Enumeration
+table35.csv,0,1,Q82799,name
+table35.csv,0,2,Q673661,abstraction
+table35.csv,0,3,Q170174,Papal States
+table35.csv,0,4,Q11916953,archival description
+table35.csv,0,21,Q4818019,Attack patterns
+table36.csv,0,0,Q2682392,Common Weakness Enumeration
+table36.csv,0,1,Q82799,name
+table36.csv,6,1,Q161157,password
+table36.csv,0,2,Q673661,abstraction
+table36.csv,0,3,Q170174,Papal States
+table36.csv,0,4,Q11916953,archival description
+table36.csv,0,21,Q4818019,Attack patterns
+table38.csv,0,0,Q2682392,Common Weakness Enumeration
+table38.csv,0,1,Q82799,name
+table38.csv,38,1,Q1490750,Horse
+table38.csv,0,2,Q673661,abstraction
+table38.csv,0,3,Q170174,Papal States
+table38.csv,0,4,Q11916953,archival description
+table38.csv,0,21,Q4818019,Attack patterns
+table39.csv,0,0,Q2682392,Common Weakness Enumeration
+table39.csv,0,1,Q82799,name
+table39.csv,7,1,Q16282884,Zero
+table39.csv,35,1,Q11344,chemical element
+table39.csv,0,2,Q673661,abstraction
+table39.csv,0,3,Q170174,Papal States
+table39.csv,0,4,Q11916953,archival description
+table39.csv,0,21,Q4818019,Attack patterns
+table4.csv,0,0,Q2682392,Common Weakness Enumeration
+table4.csv,0,1,Q82799,name
+table4.csv,1,1,Q106425867,validation
+table4.csv,2,1,Q442856,directory traversal attack
+table4.csv,5,1,Q115045640,Cross-site Scripting Detection with Two-channel Feature Fusion Embedded in Self-Attention Mechanism
+table4.csv,6,1,Q506059,SQL injection
+table4.csv,7,1,Q2920753,code injection
+table4.csv,8,1,NIL,
+table4.csv,10,1,Q33999,actor
+table4.csv,12,1,Q30271083,Collaborative Spine Research Foundation
+table4.csv,13,1,Q616554,race condition
+table40.csv,0,0,Q2682392,Common Weakness Enumeration
+table40.csv,0,1,Q82799,name
+table40.csv,3,1,Q952933,prolative case
+table40.csv,4,1,Q220433,logical equivalence
+table40.csv,7,1,Q5004679,path
+table40.csv,10,1,Q115045640,Cross-site Scripting Detection with Two-channel Feature Fusion Embedded in Self-Attention Mechanism
+table40.csv,12,1,Q506059,SQL injection
+table40.csv,13,1,Q28456473,LDAP injection
+table40.csv,14,1,NIL,
+table40.csv,15,1,NIL,
+table40.csv,16,1,Q2920753,code injection
+table40.csv,21,1,NIL,
+table40.csv,23,1,Q1002151,buffer underrun
+table40.csv,25,1,NIL,
+table40.csv,27,1,NIL,
+table40.csv,43,1,Q10609591,Wraparound
+table40.csv,46,1,Q29485,error
+table40.csv,66,1,Q11348,function
+table40.csv,68,1,Q11198534,Exception
+table40.csv,70,1,Q194112,value
+table40.csv,93,1,NIL,
+table40.csv,94,1,Q1756025,replay attack
+table40.csv,136,1,Q16282884,Zero
+table40.csv,164,1,Q11344,chemical element
+table40.csv,220,1,Q37141227,Code
+table40.csv,241,1,Q2132258,Locking
+table40.csv,242,1,NIL,
+table40.csv,255,1,NIL,
+table40.csv,280,1,Q3570419,billion laughs attack
+table40.csv,285,1,Q36180,writer
+table40.csv,297,1,Q5261748,dereference operator
+table40.csv,303,1,Q126042383,Deadlock
+table40.csv,327,1,Q2746770,Frames
+table40.csv,0,2,Q673661,abstraction
+table40.csv,0,3,Q170174,Papal States
+table40.csv,0,4,Q11916953,archival description
+table40.csv,0,21,Q4818019,Attack patterns
+table41.csv,0,0,Q2682392,Common Weakness Enumeration
+table41.csv,0,1,Q82799,name
+table41.csv,3,1,Q952933,prolative case
+table41.csv,4,1,Q220433,logical equivalence
+table41.csv,7,1,Q5004679,path
+table41.csv,10,1,Q115045640,Cross-site Scripting Detection with Two-channel Feature Fusion Embedded in Self-Attention Mechanism
+table41.csv,12,1,Q506059,SQL injection
+table41.csv,13,1,Q28456473,LDAP injection
+table41.csv,14,1,NIL,
+table41.csv,15,1,Q107342898,CRLF injection
+table41.csv,16,1,Q2920753,code injection
+table41.csv,21,1,NIL,
+table41.csv,23,1,Q1002151,buffer underrun
+table41.csv,25,1,Q15808581,Error
+table41.csv,27,1,Q127419422,inconsistency
+table41.csv,0,2,Q673661,abstraction
+table41.csv,0,3,Q170174,Papal States
+table41.csv,0,4,Q11916953,archival description
+table41.csv,0,21,Q4818019,Attack patterns
+table42.csv,0,0,Q2682392,Common Weakness Enumeration
+table42.csv,0,1,Q82799,name
+table42.csv,9,1,Q10609591,Wraparound
+table42.csv,12,1,Q29485,error
+table42.csv,32,1,Q11348,function
+table42.csv,34,1,Q11198534,Exception
+table42.csv,0,2,Q673661,abstraction
+table42.csv,0,3,Q170174,Papal States
+table42.csv,0,4,Q11916953,archival description
+table42.csv,0,21,Q4818019,Attack patterns
+table43.csv,0,0,Q2682392,Common Weakness Enumeration
+table43.csv,0,1,Q82799,name
+table43.csv,2,1,Q194112,value
+table43.csv,25,1,Q11081100,spoofing attack
+table43.csv,26,1,Q1756025,replay attack
+table43.csv,0,2,Q673661,abstraction
+table43.csv,0,3,Q170174,Papal States
+table43.csv,0,4,Q11916953,archival description
+table43.csv,0,21,Q4818019,Attack patterns
+table44.csv,0,0,Q2682392,Common Weakness Enumeration
+table44.csv,0,1,Q82799,name
+table44.csv,34,1,Q16282884,Zero
+table44.csv,0,2,Q673661,abstraction
+table44.csv,0,3,Q170174,Papal States
+table44.csv,0,4,Q11916953,archival description
+table44.csv,0,21,Q4818019,Attack patterns
+table45.csv,0,0,Q2682392,Common Weakness Enumeration
+table45.csv,0,1,Q82799,name
+table45.csv,28,1,Q11344,chemical element
+table45.csv,0,2,Q673661,abstraction
+table45.csv,0,3,Q170174,Papal States
+table45.csv,0,4,Q11916953,archival description
+table45.csv,0,21,Q4818019,Attack patterns
+table46.csv,0,0,Q2682392,Common Weakness Enumeration
+table46.csv,0,1,Q82799,name
+table46.csv,0,2,Q673661,abstraction
+table46.csv,0,3,Q170174,Papal States
+table46.csv,0,4,Q11916953,archival description
+table46.csv,0,21,Q4818019,Attack patterns
+table47.csv,0,0,Q2682392,Common Weakness Enumeration
+table47.csv,0,1,Q82799,name
+table47.csv,16,1,Q37141227,Code
+table47.csv,0,2,Q673661,abstraction
+table47.csv,0,3,Q170174,Papal States
+table47.csv,0,4,Q11916953,archival description
+table47.csv,0,21,Q4818019,Attack patterns
+table48.csv,0,0,Q2682392,Common Weakness Enumeration
+table48.csv,0,1,Q82799,name
+table48.csv,3,1,Q2132258,Locking
+table48.csv,4,1,Q121769,reference
+table48.csv,17,1,NIL,
+table48.csv,0,2,Q673661,abstraction
+table48.csv,0,3,Q170174,Papal States
+table48.csv,0,4,Q11916953,archival description
+table48.csv,0,21,Q4818019,Attack patterns
+table49.csv,0,0,Q2682392,Common Weakness Enumeration
+table49.csv,0,1,Q82799,name
+table49.csv,8,1,Q3570419,billion laughs attack
+table49.csv,13,1,Q36180,writer
+table49.csv,25,1,Q5261748,dereference operator
+table49.csv,31,1,Q126042383,Deadlock
+table49.csv,0,2,Q673661,abstraction
+table49.csv,0,3,Q170174,Papal States
+table49.csv,0,4,Q11916953,archival description
+table49.csv,0,21,Q4818019,Attack patterns
+table50.csv,0,0,Q2682392,Common Weakness Enumeration
+table50.csv,0,1,Q82799,name
+table50.csv,21,1,Q2746770,Frames
+table50.csv,0,2,Q673661,abstraction
+table50.csv,0,3,Q170174,Papal States
+table50.csv,0,4,Q11916953,archival description
+table50.csv,0,21,Q4818019,Attack patterns
+table51.csv,0,0,Q2682392,Common Weakness Enumeration
+table51.csv,0,1,Q82799,name
+table51.csv,0,2,Q673661,abstraction
+table51.csv,0,3,Q170174,Papal States
+table51.csv,0,4,Q11916953,archival description
+table51.csv,0,21,Q4818019,Attack patterns
+table52.csv,0,0,Q2682392,Common Weakness Enumeration
+table52.csv,0,1,Q82799,name
+table52.csv,0,2,Q673661,abstraction
+table52.csv,0,3,Q170174,Papal States
+table52.csv,0,4,Q11916953,archival description
+table52.csv,0,21,Q4818019,Attack patterns
+table53.csv,0,0,Q2682392,Common Weakness Enumeration
+table53.csv,0,1,Q82799,name
+table53.csv,0,2,Q673661,abstraction
+table53.csv,0,3,Q170174,Papal States
+table53.csv,0,4,Q11916953,archival description
+table53.csv,0,21,Q4818019,Attack patterns
+table54.csv,0,0,Q2682392,Common Weakness Enumeration
+table54.csv,0,1,Q82799,name
+table54.csv,3,1,Q952933,prolative case
+table54.csv,4,1,NIL,
+table54.csv,7,1,Q5004679,path
+table54.csv,10,1,Q115045640,Cross-site Scripting Detection with Two-channel Feature Fusion Embedded in Self-Attention Mechanism
+table54.csv,12,1,Q506059,SQL injection
+table54.csv,13,1,Q28456473,LDAP injection
+table54.csv,14,1,NIL,
+table54.csv,15,1,NIL,
+table54.csv,16,1,Q2920753,code injection
+table54.csv,21,1,NIL,
+table54.csv,23,1,Q1002151,buffer underrun
+table54.csv,25,1,Q15808581,Error
+table54.csv,27,1,Q127419422,inconsistency
+table54.csv,43,1,Q10609591,Wraparound
+table54.csv,46,1,Q29485,error
+table54.csv,66,1,NIL,
+table54.csv,68,1,Q11198534,Exception
+table54.csv,70,1,NIL,
+table54.csv,93,1,Q11081100,spoofing attack
+table54.csv,94,1,Q1756025,replay attack
+table54.csv,136,1,Q16282884,Zero
+table54.csv,164,1,Q11344,chemical element
+table54.csv,220,1,Q37141227,Code
+table54.csv,241,1,NIL,
+table54.csv,242,1,Q121769,reference
+table54.csv,255,1,Q161157,password
+table54.csv,280,1,Q3570419,billion laughs attack
+table54.csv,285,1,Q36180,writer
+table54.csv,297,1,Q5261748,dereference operator
+table54.csv,303,1,Q126042383,Deadlock
+table54.csv,327,1,Q2746770,Frames
+table54.csv,0,2,Q673661,abstraction
+table54.csv,0,3,Q170174,Papal States
+table54.csv,0,4,Q11916953,archival description
+table54.csv,0,21,Q4818019,Attack patterns
+table55.csv,0,0,Q2682392,Common Weakness Enumeration
+table55.csv,0,1,Q82799,name
+table55.csv,3,1,NIL,
+table55.csv,4,1,Q220433,logical equivalence
+table55.csv,7,1,Q5004679,path
+table55.csv,10,1,Q115045640,Cross-site Scripting Detection with Two-channel Feature Fusion Embedded in Self-Attention Mechanism
+table55.csv,12,1,NIL,
+table55.csv,13,1,Q28456473,LDAP injection
+table55.csv,14,1,NIL,
+table55.csv,15,1,Q107342898,CRLF injection
+table55.csv,16,1,Q2920753,code injection
+table55.csv,21,1,NIL,
+table55.csv,23,1,Q1002151,buffer underrun
+table55.csv,25,1,Q15808581,Error
+table55.csv,27,1,Q127419422,inconsistency
+table55.csv,43,1,Q8037591,wraparound
+table55.csv,46,1,Q15808581,Error
+table55.csv,66,1,Q11348,function
+table55.csv,68,1,Q11198534,Exception
+table55.csv,70,1,Q194112,value
+table55.csv,93,1,Q11081100,spoofing attack
+table55.csv,94,1,Q1756025,replay attack
+table55.csv,136,1,Q16282884,Zero
+table55.csv,164,1,Q11344,chemical element
+table55.csv,220,1,NIL,
+table55.csv,241,1,Q2132258,Locking
+table55.csv,242,1,Q121769,reference
+table55.csv,255,1,Q161157,password
+table55.csv,280,1,Q3570419,billion laughs attack
+table55.csv,285,1,Q36180,writer
+table55.csv,297,1,NIL,
+table55.csv,303,1,Q126042383,Deadlock
+table55.csv,327,1,Q2746770,Frames
+table57.csv,0,0,Q2682392,Common Weakness Enumeration
+table57.csv,0,1,Q82799,name
+table57.csv,12,1,Q442856,directory traversal attack
+table57.csv,26,1,Q952933,prolative case
+table57.csv,31,1,Q220433,logical equivalence
+table57.csv,51,1,Q29000599,Windows Shortcut
+table57.csv,57,1,Q5004679,path
+table57.csv,63,1,Q115045640,Cross-site Scripting Detection with Two-channel Feature Fusion Embedded in Self-Attention Mechanism
+table57.csv,73,1,Q506059,SQL injection
+table57.csv,74,1,Q28456473,LDAP injection
+table57.csv,75,1,NIL,
+table57.csv,76,1,Q107342898,CRLF injection
+table57.csv,77,1,Q2920753,code injection
+table57.csv,81,1,NIL,
+table57.csv,93,1,NIL,
+table57.csv,94,1,Q1142922,process control block
+table57.csv,99,1,Q15633715,Buffer
+table57.csv,100,1,NIL,
+table57.csv,101,1,Q7113650,Overflow
+table57.csv,102,1,Q7113650,Overflow
+table57.csv,104,1,Q1002151,buffer underrun
+table57.csv,106,1,Q16848739,Buffer over-read
+table57.csv,108,1,Q15808581,Error
+table57.csv,110,1,Q127419422,inconsistency
+table57.csv,162,1,Q10609591,Wraparound
+table57.csv,164,1,Q29485,error
+table57.csv,170,1,Q33999,actor
+table57.csv,173,1,Q108685493,Discrepancy
+table57.csv,207,1,Q11348,function
+table57.csv,212,1,Q11198534,Exception
+table57.csv,214,1,Q194112,value
+table57.csv,219,1,Q161157,password
+table57.csv,247,1,Q11081100,spoofing attack
+table57.csv,248,1,Q212108,authentication
+table57.csv,249,1,Q1756025,replay attack
+table57.csv,254,1,Q554830,man-in-the-middle attack
+table57.csv,279,1,Q124062879,Algorithm
+table57.csv,311,1,Q616554,race condition
+table57.csv,317,1,Q16282884,Zero
+table57.csv,337,1,Q192270,consumption
+table57.csv,338,1,Q1319610,Lifetime
+table57.csv,339,1,Q7315829,resource leak
+table57.csv,351,1,Q16870019,Free
+table57.csv,352,1,Q16870019,Free
+table57.csv,359,1,Q11344,chemical element
+table57.csv,370,1,Q5160310,confused deputy problem
+table57.csv,423,1,Q37141227,Code
+table57.csv,424,1,Q1490750,Horse
+table57.csv,427,1,Q1666492,trapdoor
+table57.csv,429,1,Q3618796,antispyware
+table57.csv,430,1,Q1210950,channel
+table57.csv,467,1,Q37141227,Code
+table57.csv,511,1,Q2132258,Locking
+table57.csv,513,1,Q121769,reference
+table57.csv,535,1,Q161157,password
+table57.csv,0,2,Q673661,abstraction
+table57.csv,0,3,Q170174,Papal States
+table57.csv,0,4,Q11916953,archival description
+table57.csv,0,21,Q4818019,Attack patterns
+table58.csv,0,0,Q2682392,Common Weakness Enumeration
+table58.csv,0,1,Q82799,name
+table58.csv,12,1,Q442856,directory traversal attack
+table58.csv,26,1,Q952933,prolative case
+table58.csv,31,1,Q220433,logical equivalence
+table58.csv,51,1,Q29000599,Windows Shortcut
+table58.csv,57,1,Q5004679,path
+table58.csv,63,1,Q115045640,Cross-site Scripting Detection with Two-channel Feature Fusion Embedded in Self-Attention Mechanism
+table58.csv,73,1,Q506059,SQL injection
+table58.csv,74,1,Q28456473,LDAP injection
+table58.csv,75,1,NIL,
+table58.csv,76,1,Q107342898,CRLF injection
+table58.csv,77,1,Q2920753,code injection
+table58.csv,81,1,NIL,
+table58.csv,93,1,NIL,
+table58.csv,94,1,Q1142922,process control block
+table58.csv,99,1,Q15633715,Buffer
+table58.csv,100,1,NIL,
+table58.csv,101,1,Q7113650,Overflow
+table58.csv,102,1,Q7113650,Overflow
+table58.csv,104,1,Q1002151,buffer underrun
+table58.csv,106,1,Q16848739,Buffer over-read
+table58.csv,108,1,Q15808581,Error
+table58.csv,110,1,Q127419422,inconsistency
+table58.csv,162,1,Q8037591,wraparound
+table58.csv,164,1,Q15808581,Error
+table58.csv,170,1,Q33999,actor
+table58.csv,173,1,Q108685493,Discrepancy
+table58.csv,207,1,Q11348,function
+table58.csv,212,1,Q11198534,Exception
+table58.csv,214,1,Q194112,value
+table58.csv,219,1,Q161157,password
+table58.csv,247,1,Q11081100,spoofing attack
+table58.csv,248,1,Q212108,authentication
+table58.csv,249,1,Q1756025,replay attack
+table58.csv,254,1,Q554830,man-in-the-middle attack
+table58.csv,279,1,Q124062879,Algorithm
+table58.csv,311,1,Q616554,race condition
+table58.csv,317,1,Q16282884,Zero
+table58.csv,337,1,Q192270,consumption
+table58.csv,338,1,Q1319610,Lifetime
+table58.csv,339,1,Q7315829,resource leak
+table58.csv,351,1,Q16870019,Free
+table58.csv,352,1,Q16870019,Free
+table58.csv,359,1,Q11344,chemical element
+table58.csv,370,1,Q5160310,confused deputy problem
+table58.csv,423,1,Q37141227,Code
+table58.csv,424,1,Q1490750,Horse
+table58.csv,427,1,Q1666492,trapdoor
+table58.csv,429,1,Q3618796,antispyware
+table58.csv,430,1,Q1210950,channel
+table58.csv,467,1,Q37141227,Code
+table58.csv,511,1,Q2132258,Locking
+table58.csv,513,1,Q121769,reference
+table58.csv,535,1,Q161157,password
+table59.csv,0,0,Q2682392,Common Weakness Enumeration
+table59.csv,0,1,Q82799,name
+table59.csv,12,1,Q442856,directory traversal attack
+table59.csv,26,1,NIL,
+table59.csv,31,1,Q220433,logical equivalence
+table59.csv,51,1,Q29000599,Windows Shortcut
+table59.csv,57,1,Q5004679,path
+table59.csv,63,1,Q115045640,Cross-site Scripting Detection with Two-channel Feature Fusion Embedded in Self-Attention Mechanism
+table59.csv,73,1,Q506059,SQL injection
+table59.csv,74,1,Q28456473,LDAP injection
+table59.csv,75,1,NIL,
+table59.csv,76,1,Q107342898,CRLF injection
+table59.csv,77,1,Q2920753,code injection
+table59.csv,81,1,NIL,
+table59.csv,93,1,NIL,
+table59.csv,94,1,Q1142922,process control block
+table59.csv,99,1,Q15633715,Buffer
+table59.csv,100,1,NIL,
+table59.csv,101,1,Q7113650,Overflow
+table59.csv,102,1,Q7113650,Overflow
+table59.csv,104,1,Q1002151,buffer underrun
+table59.csv,106,1,Q16848739,Buffer over-read
+table59.csv,108,1,Q15808581,Error
+table59.csv,110,1,NIL,
+table59.csv,162,1,Q10609591,Wraparound
+table59.csv,164,1,Q29485,error
+table59.csv,170,1,Q33999,actor
+table59.csv,173,1,Q108685493,Discrepancy
+table59.csv,207,1,Q11348,function
+table59.csv,212,1,Q11198534,Exception
+table59.csv,214,1,Q194112,value
+table59.csv,219,1,Q161157,password
+table59.csv,247,1,Q11081100,spoofing attack
+table59.csv,248,1,Q212108,authentication
+table59.csv,249,1,Q1756025,replay attack
+table59.csv,254,1,Q554830,man-in-the-middle attack
+table59.csv,279,1,Q124062879,Algorithm
+table59.csv,311,1,Q616554,race condition
+table59.csv,317,1,Q16282884,Zero
+table59.csv,337,1,Q192270,consumption
+table59.csv,338,1,Q1319610,Lifetime
+table59.csv,339,1,Q7315829,resource leak
+table59.csv,351,1,Q16870019,Free
+table59.csv,352,1,Q16870019,Free
+table59.csv,359,1,Q11344,chemical element
+table59.csv,370,1,Q5160310,confused deputy problem
+table59.csv,423,1,Q37141227,Code
+table59.csv,424,1,Q1490750,Horse
+table59.csv,427,1,Q1666492,trapdoor
+table59.csv,429,1,Q3618796,antispyware
+table59.csv,430,1,Q1210950,channel
+table59.csv,467,1,Q37141227,Code
+table59.csv,511,1,Q2132258,Locking
+table59.csv,513,1,Q121769,reference
+table59.csv,535,1,Q161157,password
+table59.csv,0,2,Q673661,abstraction
+table59.csv,0,3,Q170174,Papal States
+table59.csv,0,4,Q11916953,archival description
+table6.csv,0,0,Q2682392,Common Weakness Enumeration
+table60.csv,0,0,Q2682392,Common Weakness Enumeration
+table60.csv,0,1,Q11916953,archival description
+table60.csv,0,7,Q4818019,Attack patterns
+table61.csv,0,0,Q2682392,Common Weakness Enumeration
+table61.csv,0,1,Q82799,name
+table61.csv,12,1,Q442856,directory traversal attack
+table61.csv,26,1,Q952933,prolative case
+table61.csv,31,1,Q220433,logical equivalence
+table61.csv,51,1,Q29000599,Windows Shortcut
+table61.csv,57,1,Q5004679,path
+table61.csv,63,1,Q115045640,Cross-site Scripting Detection with Two-channel Feature Fusion Embedded in Self-Attention Mechanism
+table61.csv,73,1,Q506059,SQL injection
+table61.csv,74,1,Q28456473,LDAP injection
+table61.csv,75,1,NIL,
+table61.csv,76,1,NIL,
+table61.csv,77,1,Q2920753,code injection
+table61.csv,81,1,NIL,
+table61.csv,93,1,NIL,
+table61.csv,94,1,Q1142922,process control block
+table61.csv,99,1,Q15633715,Buffer
+table62.csv,0,0,Q2682392,Common Weakness Enumeration
+table62.csv,0,1,Q82799,name
+table62.csv,1,1,NIL,
+table62.csv,2,1,Q7113650,Overflow
+table62.csv,3,1,Q7113650,Overflow
+table62.csv,5,1,Q1002151,buffer underrun
+table62.csv,7,1,Q16848739,Buffer over-read
+table62.csv,9,1,NIL,
+table62.csv,11,1,Q127419422,inconsistency
+table62.csv,63,1,Q8037591,wraparound
+table62.csv,65,1,Q15808581,Error
+table62.csv,71,1,Q33999,actor
+table62.csv,74,1,Q108685493,Discrepancy
+table62.csv,108,1,Q11348,function
+table62.csv,113,1,Q11198534,Exception
+table62.csv,115,1,Q194112,value
+table62.csv,120,1,Q161157,password
+table62.csv,148,1,Q11081100,spoofing attack
+table62.csv,149,1,Q212108,authentication
+table62.csv,150,1,Q1756025,replay attack
+table62.csv,155,1,Q554830,man-in-the-middle attack
+table62.csv,180,1,Q124062879,Algorithm
+table63.csv,0,0,Q2682392,Common Weakness Enumeration
+table63.csv,0,1,Q82799,name
+table63.csv,13,1,Q616554,race condition
+table63.csv,19,1,Q16282884,Zero
+table63.csv,39,1,Q192270,consumption
+table63.csv,40,1,NIL,
+table63.csv,41,1,Q7315829,resource leak
+table63.csv,53,1,Q16870019,Free
+table63.csv,54,1,NIL,
+table63.csv,61,1,Q11344,chemical element
+table63.csv,72,1,Q5160310,confused deputy problem
+table63.csv,125,1,Q37141227,Code
+table63.csv,126,1,Q1490750,Horse
+table63.csv,129,1,Q1666492,trapdoor
+table63.csv,131,1,Q3618796,antispyware
+table63.csv,132,1,NIL,
+table63.csv,169,1,Q37141227,Code
+table63.csv,213,1,Q2132258,Locking
+table63.csv,215,1,NIL,
+table63.csv,237,1,Q161157,password
+table64.csv,0,0,Q2682392,Common Weakness Enumeration
+table64.csv,0,1,Q82799,name
+table64.csv,13,1,Q616554,race condition
+table64.csv,19,1,Q16282884,Zero
+table64.csv,39,1,Q192270,consumption
+table64.csv,40,1,Q1319610,Lifetime
+table64.csv,41,1,Q7315829,resource leak
+table64.csv,53,1,Q16870019,Free
+table64.csv,54,1,Q16870019,Free
+table64.csv,61,1,Q11344,chemical element
+table64.csv,72,1,Q5160310,confused deputy problem
+table64.csv,125,1,Q37141227,Code
+table64.csv,126,1,Q1490750,Horse
+table64.csv,129,1,Q1666492,trapdoor
+table64.csv,131,1,NIL,
+table64.csv,132,1,Q1210950,channel
+table64.csv,169,1,Q37141227,Code
+table65.csv,14,1,Q2132258,Locking
+table65.csv,16,1,Q121769,reference
+table65.csv,38,1,Q161157,password
+table66.csv,0,0,Q2682392,Common Weakness Enumeration
+table66.csv,0,1,Q82799,name
+table66.csv,12,1,Q442856,directory traversal attack
+table66.csv,26,1,Q952933,prolative case
+table66.csv,31,1,Q220433,logical equivalence
+table66.csv,51,1,Q29000599,Windows Shortcut
+table66.csv,57,1,Q5004679,path
+table66.csv,63,1,Q115045640,Cross-site Scripting Detection with Two-channel Feature Fusion Embedded in Self-Attention Mechanism
+table66.csv,73,1,NIL,
+table66.csv,74,1,Q28456473,LDAP injection
+table66.csv,75,1,NIL,
+table66.csv,76,1,NIL,
+table66.csv,77,1,Q2920753,code injection
+table66.csv,81,1,NIL,
+table66.csv,93,1,NIL,
+table66.csv,94,1,Q1142922,process control block
+table66.csv,99,1,NIL,
+table66.csv,100,1,NIL,
+table66.csv,101,1,Q7113650,Overflow
+table66.csv,102,1,Q7113650,Overflow
+table66.csv,104,1,Q1002151,buffer underrun
+table66.csv,106,1,Q16848739,Buffer over-read
+table66.csv,108,1,Q15808581,Error
+table66.csv,110,1,Q127419422,inconsistency
+table66.csv,162,1,Q10609591,Wraparound
+table66.csv,164,1,Q29485,error
+table66.csv,0,2,Q673661,abstraction
+table66.csv,0,3,Q170174,Papal States
+table66.csv,0,4,Q11916953,archival description
+table67.csv,0,0,Q2682392,Common Weakness Enumeration
+table67.csv,0,1,Q82799,name
+table67.csv,1,1,NIL,
+table67.csv,4,1,Q108685493,Discrepancy
+table67.csv,38,1,Q11348,function
+table67.csv,43,1,Q11198534,Exception
+table67.csv,45,1,NIL,
+table67.csv,50,1,Q161157,password
+table67.csv,78,1,Q11081100,spoofing attack
+table67.csv,79,1,Q212108,authentication
+table67.csv,80,1,Q1756025,replay attack
+table67.csv,85,1,Q554830,man-in-the-middle attack
+table67.csv,110,1,Q124062879,Algorithm
+table67.csv,142,1,Q616554,race condition
+table67.csv,148,1,Q16282884,Zero
+table67.csv,0,2,Q673661,abstraction
+table67.csv,0,3,Q170174,Papal States
+table67.csv,0,4,Q11916953,archival description
+table68.csv,0,0,Q2682392,Common Weakness Enumeration
+table68.csv,0,1,Q82799,name
+table68.csv,1,1,Q192270,consumption
+table68.csv,2,1,Q1319610,Lifetime
+table68.csv,3,1,Q7315829,resource leak
+table68.csv,15,1,Q16870019,Free
+table68.csv,16,1,Q16870019,Free
+table68.csv,23,1,Q11344,chemical element
+table68.csv,34,1,Q5160310,confused deputy problem
+table68.csv,87,1,Q37141227,Code
+table68.csv,88,1,Q1490750,Horse
+table68.csv,91,1,Q1666492,trapdoor
+table68.csv,93,1,Q3618796,antispyware
+table68.csv,94,1,Q1210950,channel
+table68.csv,131,1,NIL,
+table68.csv,0,2,Q673661,abstraction
+table68.csv,0,3,Q170174,Papal States
+table68.csv,0,4,Q11916953,archival description
+table69.csv,0,0,Q2682392,Common Weakness Enumeration
+table69.csv,0,1,Q82799,name
+table69.csv,14,1,Q2132258,Locking
+table69.csv,16,1,Q121769,reference
+table69.csv,38,1,Q161157,password
+table69.csv,0,2,Q673661,abstraction
+table69.csv,0,3,Q170174,Papal States
+table69.csv,0,4,Q11916953,archival description
+table7.csv,0,0,Q2682392,Common Weakness Enumeration
+table7.csv,0,1,Q82799,name
+table7.csv,22,1,NIL,
+table7.csv,70,1,Q2132258,Locking
+table7.csv,0,2,Q673661,abstraction
+table7.csv,0,3,Q170174,Papal States
+table7.csv,0,4,Q11916953,archival description
+table70.csv,0,0,Q2682392,Common Weakness Enumeration
+table70.csv,0,1,Q82799,name
+table70.csv,12,1,Q442856,directory traversal attack
+table70.csv,26,1,Q952933,prolative case
+table70.csv,31,1,Q220433,logical equivalence
+table70.csv,0,2,Q673661,abstraction
+table70.csv,0,3,Q170174,Papal States
+table70.csv,0,4,Q11916953,archival description
+table70.csv,0,21,Q4818019,Attack patterns
+table71.csv,0,0,Q2682392,Common Weakness Enumeration
+table71.csv,0,1,Q82799,name
+table71.csv,12,1,Q29000599,Windows Shortcut
+table71.csv,18,1,Q5004679,path
+table71.csv,24,1,Q115045640,Cross-site Scripting Detection with Two-channel Feature Fusion Embedded in Self-Attention Mechanism
+table71.csv,34,1,Q506059,SQL injection
+table71.csv,35,1,Q28456473,LDAP injection
+table71.csv,36,1,NIL,
+table71.csv,37,1,Q107342898,CRLF injection
+table71.csv,38,1,Q2920753,code injection
+table71.csv,0,2,Q673661,abstraction
+table71.csv,0,3,Q170174,Papal States
+table71.csv,0,4,Q11916953,archival description
+table71.csv,0,21,Q4818019,Attack patterns
+table72.csv,0,0,Q2682392,Common Weakness Enumeration
+table72.csv,0,1,Q82799,name
+table72.csv,3,1,NIL,
+table72.csv,15,1,NIL,
+table72.csv,16,1,Q1142922,process control block
+table72.csv,22,1,NIL,
+table72.csv,23,1,Q7113650,Overflow
+table72.csv,24,1,Q7113650,Overflow
+table72.csv,26,1,Q1002151,buffer underrun
+table72.csv,27,1,Q16881915,Read
+table72.csv,28,1,Q16848739,Buffer over-read
+table72.csv,30,1,Q15808581,Error
+table72.csv,32,1,Q127419422,inconsistency
+table72.csv,0,2,Q673661,abstraction
+table72.csv,0,3,Q170174,Papal States
+table72.csv,0,4,Q11916953,archival description
+table72.csv,0,21,Q4818019,Attack patterns
+table73.csv,0,0,Q2682392,Common Weakness Enumeration
+table73.csv,0,1,Q82799,name
+table73.csv,0,2,Q673661,abstraction
+table73.csv,0,3,Q170174,Papal States
+table73.csv,0,4,Q11916953,archival description
+table73.csv,0,21,Q4818019,Attack patterns
+table74.csv,0,0,Q2682392,Common Weakness Enumeration
+table74.csv,0,1,Q82799,name
+table74.csv,6,1,Q10609591,Wraparound
+table74.csv,8,1,Q29485,error
+table74.csv,14,1,Q33999,actor
+table74.csv,17,1,Q108685493,Discrepancy
+table74.csv,0,2,Q673661,abstraction
+table74.csv,0,3,Q170174,Papal States
+table74.csv,0,4,Q11916953,archival description
+table74.csv,0,21,Q4818019,Attack patterns
+table75.csv,0,0,Q2682392,Common Weakness Enumeration
+table75.csv,0,1,Q82799,name
+table75.csv,12,1,NIL,
+table75.csv,17,1,Q11198534,Exception
+table75.csv,19,1,Q194112,value
+table75.csv,24,1,Q161157,password
+table75.csv,0,2,Q673661,abstraction
+table75.csv,0,3,Q170174,Papal States
+table75.csv,0,4,Q11916953,archival description
+table75.csv,0,21,Q4818019,Attack patterns
+table76.csv,0,0,Q2682392,Common Weakness Enumeration
+table76.csv,0,1,Q82799,name
+table76.csv,13,1,Q11081100,spoofing attack
+table76.csv,14,1,Q212108,authentication
+table76.csv,15,1,Q1756025,replay attack
+table76.csv,20,1,Q554830,man-in-the-middle attack
+table76.csv,0,2,Q673661,abstraction
+table76.csv,0,3,Q170174,Papal States
+table76.csv,0,4,Q11916953,archival description
+table76.csv,0,21,Q4818019,Attack patterns
+table77.csv,0,0,Q2682392,Common Weakness Enumeration
+table77.csv,0,1,Q82799,name
+table77.csv,6,1,Q124062879,Algorithm
+table77.csv,38,1,Q616554,race condition
+table77.csv,0,2,Q673661,abstraction
+table77.csv,0,3,Q170174,Papal States
+table77.csv,0,4,Q11916953,archival description
+table77.csv,0,21,Q4818019,Attack patterns
+table78.csv,0,0,Q2682392,Common Weakness Enumeration
+table78.csv,0,1,Q82799,name
+table78.csv,5,1,Q16282884,Zero
+table78.csv,25,1,Q192270,consumption
+table78.csv,26,1,Q1319610,Lifetime
+table78.csv,27,1,Q7315829,resource leak
+table78.csv,39,1,Q16870019,Free
+table78.csv,0,2,Q673661,abstraction
+table78.csv,0,3,Q170174,Papal States
+table78.csv,0,4,Q11916953,archival description
+table78.csv,0,21,Q4818019,Attack patterns
+table79.csv,0,0,Q2682392,Common Weakness Enumeration
+table79.csv,0,1,Q82799,name
+table79.csv,1,1,Q16870019,Free
+table79.csv,8,1,NIL,
+table79.csv,19,1,Q5160310,confused deputy problem
+table79.csv,0,2,Q673661,abstraction
+table79.csv,0,3,Q170174,Papal States
+table79.csv,0,4,Q11916953,archival description
+table79.csv,0,21,Q4818019,Attack patterns
+table8.csv,0,0,Q2682392,Common Weakness Enumeration
+table8.csv,0,1,Q82799,name
+table8.csv,22,1,Q616554,race condition
+table80.csv,0,0,Q2682392,Common Weakness Enumeration
+table80.csv,0,1,Q82799,name
+table80.csv,33,1,Q37141227,Code
+table80.csv,34,1,NIL,
+table80.csv,37,1,NIL,
+table80.csv,39,1,Q3618796,antispyware
+table80.csv,0,2,Q673661,abstraction
+table80.csv,0,3,Q170174,Papal States
+table80.csv,0,4,Q11916953,archival description
+table80.csv,0,21,Q4818019,Attack patterns
+table81.csv,0,0,Q2682392,Common Weakness Enumeration
+table81.csv,0,1,Q82799,name
+table81.csv,1,1,Q1210950,channel
+table81.csv,38,1,NIL,
+table81.csv,0,2,Q673661,abstraction
+table81.csv,0,3,Q170174,Papal States
+table81.csv,0,4,Q11916953,archival description
+table81.csv,0,21,Q4818019,Attack patterns
+table82.csv,0,0,Q2682392,Common Weakness Enumeration
+table82.csv,0,1,Q82799,name
+table82.csv,0,2,Q673661,abstraction
+table82.csv,0,3,Q170174,Papal States
+table82.csv,0,4,Q11916953,archival description
+table82.csv,0,21,Q4818019,Attack patterns
+table83.csv,0,0,Q2682392,Common Weakness Enumeration
+table83.csv,0,1,Q82799,name
+table83.csv,4,1,Q2132258,Locking
+table83.csv,6,1,Q121769,reference
+table83.csv,28,1,Q161157,password
+table83.csv,0,2,Q673661,abstraction
+table83.csv,0,3,Q170174,Papal States
+table83.csv,0,4,Q11916953,archival description
+table83.csv,0,21,Q4818019,Attack patterns
+table84.csv,0,0,Q2682392,Common Weakness Enumeration
+table84.csv,0,1,Q82799,name
+table84.csv,0,2,Q673661,abstraction
+table84.csv,0,3,Q170174,Papal States
+table84.csv,0,4,Q11916953,archival description
+table84.csv,0,21,Q4818019,Attack patterns
+table9.csv,0,0,Q2682392,Common Weakness Enumeration
+table9.csv,0,1,Q82799,name
+table9.csv,22,1,Q616554,race condition
+table9.csv,0,2,Q673661,abstraction
+table9.csv,0,3,Q170174,Papal States

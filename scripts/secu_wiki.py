@@ -8,8 +8,10 @@ from pathlib import Path
 from rapidfuzz.fuzz import ratio
 
 from scripts.secu_wiki_graph import ROOT, graph, inputs, variants
-from scripts.start_model import running, settings
+from scripts.start_model import contextual_settings as settings
+from scripts.start_model import running
 from src.agents.annotator import Session
+from src.agents.contextual import snippet, verify
 from src.export import export
 from src.llm import Model
 from src.offline import local_only
@@ -70,43 +72,60 @@ def experiment(fresh=True):
     before = []
     after = []
     plans = {}
-    with running():
+    with running(settings()):
         s = Session(Model(settings()), "secu_wiki", fresh)
         # Freeze all initial predictions before reviewing any cell.
         work = []
         for t, rows in tables.items():
-            headers = json.loads(
+            table = json.loads(
                 Path("data/prepared/secu_table", t + ".json").read_text("utf8")
-            )["headers"]
-            fieldset = [
-                x
-                for x in headers
-                if x
-                in (
-                    "CWE-ID",
-                    "Name",
-                    "Status",
-                    "Description",
-                    "Weakness Abstraction",
-                    "Related Attack Patterns",
-                )
-            ]
-            question = (
-                f"CWE security table with {len(headers)} fields: "
-                + ", ".join(fieldset)
-                + ". Link headers and weaknesses."
             )
-            demo = candidates(headers[0], "security")
+            headers = table["headers"]
+            records = table["rows"]
+            fields_of_interest = [
+                "CWE-ID",
+                "Name",
+                "Status",
+                "Weakness Abstraction",
+                "Description",
+                "Extended Description",
+            ]
+            samples = []
+            demos = []
+            for pos in (
+                sorted({0, len(records) // 2, len(records) - 1}) if records else ()
+            ):
+                fields = dict(zip(headers, records[pos]))
+                samples.append(
+                    " | ".join(
+                        snippet(fields.get(k, ""), n)
+                        for k, n in [("CWE-ID", 12), ("Name", 72), ("Description", 68)]
+                    )
+                )
+                hits = candidates(fields.get("Name", ""), fields.get("Description", ""))
+                if hits:
+                    demos.append(hits[0][0])
+            missing = sum(not cell.strip() for r in records for cell in r)
+            question = (
+                f"CWE table, {len(records)} rows, {missing} blanks. Fields: "
+                + ", ".join(k for k in fields_of_interest if k in headers)
+                + ". Choose linking strategy for this table. Samples ID | name | description:\n"
+                + "\n".join(samples)
+            )
 
-            def probe(a, demo=demo):
-                if not demo:
-                    return "no match"
-                q = demo[0][0]
-                if a == "L":
-                    return str([idx.items[x][0] for x, _ in demo[:3]])[:110]
-                if a == "S":
-                    return str(next(idx.graph.query(f"<{WD + q}> <{LABEL}> ?v"), None))
-                return str(idx.items[q]) + str(sorted(idx.links[q])[:6])
+            def probe(action, demos=demos):
+                if not demos:
+                    return "No local match among sampled names"
+                if action == "L":
+                    return ", ".join(idx.items[q][0][:60] for q in demos)
+                if action == "S":
+                    return ", ".join(
+                        next(idx.graph.query(f"<{WD + q}> <{LABEL}> ?v"))["v"][:60]
+                        for q in demos
+                    )
+                return str(
+                    [(idx.items[q][1][:64], sorted(idx.links[q])[:4]) for q in demos]
+                )
 
             mode = s.loop(
                 "annotator",
@@ -115,23 +134,39 @@ def experiment(fresh=True):
                 lambda: {"E": "exact label", "A": "allow aliases"},
             )
             steps = s.steps[:]
-            plans[t] = dict(initial=mode, steps=steps, count=len(rows), headers=headers)
+            plans[t] = dict(
+                initial=mode,
+                steps=steps,
+                count=len(rows),
+                headers=headers,
+                samples=samples,
+                missing=missing,
+            )
             for i, j, v, h, row in rows:
                 fields = dict(zip(headers, row))
-                context = (
-                    " ".join(
-                        fields.get(k, "")[:180]
-                        for k in (
-                            "CWE-ID",
-                            "Status",
-                            "Weakness Abstraction",
-                            "Description",
-                            "Extended Description",
-                        )
+                if i:
+                    context = " | ".join(
+                        k + "=" + snippet(fields[k], limit)
+                        for k, limit in [
+                            ("CWE-ID", 16),
+                            ("Status", 32),
+                            ("Weakness Abstraction", 36),
+                            ("Description", 265),
+                            ("Extended Description", 145),
+                        ]
+                        if fields.get(k)
                     )
-                    if i
-                    else " ".join(headers)
-                )
+                    context = "Field=" + h + " | " + context
+                else:
+                    sample_values = [
+                        snippet(r[j], 56) for r in records[:2] if j < len(r) and r[j]
+                    ]
+                    context = (
+                        "CWE header; other fields="
+                        + ", ".join(x for x in headers if x != h)[:195]
+                        + " | examples="
+                        + str(sample_values)
+                    )
                 ranked = candidates(v, context)
                 exact = [
                     x
@@ -148,30 +183,11 @@ def experiment(fresh=True):
         for t, i, j, v, context, ranked, a, steps, code in work:
             s.table = t
             s.steps = []
+            menu = {}
             b = a
             reason = "no candidate" if not ranked else "unambiguous exact"
             if ranked and (len(ranked) > 1 or a == "NIL"):
-                # A fresh local query per cell, identical evidence can share an LLM verdict.
-                opts = {}
-                answers = {}
-                for letter, (q, score) in zip("AB", ranked):
-                    lab = next(idx.graph.query(f"<{WD + q}> <{LABEL}> ?v"))["v"]
-                    opts[letter] = (
-                        lab[:39] + " " + idx.items[q][1][:42] + " " + str(score)
-                    )
-                    answers[letter] = q
-                prior = next(
-                    (k for k, x in answers.items() if x == a),
-                    "NIL" if a == "NIL" else "other",
-                )
-                hint = (
-                    ("CWE " + code[:7] + " " + context[len(code) :].strip()[:39])
-                    if i
-                    else "security CSV header"
-                )
-                msg = f"{hint} | {v[:69]} | initial {prior}. Graph matches with context scores:"
-                choice = s.ask("reviewer", msg, opts | {"N": "none"})
-                b = answers.get(choice, "NIL")
+                b, choice, menu = verify(s, idx, v, context, a, ranked)
                 reason = "review " + choice
             after.append([t + ".csv", i, j, b, idx.items.get(b, ("",))[0]])
             s.record(
@@ -182,7 +198,8 @@ def experiment(fresh=True):
                 reason,
                 steps + s.steps,
                 candidates=ranked,
-                context=context[:220],
+                context=context,
+                menu=menu,
                 value=v,
             )
         export(ROOT, "cea", after)

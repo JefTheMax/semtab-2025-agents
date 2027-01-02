@@ -5,20 +5,20 @@
     "no_revision_by_cutoff": 21
   },
   "modified": 122,
-  "reviewed": 922,
+  "reviewed": 904,
   "headers": {
     "n": 376,
-    "before": 88,
-    "after": 107
+    "before": 199,
+    "after": 182
   },
   "values": {
     "n": 662,
-    "before": 230,
-    "after": 296
+    "before": 304,
+    "after": 323
   },
   "modified_cells": {
     "n": 122,
-    "before": 45,
-    "after": 59
+    "before": 61,
+    "after": 61
   }
 }

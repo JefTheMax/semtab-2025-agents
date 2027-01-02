@@ -15,9 +15,13 @@ def settings():
     return yaml.safe_load(Path("config/settings.yaml").read_text("utf8"))
 
 
-def paths():
+def contextual_settings():
+    return dict(settings(), model="qwen2.5-1.5b-instruct-q4_k_m.gguf")
+
+
+def paths(cfg=None):
     root = Path(__file__).resolve().parents[1]
-    cfg = settings()
+    cfg = cfg or settings()
     folder = root / "runtime"
     if os.name == "nt" and (folder / "vulkan" / "llama-server.exe").exists():
         folder = folder / "vulkan"
@@ -63,8 +67,8 @@ def command(server, model):
 
 
 @contextmanager
-def running():
-    server, model = paths()
+def running(cfg=None):
+    server, model = paths(cfg)
     with requests.Session() as client:
         client.trust_env = False
 

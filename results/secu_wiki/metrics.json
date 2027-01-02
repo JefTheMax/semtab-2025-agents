@@ -1,11 +1,11 @@
 {
   "before": {
-    "correct": 318,
+    "correct": 503,
     "submitted": 1038,
     "targets": 1038,
-    "precision": 0.3063583815028902,
-    "recall": 0.3063583815028902,
-    "f1": 0.3063583815028902,
+    "precision": 0.48458574181117536,
+    "recall": 0.48458574181117536,
+    "f1": 0.48458574181117536,
     "tables": 75,
     "raw_gold": 1038,
     "duplicates": 0,
@@ -13,18 +13,18 @@
     "predictions": 1038
   },
   "after": {
-    "correct": 403,
+    "correct": 505,
     "submitted": 1038,
     "targets": 1038,
-    "precision": 0.3882466281310212,
-    "recall": 0.3882466281310212,
-    "f1": 0.3882466281310211,
+    "precision": 0.4865125240847784,
+    "recall": 0.4865125240847784,
+    "f1": 0.4865125240847784,
     "tables": 75,
     "raw_gold": 1038,
     "duplicates": 0,
     "unscored": 0,
     "predictions": 1038
   },
-  "fixed": 168,
-  "regressed": 83
+  "fixed": 119,
+  "regressed": 117
 }

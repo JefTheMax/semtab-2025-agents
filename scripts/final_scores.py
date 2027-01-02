@@ -226,6 +226,9 @@ def isolation():
 
 
 def main():
+    from scripts.context_audit import main as audit_context
+
+    audit_context()
     wiki_detail()
     isolation()
     previous = json.loads((R / "experiments.json").read_text())

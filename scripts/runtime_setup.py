@@ -11,7 +11,13 @@ from scripts.verify import digest
 MODEL = "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf"
 REV = "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
 BASE = f"https://huggingface.co/Qwen/Qwen2.5-7B-Instruct-GGUF/resolve/{REV}/"
+SMALL = "qwen2.5-1.5b-instruct-q4_k_m.gguf"
 FILES = [
+    (
+        SMALL,
+        1117320736,
+        "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+    ),
     (
         MODEL,
         3993201344,
@@ -84,7 +90,12 @@ def main():
             if n.endswith((".exe", ".dll")) or "LICENSE" in n:
                 (root / Path(n).name).write_bytes(z.read(n))
     for file, size, sha in FILES:
-        fetch(Path("models") / file, BASE + file, size, sha)
+        base = (
+            "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF/resolve/main/"
+            if file == SMALL
+            else BASE
+        )
+        fetch(Path("models") / file, base + file, size, sha)
 
 
 if __name__ == "__main__":

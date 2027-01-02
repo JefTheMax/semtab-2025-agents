@@ -1,0 +1,38 @@
+{
+  "secu_wiki": {
+    "tables": 75,
+    "positions": 1038,
+    "unique_plans": 75,
+    "calls": {
+      "annotator": 151,
+      "reviewer": 488
+    },
+    "decisions": {
+      "B": 290,
+      "A": 285,
+      "C": 207,
+      "D": 122
+    },
+    "kept": 451,
+    "reviewed": 904,
+    "initial_outside_top_two": 159,
+    "kept_outside_top_two": 93
+  },
+  "complete": {
+    "tables": 500,
+    "positions": 14975,
+    "unique_plans": 626,
+    "calls": {
+      "annotator": 1278,
+      "reviewer": 1437
+    },
+    "decisions": {
+      "B": 755,
+      "A": 584,
+      "C": 86,
+      "D": 90
+    },
+    "kept": 1053,
+    "reviewed": 1515
+  }
+}

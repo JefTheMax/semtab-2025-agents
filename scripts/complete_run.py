@@ -9,14 +9,16 @@ from collections import Counter, defaultdict
 from scripts.complete_graph import PACK
 from scripts.complete_sample import DEST, ROOT, TARGET
 from scripts.snapshot import facts, validate
-from scripts.start_model import running, settings
+from scripts.start_model import contextual_settings as settings
+from scripts.start_model import running
 from src.agents.annotator import Session
+from src.agents.contextual import describe, snippet, verify
 from src.export import export
 from src.llm import Model
 from src.offline import local_only
 from src.tasks.cea import CUES, column_profile, ranked
 from src.tools.search import Index, norm
-from src.tools.sparql import LABEL, WD, LocalGraph
+from src.tools.sparql import WD, LocalGraph
 
 
 def index():
@@ -46,18 +48,44 @@ def context_kind(rows, j):
     return "other"
 
 
+def neighbors(row, j, limit=235):
+    positions = sorted(
+        (k for k, v in enumerate(row) if k != j and v), key=lambda k: abs(j - k)
+    )
+    return (
+        snippet(
+            " | ".join(f"col{k}={snippet(row[k], 76)}" for k in positions[:5]), limit
+        )
+        or "(no nonempty neighbor)"
+    )
+
+
 def topic(session, idx, rows, j):
-    # Compress examples to semantic features before asking. Reuse only identical messages.
+    # Include literal examples and the adjacent columns before any graph lookup.
+    samples = []
+    for pos in sorted({0, len(rows) // 2, len(rows) - 1}):
+        row = rows[pos]
+        if j < len(row) and row[j]:
+            samples.append(snippet(row[j], 45) + " beside " + neighbors(row, j, 74))
+    if not samples:
+        samples = [
+            snippet(r[j], 45) + " beside " + neighbors(r, j, 74)
+            for r in rows
+            if j < len(r) and r[j]
+        ][:2]
     kind = context_kind(rows, j)
     examples = [row[j] for row in rows[:20] if j < len(row) and row[j]]
 
     def probe(action):
         types = Counter()
+        matches = []
         for v in examples:
             choices = idx.search(v)
             if not choices:
                 continue
             q = choices[0][0]
+            if len(matches) < 2:
+                matches.append(snippet(describe(idx, q), 80))
             if action == "S":
                 if (
                     next(
@@ -76,15 +104,18 @@ def topic(session, idx, rows, j):
             desc = idx.items[q][1].casefold()
             types[next((k for k, p in CUES.items() if re.search(p, desc)), "O")] += 1
         lead = types.most_common(1)[0][0] if types else "none"
-        return {"P": "people", "G": "places", "S": "teams", "O": "other"}.get(
-            lead, lead
+        return (
+            {"P": "people", "G": "places", "S": "teams", "O": "other"}.get(lead, lead)
+            + "; graph examples: "
+            + (" / ".join(matches) or "none")
         )
 
     mode = session.loop(
         "annotator",
         "Infer column type. Neighboring cells suggest "
         + kind
-        + ". Tool returns dominant candidate category.",
+        + ". Target values and neighbors: "
+        + " / ".join(samples),
         probe,
         lambda: dict(H="people", G="places", T="teams", O="other"),
     )
@@ -101,7 +132,7 @@ def experiment(fresh=True):
     work = []
     before = []
     after = []
-    with running():
+    with running(settings()):
         session = Session(Model(settings()), "complete", fresh)
         for t, points in sorted(targets.items()):
             rows = json.loads((DEST / (t + ".json")).read_text("utf8"))["rows"]
@@ -112,7 +143,7 @@ def experiment(fresh=True):
             for i, j in points:
                 row = rows[i]
                 v = row[j]
-                context = " ".join(row[:j] + row[j + 1 :])[:180]
+                context = neighbors(row, j)
                 mode, steps, kind = plans[t][j]
                 pool = ranked(idx, v, context, mode, False, profile[j])
                 initial = pool[0][0] if pool else "NIL"
@@ -126,6 +157,7 @@ def experiment(fresh=True):
         for t, i, j, v, context, mode, steps, classes, exact, a in work:
             session.table = t
             b = a
+            menu = {}
             reason = "single label"
             session.steps = []
             pool = exact
@@ -137,26 +169,18 @@ def experiment(fresh=True):
                 ]
                 reason = "no candidate"
                 if pool:
-                    q, sim, score = pool[0]
-                    margin = score - pool[1][2] if len(pool) > 1 else 100
-                    label = next(idx.graph.query(f"<{WD + q}> <{LABEL}> ?v"))["v"]
-                    state = "exact" if sim == 100 else "fuzzy"
-                    lead = "clear" if margin >= 8 else "small" if margin > 0 else "tie"
-                    support = score - sim - 3 * (norm(v) == norm(label))
-                    strength = (
-                        "strong" if support >= 8 else "weak" if support > 0 else "none"
+                    category = dict(P="people", G="places", S="teams", O="general")[
+                        mode
+                    ]
+                    b, choice, menu = verify(
+                        session,
+                        idx,
+                        v,
+                        "column=" + category + " | " + context,
+                        a,
+                        [(x, z) for x, y, z in pool],
                     )
-                    msg = (
-                        f"CEA graph label {state}. Top margin {lead}, row or column evidence {strength}. Initial "
-                        + ("NIL" if a == "NIL" else "linked")
-                    )
-                    choice = session.ask(
-                        "reviewer",
-                        msg,
-                        dict(A="top candidate", K="keep initial", N="NIL"),
-                    )
-                    b = {"A": q, "K": a, "N": "NIL"}[choice]
-                    reason = msg + " -> " + choice
+                    reason = "review " + choice
             after.append([t + ".csv", i, j, b, idx.items.get(b, ("",))[0]])
             session.record(
                 "cea",
@@ -166,7 +190,8 @@ def experiment(fresh=True):
                 reason,
                 steps + session.steps,
                 value=v,
-                context=context[:100],
+                context=context,
+                menu=menu,
                 candidates=pool[:3],
             )
         export(ROOT, "cea", after)
