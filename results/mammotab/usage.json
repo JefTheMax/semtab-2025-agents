@@ -13,5 +13,5 @@
   "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
   "tables": 500,
   "corrections": 900,
-  "elapsed_seconds": 9.875
+  "elapsed_seconds": 7.327999999979511
 }

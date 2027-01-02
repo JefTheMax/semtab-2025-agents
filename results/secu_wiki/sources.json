@@ -25,13 +25,13 @@
     "Description"
   ],
   "Q162150": [
-    "Abstraction"
+    "abstraction"
   ],
   "Q63891044": [
-    "Abstraction"
+    "abstraction"
   ],
   "Q77878815": [
-    "Abstraction"
+    "abstraction"
   ],
   "Q1641446": [
     "Status"
@@ -42,14 +42,14 @@
   "Q813912": [
     "Status"
   ],
-  "Q109819005": [
-    "Patterns"
+  "Q122161858": [
+    "attack pattern"
   ],
-  "Q109821894": [
-    "Patterns"
+  "Q44662874": [
+    "attack pattern"
   ],
-  "Q7148404": [
-    "Patterns"
+  "Q4818019": [
+    "attack pattern"
   ],
   "Q15808581": [
     "Error"
@@ -60,21 +60,21 @@
   "Q29485": [
     "Error"
   ],
-  "Q37141227": [
-    "Code"
+  "Q136482988": [
+    "Password"
   ],
-  "Q5139991": [
-    "Code"
+  "Q161157": [
+    "Password"
   ],
-  "Q853614": [
-    "Code"
+  "Q18153103": [
+    "Password"
+  ],
+  "Q371199": [
+    "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+    "Cross-site Scripting"
   ],
   "Q115045640": [
     "Cross-site Scripting"
-  ],
-  "Q371199": [
-    "Cross-site Scripting",
-    "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')"
   ],
   "Q56587366": [
     "Cross-site Scripting"
@@ -88,14 +88,14 @@
   "Q55970285": [
     "Code Injection"
   ],
-  "Q136482988": [
-    "Password"
+  "Q37141227": [
+    "Code"
   ],
-  "Q161157": [
-    "Password"
+  "Q5139991": [
+    "Code"
   ],
-  "Q18153103": [
-    "Password"
+  "Q853614": [
+    "Code"
   ],
   "Q113236665": [
     "SQL Injection"
@@ -105,6 +105,30 @@
   ],
   "Q506059": [
     "SQL Injection"
+  ],
+  "Q2712542": [
+    "Double-Checked Locking"
+  ],
+  "Q2132258": [
+    "Locking"
+  ],
+  "Q2204693": [
+    "Locking"
+  ],
+  "Q6665667": [
+    "Locking"
+  ],
+  "Q16282884": [
+    "Zero"
+  ],
+  "Q2323933": [
+    "Zero"
+  ],
+  "Q8069488": [
+    "Zero"
+  ],
+  "Q125510140": [
+    "External Control of File Name or Path"
   ],
   "Q5004679": [
     "Path"
@@ -118,47 +142,6 @@
   "Q28456473": [
     "LDAP Injection"
   ],
-  "Q2132258": [
-    "Locking"
-  ],
-  "Q2204693": [
-    "Locking",
-    "Lockin"
-  ],
-  "Q6665667": [
-    "Locking",
-    "Lockin"
-  ],
-  "Q16282884": [
-    "Zero"
-  ],
-  "Q2323933": [
-    "Zero"
-  ],
-  "Q8069488": [
-    "Zero"
-  ],
-  "Q122271495": [
-    "Race Condition"
-  ],
-  "Q543281": [
-    "Race Condition"
-  ],
-  "Q616554": [
-    "Race Condition"
-  ],
-  "Q1002151": [
-    "Buffer Underflow"
-  ],
-  "Q127419422": [
-    "Inconsistency"
-  ],
-  "Q363948": [
-    "Inconsistency"
-  ],
-  "Q6008367": [
-    "Inconsistency"
-  ],
   "Q10609591": [
     "Wraparound"
   ],
@@ -171,18 +154,21 @@
   "Q1439356": [
     "Off-by-one Error"
   ],
-  "Q11344": [
-    "Element"
+  "Q28452454": [
+    "Divide By Zero"
   ],
-  "Q4406616": [
-    "Element"
+  "Q3032258": [
+    "Divide By Zero"
   ],
-  "Q9842": [
-    "Element"
+  "Q848539": [
+    "Divide By Zero"
   ],
   "Q442856": [
-    "Path Traversal",
-    "Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')"
+    "Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')",
+    "Path Traversal"
+  ],
+  "Q125510083": [
+    "Improper Resolution of Path Equivalence"
   ],
   "Q220433": [
     "Equivalence"
@@ -192,6 +178,9 @@
   ],
   "Q975734": [
     "Equivalence"
+  ],
+  "Q1002151": [
+    "Buffer Underflow"
   ],
   "Q133287139": [
     "Authentication Bypass by Spoofing"
@@ -208,24 +197,50 @@
   "Q1154490": [
     "Uncontrolled Search Path Element"
   ],
+  "Q11344": [
+    "Element"
+  ],
+  "Q4406616": [
+    "Element"
+  ],
+  "Q9842": [
+    "Element"
+  ],
   "Q128484491": [
     "Weak Password Recovery Mechanism for Forgotten Password"
   ],
-  "Q2712542": [
-    "Double-Checked Locking",
-    "Double-Checked Lockin"
+  "Q122271495": [
+    "Race Condition"
   ],
-  "Q125510140": [
-    "External Control of File Name or Path"
+  "Q543281": [
+    "Race Condition"
   ],
-  "Q28452454": [
-    "Divide By Zero"
+  "Q616554": [
+    "Race Condition"
   ],
-  "Q3032258": [
-    "Divide By Zero"
+  "Q125510064": [
+    "Absolute Path Traversal"
   ],
-  "Q848539": [
-    "Divide By Zero"
+  "Q12913487": [
+    "Traversal"
+  ],
+  "Q135066248": [
+    "Traversal"
+  ],
+  "Q952933": [
+    "Traversal"
+  ],
+  "Q127419422": [
+    "Inconsistency"
+  ],
+  "Q363948": [
+    "Inconsistency"
+  ],
+  "Q6008367": [
+    "Inconsistency"
+  ],
+  "Q8045328": [
+    "Improper Restriction of XML External Entity Reference"
   ],
   "Q121769": [
     "Reference"
@@ -245,23 +260,35 @@
   "Q45650": [
     "Free"
   ],
-  "Q12913487": [
-    "Traversal"
+  "Q669163": [
+    "Wrap-around Error"
   ],
-  "Q135066248": [
-    "Traversal"
+  "Q1756025": [
+    "Capture-replay"
   ],
-  "Q952933": [
-    "Traversal"
+  "Q1191932": [
+    "Overflow"
   ],
-  "Q125510083": [
-    "Improper Resolution of Path Equivalence"
+  "Q17048174": [
+    "Overflow"
+  ],
+  "Q7113650": [
+    "Overflow"
   ],
   "Q107342898": [
     "CRLF Injection"
   ],
-  "Q669163": [
-    "Wrap-around Error"
+  "Q2267081": [
+    "Observable Discrepancy"
+  ],
+  "Q108685493": [
+    "Discrepancy"
+  ],
+  "Q450190": [
+    "Discrepancy"
+  ],
+  "Q65090009": [
+    "Discrepancy"
   ],
   "Q113650571": [
     "Trojan Horse"
@@ -281,6 +308,15 @@
   "Q726": [
     "Horse"
   ],
+  "Q112125540": [
+    "Trapdoor"
+  ],
+  "Q1666492": [
+    "Trapdoor"
+  ],
+  "Q7835553": [
+    "Trapdoor"
+  ],
   "Q135049833": [
     "Spyware"
   ],
@@ -299,32 +335,24 @@
   "Q2482534": [
     "Dead Code"
   ],
-  "Q8045328": [
-    "Improper Restriction of XML External Entity Reference"
+  "Q133458066": [
+    "Uncaught Exception"
   ],
-  "Q1756025": [
-    "Capture-replay"
+  "Q11198534": [
+    "Exception"
   ],
-  "Q1191932": [
-    "Overflow"
+  "Q65122726": [
+    "Exception"
   ],
-  "Q17048174": [
-    "Overflow"
+  "Q779608": [
+    "Exception"
   ],
-  "Q7113650": [
-    "Overflow"
+  "Q3570419": [
+    "Improper Restriction of Recursive Entity References in DTDs ('XML Entity Expansion')",
+    "XML Entity Expansion"
   ],
-  "Q125510064": [
-    "Absolute Path Traversal"
-  ],
-  "Q112125540": [
-    "Trapdoor"
-  ],
-  "Q1666492": [
-    "Trapdoor"
-  ],
-  "Q7835553": [
-    "Trapdoor"
+  "Q142222137": [
+    "Out-of-bounds Write"
   ],
   "Q28389": [
     "Write"
@@ -334,49 +362,6 @@
   ],
   "Q37260": [
     "Write"
-  ],
-  "Q15633715": [
-    "Buffer"
-  ],
-  "Q37532825": [
-    "Buffer"
-  ],
-  "Q9158768": [
-    "Buffer"
-  ],
-  "Q10798782": [
-    "Actor"
-  ],
-  "Q33999": [
-    "Actor"
-  ],
-  "Q4677715": [
-    "Actor"
-  ],
-  "Q2267081": [
-    "Observable Discrepancy"
-  ],
-  "Q108685493": [
-    "Discrepancy"
-  ],
-  "Q450190": [
-    "Discrepancy"
-  ],
-  "Q65090009": [
-    "Discrepancy"
-  ],
-  "Q3570419": [
-    "XML Entity Expansion",
-    "Improper Restriction of Recursive Entity References in DTDs ('XML Entity Expansion')"
-  ],
-  "Q117599423": [
-    "Deadlock"
-  ],
-  "Q126042383": [
-    "Deadlock"
-  ],
-  "Q134967234": [
-    "Deadlock"
   ],
   "Q163231": [
     "Improper Restriction of Rendered UI Layers or Frames"
@@ -390,23 +375,24 @@
   "Q37273738": [
     "Frames"
   ],
-  "Q194112": [
-    "Value"
-  ],
-  "Q54767019": [
-    "Value"
-  ],
-  "Q868257": [
-    "Value"
-  ],
   "Q2904148": [
     "Exposure of Sensitive Information to an Unauthorized Actor"
   ],
   "Q67123584": [
     "Exposure of Sensitive Information to an Unauthorized Actor"
   ],
-  "Q142222137": [
-    "Out-of-bounds Write"
+  "Q10798782": [
+    "Actor"
+  ],
+  "Q33999": [
+    "Actor"
+  ],
+  "Q4677715": [
+    "Actor"
+  ],
+  "Q1642293": [
+    "Expired Pointer Dereference",
+    "Use After Free"
   ],
   "Q5261748": [
     "Dereference"
@@ -417,17 +403,50 @@
   "Q57306688": [
     "Dereference"
   ],
-  "Q133458066": [
-    "Uncaught Exception"
+  "Q117599423": [
+    "Deadlock"
   ],
-  "Q11198534": [
-    "Exception"
+  "Q126042383": [
+    "Deadlock"
   ],
-  "Q65122726": [
-    "Exception"
+  "Q134967234": [
+    "Deadlock"
   ],
-  "Q779608": [
-    "Exception"
+  "Q133457818": [
+    "Use of Inherently Dangerous Function"
+  ],
+  "Q11348": [
+    "Function"
+  ],
+  "Q1724915": [
+    "Function"
+  ],
+  "Q47041": [
+    "Function"
+  ],
+  "Q133457933": [
+    "Unchecked Return Value"
+  ],
+  "Q194112": [
+    "Value"
+  ],
+  "Q54767019": [
+    "Value"
+  ],
+  "Q868257": [
+    "Value"
+  ],
+  "Q22908283": [
+    "Uncontrolled Resource Consumption"
+  ],
+  "Q12204": [
+    "Consumption"
+  ],
+  "Q192270": [
+    "Consumption"
+  ],
+  "Q213449": [
+    "Consumption"
   ],
   "Q7315829": [
     "Transmission of Private Resources into a New Sphere ('Resource Leak')",
@@ -442,54 +461,6 @@
   "Q77894851": [
     "Double Free"
   ],
-  "Q133457933": [
-    "Unchecked Return Value"
-  ],
-  "Q11348": [
-    "Function"
-  ],
-  "Q1724915": [
-    "Function"
-  ],
-  "Q47041": [
-    "Function"
-  ],
-  "Q29000599": [
-    ".LNK"
-  ],
-  "Q124062879": [
-    "Algorithm"
-  ],
-  "Q134391734": [
-    "Algorithm"
-  ],
-  "Q8366": [
-    "Algorithm"
-  ],
-  "Q22908283": [
-    "Uncontrolled Resource Consumption"
-  ],
-  "Q12204": [
-    "Consumption"
-  ],
-  "Q192270": [
-    "Consumption"
-  ],
-  "Q213449": [
-    "Consumption"
-  ],
-  "Q751740": [
-    "Missing Release of Memory after Effective Lifetime"
-  ],
-  "Q1319610": [
-    "Lifetime"
-  ],
-  "Q137717010": [
-    "Lifetime"
-  ],
-  "Q22675021": [
-    "Lifetime"
-  ],
   "Q5160310": [
     "Unintended Proxy or Intermediary ('Confused Deputy')",
     "Confused Deputy"
@@ -498,32 +469,47 @@
     "Improper Restriction of Operations within the Bounds of a Memory Buffer"
   ],
   "Q19423": [
-    "Improper Restriction of Operations within the Bounds of a Memory Buffer",
-    "Improper"
+    "Improper Restriction of Operations within the Bounds of a Memory Buffer"
   ],
-  "Q1642293": [
-    "Expired Pointer Dereference",
-    "Use After Free",
-    "Use After Fre"
+  "Q15633715": [
+    "Buffer"
   ],
-  "Q56064107": [
-    "Server-Side Request Forgery (SSRF)",
-    "SSRF"
+  "Q37532825": [
+    "Buffer"
   ],
-  "Q20466826": [
-    "SSRF"
+  "Q9158768": [
+    "Buffer"
   ],
-  "Q30240": [
-    "SSRF"
+  "Q29000599": [
+    ".LNK"
   ],
-  "Q133457818": [
-    "Use of Inherently Dangerous Function"
+  "Q1142922": [
+    "Process Control"
+  ],
+  "Q140173746": [
+    "Process Control"
+  ],
+  "Q1649571": [
+    "Process Control"
+  ],
+  "Q27992449": [
+    "Control"
+  ],
+  "Q54935655": [
+    "Control"
+  ],
+  "Q96072235": [
+    "Control"
   ],
   "Q1343128": [
     "Stack-based Buffer Overflow"
   ],
   "Q16848739": [
-    "Buffer Over-read"
+    "Buffer Over-read",
+    "Out-of-bounds Read"
+  ],
+  "Q133458117": [
+    "Use of Hard-coded Password"
   ],
   "Q936009": [
     "Using Referer Field for Authentication"
@@ -540,32 +526,29 @@
   "Q554830": [
     "Channel Accessible by Non-Endpoint"
   ],
+  "Q124062879": [
+    "Algorithm"
+  ],
+  "Q134391734": [
+    "Algorithm"
+  ],
+  "Q8366": [
+    "Algorithm"
+  ],
+  "Q751740": [
+    "Missing Release of Memory after Effective Lifetime"
+  ],
+  "Q1319610": [
+    "Lifetime"
+  ],
+  "Q137717010": [
+    "Lifetime"
+  ],
+  "Q22675021": [
+    "Lifetime"
+  ],
   "Q125226307": [
     "Embedded Malicious Code"
-  ],
-  "Q3966286": [
-    "Execution"
-  ],
-  "Q5419770": [
-    "Execution"
-  ],
-  "Q8454": [
-    "Execution"
-  ],
-  "Q646197": [
-    "Windows Shortcut Following (.LNK)"
-  ],
-  "Q27992449": [
-    "Control"
-  ],
-  "Q54935655": [
-    "Control"
-  ],
-  "Q96072235": [
-    "Control"
-  ],
-  "Q133458117": [
-    "Use of Hard-coded Password"
   ],
   "Q123321969": [
     "Covert Channel"
@@ -585,15 +568,18 @@
   "Q501070": [
     "Channel"
   ],
-  "Q142383818": [
-    "CSRF"
+  "Q56064107": [
+    "Server-Side Request Forgery (SSRF)",
+    "SSRF"
   ],
-  "Q15401472": [
-    "CSRF",
-    "Cross-Site Request Forgery (CSRF)"
+  "Q20466826": [
+    "SSRF"
   ],
-  "Q30271083": [
-    "CSRF"
+  "Q30240": [
+    "SSRF"
+  ],
+  "Q646197": [
+    "Windows Shortcut Following (.LNK)"
   ],
   "Q7300006": [
     "Inefficient Regular Expression Complexity"
@@ -607,32 +593,24 @@
   "Q723897": [
     "Complexity"
   ],
-  "Q1142922": [
-    "Process Control"
+  "Q3966286": [
+    "Execution"
   ],
-  "Q140173746": [
-    "Process Control"
+  "Q5419770": [
+    "Execution"
   ],
-  "Q1649571": [
-    "Process Control"
+  "Q8454": [
+    "Execution"
   ],
-  "Q1202": [
-    "Fre"
+  "Q15401472": [
+    "Cross-Site Request Forgery (CSRF)",
+    "CSRF"
   ],
-  "Q142": [
-    "Fre"
+  "Q142383818": [
+    "CSRF"
   ],
-  "Q150": [
-    "Fre"
-  ],
-  "Q104587991": [
-    "Covert"
-  ],
-  "Q1230046": [
-    "Covert"
-  ],
-  "Q16865816": [
-    "Covert"
+  "Q30271083": [
+    "CSRF"
   ],
   "Q6007765": [
     "Improper Input Validation"
@@ -664,31 +642,13 @@
   "Q322481": [
     "Size"
   ],
-  "Q600571": [
-    "Improper"
+  "Q16881915": [
+    "Read"
   ],
-  "Q86191979": [
-    "Improper"
+  "Q2230619": [
+    "Read"
   ],
-  "Q1260741": [
-    "Uncontrolled"
-  ],
-  "Q135078864": [
-    "Uncontrolled"
-  ],
-  "Q2758038": [
-    "Uncontrolled"
-  ],
-  "Q19805945": [
-    "Lockin"
-  ],
-  "Q1047822": [
-    "Integer"
-  ],
-  "Q12503": [
-    "Integer"
-  ],
-  "Q729138": [
-    "Integer"
+  "Q71736234": [
+    "Read"
   ]
 }

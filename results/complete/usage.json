@@ -1,0 +1,17 @@
+{
+  "input": 7386,
+  "output": 96,
+  "seconds": 100.03200000000652,
+  "tokens": 7482,
+  "calls": 48,
+  "restored_calls": 0,
+  "prior_elapsed": 0,
+  "cached_tokens": 0,
+  "reuse": 2814,
+  "cache_hits": 0,
+  "reviews": 14975,
+  "elapsed_seconds": 114.375,
+  "device": "CPU",
+  "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+  "tables": 500
+}

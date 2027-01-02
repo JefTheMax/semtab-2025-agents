@@ -7,11 +7,11 @@
   "restored_calls": 0,
   "prior_elapsed": 0,
   "cached_tokens": 726431,
-  "reuse": 14383,
+  "reuse": 16653,
   "cache_hits": 3441,
   "reviews": 5172,
   "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
   "tables": 76,
   "corrections": 1214,
-  "elapsed_seconds": 4.25
+  "elapsed_seconds": 3.889999999955762
 }

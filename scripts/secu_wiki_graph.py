@@ -33,7 +33,10 @@ def inputs():
         for t, j, i in read("wikidata/cea_target.csv"):
             coords[t].append((int(i), int(j)))
         for t, points in sorted(coords.items()):
-            rows = list(read("tables/" + t + ".csv"))
+            table = json.loads(
+                Path("data/prepared/secu_table", t + ".json").read_text("utf8")
+            )
+            rows = [table["headers"], *table["rows"]]
             for i, j in points:
                 yield t, i, j, rows[i][j], rows[0][j], rows[i]
 
@@ -45,6 +48,10 @@ def variants(v):
     options = [v, *re.findall(r"['(]([^()']{3,55})[)']", v)]
     if v == "CWE-ID":
         options.append("Common Weakness Enumeration")
+    if v == "Related Attack Patterns":
+        options.append("attack pattern")
+    if v == "Weakness Abstraction":
+        options.append("abstraction")
     if " " in v:
         options.append(v.split()[-1])
     return list(dict.fromkeys(s for s in options if 2 <= len(s) <= 100))
@@ -67,7 +74,7 @@ def main():
         for term in variants(v)[:2]:
             if len(term) > 2 and not re.search(r"[<>|{}]", term):
                 terms[term] += 1
-    words = [s for s, n in terms.most_common() if n >= 2 or s.istitle()][:160]
+    words = [s for s, n in terms.most_common() if n >= 1][:160]
     ids = defaultdict(list)
     with ThreadPoolExecutor(3) as pool:
         for word, qs in zip(words, pool.map(search, words)):

@@ -2,12 +2,12 @@
 
 import json
 
-from scripts.validation import M, R, W, read
+from scripts.validation import R, read
 
 
 def main():
-    trials = json.loads((R / "experiments.json").read_text())
-    trials["secu_wiki_cea"] = json.loads((W / "metrics.json").read_text())
+    trials = json.loads((R / "final.json").read_text())
+    M = R / "complete"
     print("Сохранённые результаты. Модель не запускается.")
     print(
         "Таблиц MammoTab",
@@ -33,9 +33,7 @@ def main():
             i = int(row["row"])
             j = int(row["column"])
             v = json.loads(
-                (R.parent / "data/prepared/population" / (t + ".json")).read_text(
-                    "utf8"
-                )
+                (R.parent / "data/prepared/complete" / (t + ".json")).read_text("utf8")
             )["rows"][i][j]
             print(t, i, j, v, row["before"], "->", row["after"], "эталон", row["gold"])
 

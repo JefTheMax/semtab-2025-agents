@@ -125,7 +125,7 @@
       "tokens": 0,
       "cached_tokens": 726431,
       "attempts": 1,
-      "elapsed": 4.25,
+      "elapsed": 3.889999999955762,
       "calls": 0,
       "cached": 3441
     },
@@ -133,7 +133,7 @@
       "tokens": 0,
       "cached_tokens": 1474934,
       "attempts": 1,
-      "elapsed": 4.280999999959022,
+      "elapsed": 4.25,
       "calls": 0,
       "cached": 7079
     },
@@ -141,7 +141,7 @@
       "tokens": 0,
       "cached_tokens": 1605216,
       "attempts": 1,
-      "elapsed": 29.90700000000652,
+      "elapsed": 30.26600000000326,
       "calls": 0,
       "cached": 7503
     },
@@ -149,7 +149,7 @@
       "tokens": 0,
       "cached_tokens": 4664412,
       "attempts": 1,
-      "elapsed": 9.875,
+      "elapsed": 7.327999999979511,
       "calls": 0,
       "cached": 21385
     },
@@ -157,7 +157,7 @@
       "tokens": 0,
       "cached_tokens": 1771576,
       "attempts": 1,
-      "elapsed": 7.1560000000172295,
+      "elapsed": 6.98399999999674,
       "calls": 0,
       "cached": 8962
     },

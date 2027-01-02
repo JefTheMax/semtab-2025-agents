@@ -1,8 +1,9 @@
-"""CEA по координатам Wikidata Secu-Table. Файл ответов здесь не открывается."""
+"""Per-table annotation plans and row-level reviews using cleaned CWE tables."""
 
 import json
 import time
 from collections import defaultdict
+from pathlib import Path
 
 from rapidfuzz.fuzz import ratio
 
@@ -23,11 +24,11 @@ def experiment(fresh=True):
     for q, words in json.loads((ROOT / "sources.json").read_text()).items():
         for w in words:
             hints[norm(w)].add(q)
-    groups = defaultdict(list)
+    tables = defaultdict(list)
     for t, i, j, v, h, row in inputs():
-        groups["headers" if i == 0 else "weakness names"].append((t, i, j, v))
+        tables[t].append((i, j, v, h, row))
 
-    def candidates(v):
+    def candidates(v, context):
         terms = [norm(w) for w in variants(v)[:2] if norm(w)]
         ids = set()
         for term in terms:
@@ -49,11 +50,21 @@ def experiment(fresh=True):
                     "information",
                 )
             )
-            return max(ratio(norm(name), w) for w in terms) + 12 * min(3, relevance)
+            shared = set(norm(context).split()) & set(norm(desc + " " + name).split())
+            bonus = sum(1 for w in shared if len(w) > 4)
+            return round(
+                max(ratio(norm(name), w) for w in terms)
+                + 12 * min(3, relevance)
+                + 6 * min(bonus, 4)
+            )
 
         return sorted(
-            (q for q in ids if q in idx.items and q not in idx.service_pages),
-            key=lambda q: (-score(q), q),
+            (
+                (q, score(q))
+                for q in ids
+                if q in idx.items and q not in idx.service_pages
+            ),
+            key=lambda x: (-x[1], x[0]),
         )
 
     before = []
@@ -61,64 +72,124 @@ def experiment(fresh=True):
     plans = {}
     with running():
         s = Session(Model(settings()), "secu_wiki", fresh)
-        for kind, rows in groups.items():
-            examples = list(
-                dict.fromkeys(v for t, i, j, v in rows if v and candidates(v))
-            )[:3]
-            sample = examples[0]
-            q = candidates(sample)[0]
+        # Freeze all initial predictions before reviewing any cell.
+        work = []
+        for t, rows in tables.items():
+            headers = json.loads(
+                Path("data/prepared/secu_table", t + ".json").read_text("utf8")
+            )["headers"]
+            fieldset = [
+                x
+                for x in headers
+                if x
+                in (
+                    "CWE-ID",
+                    "Name",
+                    "Status",
+                    "Description",
+                    "Weakness Abstraction",
+                    "Related Attack Patterns",
+                )
+            ]
+            question = (
+                f"CWE security table with {len(headers)} fields: "
+                + ", ".join(fieldset)
+                + ". Link headers and weaknesses."
+            )
+            demo = candidates(headers[0], "security")
 
-            def probe(a, q=q, sample=sample):
+            def probe(a, demo=demo):
+                if not demo:
+                    return "no match"
+                q = demo[0][0]
                 if a == "L":
-                    return str([idx.items[x][0] for x in candidates(sample)[:3]])[:140]
+                    return str([idx.items[x][0] for x, _ in demo[:3]])[:110]
                 if a == "S":
                     return str(next(idx.graph.query(f"<{WD + q}> <{LABEL}> ?v"), None))
                 return str(idx.items[q]) + str(sorted(idx.links[q])[:6])
 
-            prompt = (
-                f"Wikidata CEA for CWE {kind}. Choose a rule for this group. Examples: "
-                + str(examples)[:190]
-            )
             mode = s.loop(
                 "annotator",
-                prompt,
+                question,
                 probe,
-                lambda: {"E": "exact label only", "A": "allow exact aliases too"},
+                lambda: {"E": "exact label", "A": "allow aliases"},
             )
             steps = s.steps[:]
-            review = s.loop(
-                "reviewer",
-                prompt + " Initial rule " + mode + " may miss synonyms.",
-                probe,
-                lambda: {
-                    "K": "keep",
-                    "R": "rerank by security description and expanded terms",
-                },
-            )
-            steps += s.steps
-            plans[kind] = dict(
-                initial=mode, review=review, steps=steps, count=len(rows)
-            )
-            for t, i, j, v in rows:
-                ranked = candidates(v)
+            plans[t] = dict(initial=mode, steps=steps, count=len(rows), headers=headers)
+            for i, j, v, h, row in rows:
+                fields = dict(zip(headers, row))
+                context = (
+                    " ".join(
+                        fields.get(k, "")[:180]
+                        for k in (
+                            "CWE-ID",
+                            "Status",
+                            "Weakness Abstraction",
+                            "Description",
+                            "Extended Description",
+                        )
+                    )
+                    if i
+                    else " ".join(headers)
+                )
+                ranked = candidates(v, context)
                 exact = [
                     x
-                    for x in ranked
+                    for x, score in ranked
                     if norm(idx.items[x][0]) == norm(v)
                     or (mode == "A" and x in idx.names.get(norm(v), ()))
                 ]
                 a = exact[0] if exact else "NIL"
-                b = ranked[0] if ranked and review == "R" else a
-                for dst, x in ((before, a), (after, b)):
-                    dst.append([t + ".csv", i, j, x, idx.items.get(x, ("",))[0]])
-                s.table = t
-                s.record("cea", [i, j], a, b, review, steps, candidates=ranked)
+                before.append([t + ".csv", i, j, a, idx.items.get(a, ("",))[0]])
+                work.append(
+                    (t, i, j, v, context, ranked, a, steps, fields.get("CWE-ID", ""))
+                )
         export(ROOT / "before", "cea", before)
+        for t, i, j, v, context, ranked, a, steps, code in work:
+            s.table = t
+            s.steps = []
+            b = a
+            reason = "no candidate" if not ranked else "unambiguous exact"
+            if ranked and (len(ranked) > 1 or a == "NIL"):
+                # A fresh local query per cell, identical evidence can share an LLM verdict.
+                opts = {}
+                answers = {}
+                for letter, (q, score) in zip("AB", ranked):
+                    lab = next(idx.graph.query(f"<{WD + q}> <{LABEL}> ?v"))["v"]
+                    opts[letter] = (
+                        lab[:39] + " " + idx.items[q][1][:42] + " " + str(score)
+                    )
+                    answers[letter] = q
+                prior = next(
+                    (k for k, x in answers.items() if x == a),
+                    "NIL" if a == "NIL" else "other",
+                )
+                hint = (
+                    ("CWE " + code[:7] + " " + context[len(code) :].strip()[:39])
+                    if i
+                    else "security CSV header"
+                )
+                msg = f"{hint} | {v[:69]} | initial {prior}. Graph matches with context scores:"
+                choice = s.ask("reviewer", msg, opts | {"N": "none"})
+                b = answers.get(choice, "NIL")
+                reason = "review " + choice
+            after.append([t + ".csv", i, j, b, idx.items.get(b, ("",))[0]])
+            s.record(
+                "cea",
+                [i, j],
+                a,
+                b,
+                reason,
+                steps + s.steps,
+                candidates=ranked,
+                context=context[:220],
+                value=v,
+            )
         export(ROOT, "cea", after)
         (ROOT / "decisions.json").write_text(json.dumps(plans, indent=2))
         stats = s.save()
     stats.update(
-        elapsed_seconds=time.monotonic() - start,
+        elapsed_seconds=time.monotonic() - start + stats["prior_elapsed"],
         model=settings()["model"],
         device=settings()["accelerator"],
     )
@@ -128,4 +199,4 @@ def experiment(fresh=True):
 
 if __name__ == "__main__":
     local_only()
-    experiment()
+    experiment(False)

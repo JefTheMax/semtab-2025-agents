@@ -15,7 +15,18 @@ class Recorded(Model):
     def __init__(self, folder):
         super().__init__(settings())
         rows = json.loads((folder / "calls.json").read_text("utf8"))
-        self.records = {(r["role"], r["message"]): r for r in rows.values()}
+        import hashlib
+
+        self.records = {}
+        for key, r in rows.items():
+            expected = hashlib.sha256(
+                json.dumps(
+                    [self.cfg, self.prompts[r["role"]], r["message"]], sort_keys=True
+                ).encode()
+            ).hexdigest()[:24]
+            if expected != key:
+                raise ValueError("Model or prompt mismatch")
+            self.records[r["role"], r["message"]] = r
 
     def replay(self, role, msg, options):
         r = self.records[role, msg]

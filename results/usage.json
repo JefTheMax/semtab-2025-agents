@@ -14,7 +14,7 @@
     "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
     "tables": 500,
     "corrections": 900,
-    "elapsed_seconds": 9.875
+    "elapsed_seconds": 7.327999999979511
   },
   "mammo_blind": {
     "input": 0,
@@ -31,7 +31,7 @@
     "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
     "tables": 500,
     "corrections": 1007,
-    "elapsed_seconds": 7.1560000000172295
+    "elapsed_seconds": 6.98399999999674
   },
   "secu_table": {
     "input": 0,
@@ -42,13 +42,13 @@
     "restored_calls": 0,
     "prior_elapsed": 0,
     "cached_tokens": 726431,
-    "reuse": 14383,
+    "reuse": 16653,
     "cache_hits": 3441,
     "reviews": 5172,
     "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
     "tables": 76,
     "corrections": 1214,
-    "elapsed_seconds": 4.25
+    "elapsed_seconds": 3.889999999955762
   },
   "secu_raw": {
     "input": 0,
@@ -59,13 +59,13 @@
     "restored_calls": 0,
     "prior_elapsed": 0,
     "cached_tokens": 1474934,
-    "reuse": 11007,
+    "reuse": 13277,
     "cache_hits": 7079,
     "reviews": 5221,
     "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
     "tables": 76,
     "corrections": 1154,
-    "elapsed_seconds": 4.280999999959022
+    "elapsed_seconds": 4.25
   },
   "secu_test": {
     "input": 0,
@@ -82,6 +82,6 @@
     "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
     "tables": 1478,
     "corrections": 3543,
-    "elapsed_seconds": 29.90700000000652
+    "elapsed_seconds": 30.26600000000326
   }
 }

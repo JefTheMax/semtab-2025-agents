@@ -86,6 +86,10 @@ def inputs():
             "results/history/wikidata-20240720.jsonl.gz",
             "results/secu_wiki/historical.jsonl.gz",
             "results/secu_wiki/sources.json",
+            "results/complete/sample.csv",
+            "results/complete/selection.json",
+            "results/complete/discovery.json",
+            "results/complete/historical.jsonl.gz",
         )
     ]
     for base in (
@@ -94,6 +98,7 @@ def inputs():
         "data/targets",
         "data/prepared/external",
         "data/prepared/population",
+        "data/prepared/complete",
         "data/prepared/raw_secu",
         "data/prepared/secu_table",
         "offline/wheels",

@@ -17,6 +17,7 @@ def run():
         choices=[
             "demo",
             "wiki",
+            "complete",
             "replay",
             "ready",
             "verify",
@@ -40,6 +41,10 @@ def run():
         from scripts.replay import main
 
         main()
+    if args.mode == "complete":
+        from scripts.complete_run import experiment as complete
+
+        complete()
     if args.mode == "wiki":
         from scripts.secu_wiki import experiment
 
@@ -83,6 +88,9 @@ def run():
         from scripts.secu_wiki import experiment as wiki
 
         wiki(args.mode == "fresh")
+        from scripts.complete_run import experiment as complete
+
+        complete(args.mode == "fresh")
     if args.mode != "verify":
         evaluate()
     suite = unittest.defaultTestLoader.discover("tests")

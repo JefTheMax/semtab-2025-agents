@@ -111,7 +111,12 @@ def annotate(model, track, fresh=True, raw=False, isolated=False):
                 out,
                 before,
             )
-            schema.annotate(session, ontology, t, family, out, before)
+            if track == "secu_table":
+                # The baseline sees only primary CEA and propagates its own CTA.
+                schema.annotate(
+                    session, ontology, t, family, before, None, initial_only=True
+                )
+            schema.annotate(session, ontology, t, family, out, defaultdict(list))
         for task in tasks:
             result[task].extend([name + ".csv", *r] for r in out[task])
             if track != "secu_test":

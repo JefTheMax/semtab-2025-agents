@@ -1,82 +1,2210 @@
 {
- "9d84c45a4e3c52089a30b4bc": {
+ "05791fe6e1cec893a6c01dd4": {
   "role": "annotator",
-  "message": "Wikidata CEA for CWE headers. Choose a rule for this group. Examples: ['CWE-ID', 'Name', 'Weakness Abstraction']\nL=label search S=SPARQL P=properties",
+  "message": "CWE security table with 23 fields: CWE-ID, Name, Weakness Abstraction, Status, Description, Related Attack Patterns. Link headers and weaknesses.\nL=label search S=SPARQL P=properties",
   "action": "L",
-  "input": 153,
+  "input": 155,
   "output": 2,
-  "seconds": 7.547000000020489
+  "seconds": 8.079000000027008
  },
- "09b88ee9faa63eca304614b2": {
+ "5262c7a9d399b17fd9f0ea64": {
   "role": "annotator",
-  "message": "Wikidata CEA for CWE headers. Choose a rule for this group. Examples: ['CWE-ID', 'Name', 'Weakness Abstraction']\nlabel search -> ['Common Weakness Enumeration', 'Common Weakness Enumeration ID']\nE=exact label only A=allow exact aliases too S=SPARQL P=properties",
+  "message": "CWE security table with 23 fields: CWE-ID, Name, Weakness Abstraction, Status, Description, Related Attack Patterns. Link headers and weaknesses.\nlabel search -> ['Common Weakness Enumeration', 'Common Weakness Enumeration ID']\nE=exact label A=allow aliases S=SPARQL P=properties",
   "action": "E",
-  "input": 177,
+  "input": 176,
   "output": 2,
-  "seconds": 2.202999999979511
+  "seconds": 2.2810000000172295
  },
- "f4d9775b30eab0a4d49e06dd": {
-  "role": "reviewer",
-  "message": "Wikidata CEA for CWE headers. Choose a rule for this group. Examples: ['CWE-ID', 'Name', 'Weakness Abstraction'] Initial rule E may miss synonyms.\nL=label search S=SPARQL P=properties",
+ "0a01966b18a1386601cb67b5": {
+  "role": "annotator",
+  "message": "CWE security table with 2 fields: CWE-ID, Name. Link headers and weaknesses.\nL=label search S=SPARQL P=properties",
   "action": "L",
-  "input": 178,
+  "input": 141,
   "output": 2,
-  "seconds": 8.187000000034459
+  "seconds": 1.8130000000237487
  },
- "cbd7b672e43c464654292bec": {
-  "role": "reviewer",
-  "message": "Wikidata CEA for CWE headers. Choose a rule for this group. Examples: ['CWE-ID', 'Name', 'Weakness Abstraction'] Initial rule E may miss synonyms.\nlabel search -> ['Common Weakness Enumeration', 'Common Weakness Enumeration ID']\nV=decide using evidence S=SPARQL P=properties",
-  "action": "V",
-  "input": 197,
+ "e80789543dcd19b18eea4409": {
+  "role": "annotator",
+  "message": "CWE security table with 2 fields: CWE-ID, Name. Link headers and weaknesses.\nlabel search -> ['Common Weakness Enumeration', 'Common Weakness Enumeration ID']\nE=exact label A=allow aliases S=SPARQL P=properties",
+  "action": "A",
+  "input": 162,
+  "output": 2,
+  "seconds": 2.2339999999967404
+ },
+ "0a584b6107a715daa3e8bae2": {
+  "role": "annotator",
+  "message": "CWE security table with 6 fields: CWE-ID, Name, Weakness Abstraction, Status, Description. Link headers and weaknesses.\nL=label search S=SPARQL P=properties",
+  "action": "S",
+  "input": 150,
+  "output": 2,
+  "seconds": 2.4369999999762513
+ },
+ "a6ef49fafcf65b6422a965db": {
+  "role": "annotator",
+  "message": "CWE security table with 6 fields: CWE-ID, Name, Weakness Abstraction, Status, Description. Link headers and weaknesses.\nSPARQL -> {'v': 'Common Weakness Enumeration'}\nE=exact label A=allow aliases L=label search P=properties",
+  "action": "L",
+  "input": 166,
+  "output": 2,
+  "seconds": 1.875
+ },
+ "47a67b4fdeb5f0de0dbccf17": {
+  "role": "annotator",
+  "message": "CWE security table with 6 fields: CWE-ID, Name, Weakness Abstraction, Status, Description. Link headers and weaknesses.\nSPARQL -> {'v': 'Common Weakness Enumeration'}\nlabel search -> ['Common Weakness Enumeration', 'Common Weakness Enumeration ID']\nE=exact label A=allow aliases",
+  "action": "A",
+  "input": 176,
+  "output": 2,
+  "seconds": 1.8589999999967404
+ },
+ "8f7f0400f02a58f63f388dd0": {
+  "role": "annotator",
+  "message": "CWE security table with 5 fields: CWE-ID, Name, Weakness Abstraction, Status, Description. Link headers and weaknesses.\nL=label search S=SPARQL P=properties",
+  "action": "L",
+  "input": 150,
+  "output": 2,
+  "seconds": 2.3589999999967404
+ },
+ "8ac016456ff0d739714c2e55": {
+  "role": "annotator",
+  "message": "CWE security table with 5 fields: CWE-ID, Name, Weakness Abstraction, Status, Description. Link headers and weaknesses.\nlabel search -> ['Common Weakness Enumeration', 'Common Weakness Enumeration ID']\nE=exact label A=allow aliases S=SPARQL P=properties",
+  "action": "A",
+  "input": 171,
+  "output": 2,
+  "seconds": 2.219000000040978
+ },
+ "f1ceab14c0331395988e41a4": {
+  "role": "annotator",
+  "message": "CWE security table with 9 fields: CWE-ID, Description, Related Attack Patterns. Link headers and weaknesses.\nL=label search S=SPARQL P=properties",
+  "action": "L",
+  "input": 145,
+  "output": 2,
+  "seconds": 2.0160000000032596
+ },
+ "7c8bef67a1d52b1b732dd639": {
+  "role": "annotator",
+  "message": "CWE security table with 9 fields: CWE-ID, Description, Related Attack Patterns. Link headers and weaknesses.\nlabel search -> ['Common Weakness Enumeration', 'Common Weakness Enumeration ID']\nE=exact label A=allow aliases S=SPARQL P=properties",
+  "action": "E",
+  "input": 166,
+  "output": 2,
+  "seconds": 2.1869999999762513
+ },
+ "c301d606e75d9e831a7775be": {
+  "role": "annotator",
+  "message": "CWE security table with 5 fields: CWE-ID, Related Attack Patterns. Link headers and weaknesses.\nL=label search S=SPARQL P=properties",
+  "action": "L",
+  "input": 143,
+  "output": 2,
+  "seconds": 1.9059999999590218
+ },
+ "5c84ea70c478aa3cda8fe410": {
+  "role": "annotator",
+  "message": "CWE security table with 5 fields: CWE-ID, Related Attack Patterns. Link headers and weaknesses.\nlabel search -> ['Common Weakness Enumeration', 'Common Weakness Enumeration ID']\nE=exact label A=allow aliases S=SPARQL P=properties",
+  "action": "E",
+  "input": 164,
+  "output": 2,
+  "seconds": 2.172000000020489
+ },
+ "b238e1b3621672ca3d79d76d": {
+  "role": "annotator",
+  "message": "CWE security table with 4 fields: CWE-ID, Name, Weakness Abstraction, Status. Link headers and weaknesses.\nL=label search S=SPARQL P=properties",
+  "action": "S",
+  "input": 148,
+  "output": 2,
+  "seconds": 8.094000000040978
+ },
+ "50a2328f208cde8761d695ae": {
+  "role": "annotator",
+  "message": "CWE security table with 4 fields: CWE-ID, Name, Weakness Abstraction, Status. Link headers and weaknesses.\nSPARQL -> {'v': 'Common Weakness Enumeration'}\nE=exact label A=allow aliases L=label search P=properties",
+  "action": "L",
+  "input": 164,
+  "output": 2,
+  "seconds": 2.125
+ },
+ "e2fd16ff0952f916a239feeb": {
+  "role": "annotator",
+  "message": "CWE security table with 4 fields: CWE-ID, Name, Weakness Abstraction, Status. Link headers and weaknesses.\nSPARQL -> {'v': 'Common Weakness Enumeration'}\nlabel search -> ['Common Weakness Enumeration', 'Common Weakness Enumeration ID']\nE=exact label A=allow aliases",
+  "action": "A",
+  "input": 174,
   "output": 2,
   "seconds": 2.312999999965541
  },
- "776d56b93dc00fe637aafac9": {
+ "420539ab9d42c3bfbee5d1d1": {
   "role": "reviewer",
-  "message": "Wikidata CEA for CWE headers. Choose a rule for this group. Examples: ['CWE-ID', 'Name', 'Weakness Abstraction'] Initial rule E may miss synonyms.\nlabel search -> ['Common Weakness Enumeration', 'Common Weakness Enumeration ID']\nK=keep R=rerank by security description and expanded terms",
-  "action": "K",
+  "message": "security CSV header | CWE-ID | initial NIL. Graph matches with context scores:\nA=Common Weakness Enumeration catalog of software weaknesses and vulnera 142 B=Common Weakness Enumeration ID identifier of a software weakness type ide 119 N=none",
+  "action": "A",
+  "input": 183,
+  "output": 2,
+  "seconds": 9.60999999998603
+ },
+ "ea005fd208e4eaf0917a7ec7": {
+  "role": "reviewer",
+  "message": "security CSV header | Name | initial A. Graph matches with context scores:\nA=Name family name 100 B=name word or phrase used for identification 100 N=none",
+  "action": "A",
+  "input": 168,
+  "output": 2,
+  "seconds": 2.3280000000377186
+ },
+ "76cf50efecaec3661ed59ceb": {
+  "role": "reviewer",
+  "message": "CWE 20 Stable Class The product receives input | Improper Input Validation | initial B. Graph matches with context scores:\nA=validation process of establishing documentary eviden 112 B=improper input validation  112 N=none",
+  "action": "B",
+  "input": 182,
+  "output": 2,
+  "seconds": 3.389999999955762
+ },
+ "5d4e083e42232273f41ce905": {
+  "role": "reviewer",
+  "message": "CWE 22 Stable Base The product uses external i | Improper Limitation of a Pathname to a Restricted Directory ('Path Tr | initial NIL. Graph matches with context scores:\nA=directory traversal attack computer security vulnerability to gain un 97 N=none",
+  "action": "A",
+  "input": 184,
+  "output": 2,
+  "seconds": 3.125
+ },
+ "e08d7c32c3f3d2335427380e": {
+  "role": "reviewer",
+  "message": "CWE 79 Stable Base The product does not neutra | Improper Neutralization of Input During Web Page Generation ('Cross-s | initial NIL. Graph matches with context scores:\nA=cross-site scripting type of computer security vulnerability ty 154 B=Cross-site Scripting Detection with Two scientific article published in 2022 52 N=none",
+  "action": "A",
+  "input": 205,
+  "output": 2,
+  "seconds": 4.360000000044238
+ },
+ "afccc55a85b05dc1b53b36f1": {
+  "role": "reviewer",
+  "message": "CWE 89 Stable Base The product constructs all  | Improper Neutralization of Special Elements used in an SQL Command (' | initial NIL. Graph matches with context scores:\nA=SQL injection type of code injection, used to attack vul 136 B=SQL injection attacks - a systematic re scientific article published on 27 August  48 N=none",
+  "action": "A",
+  "input": 206,
+  "output": 2,
+  "seconds": 4.3439999999827705
+ },
+ "df7fe26da9ee5709f33348d6": {
+  "role": "reviewer",
+  "message": "CWE 94 Draft Base The product constructs all o | Improper Control of Generation of Code ('Code Injection') | initial NIL. Graph matches with context scores:\nA=code injection class of exploits in which a vulnerable co 136 B=Code-injection Vulnerabilities in Web A scientific article published in 2011 42 N=none",
+  "action": "A",
+  "input": 204,
+  "output": 2,
+  "seconds": 4.186999999976251
+ },
+ "fede34baff5dd66e53512b37": {
+  "role": "reviewer",
+  "message": "CWE 119 Stable Class The product performs opera | Improper Restriction of Operations within the Bounds of a Memory Buff | initial NIL. Graph matches with context scores:\nA=Buffer software application for the web and mobil 118 B=Buffer family name 106 N=none",
+  "action": "N",
+  "input": 191,
+  "output": 2,
+  "seconds": 3.4060000000172295
+ },
+ "fcfabb74964a21b9698caf9a": {
+  "role": "reviewer",
+  "message": "CWE 200 Draft Class The product exposes sensiti | Exposure of Sensitive Information to an Unauthorized Actor | initial NIL. Graph matches with context scores:\nA=actor person who acts in a dramatic or comic pro 106 B=Actor album by St. Vincent 106 N=none",
+  "action": "N",
+  "input": 193,
+  "output": 2,
+  "seconds": 3.6869999999762513
+ },
+ "4245682cd23807804fa1162d": {
+  "role": "reviewer",
+  "message": "CWE 352 Stable Compound The web application doe | Cross-Site Request Forgery (CSRF) | initial NIL. Graph matches with context scores:\nA=cross-site request forgery type of malicious exploit of a website whe 97 B=Collaborative Spine Research Foundation organization in Rosemont, United States 40 N=none",
+  "action": "A",
+  "input": 202,
+  "output": 2,
+  "seconds": 4.157000000006519
+ },
+ "945f1a6bc0cf488a20a92f91": {
+  "role": "reviewer",
+  "message": "CWE 362 Draft Class The product contains a code | Concurrent Execution using Shared Resource with Improper Synchronizat | initial NIL. Graph matches with context scores:\nA=race condition situation in computer system that occurs w 124 B=Race Condition 2022 video game 100 N=none",
+  "action": "B",
+  "input": 198,
+  "output": 2,
+  "seconds": 3.9679999999934807
+ },
+ "d284f210487925a6f15713ea": {
+  "role": "reviewer",
+  "message": "security CSV header | Weakness Abstraction | initial NIL. Graph matches with context scores:\nA=abstraction conceptual process where general rules and 112 B=abstraction artistic concept 106 N=none",
+  "action": "N",
+  "input": 174,
+  "output": 2,
+  "seconds": 2.9540000000270084
+ },
+ "b94dfc69f9b44038ff75d80e": {
+  "role": "reviewer",
+  "message": "security CSV header | Status | initial NIL. Graph matches with context scores:\nA=Papal States territories mostly in the Appenine Peninsu 56 B=construct state morphological form of a noun in Afro-Asiat 38 N=none",
+  "action": "N",
+  "input": 183,
+  "output": 2,
+  "seconds": 3.327999999979511
+ },
+ "3335becbb36cbf8632385d1f": {
+  "role": "reviewer",
+  "message": "security CSV header | Description | initial A. Graph matches with context scores:\nA=description description of something, written down or  106 B=archival description process of describing an archival collecti 77 N=none",
+  "action": "A",
+  "input": 177,
+  "output": 2,
+  "seconds": 2.875
+ },
+ "315355e3d6d726230fb77ba7": {
+  "role": "reviewer",
+  "message": "CWE 6090 Draft Base The product uses double-chec | Double-Checked Locking | initial A. Graph matches with context scores:\nA=double-checked locking design pattern only locking if the locking 118 B=Locking village and civil parish in North Somerset 106 N=none",
+  "action": "A",
+  "input": 194,
+  "output": 2,
+  "seconds": 3.812000000034459
+ },
+ "43766d80a12698385aa1df07": {
+  "role": "reviewer",
+  "message": "CWE 36 Draft Base The product uses external in | Absolute Path Traversal | initial A. Graph matches with context scores:\nA=Absolute Path Traversal Weakness in software 118 B=prolative case grammatical case signifying \u201cby way of \u2026\u201d  43 N=none",
+  "action": "A",
+  "input": 194,
+  "output": 2,
+  "seconds": 3.702999999979511
+ },
+ "558a2408f21bba28f3181b26": {
+  "role": "reviewer",
+  "message": "CWE 41 Incomplete Base The product is vulnerab | Improper Resolution of Path Equivalence | initial A. Graph matches with context scores:\nA=Improper Resolution of Path Equivalence Weakness in software 118 B=logical equivalence concept in logic 79 N=none",
+  "action": "A",
+  "input": 190,
+  "output": 2,
+  "seconds": 3.4689999999827705
+ },
+ "09667d73a6cb2d30bf66893d": {
+  "role": "reviewer",
+  "message": "CWE 73 Draft Base The product allows user inpu | External Control of File Name or Path | initial A. Graph matches with context scores:\nA=External Control of File Name or Path Weakness in software 118 B=path small road or street 100 N=none",
+  "action": "A",
+  "input": 190,
+  "output": 2,
+  "seconds": 3.4530000000377186
+ },
+ "447757b34a8f1f6b623bcf41": {
+  "role": "reviewer",
+  "message": "CWE 90 Draft Base The product constructs all o | Improper Neutralization of Special Elements used in an LDAP Query ('L | initial NIL. Graph matches with context scores:\nA=LDAP injection code injection attack 112 N=none",
+  "action": "A",
+  "input": 180,
+  "output": 2,
+  "seconds": 3.0469999999622814
+ },
+ "8dcd49f056a1fb1d16821d6d": {
+  "role": "reviewer",
+  "message": "CWE 93 Draft Base The product uses CRLF (carri | Improper Neutralization of CRLF Sequences ('CRLF Injection') | initial NIL. Graph matches with context scores:\nA=CRLF injection software coding vulnerability 124 N=none",
+  "action": "A",
+  "input": 183,
+  "output": 2,
+  "seconds": 3.0929999999934807
+ },
+ "20659377c9c0024bb4528fa5": {
+  "role": "reviewer",
+  "message": "CWE 124 Incomplete Base The product writes to a | Buffer Underwrite ('Buffer Underflow') | initial NIL. Graph matches with context scores:\nA=buffer underrun state 83 N=none",
+  "action": "A",
+  "input": 175,
+  "output": 2,
+  "seconds": 2.610000000044238
+ },
+ "c32f493b13fdc668b43402c8": {
+  "role": "reviewer",
+  "message": "CWE 128 Incomplete Base Wrap around errors occu | Wrap-around Error | initial NIL. Graph matches with context scores:\nA=Error single by Madeline Juno 100 B=error action or proposition which is inaccurate  100 N=none",
+  "action": "B",
+  "input": 187,
+  "output": 2,
+  "seconds": 3.4839999999967404
+ },
+ "ac82a38159c87f0e8133dc64": {
+  "role": "reviewer",
+  "message": "CWE 130 Incomplete Base The product parses a fo | Improper Handling of Length Parameter Inconsistency | initial NIL. Graph matches with context scores:\nA=inconsistency narrative motif documented in Thompson's M 100 B=contradiction logical incompatibility between two or mor 46 N=none",
+  "action": "N",
+  "input": 197,
+  "output": 2,
+  "seconds": 3.98499999998603
+ },
+ "1984b871255f7356495d5e36": {
+  "role": "reviewer",
+  "message": "CWE 190 Stable Base The product performs a calc | Integer Overflow or Wraparound | initial NIL. Graph matches with context scores:\nA=Wraparound  106 B=wraparound video game mechanic where opposite screen  106 N=none",
+  "action": "A",
+  "input": 185,
+  "output": 2,
+  "seconds": 3.2959999999729916
+ },
+ "3991f7e7539df2ba28c7d788": {
+  "role": "reviewer",
+  "message": "CWE 193 Draft Base A product calculates or uses | Off-by-one Error | initial B. Graph matches with context scores:\nA=error action or proposition which is inaccurate  106 B=off-by-one error type of numerical or counting error 100 N=none",
+  "action": "B",
+  "input": 190,
+  "output": 2,
+  "seconds": 3.4540000000270084
+ },
+ "ba9a1e410cf08ace20d91d31": {
+  "role": "reviewer",
+  "message": "CWE 203 Incomplete Base The product behaves dif | Observable Discrepancy | initial NIL. Graph matches with context scores:\nA=Discrepancy short story by Brian Evenson 100 B=discrepancy algebraic geometry term 100 N=none",
+  "action": "N",
+  "input": 191,
+  "output": 2,
+  "seconds": 3.405999999959022
+ },
+ "37ecca61f97b870de7caacb0": {
+  "role": "reviewer",
+  "message": "CWE 290 Incomplete Base This attack-focused wea | Authentication Bypass by Spoofing | initial NIL. Graph matches with context scores:\nA=spoofing attack cyber attack in which a person or program  118 B=spoofing disruptive trading activity to manipulate  106 N=none",
+  "action": "A",
+  "input": 198,
+  "output": 2,
+  "seconds": 3.8290000000270084
+ },
+ "d5a2c257458c1c38b165b393": {
+  "role": "reviewer",
+  "message": "CWE 369 Draft Base The product divides a value  | Divide By Zero | initial B. Graph matches with context scores:\nA=Zero family name 100 B=Divide by Zero album by Killing Floor (American band) 100 N=none",
+  "action": "B",
+  "input": 187,
+  "output": 2,
+  "seconds": 3.26500000001397
+ },
+ "d65cd38f5ef929f3daf42b97": {
+  "role": "reviewer",
+  "message": "CWE 427 Draft Base The product uses a fixed or  | Uncontrolled Search Path Element | initial NIL. Graph matches with context scores:\nA=chemical element species of atoms having the same number of 61 B=concrete object a particular or specific instance of an en 38 N=none",
+  "action": "N",
+  "input": 194,
+  "output": 2,
+  "seconds": 3.780999999959022
+ },
+ "3a001c789a7a3023163debc9": {
+  "role": "reviewer",
+  "message": "CWE 507 Incomplete Base The product appears to  | Trojan Horse | initial A. Graph matches with context scores:\nA=Trojan horse type of malware 100 B=Horse 1965 film by Andy Warhol 100 N=none",
+  "action": "A",
+  "input": 189,
+  "output": 2,
+  "seconds": 3.4540000000270084
+ },
+ "7b23c9113aa326e05e20a814": {
+  "role": "reviewer",
+  "message": "CWE 510 Incomplete Base A trapdoor is a hidden  | Trapdoor | initial A. Graph matches with context scores:\nA=Trapdoor episode of Life 106 B=trapdoor door in a floor or ceiling 106 N=none",
+  "action": "B",
+  "input": 186,
+  "output": 2,
+  "seconds": 3.625
+ },
+ "66b70c30d3704ccb05039185": {
+  "role": "reviewer",
+  "message": "CWE 512 Incomplete Base The product collects pe | Spyware | initial A. Graph matches with context scores:\nA=spyware malware that collects and transmits user i 130 B=antispyware type of software specifically designed for 96 N=none",
+  "action": "A",
+  "input": 188,
+  "output": 2,
+  "seconds": 3.39000000001397
+ },
+ "4d0a26086ef5aed2daaf4b81": {
+  "role": "reviewer",
+  "message": "CWE 561 Draft Base The product contains dead co | Dead Code | initial A. Graph matches with context scores:\nA=dead code section in the source code of a program wh 148 B=Code family name 100 N=none",
+  "action": "A",
+  "input": 184,
+  "output": 2,
+  "seconds": 3.10999999998603
+ },
+ "743773508f8f4feae1ce8e24": {
+  "role": "reviewer",
+  "message": "CWE 609 Draft Base The product uses double-chec | Double-Checked Locking | initial A. Graph matches with context scores:\nA=double-checked locking design pattern only locking if the locking 118 B=Locking village and civil parish in North Somerset 106 N=none",
+  "action": "A",
+  "input": 193,
+  "output": 2,
+  "seconds": 3.7179999999934807
+ },
+ "5d1ce963eed6dfbecb14336e": {
+  "role": "reviewer",
+  "message": "CWE 611 Draft Base The product processes an XML | Improper Restriction of XML External Entity Reference | initial NIL. Graph matches with context scores:\nA=reference relationship between objects in which one  106 B=as reference property scope type 86 N=none",
+  "action": "N",
+  "input": 189,
+  "output": 2,
+  "seconds": 3.452999999979511
+ },
+ "48b1dcccf5bdc1682d2406ff": {
+  "role": "reviewer",
+  "message": "CWE 640 Incomplete Base The product contains a  | Weak Password Recovery Mechanism for Forgotten Password | initial NIL. Graph matches with context scores:\nA=password used for user authentication to prove iden 112 B=Password American television game show 106 N=none",
+  "action": "A",
+  "input": 190,
+  "output": 2,
+  "seconds": 3.3910000000032596
+ },
+ "b537d2aec6ab3e83dcd396ac": {
+  "role": "reviewer",
+  "message": "CWE 776 Draft Base The product uses XML documen | Improper Restriction of Recursive Entity References in DTDs ('XML Ent | initial NIL. Graph matches with context scores:\nA=billion laughs attack denial-of-service attack at XML parsers, e 48 N=none",
+  "action": "A",
+  "input": 189,
+  "output": 2,
+  "seconds": 3.51500000001397
+ },
+ "0c9fc4e1f8d0fd8b86cef4b6": {
+  "role": "reviewer",
+  "message": "CWE 787 Draft Base The product writes data past | Out-of-bounds Write | initial NIL. Graph matches with context scores:\nA=writer person who uses written words to communica 91 B=writing representation of language in a textual me 67 N=none",
+  "action": "N",
+  "input": 188,
+  "output": 2,
+  "seconds": 3.422000000020489
+ },
+ "0599ebe4f73ff56b6f3780ad": {
+  "role": "reviewer",
+  "message": "CWE 825 Incomplete Base The product dereference | Expired Pointer Dereference | initial NIL. Graph matches with context scores:\nA=dereference operator unary operator 71 B=d\u00e9r\u00e9f\u00e9rencer conjugation table for French verb 70 N=none",
+  "action": "A",
+  "input": 186,
+  "output": 2,
+  "seconds": 3.577999999979511
+ },
+ "96647a784bd72675124e32f9": {
+  "role": "reviewer",
+  "message": "CWE 833 Incomplete Base The product contains mu | Deadlock | initial A. Graph matches with context scores:\nA=Deadlock 2023 mini album by Xdinary Heroes 106 B=Deadlock non-existent video game 106 N=none",
+  "action": "A",
+  "input": 190,
+  "output": 2,
+  "seconds": 3.9689999999827705
+ },
+ "2700bae7f5b8ebeff781f680": {
+  "role": "reviewer",
+  "message": "CWE 918 Incomplete Base The web server receives | Server-Side Request Forgery (SSRF) | initial NIL. Graph matches with context scores:\nA=server-side request forgery type of computer exploit where an attacker 146 B=Castro Alves Airport airport in Bahia, Brazil 35 N=none",
+  "action": "A",
+  "input": 200,
+  "output": 2,
+  "seconds": 4.4060000000172295
+ },
+ "cca3253baa5c793cfbcacb5b": {
+  "role": "reviewer",
+  "message": "CWE 1021 Incomplete Base The web application doe | Improper Restriction of Rendered UI Layers or Frames | initial NIL. Graph matches with context scores:\nA=Frames album by Oceansize 106 B=Frames family name 106 N=none",
+  "action": "N",
+  "input": 189,
+  "output": 2,
+  "seconds": 3.3910000000032596
+ },
+ "eacc10a79e75fad2d5b8fc02": {
+  "role": "reviewer",
+  "message": "CWE 1333 Draft Base The product uses a regular e | Inefficient Regular Expression Complexity | initial NIL. Graph matches with context scores:\nA=Complexity journal 106 B=complexity behavior of a system or model with many pa 106 N=none",
+  "action": "A",
+  "input": 189,
+  "output": 2,
+  "seconds": 3.2810000000172295
+ },
+ "90fc4348ae96a3504de72a4d": {
+  "role": "reviewer",
+  "message": "CWE 1342 Incomplete Base The processor does not  | Information Exposure through Microarchitectural State after Transient | initial NIL. Graph matches with context scores:\nA=execution homicide as capital punishment 106 B=Execution a war novel by Canadian novelist Colin McD 106 N=none",
+  "action": "N",
+  "input": 195,
+  "output": 2,
+  "seconds": 3.562999999965541
+ },
+ "2e9b2acfa10fde4d948f95bc": {
+  "role": "reviewer",
+  "message": "security CSV header | CWE-ID | initial B. Graph matches with context scores:\nA=Common Weakness Enumeration catalog of software weaknesses and vulnera 124 B=Common Weakness Enumeration ID identifier of a software weakness type ide 107 N=none",
+  "action": "A",
+  "input": 183,
+  "output": 2,
+  "seconds": 3.187000000034459
+ },
+ "cb49c336a0b86cff667eab9a": {
+  "role": "reviewer",
+  "message": "CWE 36  | Absolute Path Traversal | initial A. Graph matches with context scores:\nA=Absolute Path Traversal Weakness in software 112 B=prolative case grammatical case signifying \u201cby way of \u2026\u201d  43 N=none",
+  "action": "A",
+  "input": 188,
+  "output": 2,
+  "seconds": 3.2969999999622814
+ },
+ "407392f5ffe8b58fe331df67": {
+  "role": "reviewer",
+  "message": "CWE 41  | Improper Resolution of Path Equivalence | initial A. Graph matches with context scores:\nA=Improper Resolution of Path Equivalence Weakness in software 112 B=logical equivalence concept in logic 73 N=none",
+  "action": "A",
+  "input": 183,
+  "output": 2,
+  "seconds": 3.0310000000172295
+ },
+ "567c80b80ce78c616ba7d8b4": {
+  "role": "reviewer",
+  "message": "CWE 73  | External Control of File Name or Path | initial A. Graph matches with context scores:\nA=External Control of File Name or Path Weakness in software 112 B=path small road or street 100 N=none",
+  "action": "A",
+  "input": 183,
+  "output": 2,
+  "seconds": 3.327999999979511
+ },
+ "39913642657ca8450bf9b7ce": {
+  "role": "reviewer",
+  "message": "CWE 79  | Improper Neutralization of Input During Web Page Generation ('Cross-s | initial A. Graph matches with context scores:\nA=cross-site scripting type of computer security vulnerability ty 136 B=Cross-site Scripting Detection with Two scientific article published in 2022 40 N=none",
+  "action": "A",
+  "input": 198,
+  "output": 2,
+  "seconds": 3.844000000040978
+ },
+ "54613faf33c5e42aa604a425": {
+  "role": "reviewer",
+  "message": "CWE 89  | Improper Neutralization of Special Elements used in an SQL Command (' | initial NIL. Graph matches with context scores:\nA=SQL injection type of code injection, used to attack vul 136 B=SQL injection attacks - a systematic re scientific article published on 27 August  48 N=none",
+  "action": "A",
+  "input": 200,
+  "output": 2,
+  "seconds": 3.9369999999762513
+ },
+ "b1536229f30a13335dad00ad": {
+  "role": "reviewer",
+  "message": "CWE 90  | Improper Neutralization of Special Elements used in an LDAP Query ('L | initial NIL. Graph matches with context scores:\nA=LDAP injection code injection attack 112 N=none",
+  "action": "A",
+  "input": 174,
+  "output": 2,
+  "seconds": 2.797000000020489
+ },
+ "fb315f7c47d5c56994528f21": {
+  "role": "reviewer",
+  "message": "CWE 93  | Improper Neutralization of CRLF Sequences ('CRLF Injection') | initial NIL. Graph matches with context scores:\nA=CRLF injection software coding vulnerability 124 N=none",
+  "action": "A",
+  "input": 174,
+  "output": 2,
+  "seconds": 2.6410000000032596
+ },
+ "01422571cc9756181227afe2": {
+  "role": "reviewer",
+  "message": "CWE 94  | Improper Control of Generation of Code ('Code Injection') | initial NIL. Graph matches with context scores:\nA=code injection class of exploits in which a vulnerable co 136 B=Code-injection Vulnerabilities in Web A scientific article published in 2011 42 N=none",
+  "action": "A",
+  "input": 198,
+  "output": 2,
+  "seconds": 3.9689999999827705
+ },
+ "29d0b5af9d9f5b39d6a001bc": {
+  "role": "reviewer",
+  "message": "CWE 124  | Buffer Underwrite ('Buffer Underflow') | initial NIL. Graph matches with context scores:\nA=buffer underrun state 77 N=none",
+  "action": "A",
+  "input": 168,
+  "output": 2,
+  "seconds": 2.39000000001397
+ },
+ "2625f9a5747b340f64cf4af9": {
+  "role": "reviewer",
+  "message": "CWE 128  | Wrap-around Error | initial other. Graph matches with context scores:\nA=Error single by Madeline Juno 100 B=error action or proposition which is inaccurate  100 N=none",
+  "action": "B",
+  "input": 180,
+  "output": 2,
+  "seconds": 3.030999999959022
+ },
+ "2bc8656ff770e88fc6de847b": {
+  "role": "reviewer",
+  "message": "CWE 130  | Improper Handling of Length Parameter Inconsistency | initial NIL. Graph matches with context scores:\nA=inconsistency narrative motif documented in Thompson's M 100 B=contradiction logical incompatibility between two or mor 46 N=none",
+  "action": "N",
+  "input": 190,
+  "output": 2,
+  "seconds": 3.422000000020489
+ },
+ "e978ed5525d70802c64a659e": {
+  "role": "reviewer",
+  "message": "CWE 190  | Integer Overflow or Wraparound | initial NIL. Graph matches with context scores:\nA=Wraparound  100 B=wraparound video game mechanic where opposite screen  100 N=none",
+  "action": "A",
+  "input": 179,
+  "output": 2,
+  "seconds": 3.202999999979511
+ },
+ "be714058385fbe1821448aee": {
+  "role": "reviewer",
+  "message": "CWE 193  | Off-by-one Error | initial A. Graph matches with context scores:\nA=off-by-one error type of numerical or counting error 100 B=Error single by Madeline Juno 100 N=none",
+  "action": "A",
+  "input": 183,
+  "output": 2,
+  "seconds": 3.1880000000237487
+ },
+ "237b6654a102b7a1cbcfa00f": {
+  "role": "reviewer",
+  "message": "CWE 203  | Observable Discrepancy | initial other. Graph matches with context scores:\nA=Discrepancy short story by Brian Evenson 100 B=discrepancy algebraic geometry term 100 N=none",
+  "action": "A",
+  "input": 185,
+  "output": 2,
+  "seconds": 3.297000000020489
+ },
+ "b87875c9f082370125f33c6e": {
+  "role": "reviewer",
+  "message": "CWE 290  | Authentication Bypass by Spoofing | initial NIL. Graph matches with context scores:\nA=spoofing attack cyber attack in which a person or program  106 B=spoofing disruptive trading activity to manipulate  100 N=none",
+  "action": "B",
+  "input": 191,
+  "output": 2,
+  "seconds": 3.594000000040978
+ },
+ "12aa7b19fd34f04d18856d79": {
+  "role": "reviewer",
+  "message": "CWE 369  | Divide By Zero | initial B. Graph matches with context scores:\nA=Zero family name 100 B=Divide by Zero album by Killing Floor (American band) 100 N=none",
+  "action": "B",
+  "input": 180,
+  "output": 2,
+  "seconds": 2.98499999998603
+ },
+ "a582f9078495e603b4d8366e": {
+  "role": "reviewer",
+  "message": "CWE 427  | Uncontrolled Search Path Element | initial other. Graph matches with context scores:\nA=chemical element species of atoms having the same number of 61 B=concrete object a particular or specific instance of an en 38 N=none",
+  "action": "N",
+  "input": 186,
+  "output": 2,
+  "seconds": 3.375
+ },
+ "f931011ad48d0eef78e854d7": {
+  "role": "reviewer",
+  "message": "CWE 507  | Trojan Horse | initial A. Graph matches with context scores:\nA=Trojan horse type of malware 100 B=Horse 1965 film by Andy Warhol 100 N=none",
+  "action": "A",
+  "input": 182,
+  "output": 2,
+  "seconds": 3.125
+ },
+ "514e353dec22d3571b5d54ad": {
+  "role": "reviewer",
+  "message": "CWE 510  | Trapdoor | initial A. Graph matches with context scores:\nA=Trapdoor episode of Life 100 B=trapdoor door in a floor or ceiling 100 N=none",
+  "action": "A",
+  "input": 177,
+  "output": 2,
+  "seconds": 2.75
+ },
+ "b80cb992980e0ec3f30ba27c": {
+  "role": "reviewer",
+  "message": "CWE 512  | Spyware | initial A. Graph matches with context scores:\nA=spyware malware that collects and transmits user i 112 B=antispyware type of software specifically designed for 90 N=none",
+  "action": "A",
+  "input": 182,
+  "output": 2,
+  "seconds": 2.8910000000032596
+ },
+ "bbea6f8cd544f0c653cbd08d": {
+  "role": "reviewer",
+  "message": "CWE 561  | Dead Code | initial A. Graph matches with context scores:\nA=dead code section in the source code of a program wh 124 B=Code family name 100 N=none",
+  "action": "A",
+  "input": 178,
+  "output": 2,
+  "seconds": 2.827999999979511
+ },
+ "ea9fef90ff82730cb72fcc91": {
+  "role": "reviewer",
+  "message": "CWE 609  | Double-Checked Locking | initial B. Graph matches with context scores:\nA=Locking village and civil parish in North Somerset 100 B=double-checked locking design pattern only locking if the locking 100 N=none",
+  "action": "B",
+  "input": 186,
+  "output": 2,
+  "seconds": 3.577999999979511
+ },
+ "a6ea0531f1f3d07f316717fc": {
+  "role": "reviewer",
+  "message": "CWE 611  | Improper Restriction of XML External Entity Reference | initial other. Graph matches with context scores:\nA=reference relationship between objects in which one  100 B=as reference property scope type 86 N=none",
+  "action": "A",
+  "input": 183,
+  "output": 2,
+  "seconds": 3.1410000000032596
+ },
+ "e35822418e26ca5b4b45736e": {
+  "role": "reviewer",
+  "message": "CWE 640  | Weak Password Recovery Mechanism for Forgotten Password | initial NIL. Graph matches with context scores:\nA=password used for user authentication to prove iden 100 B=Password American television game show 100 N=none",
+  "action": "A",
+  "input": 183,
+  "output": 2,
+  "seconds": 3.0310000000172295
+ },
+ "9488501be1ea1d99acba7e96": {
+  "role": "reviewer",
+  "message": "CWE 787  | Out-of-bounds Write | initial NIL. Graph matches with context scores:\nA=writer person who uses written words to communica 91 B=writing representation of language in a textual me 67 N=none",
+  "action": "N",
+  "input": 182,
+  "output": 2,
+  "seconds": 3.01500000001397
+ },
+ "4c58633163f50293850383f6": {
+  "role": "reviewer",
+  "message": "CWE 825  | Expired Pointer Dereference | initial other. Graph matches with context scores:\nA=dereference operator unary operator 71 B=d\u00e9r\u00e9f\u00e9rencer conjugation table for French verb 70 N=none",
+  "action": "A",
+  "input": 180,
+  "output": 2,
+  "seconds": 2.875
+ },
+ "6caf4364f5aaba748e5a956f": {
+  "role": "reviewer",
+  "message": "CWE 833  | Deadlock | initial A. Graph matches with context scores:\nA=Deadlock 2023 mini album by Xdinary Heroes 100 B=Deadlock non-existent video game 100 N=none",
+  "action": "A",
+  "input": 184,
+  "output": 2,
+  "seconds": 3.0469999999622814
+ },
+ "d37c33990ae0e13a666cd41c": {
+  "role": "reviewer",
+  "message": "CWE 918  | Server-Side Request Forgery (SSRF) | initial NIL. Graph matches with context scores:\nA=server-side request forgery type of computer exploit where an attacker 128 B=Castro Alves Airport airport in Bahia, Brazil 35 N=none",
+  "action": "N",
+  "input": 194,
+  "output": 2,
+  "seconds": 3.625
+ },
+ "0e3805dcd6ca4227d5a2016c": {
+  "role": "reviewer",
+  "message": "CWE 1021  | Improper Restriction of Rendered UI Layers or Frames | initial other. Graph matches with context scores:\nA=Frames album by Oceansize 100 B=Frames family name 100 N=none",
+  "action": "N",
+  "input": 183,
+  "output": 2,
+  "seconds": 3.0160000000032596
+ },
+ "aaa59eb4381d9d54322807cd": {
+  "role": "reviewer",
+  "message": "CWE 1333  | Inefficient Regular Expression Complexity | initial other. Graph matches with context scores:\nA=Complexity journal 100 B=complexity behavior of a system or model with many pa 100 N=none",
+  "action": "A",
+  "input": 182,
+  "output": 2,
+  "seconds": 2.9380000000237487
+ },
+ "8dd46f4206d1c9dd117d6b3c": {
+  "role": "reviewer",
+  "message": "CWE 1342  | Information Exposure through Microarchitectural State after Transient | initial NIL. Graph matches with context scores:\nA=execution homicide as capital punishment 100 B=Execution a war novel by Canadian novelist Colin McD 100 N=none",
+  "action": "N",
+  "input": 188,
+  "output": 2,
+  "seconds": 3.4219999999622814
+ },
+ "026798dc58f753e67a5e1539": {
+  "role": "reviewer",
+  "message": "security CSV header | CWE-ID | initial B. Graph matches with context scores:\nA=Common Weakness Enumeration catalog of software weaknesses and vulnera 130 B=Common Weakness Enumeration ID identifier of a software weakness type ide 113 N=none",
+  "action": "A",
+  "input": 183,
+  "output": 2,
+  "seconds": 3.2339999999967404
+ },
+ "cbab0608e6895f7f6b09ddc4": {
+  "role": "reviewer",
+  "message": "CWE 360 Draft Base The product uses external in | Absolute Path Traversal | initial A. Graph matches with context scores:\nA=Absolute Path Traversal Weakness in software 118 B=prolative case grammatical case signifying \u201cby way of \u2026\u201d  43 N=none",
+  "action": "A",
+  "input": 195,
+  "output": 2,
+  "seconds": 3.844000000040978
+ },
+ "fb9991591ad518cc7f481501": {
+  "role": "reviewer",
+  "message": "CWE 410 Incomplete Base The product is vulnerab | Improper Resolution of Path Equivalence | initial A. Graph matches with context scores:\nA=Improper Resolution of Path Equivalence Weakness in software 118 B=logical equivalence concept in logic 79 N=none",
+  "action": "A",
+  "input": 191,
+  "output": 2,
+  "seconds": 3.530999999959022
+ },
+ "aa94c727db1ef442bb497961": {
+  "role": "reviewer",
+  "message": "CWE 730 Draft Base The product allows user inpu | External Control of File Name or Path | initial A. Graph matches with context scores:\nA=External Control of File Name or Path Weakness in software 118 B=path small road or street 100 N=none",
+  "action": "A",
+  "input": 191,
+  "output": 2,
+  "seconds": 3.4839999999967404
+ },
+ "ae5990b36ea4badf0cef423a": {
+  "role": "reviewer",
+  "message": "CWE 790 Stable Base The product does not neutra | Improper Neutralization of Input During Web Page Generation ('Cross-s | initial A. Graph matches with context scores:\nA=cross-site scripting type of computer security vulnerability ty 148 B=Cross-site Scripting Detection with Two scientific article published in 2022 52 N=none",
+  "action": "A",
+  "input": 206,
+  "output": 2,
+  "seconds": 4.282000000006519
+ },
+ "67f99c26a387d2e27d8fcd6d": {
+  "role": "reviewer",
+  "message": "CWE 890 Stable Base The product constructs all  | Improper Neutralization of Special Elements used in an SQL Command (' | initial NIL. Graph matches with context scores:\nA=SQL injection type of code injection, used to attack vul 136 B=SQL injection attacks - a systematic re scientific article published on 27 August  48 N=none",
+  "action": "A",
+  "input": 207,
+  "output": 2,
+  "seconds": 4.0939999999827705
+ },
+ "756f360324c64bbb5c544ec5": {
+  "role": "reviewer",
+  "message": "CWE 900 Draft Base The product constructs all o | Improper Neutralization of Special Elements used in an LDAP Query ('L | initial NIL. Graph matches with context scores:\nA=LDAP injection code injection attack 112 N=none",
+  "action": "A",
+  "input": 181,
+  "output": 2,
+  "seconds": 2.9530000000377186
+ },
+ "90c47c6e30219122711cc6b2": {
+  "role": "reviewer",
+  "message": "CWE 930 Draft Base The product uses CRLF (carri | Improper Neutralization of CRLF Sequences ('CRLF Injection') | initial NIL. Graph matches with context scores:\nA=CRLF injection software coding vulnerability 124 N=none",
+  "action": "A",
+  "input": 184,
+  "output": 2,
+  "seconds": 3.437999999965541
+ },
+ "7b41bca86f20a6b7688e410a": {
+  "role": "reviewer",
+  "message": "CWE 940 Draft Base The product constructs all o | Improper Control of Generation of Code ('Code Injection') | initial NIL. Graph matches with context scores:\nA=code injection class of exploits in which a vulnerable co 136 B=Code-injection Vulnerabilities in Web A scientific article published in 2011 42 N=none",
+  "action": "A",
+  "input": 205,
+  "output": 2,
+  "seconds": 4.6560000000172295
+ },
+ "9968355fafc5aba47ecbc824": {
+  "role": "reviewer",
+  "message": "CWE 1240 Incomplete Base The product writes to a | Buffer Underwrite ('Buffer Underflow') | initial NIL. Graph matches with context scores:\nA=buffer underrun state 83 N=none",
+  "action": "A",
+  "input": 176,
+  "output": 2,
+  "seconds": 2.75
+ },
+ "be4f1d90a3bd6902f892197f": {
+  "role": "reviewer",
+  "message": "CWE 1280 Incomplete Base Wrap around errors occu | Wrap-around Error | initial other. Graph matches with context scores:\nA=Error single by Madeline Juno 100 B=error action or proposition which is inaccurate  100 N=none",
+  "action": "A",
+  "input": 188,
+  "output": 2,
+  "seconds": 3.2810000000172295
+ },
+ "c32116b3f9c68943c90b680f": {
+  "role": "reviewer",
+  "message": "CWE 1300 Incomplete Base The product parses a fo | Improper Handling of Length Parameter Inconsistency | initial NIL. Graph matches with context scores:\nA=inconsistency narrative motif documented in Thompson's M 100 B=contradiction logical incompatibility between two or mor 46 N=none",
+  "action": "N",
+  "input": 198,
+  "output": 2,
+  "seconds": 3.702999999979511
+ },
+ "0203c9ad4cc65075d5f992ff": {
+  "role": "reviewer",
+  "message": "CWE 1900 Stable Base The product performs a calc | Integer Overflow or Wraparound | initial NIL. Graph matches with context scores:\nA=Wraparound  106 B=wraparound video game mechanic where opposite screen  106 N=none",
+  "action": "A",
+  "input": 186,
+  "output": 2,
+  "seconds": 3.1089999999967404
+ },
+ "9fab5c0c763b0d2dd79b8771": {
+  "role": "reviewer",
+  "message": "CWE 1930 Draft Base A product calculates or uses | Off-by-one Error | initial B. Graph matches with context scores:\nA=error action or proposition which is inaccurate  106 B=off-by-one error type of numerical or counting error 100 N=none",
+  "action": "B",
+  "input": 191,
+  "output": 2,
+  "seconds": 3.3119999999762513
+ },
+ "51df8e3909dfb19783473bdf": {
+  "role": "reviewer",
+  "message": "CWE 2030 Incomplete Base The product behaves dif | Observable Discrepancy | initial other. Graph matches with context scores:\nA=Discrepancy short story by Brian Evenson 100 B=discrepancy algebraic geometry term 100 N=none",
+  "action": "N",
+  "input": 192,
+  "output": 2,
+  "seconds": 3.469000000040978
+ },
+ "f2ec1dfe7f36aba8513fde22": {
+  "role": "reviewer",
+  "message": "CWE 2900 Incomplete Base This attack-focused wea | Authentication Bypass by Spoofing | initial NIL. Graph matches with context scores:\nA=spoofing attack cyber attack in which a person or program  118 B=spoofing disruptive trading activity to manipulate  106 N=none",
+  "action": "A",
+  "input": 199,
+  "output": 2,
+  "seconds": 3.812999999965541
+ },
+ "91ce54d76ed179c0ded50422": {
+  "role": "reviewer",
+  "message": "CWE 3690 Draft Base The product divides a value  | Divide By Zero | initial B. Graph matches with context scores:\nA=Zero family name 100 B=Divide by Zero album by Killing Floor (American band) 100 N=none",
+  "action": "B",
+  "input": 188,
+  "output": 2,
+  "seconds": 3.687000000034459
+ },
+ "04d5ae70eff70103191fd651": {
+  "role": "reviewer",
+  "message": "CWE 4270 Draft Base The product uses a fixed or  | Uncontrolled Search Path Element | initial other. Graph matches with context scores:\nA=chemical element species of atoms having the same number of 61 B=concrete object a particular or specific instance of an en 38 N=none",
+  "action": "N",
+  "input": 195,
+  "output": 2,
+  "seconds": 3.937999999965541
+ },
+ "479ce8617343b475dda50cca": {
+  "role": "reviewer",
+  "message": "CWE 5070 Incomplete Base The product appears to  | Trojan Horse | initial A. Graph matches with context scores:\nA=Trojan horse type of malware 100 B=Horse 1965 film by Andy Warhol 100 N=none",
+  "action": "A",
+  "input": 190,
+  "output": 2,
+  "seconds": 3.4530000000377186
+ },
+ "8f9723be121b9b4f29cb4685": {
+  "role": "reviewer",
+  "message": "CWE 5100 Incomplete Base A trapdoor is a hidden  | Trapdoor | initial A. Graph matches with context scores:\nA=Trapdoor episode of Life 106 B=trapdoor door in a floor or ceiling 106 N=none",
+  "action": "B",
+  "input": 187,
+  "output": 2,
+  "seconds": 3.25
+ },
+ "5918b49c9d24f26742ae8b39": {
+  "role": "reviewer",
+  "message": "CWE 5120 Incomplete Base The product collects pe | Spyware | initial A. Graph matches with context scores:\nA=spyware malware that collects and transmits user i 124 B=antispyware type of software specifically designed for 90 N=none",
+  "action": "A",
+  "input": 189,
+  "output": 2,
+  "seconds": 3.202999999979511
+ },
+ "ca73f6c234fc99e9d584da9a": {
+  "role": "reviewer",
+  "message": "CWE 5610 Draft Base The product contains dead co | Dead Code | initial A. Graph matches with context scores:\nA=dead code section in the source code of a program wh 142 B=Code family name 100 N=none",
+  "action": "A",
+  "input": 185,
+  "output": 2,
+  "seconds": 3.047000000020489
+ },
+ "8ba17b32204c019382dfa101": {
+  "role": "reviewer",
+  "message": "CWE 6110 Draft Base The product processes an XML | Improper Restriction of XML External Entity Reference | initial other. Graph matches with context scores:\nA=reference relationship between objects in which one  100 B=as reference property scope type 86 N=none",
+  "action": "N",
+  "input": 190,
+  "output": 2,
+  "seconds": 3.344000000040978
+ },
+ "58a0404b25dcc9a5b10c0274": {
+  "role": "reviewer",
+  "message": "CWE 6400 Incomplete Base The product contains a  | Weak Password Recovery Mechanism for Forgotten Password | initial NIL. Graph matches with context scores:\nA=password used for user authentication to prove iden 106 B=Password American television game show 106 N=none",
+  "action": "A",
+  "input": 191,
+  "output": 2,
+  "seconds": 3.3439999999827705
+ },
+ "cd6c266be389ab094d28ca6c": {
+  "role": "reviewer",
+  "message": "CWE 7870 Draft Base The product writes data past | Out-of-bounds Write | initial NIL. Graph matches with context scores:\nA=writer person who uses written words to communica 91 B=writing representation of language in a textual me 67 N=none",
+  "action": "N",
+  "input": 189,
+  "output": 2,
+  "seconds": 3.2810000000172295
+ },
+ "b0b0f9f5fb1bae9884d4ff42": {
+  "role": "reviewer",
+  "message": "CWE 8250 Incomplete Base The product dereference | Expired Pointer Dereference | initial other. Graph matches with context scores:\nA=dereference operator unary operator 71 B=d\u00e9r\u00e9f\u00e9rencer conjugation table for French verb 70 N=none",
+  "action": "A",
+  "input": 187,
+  "output": 2,
+  "seconds": 3.2969999999622814
+ },
+ "af7c0f7a876e49b2b5397d77": {
+  "role": "reviewer",
+  "message": "CWE 8330 Incomplete Base The product contains mu | Deadlock | initial A. Graph matches with context scores:\nA=Deadlock 2023 mini album by Xdinary Heroes 106 B=Deadlock non-existent video game 106 N=none",
+  "action": "A",
+  "input": 191,
+  "output": 2,
+  "seconds": 3.3130000000237487
+ },
+ "a55d35d63402676032110fc6": {
+  "role": "reviewer",
+  "message": "CWE 9180 Incomplete Base The web server receives | Server-Side Request Forgery (SSRF) | initial NIL. Graph matches with context scores:\nA=server-side request forgery type of computer exploit where an attacker 140 B=Castro Alves Airport airport in Bahia, Brazil 35 N=none",
+  "action": "A",
+  "input": 201,
+  "output": 2,
+  "seconds": 3.8119999999762513
+ },
+ "591d76649ec51bcab3b01008": {
+  "role": "reviewer",
+  "message": "CWE 10210 Incomplete Base The web application doe | Improper Restriction of Rendered UI Layers or Frames | initial other. Graph matches with context scores:\nA=Frames album by Oceansize 100 B=Frames family name 100 N=none",
+  "action": "N",
+  "input": 190,
+  "output": 2,
+  "seconds": 3.4530000000377186
+ },
+ "dfe0bb192e334b08408a0d05": {
+  "role": "reviewer",
+  "message": "CWE 13330 Draft Base The product uses a regular e | Inefficient Regular Expression Complexity | initial other. Graph matches with context scores:\nA=Complexity journal 106 B=complexity behavior of a system or model with many pa 106 N=none",
+  "action": "A",
+  "input": 190,
+  "output": 2,
+  "seconds": 3.327999999979511
+ },
+ "243396a2b96f50bd02ba6db5": {
+  "role": "reviewer",
+  "message": "CWE 13420 Incomplete Base The processor does not  | Information Exposure through Microarchitectural State after Transient | initial NIL. Graph matches with context scores:\nA=execution homicide as capital punishment 106 B=Execution a war novel by Canadian novelist Colin McD 106 N=none",
+  "action": "N",
   "input": 196,
   "output": 2,
-  "seconds": 1.2650000000139698
+  "seconds": 3.5939999999827705
  },
- "022fb0597e7c010532a250c4": {
-  "role": "annotator",
-  "message": "Wikidata CEA for CWE weakness names. Choose a rule for this group. Examples: ['Improper Input Validation', \"Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')\", \"Improper Neutralization of Input During Web Page Generation ('Cross-site Scri\nL=label search S=SPARQL P=properties",
-  "action": "L",
+ "31d4ca9d8538f89a698f591a": {
+  "role": "reviewer",
+  "message": "security CSV header | Weakness Abstraction | initial NIL. Graph matches with context scores:\nA=abstraction artistic concept 106 B=Abstraction 1994 aluminium, granite, and terrazzo scul 106 N=none",
+  "action": "N",
+  "input": 182,
+  "output": 2,
+  "seconds": 3.0630000000237487
+ },
+ "d6a4b0f1972d96ae63e71c46": {
+  "role": "reviewer",
+  "message": "security CSV header | Status | initial other. Graph matches with context scores:\nA=Papal States territories mostly in the Appenine Peninsu 56 B=construct state morphological form of a noun in Afro-Asiat 38 N=none",
+  "action": "N",
+  "input": 183,
+  "output": 2,
+  "seconds": 2.937999999965541
+ },
+ "212d3f1372fed538549e187e": {
+  "role": "reviewer",
+  "message": "CWE 79 Stable Base The product does not neutra | Improper Neutralization of Input During Web Page Generation ('Cross-s | initial A. Graph matches with context scores:\nA=cross-site scripting type of computer security vulnerability ty 136 B=Cross-site Scripting Detection with Two scientific article published in 2022 40 N=none",
+  "action": "A",
+  "input": 205,
+  "output": 2,
+  "seconds": 4.125
+ },
+ "2400840ed8a1580b07ddfe63": {
+  "role": "reviewer",
+  "message": "CWE 119 Stable Class The product performs opera | Improper Restriction of Operations within the Bounds of a Memory Buff | initial other. Graph matches with context scores:\nA=Buffer software application for the web and mobil 118 B=Buffer family name 106 N=none",
+  "action": "A",
+  "input": 191,
+  "output": 2,
+  "seconds": 3.4060000000172295
+ },
+ "7d502f8ee181dde8482a26fa": {
+  "role": "reviewer",
+  "message": "CWE 200 Draft Class The product exposes sensiti | Exposure of Sensitive Information to an Unauthorized Actor | initial other. Graph matches with context scores:\nA=actor person who acts in a dramatic or comic pro 106 B=Actor album by St. Vincent 106 N=none",
+  "action": "N",
+  "input": 193,
+  "output": 2,
+  "seconds": 3.5619999999762513
+ },
+ "99056619822e2a77df23f426": {
+  "role": "reviewer",
+  "message": "CWE 352 Stable Compound The web application doe | Cross-Site Request Forgery (CSRF) | initial A. Graph matches with context scores:\nA=cross-site request forgery type of malicious exploit of a website whe 91 B=Collaborative Spine Research Foundation organization in Rosemont, United States 40 N=none",
+  "action": "A",
+  "input": 202,
+  "output": 2,
+  "seconds": 4.047000000020489
+ },
+ "780c1158e6481f8f43c9fb66": {
+  "role": "reviewer",
+  "message": "CWE 362 Draft Class The product contains a code | Concurrent Execution using Shared Resource with Improper Synchronizat | initial NIL. Graph matches with context scores:\nA=race condition situation in computer system that occurs w 112 B=Race Condition 2022 video game 100 N=none",
+  "action": "B",
+  "input": 198,
+  "output": 2,
+  "seconds": 3.75
+ },
+ "dee05b2033c21e5500139222": {
+  "role": "reviewer",
+  "message": "security CSV header | CWE-ID | initial NIL. Graph matches with context scores:\nA=Common Weakness Enumeration catalog of software weaknesses and vulnera 124 B=Common Weakness Enumeration ID identifier of a software weakness type ide 107 N=none",
+  "action": "A",
+  "input": 183,
+  "output": 2,
+  "seconds": 3.202999999979511
+ },
+ "1b29ffc49f8e87add59c6e76": {
+  "role": "reviewer",
+  "message": "CWE 13 Incomplete Base The product parses a fo | Improper Handling of Length Parameter Inconsistency | initial NIL. Graph matches with context scores:\nA=inconsistency narrative motif documented in Thompson's M 100 B=contradiction logical incompatibility between two or mor 46 N=none",
+  "action": "N",
+  "input": 196,
+  "output": 2,
+  "seconds": 4.047000000020489
+ },
+ "6ca8458762c1e2842adb1e39": {
+  "role": "reviewer",
+  "message": "CWE 294 Incomplete Base A capture-replay flaw e | Authentication Bypass by Capture-replay | initial NIL. Graph matches with context scores:\nA=replay attack network attack in which a valid data trans 86 N=none",
+  "action": "A",
+  "input": 180,
+  "output": 2,
+  "seconds": 3.0320000000065193
+ },
+ "2afd4b44d40e4de113b6fd55": {
+  "role": "reviewer",
+  "message": "security CSV header | Related Attack Patterns | initial NIL. Graph matches with context scores:\nA=Attack patterns computer science concept regarding group o 145 B=Attack pattern extraction device, attac US patent 11244048 39 N=none",
+  "action": "A",
+  "input": 186,
+  "output": 2,
+  "seconds": 3.2959999999729916
+ },
+ "fd6605f3a5dc52fa8ca01a4d": {
+  "role": "reviewer",
+  "message": "CWE  Incomplete Base The product attempts to | Unlock of a Resource that is not Locked | initial NIL. Graph matches with context scores:\nA=Locked 2020 video game 106 B=Locked Down 2021 film directed by Doug Liman 77 N=none",
+  "action": "N",
+  "input": 193,
+  "output": 2,
+  "seconds": 3.7820000000065193
+ },
+ "86bec96a8012bc43696a6b07": {
+  "role": "reviewer",
+  "message": "CWE  Draft Base The product divides a value  | Divide By Zero | initial B. Graph matches with context scores:\nA=Zero family name 100 B=Divide by Zero album by Killing Floor (American band) 100 N=none",
+  "action": "B",
+  "input": 184,
+  "output": 2,
+  "seconds": 3.062000000034459
+ },
+ "cced6bb1d1faa31f1ae1f104": {
+  "role": "reviewer",
+  "message": "CWE  Incomplete Base A trapdoor is a hidden  | Trapdoor | initial A. Graph matches with context scores:\nA=Trapdoor episode of Life 106 B=trapdoor door in a floor or ceiling 106 N=none",
+  "action": "B",
+  "input": 183,
+  "output": 2,
+  "seconds": 2.9689999999827705
+ },
+ "b9265deecbf725ecd5a62ade": {
+  "role": "reviewer",
+  "message": "CWE  Incomplete Base The product collects pe | Spyware | initial A. Graph matches with context scores:\nA=spyware malware that collects and transmits user i 130 B=antispyware type of software specifically designed for 96 N=none",
+  "action": "A",
+  "input": 185,
+  "output": 2,
+  "seconds": 3.0
+ },
+ "3f66ff73dded05676f58e47a": {
+  "role": "reviewer",
+  "message": "CWE  Draft Base The product uses double-chec | Double-Checked Locking | initial A. Graph matches with context scores:\nA=double-checked locking design pattern only locking if the locking 118 B=Locking village and civil parish in North Somerset 106 N=none",
+  "action": "A",
+  "input": 190,
+  "output": 2,
+  "seconds": 3.4060000000172295
+ },
+ "d8b38cc5dfddd98eb46a26b1": {
+  "role": "reviewer",
+  "message": "CWE  Draft Base The product processes an XML | Improper Restriction of XML External Entity Reference | initial NIL. Graph matches with context scores:\nA=reference relationship between objects in which one  106 B=as reference property scope type 86 N=none",
+  "action": "N",
+  "input": 186,
+  "output": 2,
+  "seconds": 3.1410000000032596
+ },
+ "e328409a60a0411d8d435c46": {
+  "role": "reviewer",
+  "message": "CWE  Incomplete Base The product contains a  | Weak Password Recovery Mechanism for Forgotten Password | initial NIL. Graph matches with context scores:\nA=password used for user authentication to prove iden 112 B=Password American television game show 106 N=none",
+  "action": "A",
+  "input": 187,
+  "output": 2,
+  "seconds": 3.2189999999827705
+ },
+ "02e3c89496b714e72d36a04b": {
+  "role": "reviewer",
+  "message": "CWE  Draft Base The product allows user inpu | External Control of File Name or Path | initial A. Graph matches with context scores:\nA=External Control of File Name or Path Weakness in software 118 B=path small road or street 100 N=none",
+  "action": "A",
+  "input": 188,
+  "output": 2,
+  "seconds": 3.25
+ },
+ "60eaf671e5a1654bcd9be768": {
+  "role": "reviewer",
+  "message": "CWE 131 Draft Base The product does not correct | Incorrect Calculation of Buffer Size | initial NIL. Graph matches with context scores:\nA=Size family name 100 B=size magnitude or dimension of a thing; concept 100 N=none",
+  "action": "A",
+  "input": 184,
+  "output": 2,
+  "seconds": 3.0310000000172295
+ },
+ "26337e6536911eb8bee56909": {
+  "role": "reviewer",
+  "message": "CWE  Incomplete Base The product behaves dif | Observable Discrepancy | initial NIL. Graph matches with context scores:\nA=Discrepancy short story by Brian Evenson 100 B=discrepancy algebraic geometry term 100 N=none",
+  "action": "A",
+  "input": 188,
+  "output": 2,
+  "seconds": 3.280999999959022
+ },
+ "2486c40ac3ec09679324734a": {
+  "role": "reviewer",
+  "message": "CWE 2940 Incomplete Base A capture-replay flaw e | Authentication Bypass by Capture-replay | initial NIL. Graph matches with context scores:\nA=replay attack network attack in which a valid data trans 86 N=none",
+  "action": "A",
   "input": 181,
+  "output": 2,
+  "seconds": 3.0
+ },
+ "4b198003994a5cada7da782d": {
+  "role": "reviewer",
+  "message": "CWE 4270 Draft Base The product uses a fixed or  | Uncontrolled Search Path Element | initial NIL. Graph matches with context scores:\nA=chemical element species of atoms having the same number of 61 B=concrete object a particular or specific instance of an en 38 N=none",
+  "action": "N",
+  "input": 195,
+  "output": 2,
+  "seconds": 3.5630000000237487
+ },
+ "754b140a8b63cd85baf478d0": {
+  "role": "reviewer",
+  "message": "CWE   | Improper Input Validation | initial other. Graph matches with context scores:\nA=validation the testing of a previous observation with 100 B=validation process of establishing documentary eviden 100 N=none",
+  "action": "A",
+  "input": 177,
+  "output": 2,
+  "seconds": 2.8439999999827705
+ },
+ "683d382d2392f1b15739f238": {
+  "role": "reviewer",
+  "message": "CWE   | Improper Neutralization of Input During Web Page Generation ('Cross-s | initial A. Graph matches with context scores:\nA=cross-site scripting type of computer security vulnerability ty 136 B=Cross-site Scripting Detection with Two scientific article published in 2022 40 N=none",
+  "action": "A",
+  "input": 195,
+  "output": 2,
+  "seconds": 3.5310000000172295
+ },
+ "c4041fef87783e9cc1b5bb54": {
+  "role": "reviewer",
+  "message": "CWE   | Improper Neutralization of Special Elements used in an SQL Command (' | initial NIL. Graph matches with context scores:\nA=SQL injection type of code injection, used to attack vul 136 B=SQL injection attacks - a systematic re scientific article published on 27 August  48 N=none",
+  "action": "A",
+  "input": 197,
+  "output": 2,
+  "seconds": 3.280999999959022
+ },
+ "97f88fd143709f8b26c95535": {
+  "role": "reviewer",
+  "message": "CWE   | Improper Control of Generation of Code ('Code Injection') | initial NIL. Graph matches with context scores:\nA=code injection class of exploits in which a vulnerable co 136 B=Code-injection Vulnerabilities in Web A scientific article published in 2011 42 N=none",
+  "action": "A",
+  "input": 195,
+  "output": 2,
+  "seconds": 3.469000000040978
+ },
+ "5e70825e9d15b0c53dfd33f6": {
+  "role": "reviewer",
+  "message": "CWE   | Exposure of Sensitive Information to an Unauthorized Actor | initial other. Graph matches with context scores:\nA=actor person who acts in a dramatic or comic pro 100 B=Actor album by St. Vincent 100 N=none",
+  "action": "N",
+  "input": 183,
+  "output": 2,
+  "seconds": 2.9689999999827705
+ },
+ "11a7c604e51e003ce019733f": {
+  "role": "reviewer",
+  "message": "CWE   | Cross-Site Request Forgery (CSRF) | initial A. Graph matches with context scores:\nA=cross-site request forgery type of malicious exploit of a website whe 91 B=Collaborative Spine Research Foundation organization in Rosemont, United States 40 N=none",
+  "action": "A",
+  "input": 193,
+  "output": 2,
+  "seconds": 3.452999999979511
+ },
+ "d9d4700ff2e0727f93333b21": {
+  "role": "reviewer",
+  "message": "CWE 3620  | Concurrent Execution using Shared Resource with Improper Synchronizat | initial NIL. Graph matches with context scores:\nA=race condition situation in computer system that occurs w 112 B=Race Condition 2022 video game 100 N=none",
+  "action": "A",
+  "input": 193,
+  "output": 2,
+  "seconds": 3.5780000000377186
+ },
+ "ae8bba5204575965fd637117": {
+  "role": "reviewer",
+  "message": "CWE  Draft Base The product uses external in | Absolute Path Traversal | initial A. Graph matches with context scores:\nA=Absolute Path Traversal Weakness in software 118 B=prolative case grammatical case signifying \u201cby way of \u2026\u201d  43 N=none",
+  "action": "A",
+  "input": 192,
+  "output": 2,
+  "seconds": 3.562999999965541
+ },
+ "e7b7c0479ad634dc67e31b6c": {
+  "role": "reviewer",
+  "message": "CWE  Incomplete Base The product is vulnerab | Improper Resolution of Path Equivalence | initial A. Graph matches with context scores:\nA=Improper Resolution of Path Equivalence Weakness in software 118 B=logical equivalence concept in logic 79 N=none",
+  "action": "A",
+  "input": 188,
+  "output": 2,
+  "seconds": 3.2030000000377186
+ },
+ "92202ac8f1f37e088354248b": {
+  "role": "reviewer",
+  "message": "CWE  Stable Base The product does not neutra | Improper Neutralization of Input During Web Page Generation ('Cross-s | initial NIL. Graph matches with context scores:\nA=cross-site scripting type of computer security vulnerability ty 154 B=Cross-site Scripting Detection with Two scientific article published in 2022 52 N=none",
+  "action": "A",
+  "input": 203,
+  "output": 2,
+  "seconds": 3.905999999959022
+ },
+ "2f21db1673cca612c7a9960a": {
+  "role": "reviewer",
+  "message": "CWE  Stable Base The product constructs all  | Improper Neutralization of Special Elements used in an SQL Command (' | initial NIL. Graph matches with context scores:\nA=SQL injection type of code injection, used to attack vul 136 B=SQL injection attacks - a systematic re scientific article published on 27 August  48 N=none",
+  "action": "A",
+  "input": 204,
+  "output": 2,
+  "seconds": 3.797000000020489
+ },
+ "447ac895b552140f102fb2a6": {
+  "role": "reviewer",
+  "message": "CWE  Draft Base The product constructs all o | Improper Neutralization of Special Elements used in an LDAP Query ('L | initial NIL. Graph matches with context scores:\nA=LDAP injection code injection attack 112 N=none",
+  "action": "A",
+  "input": 178,
+  "output": 2,
+  "seconds": 2.797000000020489
+ },
+ "c766d8b27a79ad51e3f8e117": {
+  "role": "reviewer",
+  "message": "CWE  Draft Base The product constructs all o | Improper Control of Generation of Code ('Code Injection') | initial NIL. Graph matches with context scores:\nA=code injection class of exploits in which a vulnerable co 136 B=Code-injection Vulnerabilities in Web A scientific article published in 2011 42 N=none",
+  "action": "A",
+  "input": 202,
+  "output": 2,
+  "seconds": 3.5469999999622814
+ },
+ "07e1f867ca3aa6e9992cd43e": {
+  "role": "reviewer",
+  "message": "CWE  Incomplete Base The product writes to a | Buffer Underwrite ('Buffer Underflow') | initial NIL. Graph matches with context scores:\nA=buffer underrun state 83 N=none",
+  "action": "A",
+  "input": 172,
+  "output": 2,
+  "seconds": 2.4679999999934807
+ },
+ "27557866f128efba72c5d949": {
+  "role": "reviewer",
+  "message": "CWE  Stable Base The product performs a calc | Integer Overflow or Wraparound | initial NIL. Graph matches with context scores:\nA=Wraparound  106 B=wraparound video game mechanic where opposite screen  106 N=none",
+  "action": "A",
+  "input": 182,
+  "output": 2,
+  "seconds": 2.969000000040978
+ },
+ "cc8132f17765f3ff8d103da5": {
+  "role": "reviewer",
+  "message": "CWE  Draft Base A product calculates or uses | Off-by-one Error | initial B. Graph matches with context scores:\nA=error action or proposition which is inaccurate  106 B=off-by-one error type of numerical or counting error 100 N=none",
+  "action": "B",
+  "input": 187,
+  "output": 2,
+  "seconds": 3.1410000000032596
+ },
+ "26a424d5ea9a89bb323dd131": {
+  "role": "reviewer",
+  "message": "CWE  Draft Base The product calls a function | Use of Inherently Dangerous Function | initial NIL. Graph matches with context scores:\nA=function association of a single output to each inp 106 B=position social role with a set of powers and respo 50 N=none",
+  "action": "N",
+  "input": 190,
+  "output": 2,
+  "seconds": 3.3589999999967404
+ },
+ "21b8a5359e55901f1f02e276": {
+  "role": "reviewer",
+  "message": "CWE  Draft Base An exception is thrown from  | Uncaught Exception | initial NIL. Graph matches with context scores:\nA=Exception 2011 video game 106 B=Exception 2019 video game 106 N=none",
+  "action": "A",
+  "input": 185,
+  "output": 2,
+  "seconds": 2.98499999998603
+ },
+ "3420b15b2bfa512ee4b4cb8b": {
+  "role": "reviewer",
+  "message": "CWE  Draft Base The product does not check t | Unchecked Return Value | initial NIL. Graph matches with context scores:\nA=value personal value, basis for ethical action 106 B=economic value measure of the benefit provided by a good  59 N=none",
+  "action": "N",
+  "input": 187,
+  "output": 2,
+  "seconds": 3.077999999979511
+ },
+ "e58af6f5b2d91499ceb2f0f6": {
+  "role": "reviewer",
+  "message": "CWE  Incomplete Base A capture-replay flaw e | Authentication Bypass by Capture-replay | initial NIL. Graph matches with context scores:\nA=replay attack network attack in which a valid data trans 86 N=none",
+  "action": "A",
+  "input": 177,
+  "output": 2,
+  "seconds": 2.89000000001397
+ },
+ "fd057d3b10b5c574d7f08b2c": {
+  "role": "reviewer",
+  "message": "CWE  Draft Base The product contains dead co | De|d Code | initial NIL. Graph matches with context scores:\nA=Code family name 100 B=Code 2008 video game 100 N=none",
+  "action": "N",
+  "input": 180,
+  "output": 2,
+  "seconds": 2.8910000000032596
+ },
+ "3cfcce159411b679140e4aec": {
+  "role": "reviewer",
+  "message": "CWE  Draft Base The product uses XML documen | Improper Restriction of Recursive Entity References in DTDs ('XML Ent | initial NIL. Graph matches with context scores:\nA=billion laughs attack denial-of-service attack at XML parsers, e 48 N=none",
+  "action": "A",
+  "input": 186,
+  "output": 2,
+  "seconds": 2.9839999999967404
+ },
+ "4975948da27054300f16998b": {
+  "role": "reviewer",
+  "message": "CWE  Draft Base The product writes data past | Out-of-bounds Write | initial NIL. Graph matches with context scores:\nA=writer person who uses written words to communica 91 B=writing representation of language in a textual me 67 N=none",
+  "action": "N",
+  "input": 185,
+  "output": 2,
+  "seconds": 2.922000000020489
+ },
+ "9f7916693f0c1e55aa5ea593": {
+  "role": "reviewer",
+  "message": "CWE  Incomplete Base The product dereference | Expired Pointer Dereference | initial NIL. Graph matches with context scores:\nA=dereference operator unary operator 71 B=d\u00e9r\u00e9f\u00e9rencer conjugation table for French verb 70 N=none",
+  "action": "A",
+  "input": 183,
+  "output": 2,
+  "seconds": 2.9839999999967404
+ },
+ "4b82d94a0d66aed7f1a6c592": {
+  "role": "reviewer",
+  "message": "CWE  Incomplete Base The product contains mu | Deadlock | initial A. Graph matches with context scores:\nA=Deadlock 2023 mini album by Xdinary Heroes 106 B=Deadlock non-existent video game 106 N=none",
+  "action": "A",
+  "input": 187,
+  "output": 2,
+  "seconds": 2.9689999999827705
+ },
+ "fd16d8d8ccab33cb5bc8e066": {
+  "role": "reviewer",
+  "message": "CWE  Incomplete Base The web application doe | Improper Restriction of Rendered UI Layers or Frames | initial NIL. Graph matches with context scores:\nA=Frames album by Oceansize 106 B=Frames family name 106 N=none",
+  "action": "N",
+  "input": 185,
+  "output": 2,
+  "seconds": 2.9060000000172295
+ },
+ "81523ac1438192e01fceb52c": {
+  "role": "reviewer",
+  "message": "CWE 10 Stable Base The product performs a calc | Integer Overflow or Wraparound | initial NIL. Graph matches with context scores:\nA=Wraparound  106 B=wraparound video game mechanic where opposite screen  106 N=none",
+  "action": "A",
+  "input": 184,
+  "output": 2,
+  "seconds": 3.155999999959022
+ },
+ "d2f4f59292f7c856a70ae9e4": {
+  "role": "reviewer",
+  "message": "CWE 242 Draft Base The product calls a function | Use of Inherently Dangerous Function | initial NIL. Graph matches with context scores:\nA=function association of a single output to each inp 106 B=position social role with a set of powers and respo 50 N=none",
+  "action": "N",
+  "input": 193,
+  "output": 2,
+  "seconds": 3.5
+ },
+ "35b956f9049afe12116037b9": {
+  "role": "reviewer",
+  "message": "CWE 248 Draft Base An exception is thrown from  | Uncaught Exception | initial NIL. Graph matches with context scores:\nA=Exception 2011 video game 106 B=Exception 2019 video game 106 N=none",
+  "action": "A",
+  "input": 188,
+  "output": 2,
+  "seconds": 3.1570000000065193
+ },
+ "5c03ad9501e959a3d2b689ee": {
+  "role": "reviewer",
+  "message": "CWE 252 Draft Base The product does not check t | Unchecked Return Value | initial NIL. Graph matches with context scores:\nA=value personal value, basis for ethical action 106 B=economic value measure of the benefit provided by a good  59 N=none",
+  "action": "N",
+  "input": 190,
+  "output": 2,
+  "seconds": 3.26500000001397
+ },
+ "53b7fef69a5545e9dbdb46f6": {
+  "role": "reviewer",
+  "message": "CWE 3690 Draft Base The product divides a value  | Di*i$e By Zero | initial NIL. Graph matches with context scores:\nA=Zero family name 100 B=Zero B'z song 100 N=none",
+  "action": "A",
+  "input": 184,
+  "output": 2,
+  "seconds": 3.0160000000032596
+ },
+ "d60146b3c49df6392d95b6ae": {
+  "role": "reviewer",
+  "message": "CWE 5610 Draft Base The product contains dead co | Dead Code | initial A. Graph matches with context scores:\nA=dead code section in the source code of a program wh 148 B=Code family name 100 N=none",
+  "action": "A",
+  "input": 185,
+  "output": 2,
+  "seconds": 3.0929999999934807
+ },
+ "986024a090d9f9c8d39d3b70": {
+  "role": "reviewer",
+  "message": "CWE 60 Draft Base The product uses double-chec | Double-Checked Locking | initial A. Graph matches with context scores:\nA=double-checked locking design pattern only locking if the locking 118 B=Locking village and civil parish in North Somerset 106 N=none",
+  "action": "A",
+  "input": 192,
+  "output": 2,
+  "seconds": 3.5320000000065193
+ },
+ "73b55b43ff546d53b8d6e7d9": {
+  "role": "reviewer",
+  "message": "CWE 1  | Off-by-one Error | initial A. Graph matches with context scores:\nA=off-by-one error type of numerical or counting error 100 B=Error single by Madeline Juno 100 N=none",
+  "action": "A",
+  "input": 181,
+  "output": 2,
+  "seconds": 2.952999999979511
+ },
+ "126e51c06e6a7b915245bc76": {
+  "role": "reviewer",
+  "message": "CWE 242  | Use of Inherently Dangerous Function | initial NIL. Graph matches with context scores:\nA=function association of a single output to each inp 100 B=position social role with a set of powers and respo 50 N=none",
+  "action": "A",
+  "input": 187,
+  "output": 2,
+  "seconds": 3.1560000000172295
+ },
+ "9ce0d8c23e7897eb5f32e1cd": {
+  "role": "reviewer",
+  "message": "CWE 248  | Uncaught Exception | initial NIL. Graph matches with context scores:\nA=Exception 2011 video game 100 B=Exception 2019 video game 100 N=none",
+  "action": "A",
+  "input": 181,
+  "output": 2,
+  "seconds": 2.9369999999762513
+ },
+ "611fc734d3208900a6580773": {
+  "role": "reviewer",
+  "message": "CWE 252  | Unchecked Return Value | initial NIL. Graph matches with context scores:\nA=value personal value, basis for ethical action 100 B=economic value measure of the benefit provided by a good  53 N=none",
+  "action": "A",
+  "input": 183,
+  "output": 2,
+  "seconds": 3.047000000020489
+ },
+ "55b89b27343f5d9a5dbabfa5": {
+  "role": "reviewer",
+  "message": "CWE   | Authentication Bypass by Capture-replay | initial NIL. Graph matches with context scores:\nA=replay attack network attack in which a valid data trans 68 N=none",
+  "action": "A",
+  "input": 168,
+  "output": 2,
+  "seconds": 2.3439999999827705
+ },
+ "4fdb2202d66dc8c002d7e574": {
+  "role": "reviewer",
+  "message": "CWE   | Divide By Zero | initial B. Graph matches with context scores:\nA=Zero family name 100 B=Divide by Zero album by Killing Floor (American band) 100 N=none",
+  "action": "A",
+  "input": 176,
+  "output": 2,
+  "seconds": 2.547000000020489
+ },
+ "6d4d756805375fda5a3c8024": {
+  "role": "reviewer",
+  "message": "CWE   | Uncontrolled Search Path Element | initial other. Graph matches with context scores:\nA=chemical element species of atoms having the same number of 61 B=concrete object a particular or specific instance of an en 38 N=none",
+  "action": "A",
+  "input": 182,
+  "output": 2,
+  "seconds": 2.98499999998603
+ },
+ "89449b1ca982c87d6d6f9b05": {
+  "role": "reviewer",
+  "message": "CWE 64 Incomplete Variant The product, when op | Windows Shortcut Following (.LNK) | initial NIL. Graph matches with context scores:\nA=Windows Shortcut file format 82 B=symbolic link filesystem object containing a reference t 38 N=none",
+  "action": "A",
+  "input": 186,
+  "output": 2,
+  "seconds": 3.1709999999729916
+ },
+ "7568b056c0f1f94f0cc07a57": {
+  "role": "reviewer",
+  "message": "CWE 114 Incomplete Class Executing commands or  | Process Control | initial B. Graph matches with context scores:\nA=process control block data structure in the operating system ker 119 B=process control engineering discipline that deals with arc 112 N=none",
+  "action": "A",
+  "input": 189,
+  "output": 2,
+  "seconds": 3.2660000000032596
+ },
+ "77ba2e211678301c987a6317": {
+  "role": "reviewer",
+  "message": "CWE 121 Draft Variant A stack-based buffer over | Stack-based Buffer Overflow | initial NIL. Graph matches with context scores:\nA=stack buffer overflow software anomaly 118 B=Overflow fluid dynamics simulation software 118 N=none",
+  "action": "A",
+  "input": 182,
+  "output": 2,
+  "seconds": 2.9060000000172295
+ },
+ "bb7adac6de0af1f96acc7c84": {
+  "role": "reviewer",
+  "message": "CWE 122 Draft Variant A heap overflow condition | Heap-based Buffer Overflow | initial NIL. Graph matches with context scores:\nA=Overflow fluid dynamics simulation software 118 B=Overflow album by Circa 106 N=none",
+  "action": "A",
+  "input": 181,
+  "output": 2,
+  "seconds": 2.797000000020489
+ },
+ "081cd96babaaf29bc5b05b80": {
+  "role": "reviewer",
+  "message": "CWE 259 Draft Variant The product contains a ha | Use of Hard-coded Password | initial NIL. Graph matches with context scores:\nA=password used for user authentication to prove iden 112 B=Password American television game show 106 N=none",
+  "action": "A",
+  "input": 186,
+  "output": 2,
+  "seconds": 3.1410000000032596
+ },
+ "7b7e5cd6457cecf99ca63183": {
+  "role": "reviewer",
+  "message": "CWE 293 Draft Variant The referer field in HTTP | Using Referer Field for Authentication | initial NIL. Graph matches with context scores:\nA=authentication act of confirming the truth of an attribut 100 B=HTTP referer HTTP header field that identifies the addr 44 N=none",
+  "action": "B",
+  "input": 194,
+  "output": 2,
+  "seconds": 3.610000000044238
+ },
+ "071ed2a5a207aa07efa11585": {
+  "role": "reviewer",
+  "message": "CWE 300 Draft Class The product does not adequa | Channel Accessible by Non-Endpoint | initial NIL. Graph matches with context scores:\nA=man-in-the-middle attack form of active eavesdropping in which the  52 N=none",
+  "action": "A",
+  "input": 185,
+  "output": 2,
+  "seconds": 3.125
+ },
+ "406667bcde60a99430cfda47": {
+  "role": "reviewer",
+  "message": "CWE 327 Draft Class The product uses a broken o | Use of a Broken or Risky Cryptographic Algorithm | initial NIL. Graph matches with context scores:\nA=Algorithm 2017 video game 106 B=algorithm sequence of instructions to perform a task 106 N=none",
+  "action": "A",
+  "input": 195,
+  "output": 2,
+  "seconds": 3.5939999999827705
+ },
+ "45676be0cde4e4759db63660": {
+  "role": "reviewer",
+  "message": "CWE 400 Draft Class The product does not proper | Uncontrolled Resource Consumption | initial NIL. Graph matches with context scores:\nA=consumption purchase and use of goods and services 100 B=Resource exhaustion attack  53 N=none",
+  "action": "N",
+  "input": 184,
+  "output": 2,
+  "seconds": 3.0160000000032596
+ },
+ "a449d592c500a315cc9960e5": {
+  "role": "reviewer",
+  "message": "CWE 401 Draft Variant The product does not suff | Missing Release of Memory after Effective Lifetime | initial NIL. Graph matches with context scores:\nA=Lifetime American cable and satellite television st 100 B=lifetime duration of life for an organism 100 N=none",
+  "action": "A",
+  "input": 189,
+  "output": 2,
+  "seconds": 3.155999999959022
+ },
+ "c780a136644b6e70b7f3f35a": {
+  "role": "reviewer",
+  "message": "CWE 402 Draft Class The product makes resources | Transmission of Private Resources into a New Sphere ('Resource Leak') | initial NIL. Graph matches with context scores:\nA=resource leak failure of a computer program to release r 130 N=none",
+  "action": "A",
+  "input": 183,
+  "output": 2,
+  "seconds": 2.9060000000172295
+ },
+ "646f550e00f153e88356760e": {
+  "role": "reviewer",
+  "message": "CWE 415 Draft Variant The product calls free()  | Double Free | initial A. Graph matches with context scores:\nA=Double free A potential security vulnerability when at 130 B=Free family name 100 N=none",
+  "action": "A",
+  "input": 182,
+  "output": 2,
+  "seconds": 2.9070000000065193
+ },
+ "f0b75de1ba231e7d7f34717f": {
+  "role": "reviewer",
+  "message": "CWE 416 Stable Variant Referencing memory after | Use After Free | initial NIL. Graph matches with context scores:\nA=Free family name 100 B=Free 1999 studio album by Dana International 100 N=none",
+  "action": "A",
+  "input": 184,
+  "output": 2,
+  "seconds": 2.9679999999934807
+ },
+ "19a15b417a026e9c3381fd82": {
+  "role": "reviewer",
+  "message": "CWE 441 Draft Class The product receives a requ | Unintended Proxy or Intermediary ('Confused Deputy') | initial NIL. Graph matches with context scores:\nA=confused deputy problem security problem in which a legitimate, mo 115 N=none",
+  "action": "A",
+  "input": 187,
+  "output": 2,
+  "seconds": 3.2189999999827705
+ },
+ "ed0565417b8192efed17cfb9": {
+  "role": "reviewer",
+  "message": "CWE 506 Incomplete Class The product contains c | Embedded Malicious Code | initial A. Graph matches with context scores:\nA=Embedded Malicious Code Flaw in a software 118 B=Code family name 100 N=none",
+  "action": "A",
+  "input": 184,
+  "output": 2,
+  "seconds": 3.1410000000032596
+ },
+ "ccff0d942e256affea16209d": {
+  "role": "reviewer",
+  "message": "CWE 514 Incomplete Class A covert channel is a  | Covert Channel | initial A. Graph matches with context scores:\nA=covert channel type of computer security attack that crea 160 B=channel type of landform; confined river; strait 106 N=none",
+  "action": "A",
+  "input": 194,
+  "output": 2,
+  "seconds": 3.672000000020489
+ },
+ "90d802d8ec62c2d0cee68b91": {
+  "role": "reviewer",
+  "message": "CWE 64  | Windows Shortcut Following (.LNK) | initial B. Graph matches with context scores:\nA=Windows Shortcut file format 70 B=symbolic link filesystem object containing a reference t 38 N=none",
+  "action": "B",
+  "input": 179,
+  "output": 2,
+  "seconds": 2.7810000000172295
+ },
+ "efd80ad7297ea29238e59196": {
+  "role": "reviewer",
+  "message": "CWE 114  | Process Control | initial B. Graph matches with context scores:\nA=process control block data structure in the operating system ker 107 B=process control engineering discipline that deals with arc 100 N=none",
+  "action": "A",
+  "input": 182,
+  "output": 2,
+  "seconds": 2.9839999999967404
+ },
+ "073fb42f14cd9cde961520d6": {
+  "role": "reviewer",
+  "message": "CWE 119  | Improper Restriction of Operations within the Bounds of a Memory Buff | initial other. Graph matches with context scores:\nA=Buffer software application for the web and mobil 112 B=Buffer family name 100 N=none",
+  "action": "B",
+  "input": 186,
+  "output": 2,
+  "seconds": 3.10999999998603
+ },
+ "e526e1b0518eadb9c591cff6": {
+  "role": "reviewer",
+  "message": "CWE 121  | Stack-based Buffer Overflow | initial B. Graph matches with context scores:\nA=Overflow fluid dynamics simulation software 112 B=stack buffer overflow software anomaly 100 N=none",
+  "action": "B",
+  "input": 176,
+  "output": 2,
+  "seconds": 2.5459999999729916
+ },
+ "2d1be6e2fdc23989b0f9a262": {
+  "role": "reviewer",
+  "message": "CWE 122  | Heap-based Buffer Overflow | initial NIL. Graph matches with context scores:\nA=Overflow fluid dynamics simulation software 112 B=Overflow album by Circa 100 N=none",
+  "action": "A",
+  "input": 176,
+  "output": 2,
+  "seconds": 2.594000000040978
+ },
+ "84ed0df40c55b43fb5d6deb5": {
+  "role": "reviewer",
+  "message": "CWE 200  | Exposure of Sensitive Information to an Unauthorized Actor | initial other. Graph matches with context scores:\nA=actor person who acts in a dramatic or comic pro 100 B=Actor album by St. Vincent 100 N=none",
+  "action": "N",
+  "input": 187,
+  "output": 2,
+  "seconds": 3.187999999965541
+ },
+ "a242b8934a19ee921166e466": {
+  "role": "reviewer",
+  "message": "CWE 259  | Use of Hard-coded Password | initial NIL. Graph matches with context scores:\nA=password used for user authentication to prove iden 100 B=Password American television game show 100 N=none",
+  "action": "N",
+  "input": 180,
+  "output": 2,
+  "seconds": 2.7810000000172295
+ },
+ "424ac95b29a5405ade5a88c7": {
+  "role": "reviewer",
+  "message": "CWE 293  | Using Referer Field for Authentication | initial B. Graph matches with context scores:\nA=authentication act of confirming the truth of an attribut 100 B=HTTP referer HTTP header field that identifies the addr 32 N=none",
+  "action": "B",
+  "input": 187,
+  "output": 2,
+  "seconds": 3.125
+ },
+ "c3a7a44673a802d2cea04396": {
+  "role": "reviewer",
+  "message": "CWE 294  | Authentication Bypass by Capture-replay | initial NIL. Graph matches with context scores:\nA=replay attack network attack in which a valid data trans 68 N=none",
+  "action": "A",
+  "input": 172,
+  "output": 2,
+  "seconds": 2.39000000001397
+ },
+ "57465152f07cd462fcbd3a2b": {
+  "role": "reviewer",
+  "message": "CWE 327  | Use of a Broken or Risky Cryptographic Algorithm | initial NIL. Graph matches with context scores:\nA=Algorithm 2017 video game 100 B=algorithm sequence of instructions to perform a task 100 N=none",
+  "action": "N",
+  "input": 188,
+  "output": 2,
+  "seconds": 3.312999999965541
+ },
+ "4bdca96bea92e4d81ee00dd1": {
+  "role": "reviewer",
+  "message": "CWE 362  | Concurrent Execution using Shared Resource with Improper Synchronizat | initial NIL. Graph matches with context scores:\nA=race condition situation in computer system that occurs w 112 B=Race Condition 2022 video game 100 N=none",
+  "action": "A",
+  "input": 192,
+  "output": 2,
+  "seconds": 3.2820000000065193
+ },
+ "a2995b4a27c7a05eb6009973": {
+  "role": "reviewer",
+  "message": "CWE 400  | Uncontrolled Resource Consumption | initial B. Graph matches with context scores:\nA=consumption purchase and use of goods and services 100 B=Resource exhaustion attack  47 N=none",
+  "action": "A",
+  "input": 178,
+  "output": 2,
+  "seconds": 2.7810000000172295
+ },
+ "2bb7216b5d799ee7dba5bb3b": {
+  "role": "reviewer",
+  "message": "CWE 401  | Missing Release of Memory after Effective Lifetime | initial other. Graph matches with context scores:\nA=Lifetime American cable and satellite television st 100 B=lifetime duration of life for an organism 100 N=none",
+  "action": "A",
+  "input": 183,
+  "output": 2,
+  "seconds": 2.905999999959022
+ },
+ "103e17a2fe5fe457ce9280c1": {
+  "role": "reviewer",
+  "message": "CWE 415  | Double Free | initial A. Graph matches with context scores:\nA=Double free A potential security vulnerability when at 124 B=Free family name 100 N=none",
+  "action": "A",
+  "input": 175,
+  "output": 2,
+  "seconds": 2.5630000000237487
+ },
+ "9ac11da14f5c87342ac71486": {
+  "role": "reviewer",
+  "message": "CWE 416  | Use After Free | initial other. Graph matches with context scores:\nA=Free family name 100 B=Free 1999 studio album by Dana International 100 N=none",
+  "action": "A",
+  "input": 179,
+  "output": 2,
+  "seconds": 2.7179999999934807
+ },
+ "502377074e368da84f32a471": {
+  "role": "reviewer",
+  "message": "CWE 506  | Embedded Malicious Code | initial A. Graph matches with context scores:\nA=Embedded Malicious Code Flaw in a software 112 B=Code family name 100 N=none",
+  "action": "A",
+  "input": 178,
+  "output": 2,
+  "seconds": 2.7810000000172295
+ },
+ "687bebbfac30d7377b641031": {
+  "role": "reviewer",
+  "message": "CWE 514  | Covert Channel | initial A. Graph matches with context scores:\nA=covert channel type of computer security attack that crea 136 B=channel type of landform; confined river; strait 100 N=none",
+  "action": "A",
+  "input": 186,
+  "output": 2,
+  "seconds": 3.062999999965541
+ },
+ "2157df64b0c53ca200c777b1": {
+  "role": "reviewer",
+  "message": "CWE  Incomplete Variant The product when ope | Windows Shortcut Following (.LNK) | initial B. Graph matches with context scores:\nA=Windows Shortcut file format 70 B=symbolic link filesystem object containing a reference t 38 N=none",
+  "action": "A",
+  "input": 184,
+  "output": 2,
+  "seconds": 3.047000000020489
+ },
+ "28881fbe012c8dc3f2e4f599": {
+  "role": "reviewer",
+  "message": "CWE 79 Stable Base The product does not neutra | Improper Neutralization of Input During Web Page Generation ('Cross-s | initial A. Graph matches with context scores:\nA=cross-site scripting type of computer security vulnerability ty 148 B=Cross-site Scripting Detection with Two scientific article published in 2022 52 N=none",
+  "action": "A",
+  "input": 205,
+  "output": 2,
+  "seconds": 4.062999999965541
+ },
+ "17781eb839c25f29ef3db9f1": {
+  "role": "reviewer",
+  "message": "CWE 121 Draft Variant A stack-based buffer over | Stack-based Buffer Overflow | initial A. Graph matches with context scores:\nA=stack buffer overflow software anomaly 118 B=Overflow fluid dynamics simulation software 118 N=none",
+  "action": "A",
+  "input": 182,
+  "output": 2,
+  "seconds": 3.14000000001397
+ },
+ "28dbf0c86c0c270d80fea78d": {
+  "role": "reviewer",
+  "message": "CWE 128 Incomplete Base Wrap around errors occu | Wrap-around Error | initial other. Graph matches with context scores:\nA=Error single by Madeline Juno 100 B=error action or proposition which is inaccurate  100 N=none",
+  "action": "B",
+  "input": 187,
+  "output": 2,
+  "seconds": 3.0939999999827705
+ },
+ "ead020be0782a568f039dd7d": {
+  "role": "reviewer",
+  "message": "CWE 00 Draft Class The product exposes sensiti | Exposure of Sensitive Information to an Unauthorized Actor | initial other. Graph matches with context scores:\nA=actor person who acts in a dramatic or comic pro 106 B=Actor album by St. Vincent 106 N=none",
+  "action": "N",
+  "input": 192,
+  "output": 2,
+  "seconds": 3.4380000000237487
+ },
+ "8554600dc3836a34ba95c50f": {
+  "role": "reviewer",
+  "message": "CWE 203 Incomplete Base The product behaves dif | Observable Discrepancy | initial other. Graph matches with context scores:\nA=Discrepancy short story by Brian Evenson 100 B=discrepancy algebraic geometry term 100 N=none",
+  "action": "N",
+  "input": 191,
+  "output": 2,
+  "seconds": 3.2959999999729916
+ },
+ "f11708f266f9d7cf732c1a2e": {
+  "role": "reviewer",
+  "message": "CWE 25 Draft Base The product does not check t | Unchecked Return Value | initial NIL. Graph matches with context scores:\nA=value personal value, basis for ethical action 106 B=economic value measure of the benefit provided by a good  59 N=none",
+  "action": "N",
+  "input": 189,
+  "output": 2,
+  "seconds": 3.25
+ },
+ "4d042f1f7c54de8cadd65a35": {
+  "role": "reviewer",
+  "message": "CWE 293 Draft Variant The referer field in HTTP | Using Referer Field for Authentication | initial B. Graph matches with context scores:\nA=authentication act of confirming the truth of an attribut 100 B=HTTP referer HTTP header field that identifies the addr 44 N=none",
+  "action": "B",
+  "input": 194,
+  "output": 2,
+  "seconds": 3.5160000000032596
+ },
+ "0301fbd2bcbad696cad461a9": {
+  "role": "reviewer",
+  "message": "CWE 400 Draft Class The product does not proper | Uncontrolled Resource Consumption | initial B. Graph matches with context scores:\nA=consumption purchase and use of goods and services 100 B=Resource exhaustion attack  53 N=none",
+  "action": "A",
+  "input": 184,
+  "output": 2,
+  "seconds": 3.0160000000032596
+ },
+ "8876ba885cb19ed2cb612840": {
+  "role": "reviewer",
+  "message": "CWE 401 Draft Variant The product does not suff | Missing Release of Memory after Effective Lifetime | initial other. Graph matches with context scores:\nA=Lifetime American cable and satellite television st 100 B=lifetime duration of life for an organism 100 N=none",
+  "action": "A",
+  "input": 189,
+  "output": 2,
+  "seconds": 3.125
+ },
+ "c988c98fd410d9f270a6f213": {
+  "role": "reviewer",
+  "message": "CWE 416 Stable Variant Referencing memory after | Use After Free | initial other. Graph matches with context scores:\nA=Free family name 100 B=Free 1999 studio album by Dana International 100 N=none",
+  "action": "A",
+  "input": 184,
+  "output": 2,
+  "seconds": 2.9530000000377186
+ },
+ "c53a7e534174ee9b0c8a6bcb": {
+  "role": "reviewer",
+  "message": "CWE 427 Draft Base The product uses a fixed or  | Uncontrolled Search Path Element | initial other. Graph matches with context scores:\nA=chemical element species of atoms having the same number of 61 B=concrete object a particular or specific instance of an en 38 N=none",
+  "action": "N",
+  "input": 194,
   "output": 2,
   "seconds": 3.6089999999967404
  },
- "5399d07d777a0a05f2bdde77": {
-  "role": "annotator",
-  "message": "Wikidata CEA for CWE weakness names. Choose a rule for this group. Examples: ['Improper Input Validation', \"Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')\", \"Improper Neutralization of Input During Web Page Generation ('Cross-site Scri\nlabel search -> ['validation', 'validation', 'improper input validation']\nE=exact label only A=allow exact aliases too S=SPARQL P=properties",
-  "action": "E",
-  "input": 204,
-  "output": 2,
-  "seconds": 2.2969999999622814
- },
- "94d9256a0cdd226791e806c6": {
+ "579c83a784bb85e6da569e2b": {
   "role": "reviewer",
-  "message": "Wikidata CEA for CWE weakness names. Choose a rule for this group. Examples: ['Improper Input Validation', \"Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')\", \"Improper Neutralization of Input During Web Page Generation ('Cross-site Scri Initial rule E may miss synonyms.\nL=label search S=SPARQL P=properties",
-  "action": "L",
-  "input": 205,
+  "message": "CWE  Incomplete Base The product collects pe | Spyware | initial A. Graph matches with context scores:\nA=spyware malware that collects and transmits user i 124 B=antispyware type of software specifically designed for 90 N=none",
+  "action": "A",
+  "input": 185,
   "output": 2,
-  "seconds": 4.078000000037719
+  "seconds": 3.0939999999827705
  },
- "4f48277ac07a5d4472a70eed": {
+ "71747349a305e5a69b872d6f": {
   "role": "reviewer",
-  "message": "Wikidata CEA for CWE weakness names. Choose a rule for this group. Examples: ['Improper Input Validation', \"Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')\", \"Improper Neutralization of Input During Web Page Generation ('Cross-site Scri Initial rule E may miss synonyms.\nlabel search -> ['validation', 'validation', 'improper input validation']\nV=decide using evidence S=SPARQL P=properties",
-  "action": "V",
-  "input": 223,
+  "message": "CWE 561 Draft Base The product contains dead co | Dead Code | initial A. Graph matches with context scores:\nA=dead code section in the source code of a program wh 142 B=Code family name 100 N=none",
+  "action": "A",
+  "input": 184,
   "output": 2,
-  "seconds": 2.062999999965541
+  "seconds": 3.0
  },
- "4112ca98b6cb0e821897d7a1": {
+ "57bd22511f5b88e238fd505a": {
   "role": "reviewer",
-  "message": "Wikidata CEA for CWE weakness names. Choose a rule for this group. Examples: ['Improper Input Validation', \"Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')\", \"Improper Neutralization of Input During Web Page Generation ('Cross-site Scri Initial rule E may miss synonyms.\nlabel search -> ['validation', 'validation', 'improper input validation']\nK=keep R=rerank by security description and expanded terms",
-  "action": "R",
-  "input": 222,
+  "message": "CWE 611 Draft Base The product processes an XML | Improper Restriction of XML External Entity Reference | initial other. Graph matches with context scores:\nA=reference relationship between objects in which one  100 B=as reference property scope type 86 N=none",
+  "action": "N",
+  "input": 189,
   "output": 2,
-  "seconds": 1.2810000000172295
+  "seconds": 3.26500000001397
+ },
+ "10f69d29bd326218074a673c": {
+  "role": "reviewer",
+  "message": "CWE 640 Incomplete Base The product contains a  | Weak Password Recovery Mechanism for Forgotten Password | initial NIL. Graph matches with context scores:\nA=password used for user authentication to prove iden 106 B=Password American television game show 106 N=none",
+  "action": "A",
+  "input": 190,
+  "output": 2,
+  "seconds": 3.25
+ },
+ "4d1c0d347e37622d63bab670": {
+  "role": "reviewer",
+  "message": "security CSV header | CWE-ID | initial NIL. Graph matches with context scores:\nA=Common Weakness Enumeration catalog of software weaknesses and vulnera 130 B=Common Weakness Enumeration ID identifier of a software weakness type ide 113 N=none",
+  "action": "A",
+  "input": 183,
+  "output": 2,
+  "seconds": 3.1410000000032596
+ },
+ "a41cda7afac00a3b0c85c0f8": {
+  "role": "reviewer",
+  "message": "security CSV header | Related Attack Patterns | initial NIL. Graph matches with context scores:\nA=Attack patterns computer science concept regarding group o 139 B=Attack pattern extraction device, attac US patent 11244048 39 N=none",
+  "action": "A",
+  "input": 186,
+  "output": 2,
+  "seconds": 3.0619999999762513
+ },
+ "688971dd936a7e0a99e23945": {
+  "role": "reviewer",
+  "message": "CWE   | Absolute Path Traversal | initial A. Graph matches with context scores:\nA=Absolute Path Traversal Weakness in software 112 B=prolative case grammatical case signifying \u201cby way of \u2026\u201d  43 N=none",
+  "action": "A",
+  "input": 185,
+  "output": 2,
+  "seconds": 3.202999999979511
+ },
+ "24eaff812c0be92d94f74af9": {
+  "role": "reviewer",
+  "message": "CWE   | Improper Resolution of Path Equivalence | initial A. Graph matches with context scores:\nA=Improper Resolution of Path Equivalence Weakness in software 112 B=logical equivalence concept in logic 73 N=none",
+  "action": "A",
+  "input": 180,
+  "output": 2,
+  "seconds": 2.8130000000237487
+ },
+ "d05e42d625873b72488b43ec": {
+  "role": "reviewer",
+  "message": "CWE   | Windows Shortcut Following (.LNK) | initial B. Graph matches with context scores:\nA=Windows Shortcut file format 70 B=symbolic link filesystem object containing a reference t 38 N=none",
+  "action": "B",
+  "input": 176,
+  "output": 2,
+  "seconds": 2.5310000000172295
+ },
+ "ec22353354cf370f6001fab2": {
+  "role": "reviewer",
+  "message": "CWE   | External Control of File Name or Path | initial A. Graph matches with context scores:\nA=External Control of File Name or Path Weakness in software 112 B=path small road or street 100 N=none",
+  "action": "A",
+  "input": 180,
+  "output": 2,
+  "seconds": 2.937999999965541
+ },
+ "33b8aa92a6bec7a911c09a39": {
+  "role": "reviewer",
+  "message": "CWE   | Improper Neutralization of Special Elements used in an LDAP Query ('L | initial NIL. Graph matches with context scores:\nA=LDAP injection code injection attack 112 N=none",
+  "action": "A",
+  "input": 171,
+  "output": 2,
+  "seconds": 2.5310000000172295
+ },
+ "2180827dec0365568307cfc4": {
+  "role": "reviewer",
+  "message": "CWE   | Process Control | initial B. Graph matches with context scores:\nA=process control block data structure in the operating system ker 107 B=process control engineering discipline that deals with arc 100 N=none",
+  "action": "A",
+  "input": 178,
+  "output": 2,
+  "seconds": 2.9369999999762513
+ },
+ "9e44ddc011ab0383f3a08a73": {
+  "role": "reviewer",
+  "message": "CWE 19  | Improper Restriction of Operations within the Bounds of a Memory Buff | initial other. Graph matches with context scores:\nA=Buffer software application for the web and mobil 112 B=Buffer family name 100 N=none",
+  "action": "B",
+  "input": 185,
+  "output": 2,
+  "seconds": 3.375
+ },
+ "5d8786f4e075d6aa0b93c48b": {
+  "role": "reviewer",
+  "message": "CWE 4  | Uncontrolled Search Path Element | initial other. Graph matches with context scores:\nA=chemical element species of atoms having the same number of 61 B=concrete object a particular or specific instance of an en 38 N=none",
+  "action": "N",
+  "input": 184,
+  "output": 2,
+  "seconds": 3.1410000000032596
+ },
+ "f955a66d7fd7dcc85eecccf8": {
+  "role": "reviewer",
+  "message": "CWE 06  | Embedded Malicious Code | initial A. Graph matches with context scores:\nA=Embedded Malicious Code Flaw in a software 112 B=Code family name 100 N=none",
+  "action": "A",
+  "input": 177,
+  "output": 2,
+  "seconds": 2.8910000000032596
+ },
+ "25feb3a8d486a4f42b62f44c": {
+  "role": "reviewer",
+  "message": "CWE   | Trojan Horse | initial A. Graph matches with context scores:\nA=Trojan horse type of malware 100 B=Horse 1965 film by Andy Warhol 100 N=none",
+  "action": "A",
+  "input": 178,
+  "output": 2,
+  "seconds": 2.98499999998603
+ },
+ "2cd6a5e42889102391699ce9": {
+  "role": "reviewer",
+  "message": "CWE   | Dead Code | initial A. Graph matches with context scores:\nA=dead code section in the source code of a program wh 124 B=Code family name 100 N=none",
+  "action": "A",
+  "input": 174,
+  "output": 2,
+  "seconds": 2.625
+ },
+ "54199326c4be24075aefd2e3": {
+  "role": "reviewer",
+  "message": "CWE  Incomplete Variant The product when ope | WindowsShortcutFollowing(.LNK) | initial NIL. Graph matches with context scores:\nA=Windows Shortcut file format 68 N=none",
+  "action": "A",
+  "input": 170,
+  "output": 2,
+  "seconds": 2.437000000034459
+ },
+ "a1c5f9eed0339839dc11613a": {
+  "role": "reviewer",
+  "message": "CWE  Stable Base The product does not neutra | Improper Neutralization of Input During Web Page Generation ('Cross-s | initial A. Graph matches with context scores:\nA=cross-site scripting type of computer security vulnerability ty 148 B=Cross-site Scripting Detection with Two scientific article published in 2022 52 N=none",
+  "action": "A",
+  "input": 203,
+  "output": 2,
+  "seconds": 3.905999999959022
+ },
+ "5a6763284079c9400f86db88": {
+  "role": "reviewer",
+  "message": "CWE  Incomplete Class Executing commands or  | Process Control | initial B. Graph matches with context scores:\nA=process control block data structure in the operating system ker 119 B=process control engineering discipline that deals with arc 112 N=none",
+  "action": "A",
+  "input": 186,
+  "output": 2,
+  "seconds": 3.297000000020489
+ },
+ "726fa6c6c346eb8dab7dc3d9": {
+  "role": "reviewer",
+  "message": "CWE  Draft Variant A stack-based buffer over | Stack-based Buffer Overflow | initial A. Graph matches with context scores:\nA=stack buffer overflow software anomaly 118 B=Overflow fluid dynamics simulation software 118 N=none",
+  "action": "A",
+  "input": 179,
+  "output": 2,
+  "seconds": 2.797000000020489
+ },
+ "ad2ba28d313b18007ffbfc50": {
+  "role": "reviewer",
+  "message": "CWE  Draft Variant A heap overflow condition | Heap-based Buffer Overflow | initial NIL. Graph matches with context scores:\nA=Overflow fluid dynamics simulation software 118 B=Overflow album by Circa 106 N=none",
+  "action": "A",
+  "input": 178,
+  "output": 2,
+  "seconds": 2.5469999999622814
+ },
+ "d9f2378c7e900393eb656d81": {
+  "role": "reviewer",
+  "message": "CWE  Incomplete Base Wrap around errors occu | Wrap-around Error | initial other. Graph matches with context scores:\nA=Error single by Madeline Juno 100 B=error action or proposition which is inaccurate  100 N=none",
+  "action": "A",
+  "input": 184,
+  "output": 2,
+  "seconds": 3.0160000000032596
+ },
+ "6e76c38fbd9f2262bf1c3b37": {
+  "role": "reviewer",
+  "message": "CWE  Incomplete Base The product parses a fo | Improper Handling of Length Parameter Inconsistency | initial NIL. Graph matches with context scores:\nA=inconsistency narrative motif documented in Thompson's M 100 B=contradiction logical incompatibility between two or mor 46 N=none",
+  "action": "N",
+  "input": 194,
+  "output": 2,
+  "seconds": 3.26500000001397
+ },
+ "f0e20dd9ec29626aa3b13cf7": {
+  "role": "reviewer",
+  "message": "CWE  Incomplete Base The product behaves dif | Observable Discrepancy | initial other. Graph matches with context scores:\nA=Discrepancy short story by Brian Evenson 100 B=discrepancy algebraic geometry term 100 N=none",
+  "action": "A",
+  "input": 188,
+  "output": 2,
+  "seconds": 3.0
+ },
+ "16321bcdbad8cbeec4e32fcb": {
+  "role": "reviewer",
+  "message": "CWE  Draft Variant The product contains a ha | Use of Hard-coded Password | initial NIL. Graph matches with context scores:\nA=password used for user authentication to prove iden 112 B=Password American television game show 106 N=none",
+  "action": "A",
+  "input": 183,
+  "output": 2,
+  "seconds": 2.952999999979511
+ },
+ "b506838fa3f54a06e415c98c": {
+  "role": "reviewer",
+  "message": "CWE  Incomplete Base This attack-focused wea | Authentication Bypass by Spoofing | initial NIL. Graph matches with context scores:\nA=spoofing attack cyber attack in which a person or program  118 B=spoofing disruptive trading activity to manipulate  106 N=none",
+  "action": "A",
+  "input": 195,
+  "output": 2,
+  "seconds": 3.547000000020489
+ },
+ "4cfc48d98c1c7d0ff04f3127": {
+  "role": "reviewer",
+  "message": "CWE  Draft Variant The referer field in HTTP | Using Referer Field for Authentication | initial B. Graph matches with context scores:\nA=authentication act of confirming the truth of an attribut 100 B=HTTP referer HTTP header field that identifies the addr 44 N=none",
+  "action": "B",
+  "input": 191,
+  "output": 2,
+  "seconds": 3.25
+ },
+ "481a7d6b759f551a4645ad41": {
+  "role": "reviewer",
+  "message": "CWE  Draft Class The product uses a broken o | Use of a Broken or Risky Cryptographic Algorithm | initial NIL. Graph matches with context scores:\nA=Algorithm 2017 video game 106 B=algorithm sequence of instructions to perform a task 106 N=none",
+  "action": "A",
+  "input": 192,
+  "output": 2,
+  "seconds": 3.25
+ },
+ "736b971e952183cfbca1c13d": {
+  "role": "reviewer",
+  "message": "CWE  Draft Class The product contains a code | Concurrent Execution using Shared Resource with Improper Synchronizat | initial NIL. Graph matches with context scores:\nA=race condition situation in computer system that occurs w 112 B=Race Condition 2022 video game 100 N=none",
+  "action": "A",
+  "input": 195,
+  "output": 2,
+  "seconds": 3.35999999998603
+ },
+ "a7f53d4f20714a625cabace7": {
+  "role": "reviewer",
+  "message": "CWE  Draft Variant The product calls free()  | Double Free | initial A. Graph matches with context scores:\nA=Double free A potential security vulnerability when at 130 B=Free family name 100 N=none",
+  "action": "A",
+  "input": 179,
+  "output": 2,
+  "seconds": 2.875
+ },
+ "e5f54de3fe869baf097eb3be": {
+  "role": "reviewer",
+  "message": "CWE 506 Incomplete Class The product contains c | Embedded M?*icious Code | initial NIL. Graph matches with context scores:\nA=Code family name 100 B=Code 2008 video game 100 N=none",
+  "action": "N",
+  "input": 185,
+  "output": 2,
+  "seconds": 3.125
+ },
+ "530ce15c2927ff9d49f35a61": {
+  "role": "reviewer",
+  "message": "CWE 512 Incomplete Base The product collects pe | Spyware | initial A. Graph matches with context scores:\nA=spyware malware that collects and transmits user i 124 B=antispyware type of software specifically designed for 90 N=none",
+  "action": "A",
+  "input": 188,
+  "output": 2,
+  "seconds": 3.26500000001397
+ },
+ "aee7e764f0f6daa4765bd061": {
+  "role": "reviewer",
+  "message": "CWE  Draft Base The product processes an XML | Improper Restriction of XML External Entity Reference | initial other. Graph matches with context scores:\nA=reference relationship between objects in which one  100 B=as reference property scope type 86 N=none",
+  "action": "A",
+  "input": 186,
+  "output": 2,
+  "seconds": 3.1880000000237487
+ },
+ "72d9dca7cc6543c4f13aa6b2": {
+  "role": "reviewer",
+  "message": "CWE  Incomplete Base The product contains a  | Weak Password Recovery Mechanism for Forgotten Password | initial NIL. Graph matches with context scores:\nA=password used for user authentication to prove iden 106 B=Password American television game show 106 N=none",
+  "action": "A",
+  "input": 187,
+  "output": 2,
+  "seconds": 3.155999999959022
+ },
+ "18bef3b0de183acbb2417333": {
+  "role": "reviewer",
+  "message": "CWE  Stable Base The product uses external i | Improper Limitation of a Pathname to a Restricted Directory ('Path Tr | initial NIL. Graph matches with context scores:\nA=directory traversal attack computer security vulnerability to gain un 97 N=none",
+  "action": "A",
+  "input": 182,
+  "output": 2,
+  "seconds": 3.0
+ },
+ "614d9689e53d1bd5d8ec9889": {
+  "role": "reviewer",
+  "message": "CWE 125 Draft Base The product reads data past  | Out-of-bounds Read | initial NIL. Graph matches with context scores:\nA=Read family name 100 B=Read village and civil parish in Lancashire, En 100 N=none",
+  "action": "N",
+  "input": 187,
+  "output": 2,
+  "seconds": 3.625
+ },
+ "cf139453385c0c0a7bf1c939": {
+  "role": "reviewer",
+  "message": "CWE  Stable Variant Referencing memory after | Use After Free | initial NIL. Graph matches with context scores:\nA=Free family name 100 B=Free 1999 studio album by Dana International 100 N=none",
+  "action": "A",
+  "input": 181,
+  "output": 2,
+  "seconds": 3.125
+ },
+ "a24ddd44f33392a84d1a23ab": {
+  "role": "reviewer",
+  "message": "CWE  Draft Class The product receives a requ | Unintended Proxy or Intermediary ('Confused Deputy') | initial NIL. Graph matches with context scores:\nA=confused deputy problem security problem in which a legitimate, mo 115 N=none",
+  "action": "A",
+  "input": 184,
+  "output": 2,
+  "seconds": 3.3280000000377186
+ },
+ "af4976ba78587346783e0705": {
+  "role": "reviewer",
+  "message": "CWE   | Concurrent Execution using Shared Resource with Improper Synchronizat | initial NIL. Graph matches with context scores:\nA=race condition situation in computer system that occurs w 112 B=Race Condition 2022 video game 100 N=none",
+  "action": "A",
+  "input": 188,
+  "output": 2,
+  "seconds": 3.375
+ },
+ "b1353e156469a3b3bd184b49": {
+  "role": "reviewer",
+  "message": "CWE  Incomplete Class The product contains c | Embedded Malicious Code | initial A. Graph matches with context scores:\nA=Embedded Malicious Code Flaw in a software 118 B=Code family name 100 N=none",
+  "action": "A",
+  "input": 181,
+  "output": 2,
+  "seconds": 3.047000000020489
+ },
+ "a5fdae2928c4c15f97895cfb": {
+  "role": "reviewer",
+  "message": "CWE 5120 Incomplete Base The product collects pe | Spyware | initial A. Graph matches with context scores:\nA=spyware malware that collects and transmits user i 130 B=antispyware type of software specifically designed for 96 N=none",
+  "action": "A",
+  "input": 189,
+  "output": 2,
+  "seconds": 3.3439999999827705
+ },
+ "c2ca9ca7caa60962853bb901": {
+  "role": "reviewer",
+  "message": "CWE  Incomplete Class A covert channel is a  | Covert Channel | initial A. Graph matches with context scores:\nA=covert channel type of computer security attack that crea 160 B=channel type of landform; confined river; strait 106 N=none",
+  "action": "A",
+  "input": 191,
+  "output": 2,
+  "seconds": 3.312000000034459
+ },
+ "64959cefa0c373d15e2dfa51": {
+  "role": "reviewer",
+  "message": "CWE 0 Incomplete Base The product contains a  | Weak Password Recovery Mechanism for Forgotten Password | initial NIL. Graph matches with context scores:\nA=password used for user authentication to prove iden 112 B=Password American television game show 106 N=none",
+  "action": "A",
+  "input": 188,
+  "output": 2,
+  "seconds": 3.25
+ },
+ "290febbadd2f23b6dce980c6": {
+  "role": "reviewer",
+  "message": "CWE 362 Draft Class | Concurrent Execution using Shared Resource with Improper Synchronizat | initial NIL. Graph matches with context scores:\nA=race condition situation in computer system that occurs w 112 B=Race Condition 2022 video game 100 N=none",
+  "action": "A",
+  "input": 193,
+  "output": 2,
+  "seconds": 3.5469999999622814
  }
 }

@@ -120,6 +120,9 @@ def main():
     from scripts.validation import main as validate_outputs
 
     validate_outputs()
+    from scripts.final_scores import main as final_scores
+
+    final_scores()
 
 
 if __name__ == "__main__":

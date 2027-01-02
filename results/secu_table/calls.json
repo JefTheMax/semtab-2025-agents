@@ -19,6 +19,396 @@
   "seconds": 0,
   "cached": true
  },
+ "3dc6bf11aed84d62ff77b4d1": {
+  "role": "annotator",
+  "message": "cpa CWE subject CWE-ID field Name values short\nL=label search S=SPARQL P=properties",
+  "action": "L",
+  "source_tokens": 135,
+  "input": 0,
+  "output": 0,
+  "seconds": 0,
+  "cached": true
+ },
+ "55903d4eb8e670308540ddc8": {
+  "role": "annotator",
+  "message": "cpa CWE subject CWE-ID field Name values short\nlabel search -> name 100, submissionName 44, hasCAPEC 44\nA=name 100 N=abstain if incompatible S=SPARQL P=properties",
+  "action": "A",
+  "source_tokens": 167,
+  "input": 0,
+  "output": 0,
+  "seconds": 0,
+  "cached": true
+ },
+ "ab89597d635cc0a0f0e1d28c": {
+  "role": "annotator",
+  "message": "cpa CWE subject CWE-ID field Status values short\nL=label search S=SPARQL P=properties",
+  "action": "L",
+  "source_tokens": 135,
+  "input": 0,
+  "output": 0,
+  "seconds": 0,
+  "cached": true
+ },
+ "1a0fca41df0aad5755477e50": {
+  "role": "annotator",
+  "message": "cpa CWE subject CWE-ID field Status values short\nlabel search -> status 100, structure 57, abstraction 50\nA=status 100 N=abstain if incompatible S=SPARQL P=properties",
+  "action": "S",
+  "source_tokens": 164,
+  "input": 0,
+  "output": 0,
+  "seconds": 0,
+  "cached": true
+ },
+ "3a44749759ec7e9c94e13b15": {
+  "role": "annotator",
+  "message": "cpa CWE subject CWE-ID field Status values short\nlabel search -> status 100, structure 57, abstraction 50\nSPARQL -> status domainOK=1 instance=1 range=string, structure domainOK=1 instance=1 range=string, abstraction domainOK=1 instance=1 range=string\nA=status 100 N=abstain if incompatible",
+  "action": "A",
+  "source_tokens": 196,
+  "input": 0,
+  "output": 0,
+  "seconds": 0,
+  "cached": true
+ },
+ "0b372287c5a14f2faf4131a6": {
+  "role": "annotator",
+  "message": "cpa CWE subject CWE-ID field Description values prose\nL=label search S=SPARQL P=properties",
+  "action": "L",
+  "source_tokens": 135,
+  "input": 0,
+  "output": 0,
+  "seconds": 0,
+  "cached": true
+ },
+ "a245f62ef1059ba520ac011e": {
+  "role": "annotator",
+  "message": "cpa CWE subject CWE-ID field Description values prose\nlabel search -> description 100, extendedDescription 73, detectionDescription 71\nA=description 100 N=abstain if incompatible S=SPARQL P=properties",
+  "action": "A",
+  "source_tokens": 167,
+  "input": 0,
+  "output": 0,
+  "seconds": 0,
+  "cached": true
+ },
+ "debaa60705eb3988fb2f5bbd": {
+  "role": "annotator",
+  "message": "cpa CWE subject CWE-ID field Extended Description values prose\nL=label search S=SPARQL P=properties",
+  "action": "L",
+  "source_tokens": 136,
+  "input": 0,
+  "output": 0,
+  "seconds": 0,
+  "cached": true
+ },
+ "1b370301a0be648eebf91a4e": {
+  "role": "annotator",
+  "message": "cpa CWE subject CWE-ID field Extended Description values prose\nlabel search -> extendedDescription 100, detectionDescription 77, description 73\nA=extendedDescription 100 N=abstain if incompatible S=SPARQL P=properties",
+  "action": "A",
+  "source_tokens": 169,
+  "input": 0,
+  "output": 0,
+  "seconds": 0,
+  "cached": true
+ },
+ "0d2b04f4d2f67af94a983dfa": {
+  "role": "annotator",
+  "message": "cta CWE subject CWE-ID field Applicable Platforms values structured\nL=label search S=SPARQL P=properties",
+  "action": "L",
+  "source_tokens": 136,
+  "input": 0,
+  "output": 0,
+  "seconds": 0,
+  "cached": true
+ },
+ "782a0019ff9fc5c47eb2ec59": {
+  "role": "annotator",
+  "message": "cta CWE subject CWE-ID field Applicable Platforms values structured\nlabel search -> ApplicablePlatform 100, PotentialMitigation 38, ModificationHistory 32\nA=ApplicablePlatform 100 N=abstain if incompatible S=SPARQL P=properties",
+  "action": "A",
+  "source_tokens": 173,
+  "input": 0,
+  "output": 0,
+  "seconds": 0,
+  "cached": true
+ },
+ "1d19a35455a7bdb70559469c": {
+  "role": "annotator",
+  "message": "cpa CWE subject CWE-ID field Applicable Platforms values structured\nL=label search S=SPARQL P=properties",
+  "action": "S",
+  "source_tokens": 137,
+  "input": 0,
+  "output": 0,
+  "seconds": 0,
+  "cached": true
+ },
+ "8dbdb8db8edb728e5e9a596a": {
+  "role": "annotator",
+  "message": "cpa CWE subject CWE-ID field Applicable Platforms values structured\nSPARQL -> hasApplicablePlatform domainOK=1 instance=1 range=ApplicablePlatform, hasAplicablePlatform domainOK=1 instance=0 range=AplicablePlatform, applicablePlatformParadigm domainOK=0 instance=0 range=string\nA=hasApplicablePlatform 100 B=hasAplicablePlatform 97 N=abstain if incompatible L=label search P=properties",
+  "action": "L",
+  "source_tokens": 212,
+  "input": 0,
+  "output": 0,
+  "seconds": 0,
+  "cached": true
+ },
+ "947e8ffc4aebea96e385d404": {
+  "role": "annotator",
+  "message": "cpa CWE subject CWE-ID field Applicable Platforms values structured\nSPARQL -> hasApplicablePlatform domainOK=1 instance=1 range=ApplicablePlatform, hasAplicablePlatform domainOK=1 instance=0 range=AplicablePlatform, applicablePlatformParadigm domainOK=0 instance=0 range=string\nlabel search -> hasApplicablePlatform 100, hasAplicablePlatform 97, applicablePlatformParadigm 82\nA=hasApplicablePlatform 100 B=hasAplicablePlatform 97 N=abstain if incompatible",
+  "action": "A",
+  "source_tokens": 235,
+  "input": 0,
+  "output": 0,
+  "seconds": 0,
+  "cached": true
+ },
+ "198895c8101076ebc09d96ea": {
+  "role": "annotator",
+  "message": "cpa CWE subject CWE-ID field Background Details values structured\nL=label search S=SPARQL P=properties",
+  "action": "L",
+  "source_tokens": 136,
+  "input": 0,
+  "output": 0,
+  "seconds": 0,
+  "cached": true
+ },
+ "5c080cec77b2f9b05e0f5637": {
+  "role": "annotator",
+  "message": "cpa CWE subject CWE-ID field Background Details values structured\nlabel search -> backgroundDetail 100, referenceTitle 40, detectionDescription 39\nA=backgroundDetail 100 N=abstain if incompatible S=SPARQL P=properties",
+  "action": "A",
+  "source_tokens": 170,
+  "input": 0,
+  "output": 0,
+  "seconds": 0,
+  "cached": true
+ },
+ "d7653c3f9fb65f9873d2a0be": {
+  "role": "annotator",
+  "message": "cta CWE subject CWE-ID field Modes Of Introduction values structured\nL=label search S=SPARQL P=properties",
+  "action": "L",
+  "source_tokens": 136,
+  "input": 0,
+  "output": 0,
+  "seconds": 0,
+  "cached": true
+ },
+ "0ec59efd069ce3158df85d99": {
+  "role": "annotator",
+  "message": "cta CWE subject CWE-ID field Modes Of Introduction values structured\nlabel search -> ModeOfIntroduction 97, ModificationHistory 53, DetectionMethod 47\nA=ModeOfIntroduction 97 N=abstain if incompatible S=SPARQL P=properties",
+  "action": "A",
+  "source_tokens": 170,
+  "input": 0,
+  "output": 0,
+  "seconds": 0,
+  "cached": true
+ },
+ "436bd32be91cc3cf963b076d": {
+  "role": "annotator",
+  "message": "cpa CWE subject CWE-ID field Modes Of Introduction values structured\nL=label search S=SPARQL P=properties",
+  "action": "L",
+  "source_tokens": 137,
+  "input": 0,
+  "output": 0,
+  "seconds": 0,
+  "cached": true
+ },
+ "26e04c48e18badcfb87707ca": {
+  "role": "annotator",
+  "message": "cpa CWE subject CWE-ID field Modes Of Introduction values structured\nlabel search -> hasModeOfIntroduction 97, modeOfIntroductionNote 88, isModeOfIntroductionOf 88\nA=hasModeOfIntroduction 97 N=abstain if incompatible S=SPARQL P=properties",
+  "action": "S",
+  "source_tokens": 178,
+  "input": 0,
+  "output": 0,
+  "seconds": 0,
+  "cached": true
+ },
+ "72e700c7c547fa780577bcf5": {
+  "role": "annotator",
+  "message": "cpa CWE subject CWE-ID field Modes Of Introduction values structured\nlabel search -> hasModeOfIntroduction 97, modeOfIntroductionNote 88, isModeOfIntroductionOf 88\nSPARQL -> hasModeOfIntroduction domainOK=1 instance=1 range=ModeOfIntroduction, modeOfIntroductionNote domainOK=0 instance=0 range=string, isModeOfIntroductionOf domainOK=0 instance=1 range=CWE\nA=hasModeOfIntroduction 97 N=abstain if incompatible",
+  "action": "A",
+  "source_tokens": 222,
+  "input": 0,
+  "output": 0,
+  "seconds": 0,
+  "cached": true
+ },
+ "a080b2a3fd1aaeefa8f221c2": {
+  "role": "annotator",
+  "message": "cpa CWE subject CWE-ID field Likelihood of Exploit values empty\nL=label search S=SPARQL P=properties",
+  "action": "L",
+  "source_tokens": 139,
+  "input": 0,
+  "output": 0,
+  "seconds": 0,
+  "cached": true
+ },
+ "bc63e8d71deede5373321e40": {
+  "role": "annotator",
+  "message": "cpa CWE subject CWE-ID field Likelihood of Exploit values empty\nlabel search -> likelihoodOfExploit 100, isDetectionMethodOf 42, hasAplicablePlatform 39\nA=likelihoodOfExploit 100 N=abstain if incompatible S=SPARQL P=properties",
+  "action": "A",
+  "source_tokens": 181,
+  "input": 0,
+  "output": 0,
+  "seconds": 0,
+  "cached": true
+ },
+ "91496667239bd69b779bd7f8": {
+  "role": "annotator",
+  "message": "cta CWE subject CWE-ID field Common Consequences values structured\nL=label search S=SPARQL P=properties",
+  "action": "L",
+  "source_tokens": 136,
+  "input": 0,
+  "output": 0,
+  "seconds": 0,
+  "cached": true
+ },
+ "374b17ca1d854d10967a314b": {
+  "role": "annotator",
+  "message": "cta CWE subject CWE-ID field Common Consequences values structured\nlabel search -> CommonConsequence 100, Reference 38, ModeOfIntroduction 34\nA=CommonConsequence 100 N=abstain if incompatible S=SPARQL P=properties",
+  "action": "A",
+  "source_tokens": 172,
+  "input": 0,
+  "output": 0,
+  "seconds": 0,
+  "cached": true
+ },
+ "fe946a5620633da26f54ca08": {
+  "role": "annotator",
+  "message": "cpa CWE subject CWE-ID field Common Consequences values structured\nL=label search S=SPARQL P=properties",
+  "action": "L",
+  "source_tokens": 137,
+  "input": 0,
+  "output": 0,
+  "seconds": 0,
+  "cached": true
+ },
+ "3f4c5a4610418fc6ebef43b6": {
+  "role": "annotator",
+  "message": "cpa CWE subject CWE-ID field Common Consequences values structured\nlabel search -> hasCommonConsequence 100, isCommonConsequenceOf 89, consequenceNote 69\nA=hasCommonConsequence 100 N=abstain if incompatible S=SPARQL P=properties",
+  "action": "S",
+  "source_tokens": 178,
+  "input": 0,
+  "output": 0,
+  "seconds": 0,
+  "cached": true
+ },
+ "f1fd9bcce50d9bcb301c4af9": {
+  "role": "annotator",
+  "message": "cpa CWE subject CWE-ID field Common Consequences values structured\nlabel search -> hasCommonConsequence 100, isCommonConsequenceOf 89, consequenceNote 69\nSPARQL -> hasCommonConsequence domainOK=1 instance=1 range=CommonConsequence, isCommonConsequenceOf domainOK=0 instance=1 range=CWE, consequenceNote domainOK=0 instance=0 range=string\nA=hasCommonConsequence 100 N=abstain if incompatible",
+  "action": "A",
+  "source_tokens": 220,
+  "input": 0,
+  "output": 0,
+  "seconds": 0,
+  "cached": true
+ },
+ "f124733a25ab09d48020537f": {
+  "role": "annotator",
+  "message": "cta CWE subject CWE-ID field Detection Methods values structured\nL=label search S=SPARQL P=properties",
+  "action": "L",
+  "source_tokens": 135,
+  "input": 0,
+  "output": 0,
+  "seconds": 0,
+  "cached": true
+ },
+ "9f92bca520fdf5a6d0dacfbd": {
+  "role": "annotator",
+  "message": "cta CWE subject CWE-ID field Detection Methods values structured\nlabel search -> DetectionMethod 100, ModeOfIntroduction 48, ModificationHistory 47\nA=DetectionMethod 100 N=abstain if incompatible S=SPARQL P=properties",
+  "action": "A",
+  "source_tokens": 170,
+  "input": 0,
+  "output": 0,
+  "seconds": 0,
+  "cached": true
+ },
+ "a1643428de060ed360ba12e3": {
+  "role": "annotator",
+  "message": "cpa CWE subject CWE-ID field Detection Methods values structured\nL=label search S=SPARQL P=properties",
+  "action": "L",
+  "source_tokens": 136,
+  "input": 0,
+  "output": 0,
+  "seconds": 0,
+  "cached": true
+ },
+ "a34d0dc607100a45fd708362": {
+  "role": "annotator",
+  "message": "cpa CWE subject CWE-ID field Detection Methods values structured\nlabel search -> hasDetectionMethod 100, detectionMethod 100, isDetectionMethodOf 88\nA=hasDetectionMethod 100 N=abstain if incompatible S=SPARQL P=properties",
+  "action": "S",
+  "source_tokens": 175,
+  "input": 0,
+  "output": 0,
+  "seconds": 0,
+  "cached": true
+ },
+ "8182207c3ab52e1f1193085d": {
+  "role": "annotator",
+  "message": "cpa CWE subject CWE-ID field Detection Methods values structured\nlabel search -> hasDetectionMethod 100, detectionMethod 100, isDetectionMethodOf 88\nSPARQL -> hasDetectionMethod domainOK=1 instance=1 range=DetectionMethod, detectionMethod domainOK=0 instance=0 range=string, isDetectionMethodOf domainOK=0 instance=1 range=CWE\nA=hasDetectionMethod 100 N=abstain if incompatible",
+  "action": "A",
+  "source_tokens": 214,
+  "input": 0,
+  "output": 0,
+  "seconds": 0,
+  "cached": true
+ },
+ "3923534e42e96dd50b973938": {
+  "role": "annotator",
+  "message": "cta CWE subject CWE-ID field Potential Mitigations values structured\nL=label search S=SPARQL P=properties",
+  "action": "S",
+  "source_tokens": 137,
+  "input": 0,
+  "output": 0,
+  "seconds": 0,
+  "cached": true
+ },
+ "4462af118a0a56dfd3c9003a": {
+  "role": "annotator",
+  "message": "cta CWE subject CWE-ID field Potential Mitigations values structured\nSPARQL -> PotentialMitigation domainOK=1 instance=1 range=-, ModeOfIntroduction domainOK=1 instance=1 range=-, ModificationHistory domainOK=1 instance=0 range=-\nA=PotentialMitigation 100 N=abstain if incompatible L=label search P=properties",
+  "action": "L",
+  "source_tokens": 190,
+  "input": 0,
+  "output": 0,
+  "seconds": 0,
+  "cached": true
+ },
+ "aff68e433ec2de4a1229245a": {
+  "role": "annotator",
+  "message": "cta CWE subject CWE-ID field Potential Mitigations values structured\nSPARQL -> PotentialMitigation domainOK=1 instance=1 range=-, ModeOfIntroduction domainOK=1 instance=1 range=-, ModificationHistory domainOK=1 instance=0 range=-\nlabel search -> PotentialMitigation 100, ModeOfIntroduction 43, ModificationHistory 42\nA=PotentialMitigation 100 N=abstain if incompatible",
+  "action": "A",
+  "source_tokens": 208,
+  "input": 0,
+  "output": 0,
+  "seconds": 0,
+  "cached": true
+ },
+ "7933336bd6c7216f4468c121": {
+  "role": "annotator",
+  "message": "cpa CWE subject CWE-ID field Potential Mitigations values structured\nL=label search S=SPARQL P=properties",
+  "action": "S",
+  "source_tokens": 138,
+  "input": 0,
+  "output": 0,
+  "seconds": 0,
+  "cached": true
+ },
+ "d476f39f966ce427d451128d": {
+  "role": "annotator",
+  "message": "cpa CWE subject CWE-ID field Potential Mitigations values structured\nSPARQL -> hasPotentialMitigation domainOK=1 instance=1 range=PotentialMitigation, isPotentialMitigationOf domainOK=0 instance=1 range=CWE, mitigationPhase domainOK=0 instance=0 range=string\nA=hasPotentialMitigation 100 N=abstain if incompatible L=label search P=properties",
+  "action": "L",
+  "source_tokens": 200,
+  "input": 0,
+  "output": 0,
+  "seconds": 0,
+  "cached": true
+ },
+ "567397145ec560d310732477": {
+  "role": "annotator",
+  "message": "cpa CWE subject CWE-ID field Potential Mitigations values structured\nSPARQL -> hasPotentialMitigation domainOK=1 instance=1 range=PotentialMitigation, isPotentialMitigationOf domainOK=0 instance=1 range=CWE, mitigationPhase domainOK=0 instance=0 range=string\nlabel search -> hasPotentialMitigation 100, isPotentialMitigationOf 90, mitigationPhase 59\nA=hasPotentialMitigation 100 N=abstain if incompatible",
+  "action": "A",
+  "source_tokens": 221,
+  "input": 0,
+  "output": 0,
+  "seconds": 0,
+  "cached": true
+ },
  "96bf7eab7431d1f745b11a75": {
   "role": "reviewer",
   "message": "cta CWE subject CWE-ID field CWE-ID values number value matches  target class  retry CWE domainOK=1 instance=1 range=-, Reference domainOK=1 instance=1 range=-, RelatedWeakness domainOK=1 instance=1 range=-\nL=label search S=SPARQL P=properties",
@@ -54,26 +444,6 @@
   "message": "cta CWE subject CWE-ID field CWE-ID values number value matches  target class  retry CWE domainOK=1 instance=1 range=-, Reference domainOK=1 instance=1 range=-, RelatedWeakness domainOK=1 instance=1 range=-\nlabel search -> CWE 104, Reference 37, RelatedWeakness 28\nSPARQL -> CWE domainOK=1 instance=1 range=-, Reference domainOK=1 instance=1 range=-, RelatedWeakness domainOK=1 instance=1 range=-\nA=CWE 104 B=abstain if incompatible",
   "action": "A",
   "source_tokens": 257,
-  "input": 0,
-  "output": 0,
-  "seconds": 0,
-  "cached": true
- },
- "3dc6bf11aed84d62ff77b4d1": {
-  "role": "annotator",
-  "message": "cpa CWE subject CWE-ID field Name values short\nL=label search S=SPARQL P=properties",
-  "action": "L",
-  "source_tokens": 135,
-  "input": 0,
-  "output": 0,
-  "seconds": 0,
-  "cached": true
- },
- "55903d4eb8e670308540ddc8": {
-  "role": "annotator",
-  "message": "cpa CWE subject CWE-ID field Name values short\nlabel search -> name 100, submissionName 44, hasCAPEC 44\nA=name 100 N=abstain if incompatible S=SPARQL P=properties",
-  "action": "A",
-  "source_tokens": 167,
   "input": 0,
   "output": 0,
   "seconds": 0,
@@ -159,36 +529,6 @@
   "seconds": 0,
   "cached": true
  },
- "ab89597d635cc0a0f0e1d28c": {
-  "role": "annotator",
-  "message": "cpa CWE subject CWE-ID field Status values short\nL=label search S=SPARQL P=properties",
-  "action": "L",
-  "source_tokens": 135,
-  "input": 0,
-  "output": 0,
-  "seconds": 0,
-  "cached": true
- },
- "1a0fca41df0aad5755477e50": {
-  "role": "annotator",
-  "message": "cpa CWE subject CWE-ID field Status values short\nlabel search -> status 100, structure 57, abstraction 50\nA=status 100 N=abstain if incompatible S=SPARQL P=properties",
-  "action": "S",
-  "source_tokens": 164,
-  "input": 0,
-  "output": 0,
-  "seconds": 0,
-  "cached": true
- },
- "3a44749759ec7e9c94e13b15": {
-  "role": "annotator",
-  "message": "cpa CWE subject CWE-ID field Status values short\nlabel search -> status 100, structure 57, abstraction 50\nSPARQL -> status domainOK=1 instance=1 range=string, structure domainOK=1 instance=1 range=string, abstraction domainOK=1 instance=1 range=string\nA=status 100 N=abstain if incompatible",
-  "action": "A",
-  "source_tokens": 196,
-  "input": 0,
-  "output": 0,
-  "seconds": 0,
-  "cached": true
- },
  "0bf648bc155d01a9bb291cd8": {
   "role": "reviewer",
   "message": "cpa CWE subject CWE-ID field Status values short value matches status target class  retry status domainOK=1 instance=1 range=string, structure domainOK=1 instance=1 range=string, abstraction domainOK=1 instance=1 range=string\nL=label search S=SPARQL P=properties",
@@ -229,26 +569,6 @@
   "seconds": 0,
   "cached": true
  },
- "0b372287c5a14f2faf4131a6": {
-  "role": "annotator",
-  "message": "cpa CWE subject CWE-ID field Description values prose\nL=label search S=SPARQL P=properties",
-  "action": "L",
-  "source_tokens": 135,
-  "input": 0,
-  "output": 0,
-  "seconds": 0,
-  "cached": true
- },
- "a245f62ef1059ba520ac011e": {
-  "role": "annotator",
-  "message": "cpa CWE subject CWE-ID field Description values prose\nlabel search -> description 100, extendedDescription 73, detectionDescription 71\nA=description 100 N=abstain if incompatible S=SPARQL P=properties",
-  "action": "A",
-  "source_tokens": 167,
-  "input": 0,
-  "output": 0,
-  "seconds": 0,
-  "cached": true
- },
  "ff3eb08635b49084c1bcb660": {
   "role": "reviewer",
   "message": "cpa CWE subject CWE-ID field Description values prose value matches description target class  retry description domainOK=1 instance=1 range=string, extendedDescription domainOK=1 instance=0 range=string, detectionDescription domainOK=0 instance=0 range=string\nL=label search S=SPARQL P=properties",
@@ -284,26 +604,6 @@
   "message": "cpa CWE subject CWE-ID field Description values prose value matches description target class  retry description domainOK=1 instance=1 range=string, extendedDescription domainOK=1 instance=0 range=string, detectionDescription domainOK=0 instance=0 range=string\nproperties -> description domain CWE, extendedDescription domain CWE, detectionDescription domain DetectionMethod\nA=description 116 B=abstain if incompatible",
   "action": "B",
   "source_tokens": 217,
-  "input": 0,
-  "output": 0,
-  "seconds": 0,
-  "cached": true
- },
- "debaa60705eb3988fb2f5bbd": {
-  "role": "annotator",
-  "message": "cpa CWE subject CWE-ID field Extended Description values prose\nL=label search S=SPARQL P=properties",
-  "action": "L",
-  "source_tokens": 136,
-  "input": 0,
-  "output": 0,
-  "seconds": 0,
-  "cached": true
- },
- "1b370301a0be648eebf91a4e": {
-  "role": "annotator",
-  "message": "cpa CWE subject CWE-ID field Extended Description values prose\nlabel search -> extendedDescription 100, detectionDescription 77, description 73\nA=extendedDescription 100 N=abstain if incompatible S=SPARQL P=properties",
-  "action": "A",
-  "source_tokens": 169,
   "input": 0,
   "output": 0,
   "seconds": 0,
@@ -469,26 +769,6 @@
   "seconds": 0,
   "cached": true
  },
- "0d2b04f4d2f67af94a983dfa": {
-  "role": "annotator",
-  "message": "cta CWE subject CWE-ID field Applicable Platforms values structured\nL=label search S=SPARQL P=properties",
-  "action": "L",
-  "source_tokens": 136,
-  "input": 0,
-  "output": 0,
-  "seconds": 0,
-  "cached": true
- },
- "782a0019ff9fc5c47eb2ec59": {
-  "role": "annotator",
-  "message": "cta CWE subject CWE-ID field Applicable Platforms values structured\nlabel search -> ApplicablePlatform 100, PotentialMitigation 38, ModificationHistory 32\nA=ApplicablePlatform 100 N=abstain if incompatible S=SPARQL P=properties",
-  "action": "A",
-  "source_tokens": 173,
-  "input": 0,
-  "output": 0,
-  "seconds": 0,
-  "cached": true
- },
  "c7b5d09b3711028fa55fc341": {
   "role": "reviewer",
   "message": "cta CWE subject CWE-ID field Applicable Platforms values structured value matches  target class  retry ApplicablePlatform domainOK=1 instance=1 range=-, PotentialMitigation domainOK=1 instance=1 range=-, ModificationHistory domainOK=1 instance=0 range=-\nL=label search S=SPARQL P=properties",
@@ -524,36 +804,6 @@
   "message": "cta CWE subject CWE-ID field Applicable Platforms values structured value matches  target class  retry ApplicablePlatform domainOK=1 instance=1 range=-, PotentialMitigation domainOK=1 instance=1 range=-, ModificationHistory domainOK=1 instance=0 range=-\nlabel search -> ApplicablePlatform 104, PotentialMitigation 42, ModificationHistory 32\nA=abstain if incompatible B=ApplicablePlatform 104",
   "action": "B",
   "source_tokens": 227,
-  "input": 0,
-  "output": 0,
-  "seconds": 0,
-  "cached": true
- },
- "1d19a35455a7bdb70559469c": {
-  "role": "annotator",
-  "message": "cpa CWE subject CWE-ID field Applicable Platforms values structured\nL=label search S=SPARQL P=properties",
-  "action": "S",
-  "source_tokens": 137,
-  "input": 0,
-  "output": 0,
-  "seconds": 0,
-  "cached": true
- },
- "8dbdb8db8edb728e5e9a596a": {
-  "role": "annotator",
-  "message": "cpa CWE subject CWE-ID field Applicable Platforms values structured\nSPARQL -> hasApplicablePlatform domainOK=1 instance=1 range=ApplicablePlatform, hasAplicablePlatform domainOK=1 instance=0 range=AplicablePlatform, applicablePlatformParadigm domainOK=0 instance=0 range=string\nA=hasApplicablePlatform 100 B=hasAplicablePlatform 97 N=abstain if incompatible L=label search P=properties",
-  "action": "L",
-  "source_tokens": 212,
-  "input": 0,
-  "output": 0,
-  "seconds": 0,
-  "cached": true
- },
- "947e8ffc4aebea96e385d404": {
-  "role": "annotator",
-  "message": "cpa CWE subject CWE-ID field Applicable Platforms values structured\nSPARQL -> hasApplicablePlatform domainOK=1 instance=1 range=ApplicablePlatform, hasAplicablePlatform domainOK=1 instance=0 range=AplicablePlatform, applicablePlatformParadigm domainOK=0 instance=0 range=string\nlabel search -> hasApplicablePlatform 100, hasAplicablePlatform 97, applicablePlatformParadigm 82\nA=hasApplicablePlatform 100 B=hasAplicablePlatform 97 N=abstain if incompatible",
-  "action": "A",
-  "source_tokens": 235,
   "input": 0,
   "output": 0,
   "seconds": 0,
@@ -599,26 +849,6 @@
   "seconds": 0,
   "cached": true
  },
- "198895c8101076ebc09d96ea": {
-  "role": "annotator",
-  "message": "cpa CWE subject CWE-ID field Background Details values structured\nL=label search S=SPARQL P=properties",
-  "action": "L",
-  "source_tokens": 136,
-  "input": 0,
-  "output": 0,
-  "seconds": 0,
-  "cached": true
- },
- "5c080cec77b2f9b05e0f5637": {
-  "role": "annotator",
-  "message": "cpa CWE subject CWE-ID field Background Details values structured\nlabel search -> backgroundDetail 100, referenceTitle 40, detectionDescription 39\nA=backgroundDetail 100 N=abstain if incompatible S=SPARQL P=properties",
-  "action": "A",
-  "source_tokens": 170,
-  "input": 0,
-  "output": 0,
-  "seconds": 0,
-  "cached": true
- },
  "1f399f1e349986ef98522e46": {
   "role": "reviewer",
   "message": "cpa CWE subject CWE-ID field Background Details values structured value matches  target class  retry backgroundDetail domainOK=1 instance=0 range=string, referenceTitle domainOK=0 instance=1 range=string, abstraction domainOK=1 instance=1 range=string\nL=label search S=SPARQL P=properties",
@@ -654,26 +884,6 @@
   "message": "cpa CWE subject CWE-ID field Background Details values structured value matches  target class  retry backgroundDetail domainOK=1 instance=0 range=string, referenceTitle domainOK=0 instance=1 range=string, abstraction domainOK=1 instance=1 range=string\nproperties -> backgroundDetail domain CWE, referenceTitle domain Reference, abstraction domain CWE\nlabel search -> backgroundDetail 100, referenceTitle 44, abstraction 41\nA=abstain if incompatible B=backgroundDetail 100",
   "action": "B",
   "source_tokens": 239,
-  "input": 0,
-  "output": 0,
-  "seconds": 0,
-  "cached": true
- },
- "d7653c3f9fb65f9873d2a0be": {
-  "role": "annotator",
-  "message": "cta CWE subject CWE-ID field Modes Of Introduction values structured\nL=label search S=SPARQL P=properties",
-  "action": "L",
-  "source_tokens": 136,
-  "input": 0,
-  "output": 0,
-  "seconds": 0,
-  "cached": true
- },
- "0ec59efd069ce3158df85d99": {
-  "role": "annotator",
-  "message": "cta CWE subject CWE-ID field Modes Of Introduction values structured\nlabel search -> ModeOfIntroduction 97, ModificationHistory 53, DetectionMethod 47\nA=ModeOfIntroduction 97 N=abstain if incompatible S=SPARQL P=properties",
-  "action": "A",
-  "source_tokens": 170,
   "input": 0,
   "output": 0,
   "seconds": 0,
@@ -719,36 +929,6 @@
   "seconds": 0,
   "cached": true
  },
- "436bd32be91cc3cf963b076d": {
-  "role": "annotator",
-  "message": "cpa CWE subject CWE-ID field Modes Of Introduction values structured\nL=label search S=SPARQL P=properties",
-  "action": "L",
-  "source_tokens": 137,
-  "input": 0,
-  "output": 0,
-  "seconds": 0,
-  "cached": true
- },
- "26e04c48e18badcfb87707ca": {
-  "role": "annotator",
-  "message": "cpa CWE subject CWE-ID field Modes Of Introduction values structured\nlabel search -> hasModeOfIntroduction 97, modeOfIntroductionNote 88, isModeOfIntroductionOf 88\nA=hasModeOfIntroduction 97 N=abstain if incompatible S=SPARQL P=properties",
-  "action": "S",
-  "source_tokens": 178,
-  "input": 0,
-  "output": 0,
-  "seconds": 0,
-  "cached": true
- },
- "72e700c7c547fa780577bcf5": {
-  "role": "annotator",
-  "message": "cpa CWE subject CWE-ID field Modes Of Introduction values structured\nlabel search -> hasModeOfIntroduction 97, modeOfIntroductionNote 88, isModeOfIntroductionOf 88\nSPARQL -> hasModeOfIntroduction domainOK=1 instance=1 range=ModeOfIntroduction, modeOfIntroductionNote domainOK=0 instance=0 range=string, isModeOfIntroductionOf domainOK=0 instance=1 range=CWE\nA=hasModeOfIntroduction 97 N=abstain if incompatible",
-  "action": "A",
-  "source_tokens": 222,
-  "input": 0,
-  "output": 0,
-  "seconds": 0,
-  "cached": true
- },
  "c5f7f8978e0ddd69495c1f2a": {
   "role": "reviewer",
   "message": "cpa CWE subject CWE-ID field Modes Of Introduction values structured value matches  target class ModeOfIntroduction retry hasModeOfIntroduction domainOK=1 instance=1 range=ModeOfIntroduction, isModeOfIntroductionOf domainOK=0 instance=1 range=CWE, modeOfIntroductionNote domainOK=0 instance=0 range=string\nL=label search S=SPARQL P=properties",
@@ -784,26 +964,6 @@
   "message": "cpa CWE subject CWE-ID field Modes Of Introduction values structured value matches  target class ModeOfIntroduction retry hasModeOfIntroduction domainOK=1 instance=1 range=ModeOfIntroduction, isModeOfIntroductionOf domainOK=0 instance=1 range=CWE, modeOfIntroductionNote domainOK=0 instance=0 range=string\nproperties -> hasModeOfIntroduction domain CWE, isModeOfIntroductionOf domain ModeOfIntroduction, modeOfIntroductionNote domain ModeOfIntroduction\nlabel search -> hasModeOfIntroduction 113, isModeOfIntroductionOf 94, modeOfIntroductionNote 90\nA=abstain if incompatible B=hasModeOfIntroduction 113",
   "action": "B",
   "source_tokens": 274,
-  "input": 0,
-  "output": 0,
-  "seconds": 0,
-  "cached": true
- },
- "a080b2a3fd1aaeefa8f221c2": {
-  "role": "annotator",
-  "message": "cpa CWE subject CWE-ID field Likelihood of Exploit values empty\nL=label search S=SPARQL P=properties",
-  "action": "L",
-  "source_tokens": 139,
-  "input": 0,
-  "output": 0,
-  "seconds": 0,
-  "cached": true
- },
- "bc63e8d71deede5373321e40": {
-  "role": "annotator",
-  "message": "cpa CWE subject CWE-ID field Likelihood of Exploit values empty\nlabel search -> likelihoodOfExploit 100, isDetectionMethodOf 42, hasAplicablePlatform 39\nA=likelihoodOfExploit 100 N=abstain if incompatible S=SPARQL P=properties",
-  "action": "A",
-  "source_tokens": 181,
   "input": 0,
   "output": 0,
   "seconds": 0,
@@ -849,26 +1009,6 @@
   "seconds": 0,
   "cached": true
  },
- "91496667239bd69b779bd7f8": {
-  "role": "annotator",
-  "message": "cta CWE subject CWE-ID field Common Consequences values structured\nL=label search S=SPARQL P=properties",
-  "action": "L",
-  "source_tokens": 136,
-  "input": 0,
-  "output": 0,
-  "seconds": 0,
-  "cached": true
- },
- "374b17ca1d854d10967a314b": {
-  "role": "annotator",
-  "message": "cta CWE subject CWE-ID field Common Consequences values structured\nlabel search -> CommonConsequence 100, Reference 38, ModeOfIntroduction 34\nA=CommonConsequence 100 N=abstain if incompatible S=SPARQL P=properties",
-  "action": "A",
-  "source_tokens": 172,
-  "input": 0,
-  "output": 0,
-  "seconds": 0,
-  "cached": true
- },
  "4431d75f8d7213f96fa86903": {
   "role": "reviewer",
   "message": "cta CWE subject CWE-ID field Common Consequences values structured value matches  target class  retry CommonConsequence domainOK=1 instance=1 range=-, Reference domainOK=1 instance=1 range=-, ModeOfIntroduction domainOK=1 instance=1 range=-\nL=label search S=SPARQL P=properties",
@@ -904,36 +1044,6 @@
   "message": "cta CWE subject CWE-ID field Common Consequences values structured value matches  target class  retry CommonConsequence domainOK=1 instance=1 range=-, Reference domainOK=1 instance=1 range=-, ModeOfIntroduction domainOK=1 instance=1 range=-\nlabel search -> CommonConsequence 104, Reference 42, ModeOfIntroduction 38\nA=CommonConsequence 104 B=abstain if incompatible",
   "action": "A",
   "source_tokens": 225,
-  "input": 0,
-  "output": 0,
-  "seconds": 0,
-  "cached": true
- },
- "fe946a5620633da26f54ca08": {
-  "role": "annotator",
-  "message": "cpa CWE subject CWE-ID field Common Consequences values structured\nL=label search S=SPARQL P=properties",
-  "action": "L",
-  "source_tokens": 137,
-  "input": 0,
-  "output": 0,
-  "seconds": 0,
-  "cached": true
- },
- "3f4c5a4610418fc6ebef43b6": {
-  "role": "annotator",
-  "message": "cpa CWE subject CWE-ID field Common Consequences values structured\nlabel search -> hasCommonConsequence 100, isCommonConsequenceOf 89, consequenceNote 69\nA=hasCommonConsequence 100 N=abstain if incompatible S=SPARQL P=properties",
-  "action": "S",
-  "source_tokens": 178,
-  "input": 0,
-  "output": 0,
-  "seconds": 0,
-  "cached": true
- },
- "f1fd9bcce50d9bcb301c4af9": {
-  "role": "annotator",
-  "message": "cpa CWE subject CWE-ID field Common Consequences values structured\nlabel search -> hasCommonConsequence 100, isCommonConsequenceOf 89, consequenceNote 69\nSPARQL -> hasCommonConsequence domainOK=1 instance=1 range=CommonConsequence, isCommonConsequenceOf domainOK=0 instance=1 range=CWE, consequenceNote domainOK=0 instance=0 range=string\nA=hasCommonConsequence 100 N=abstain if incompatible",
-  "action": "A",
-  "source_tokens": 220,
   "input": 0,
   "output": 0,
   "seconds": 0,
@@ -979,26 +1089,6 @@
   "seconds": 0,
   "cached": true
  },
- "f124733a25ab09d48020537f": {
-  "role": "annotator",
-  "message": "cta CWE subject CWE-ID field Detection Methods values structured\nL=label search S=SPARQL P=properties",
-  "action": "L",
-  "source_tokens": 135,
-  "input": 0,
-  "output": 0,
-  "seconds": 0,
-  "cached": true
- },
- "9f92bca520fdf5a6d0dacfbd": {
-  "role": "annotator",
-  "message": "cta CWE subject CWE-ID field Detection Methods values structured\nlabel search -> DetectionMethod 100, ModeOfIntroduction 48, ModificationHistory 47\nA=DetectionMethod 100 N=abstain if incompatible S=SPARQL P=properties",
-  "action": "A",
-  "source_tokens": 170,
-  "input": 0,
-  "output": 0,
-  "seconds": 0,
-  "cached": true
- },
  "7f10594d2097db96280365c0": {
   "role": "reviewer",
   "message": "cta CWE subject CWE-ID field Detection Methods values structured value matches  target class  retry DetectionMethod domainOK=1 instance=1 range=-, ModeOfIntroduction domainOK=1 instance=1 range=-, ModificationHistory domainOK=1 instance=0 range=-\nL=label search S=SPARQL P=properties",
@@ -1034,36 +1124,6 @@
   "message": "cta CWE subject CWE-ID field Detection Methods values structured value matches  target class  retry DetectionMethod domainOK=1 instance=1 range=-, ModeOfIntroduction domainOK=1 instance=1 range=-, ModificationHistory domainOK=1 instance=0 range=-\nlabel search -> DetectionMethod 104, ModeOfIntroduction 52, ModificationHistory 47\nA=DetectionMethod 104 B=abstain if incompatible",
   "action": "A",
   "source_tokens": 223,
-  "input": 0,
-  "output": 0,
-  "seconds": 0,
-  "cached": true
- },
- "a1643428de060ed360ba12e3": {
-  "role": "annotator",
-  "message": "cpa CWE subject CWE-ID field Detection Methods values structured\nL=label search S=SPARQL P=properties",
-  "action": "L",
-  "source_tokens": 136,
-  "input": 0,
-  "output": 0,
-  "seconds": 0,
-  "cached": true
- },
- "a34d0dc607100a45fd708362": {
-  "role": "annotator",
-  "message": "cpa CWE subject CWE-ID field Detection Methods values structured\nlabel search -> hasDetectionMethod 100, detectionMethod 100, isDetectionMethodOf 88\nA=hasDetectionMethod 100 N=abstain if incompatible S=SPARQL P=properties",
-  "action": "S",
-  "source_tokens": 175,
-  "input": 0,
-  "output": 0,
-  "seconds": 0,
-  "cached": true
- },
- "8182207c3ab52e1f1193085d": {
-  "role": "annotator",
-  "message": "cpa CWE subject CWE-ID field Detection Methods values structured\nlabel search -> hasDetectionMethod 100, detectionMethod 100, isDetectionMethodOf 88\nSPARQL -> hasDetectionMethod domainOK=1 instance=1 range=DetectionMethod, detectionMethod domainOK=0 instance=0 range=string, isDetectionMethodOf domainOK=0 instance=1 range=CWE\nA=hasDetectionMethod 100 N=abstain if incompatible",
-  "action": "A",
-  "source_tokens": 214,
   "input": 0,
   "output": 0,
   "seconds": 0,
@@ -1109,36 +1169,6 @@
   "seconds": 0,
   "cached": true
  },
- "3923534e42e96dd50b973938": {
-  "role": "annotator",
-  "message": "cta CWE subject CWE-ID field Potential Mitigations values structured\nL=label search S=SPARQL P=properties",
-  "action": "S",
-  "source_tokens": 137,
-  "input": 0,
-  "output": 0,
-  "seconds": 0,
-  "cached": true
- },
- "4462af118a0a56dfd3c9003a": {
-  "role": "annotator",
-  "message": "cta CWE subject CWE-ID field Potential Mitigations values structured\nSPARQL -> PotentialMitigation domainOK=1 instance=1 range=-, ModeOfIntroduction domainOK=1 instance=1 range=-, ModificationHistory domainOK=1 instance=0 range=-\nA=PotentialMitigation 100 N=abstain if incompatible L=label search P=properties",
-  "action": "L",
-  "source_tokens": 190,
-  "input": 0,
-  "output": 0,
-  "seconds": 0,
-  "cached": true
- },
- "aff68e433ec2de4a1229245a": {
-  "role": "annotator",
-  "message": "cta CWE subject CWE-ID field Potential Mitigations values structured\nSPARQL -> PotentialMitigation domainOK=1 instance=1 range=-, ModeOfIntroduction domainOK=1 instance=1 range=-, ModificationHistory domainOK=1 instance=0 range=-\nlabel search -> PotentialMitigation 100, ModeOfIntroduction 43, ModificationHistory 42\nA=PotentialMitigation 100 N=abstain if incompatible",
-  "action": "A",
-  "source_tokens": 208,
-  "input": 0,
-  "output": 0,
-  "seconds": 0,
-  "cached": true
- },
  "f70c5cafb8851487d8f7b762": {
   "role": "reviewer",
   "message": "cta CWE subject CWE-ID field Potential Mitigations values structured value matches  target class  retry PotentialMitigation domainOK=1 instance=1 range=-, ModeOfIntroduction domainOK=1 instance=1 range=-, DetectionMethod domainOK=1 instance=1 range=-\nL=label search S=SPARQL P=properties",
@@ -1174,36 +1204,6 @@
   "message": "cta CWE subject CWE-ID field Potential Mitigations values structured value matches  target class  retry PotentialMitigation domainOK=1 instance=1 range=-, ModeOfIntroduction domainOK=1 instance=1 range=-, DetectionMethod domainOK=1 instance=1 range=-\nlabel search -> PotentialMitigation 104, ModeOfIntroduction 47, DetectionMethod 45\nSPARQL -> PotentialMitigation domainOK=1 instance=1 range=-, ModeOfIntroduction domainOK=1 instance=1 range=-, DetectionMethod domainOK=1 instance=1 range=-\nA=abstain if incompatible B=PotentialMitigation 104",
   "action": "B",
   "source_tokens": 270,
-  "input": 0,
-  "output": 0,
-  "seconds": 0,
-  "cached": true
- },
- "7933336bd6c7216f4468c121": {
-  "role": "annotator",
-  "message": "cpa CWE subject CWE-ID field Potential Mitigations values structured\nL=label search S=SPARQL P=properties",
-  "action": "S",
-  "source_tokens": 138,
-  "input": 0,
-  "output": 0,
-  "seconds": 0,
-  "cached": true
- },
- "d476f39f966ce427d451128d": {
-  "role": "annotator",
-  "message": "cpa CWE subject CWE-ID field Potential Mitigations values structured\nSPARQL -> hasPotentialMitigation domainOK=1 instance=1 range=PotentialMitigation, isPotentialMitigationOf domainOK=0 instance=1 range=CWE, mitigationPhase domainOK=0 instance=0 range=string\nA=hasPotentialMitigation 100 N=abstain if incompatible L=label search P=properties",
-  "action": "L",
-  "source_tokens": 200,
-  "input": 0,
-  "output": 0,
-  "seconds": 0,
-  "cached": true
- },
- "567397145ec560d310732477": {
-  "role": "annotator",
-  "message": "cpa CWE subject CWE-ID field Potential Mitigations values structured\nSPARQL -> hasPotentialMitigation domainOK=1 instance=1 range=PotentialMitigation, isPotentialMitigationOf domainOK=0 instance=1 range=CWE, mitigationPhase domainOK=0 instance=0 range=string\nlabel search -> hasPotentialMitigation 100, isPotentialMitigationOf 90, mitigationPhase 59\nA=hasPotentialMitigation 100 N=abstain if incompatible",
-  "action": "A",
-  "source_tokens": 221,
   "input": 0,
   "output": 0,
   "seconds": 0,
@@ -1359,16 +1359,6 @@
   "seconds": 0,
   "cached": true
  },
- "bec0897d990dd8bb4c776505": {
-  "role": "reviewer",
-  "message": "cpa CWE subject CWE-ID field Extended Description values prose value matches  target class  retry extendedDescription domainOK=1 instance=0 range=string, detectionDescription domainOK=0 instance=0 range=string, description domainOK=1 instance=1 range=string\nlabel search -> extendedDescription 100, detectionDescription 77, description 77\nA=extendedDescription 100 B=abstain if incompatible C=description 77",
-  "action": "A",
-  "source_tokens": 229,
-  "input": 0,
-  "output": 0,
-  "seconds": 0,
-  "cached": true
- },
  "87812a6746a364ba56a03214": {
   "role": "annotator",
   "message": "cpa CWE subject CWE-ID field Background Details values empty\nL=label search S=SPARQL P=properties",
@@ -1384,6 +1374,16 @@
   "message": "cpa CWE subject CWE-ID field Background Details values empty\nlabel search -> backgroundDetail 100, referenceTitle 40, detectionDescription 39\nA=backgroundDetail 100 N=abstain if incompatible S=SPARQL P=properties",
   "action": "A",
   "source_tokens": 170,
+  "input": 0,
+  "output": 0,
+  "seconds": 0,
+  "cached": true
+ },
+ "bec0897d990dd8bb4c776505": {
+  "role": "reviewer",
+  "message": "cpa CWE subject CWE-ID field Extended Description values prose value matches  target class  retry extendedDescription domainOK=1 instance=0 range=string, detectionDescription domainOK=0 instance=0 range=string, description domainOK=1 instance=1 range=string\nlabel search -> extendedDescription 100, detectionDescription 77, description 77\nA=extendedDescription 100 B=abstain if incompatible C=description 77",
+  "action": "A",
+  "source_tokens": 229,
   "input": 0,
   "output": 0,
   "seconds": 0,
@@ -2089,26 +2089,6 @@
   "seconds": 0,
   "cached": true
  },
- "b6cb54f625bda0cd08548ac1": {
-  "role": "reviewer",
-  "message": "cpa CWE subject CWE-ID field Applicable Platforms values structured value matches  target class ApplicablePlatform retry hasApplicablePlatform domainOK=1 instance=1 range=ApplicablePlatform, hasAplicablePlatform domainOK=1 instance=0 range=AplicablePlatform, applicablePlatformLanguage domainOK=0 instance=1 range=string\nSPARQL -> hasApplicablePlatform domainOK=1 instance=1 range=ApplicablePlatform, hasAplicablePlatform domainOK=1 instance=0 range=AplicablePlatform, applicablePlatformLanguage domainOK=0 instance=1 range=string\nA=hasAplicablePlatform 98 B=hasApplicablePlatform 113 C=abstain if incompatible",
-  "action": "C",
-  "source_tokens": 278,
-  "input": 0,
-  "output": 0,
-  "seconds": 0,
-  "cached": true
- },
- "95c46d2c25a048ab3fe46065": {
-  "role": "reviewer",
-  "message": "cpa CWE subject CWE-ID field Applicable Platforms values structured value matches  target class ApplicablePlatform retry hasApplicablePlatform domainOK=1 instance=1 range=ApplicablePlatform, hasAplicablePlatform domainOK=1 instance=0 range=AplicablePlatform, applicablePlatformLanguage domainOK=0 instance=1 range=string\nSPARQL -> hasApplicablePlatform domainOK=1 instance=1 range=ApplicablePlatform, hasAplicablePlatform domainOK=1 instance=0 range=AplicablePlatform, applicablePlatformLanguage domainOK=0 instance=1 range=string\nA=hasApplicablePlatform 113 B=abstain if incompatible C=hasAplicablePlatform 98",
-  "action": "A",
-  "source_tokens": 278,
-  "input": 0,
-  "output": 0,
-  "seconds": 0,
-  "cached": true
- },
  "714a86ade6afad34bce40fb6": {
   "role": "annotator",
   "message": "cta CWE subject CWE-ID field Detection Methods values empty\nL=label search S=SPARQL P=properties",
@@ -2134,6 +2114,56 @@
   "message": "cta CWE subject CWE-ID field Detection Methods values empty\nSPARQL -> DetectionMethod domainOK=1 instance=1 range=-, ModeOfIntroduction domainOK=1 instance=1 range=-, ModificationHistory domainOK=1 instance=0 range=-\nlabel search -> DetectionMethod 100, ModeOfIntroduction 48, ModificationHistory 47\nA=DetectionMethod 100 N=abstain if incompatible",
   "action": "A",
   "source_tokens": 203,
+  "input": 0,
+  "output": 0,
+  "seconds": 0,
+  "cached": true
+ },
+ "6258c0a97739ef30b2e0e031": {
+  "role": "annotator",
+  "message": "cpa CWE subject CWE-ID field Detection Methods values empty\nL=label search S=SPARQL P=properties",
+  "action": "S",
+  "source_tokens": 136,
+  "input": 0,
+  "output": 0,
+  "seconds": 0,
+  "cached": true
+ },
+ "c600704cf49132545219a79c": {
+  "role": "annotator",
+  "message": "cpa CWE subject CWE-ID field Detection Methods values empty\nSPARQL -> hasDetectionMethod domainOK=1 instance=1 range=DetectionMethod, detectionMethod domainOK=0 instance=0 range=string, isDetectionMethodOf domainOK=0 instance=1 range=CWE\nA=hasDetectionMethod 100 N=abstain if incompatible L=label search P=properties",
+  "action": "L",
+  "source_tokens": 194,
+  "input": 0,
+  "output": 0,
+  "seconds": 0,
+  "cached": true
+ },
+ "7e42200f8f9ef828bb353e2b": {
+  "role": "annotator",
+  "message": "cpa CWE subject CWE-ID field Detection Methods values empty\nSPARQL -> hasDetectionMethod domainOK=1 instance=1 range=DetectionMethod, detectionMethod domainOK=0 instance=0 range=string, isDetectionMethodOf domainOK=0 instance=1 range=CWE\nlabel search -> hasDetectionMethod 100, detectionMethod 100, isDetectionMethodOf 88\nA=hasDetectionMethod 100 N=abstain if incompatible",
+  "action": "A",
+  "source_tokens": 214,
+  "input": 0,
+  "output": 0,
+  "seconds": 0,
+  "cached": true
+ },
+ "b6cb54f625bda0cd08548ac1": {
+  "role": "reviewer",
+  "message": "cpa CWE subject CWE-ID field Applicable Platforms values structured value matches  target class ApplicablePlatform retry hasApplicablePlatform domainOK=1 instance=1 range=ApplicablePlatform, hasAplicablePlatform domainOK=1 instance=0 range=AplicablePlatform, applicablePlatformLanguage domainOK=0 instance=1 range=string\nSPARQL -> hasApplicablePlatform domainOK=1 instance=1 range=ApplicablePlatform, hasAplicablePlatform domainOK=1 instance=0 range=AplicablePlatform, applicablePlatformLanguage domainOK=0 instance=1 range=string\nA=hasAplicablePlatform 98 B=hasApplicablePlatform 113 C=abstain if incompatible",
+  "action": "C",
+  "source_tokens": 278,
+  "input": 0,
+  "output": 0,
+  "seconds": 0,
+  "cached": true
+ },
+ "95c46d2c25a048ab3fe46065": {
+  "role": "reviewer",
+  "message": "cpa CWE subject CWE-ID field Applicable Platforms values structured value matches  target class ApplicablePlatform retry hasApplicablePlatform domainOK=1 instance=1 range=ApplicablePlatform, hasAplicablePlatform domainOK=1 instance=0 range=AplicablePlatform, applicablePlatformLanguage domainOK=0 instance=1 range=string\nSPARQL -> hasApplicablePlatform domainOK=1 instance=1 range=ApplicablePlatform, hasAplicablePlatform domainOK=1 instance=0 range=AplicablePlatform, applicablePlatformLanguage domainOK=0 instance=1 range=string\nA=hasApplicablePlatform 113 B=abstain if incompatible C=hasAplicablePlatform 98",
+  "action": "A",
+  "source_tokens": 278,
   "input": 0,
   "output": 0,
   "seconds": 0,
@@ -2174,36 +2204,6 @@
   "message": "cta CWE subject CWE-ID field Detection Methods values empty value matches  target class  retry DetectionMethod domainOK=1 instance=1 range=-, ModeOfIntroduction domainOK=1 instance=1 range=-, ModificationHistory domainOK=1 instance=0 range=-\nproperties -> DetectionMethod domain open, ModeOfIntroduction domain open, ModificationHistory domain open\nA=DetectionMethod 104 B=abstain if incompatible",
   "action": "A",
   "source_tokens": 218,
-  "input": 0,
-  "output": 0,
-  "seconds": 0,
-  "cached": true
- },
- "6258c0a97739ef30b2e0e031": {
-  "role": "annotator",
-  "message": "cpa CWE subject CWE-ID field Detection Methods values empty\nL=label search S=SPARQL P=properties",
-  "action": "S",
-  "source_tokens": 136,
-  "input": 0,
-  "output": 0,
-  "seconds": 0,
-  "cached": true
- },
- "c600704cf49132545219a79c": {
-  "role": "annotator",
-  "message": "cpa CWE subject CWE-ID field Detection Methods values empty\nSPARQL -> hasDetectionMethod domainOK=1 instance=1 range=DetectionMethod, detectionMethod domainOK=0 instance=0 range=string, isDetectionMethodOf domainOK=0 instance=1 range=CWE\nA=hasDetectionMethod 100 N=abstain if incompatible L=label search P=properties",
-  "action": "L",
-  "source_tokens": 194,
-  "input": 0,
-  "output": 0,
-  "seconds": 0,
-  "cached": true
- },
- "7e42200f8f9ef828bb353e2b": {
-  "role": "annotator",
-  "message": "cpa CWE subject CWE-ID field Detection Methods values empty\nSPARQL -> hasDetectionMethod domainOK=1 instance=1 range=DetectionMethod, detectionMethod domainOK=0 instance=0 range=string, isDetectionMethodOf domainOK=0 instance=1 range=CWE\nlabel search -> hasDetectionMethod 100, detectionMethod 100, isDetectionMethodOf 88\nA=hasDetectionMethod 100 N=abstain if incompatible",
-  "action": "A",
-  "source_tokens": 214,
   "input": 0,
   "output": 0,
   "seconds": 0,

@@ -66,7 +66,7 @@ def compatible(ontology, uri, family, cls):
     return canonical(cls) in {canonical(x) for x in ranges.split(",")}
 
 
-def annotate(session, ont, t, family, output, before):
+def annotate(session, ont, t, family, output, before, *, initial_only=False):
     headers = t["headers"]
     for j, h in enumerate(headers):
         values = [r[j] for r in t["rows"] if j < len(r)]
@@ -186,6 +186,14 @@ def annotate(session, ont, t, family, output, before):
                     session.loop("annotator", question, probe, lambda: options(False))
                 ]
                 steps = session.steps
+            if initial_only:
+                if initial:
+                    output[task].append(
+                        [*coords, initial, initial.split("#")[-1].split("/")[-1]]
+                    )
+                if task == "cta":
+                    inferred = initial.split("#")[-1]
+                continue
             checking = True
 
             # Дополнительная проверка совместимости с источником, диапазоном и экземплярами.

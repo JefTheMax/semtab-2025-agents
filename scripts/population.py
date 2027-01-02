@@ -107,7 +107,11 @@ def extract(group):
         nl, el = struct.unpack_from("<HH", data, start + 26)
         assert data[start + 30 : start + 30 + nl].endswith((name + ".csv").encode())
         pos = start + 30 + nl + el
-        raw = zlib.decompress(data[pos : pos + int(r["packed"])], -15)
+        method = struct.unpack_from("<H", data, start + 8)[0]
+        if method not in (0, 8):
+            raise ValueError(("ZIP method", method))
+        blob = data[pos : pos + int(r["packed"])]
+        raw = blob if method == 0 else zlib.decompress(blob, -15)
         assert len(raw) == int(r["size"]) and zlib.crc32(raw) == int(r["crc"])
         rows = csv.reader(io.StringIO(raw.decode("utf-8-sig"), newline=""))
         headers = next(rows)

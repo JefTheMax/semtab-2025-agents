@@ -1,26 +1,2089 @@
 {
-  "headers": {
+  "table1": {
     "initial": "E",
-    "review": "K",
     "steps": [
-      "9d84c45a4e3c52089a30b4bc",
-      "09b88ee9faa63eca304614b2",
-      "f4d9775b30eab0a4d49e06dd",
-      "cbd7b672e43c464654292bec",
-      "776d56b93dc00fe637aafac9"
+      "05791fe6e1cec893a6c01dd4",
+      "5262c7a9d399b17fd9f0ea64"
     ],
-    "count": 376
+    "count": 14,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description",
+      "Extended Description",
+      "Related Weaknesses",
+      "Weakness Ordinalities",
+      "Applicable Platforms",
+      "Background Details",
+      "Alternate Terms",
+      "Modes Of Introduction",
+      "Exploitation Factors",
+      "Likelihood of Exploit",
+      "Common Consequences",
+      "Detection Methods",
+      "Potential Mitigations",
+      "Observed Examples",
+      "Functional Areas",
+      "Affected Resources",
+      "Taxonomy Mappings",
+      "Related Attack Patterns",
+      "Notes"
+    ]
   },
-  "weakness names": {
+  "table11": {
     "initial": "E",
-    "review": "R",
     "steps": [
-      "022fb0597e7c010532a250c4",
-      "5399d07d777a0a05f2bdde77",
-      "94d9256a0cdd226791e806c6",
-      "4f48277ac07a5d4472a70eed",
-      "4112ca98b6cb0e821897d7a1"
+      "05791fe6e1cec893a6c01dd4",
+      "5262c7a9d399b17fd9f0ea64"
     ],
-    "count": 662
+    "count": 5,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description",
+      "Extended Description",
+      "Related Weaknesses",
+      "Weakness Ordinalities",
+      "Applicable Platforms",
+      "Background Details",
+      "Alternate Terms",
+      "Modes Of Introduction",
+      "Exploitation Factors",
+      "Likelihood of Exploit",
+      "Common Consequences",
+      "Detection Methods",
+      "Potential Mitigations",
+      "Observed Examples",
+      "Functional Areas",
+      "Affected Resources",
+      "Taxonomy Mappings",
+      "Related Attack Patterns",
+      "Notes"
+    ]
+  },
+  "table12": {
+    "initial": "E",
+    "steps": [
+      "05791fe6e1cec893a6c01dd4",
+      "5262c7a9d399b17fd9f0ea64"
+    ],
+    "count": 6,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description",
+      "Extended Description",
+      "Related Weaknesses",
+      "Weakness Ordinalities",
+      "Applicable Platforms",
+      "Background Details",
+      "Alternate Terms",
+      "Modes Of Introduction",
+      "Exploitation Factors",
+      "Likelihood of Exploit",
+      "Common Consequences",
+      "Detection Methods",
+      "Potential Mitigations",
+      "Observed Examples",
+      "Functional Areas",
+      "Affected Resources",
+      "Taxonomy Mappings",
+      "Related Attack Patterns",
+      "Notes"
+    ]
+  },
+  "table13": {
+    "initial": "E",
+    "steps": [
+      "05791fe6e1cec893a6c01dd4",
+      "5262c7a9d399b17fd9f0ea64"
+    ],
+    "count": 5,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description",
+      "Extended Description",
+      "Related Weaknesses",
+      "Weakness Ordinalities",
+      "Applicable Platforms",
+      "Background Details",
+      "Alternate Terms",
+      "Modes Of Introduction",
+      "Exploitation Factors",
+      "Likelihood of Exploit",
+      "Common Consequences",
+      "Detection Methods",
+      "Potential Mitigations",
+      "Observed Examples",
+      "Functional Areas",
+      "Affected Resources",
+      "Taxonomy Mappings",
+      "Related Attack Patterns",
+      "Notes"
+    ]
+  },
+  "table14": {
+    "initial": "E",
+    "steps": [
+      "05791fe6e1cec893a6c01dd4",
+      "5262c7a9d399b17fd9f0ea64"
+    ],
+    "count": 5,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description",
+      "Extended Description",
+      "Related Weaknesses",
+      "Weakness Ordinalities",
+      "Applicable Platforms",
+      "Background Details",
+      "Alternate Terms",
+      "Modes Of Introduction",
+      "Exploitation Factors",
+      "Likelihood of Exploit",
+      "Common Consequences",
+      "Detection Methods",
+      "Potential Mitigations",
+      "Observed Examples",
+      "Functional Areas",
+      "Affected Resources",
+      "Taxonomy Mappings",
+      "Related Attack Patterns",
+      "Notes"
+    ]
+  },
+  "table15": {
+    "initial": "E",
+    "steps": [
+      "05791fe6e1cec893a6c01dd4",
+      "5262c7a9d399b17fd9f0ea64"
+    ],
+    "count": 6,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description",
+      "Extended Description",
+      "Related Weaknesses",
+      "Weakness Ordinalities",
+      "Applicable Platforms",
+      "Background Details",
+      "Alternate Terms",
+      "Modes Of Introduction",
+      "Exploitation Factors",
+      "Likelihood of Exploit",
+      "Common Consequences",
+      "Detection Methods",
+      "Potential Mitigations",
+      "Observed Examples",
+      "Functional Areas",
+      "Affected Resources",
+      "Taxonomy Mappings",
+      "Related Attack Patterns",
+      "Notes"
+    ]
+  },
+  "table16": {
+    "initial": "E",
+    "steps": [
+      "05791fe6e1cec893a6c01dd4",
+      "5262c7a9d399b17fd9f0ea64"
+    ],
+    "count": 40,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description",
+      "Extended Description",
+      "Related Weaknesses",
+      "Weakness Ordinalities",
+      "Applicable Platforms",
+      "Background Details",
+      "Alternate Terms",
+      "Modes Of Introduction",
+      "Exploitation Factors",
+      "Likelihood of Exploit",
+      "Common Consequences",
+      "Detection Methods",
+      "Potential Mitigations",
+      "Observed Examples",
+      "Functional Areas",
+      "Affected Resources",
+      "Taxonomy Mappings",
+      "Related Attack Patterns",
+      "Notes"
+    ]
+  },
+  "table18": {
+    "initial": "A",
+    "steps": [
+      "0a01966b18a1386601cb67b5",
+      "e80789543dcd19b18eea4409"
+    ],
+    "count": 37,
+    "headers": [
+      "CWE-ID",
+      "Name"
+    ]
+  },
+  "table19": {
+    "initial": "A",
+    "steps": [
+      "0a584b6107a715daa3e8bae2",
+      "a6ef49fafcf65b6422a965db",
+      "47a67b4fdeb5f0de0dbccf17"
+    ],
+    "count": 40,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description",
+      "Extended Description"
+    ]
+  },
+  "table2": {
+    "initial": "A",
+    "steps": [
+      "8f7f0400f02a58f63f388dd0",
+      "8ac016456ff0d739714c2e55"
+    ],
+    "count": 13,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description"
+    ]
+  },
+  "table20": {
+    "initial": "E",
+    "steps": [
+      "f1ceab14c0331395988e41a4",
+      "7c8bef67a1d52b1b732dd639"
+    ],
+    "count": 2,
+    "headers": [
+      "CWE-ID",
+      "Description",
+      "Background Details",
+      "Modes Of Introduction",
+      "Exploitation Factors",
+      "Detection Methods",
+      "Functional Areas",
+      "Affected Resources",
+      "Related Attack Patterns"
+    ]
+  },
+  "table21": {
+    "initial": "E",
+    "steps": [
+      "05791fe6e1cec893a6c01dd4",
+      "5262c7a9d399b17fd9f0ea64"
+    ],
+    "count": 9,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description",
+      "Extended Description",
+      "Related Weaknesses",
+      "Weakness Ordinalities",
+      "Applicable Platforms",
+      "Background Details",
+      "Alternate Terms",
+      "Modes Of Introduction",
+      "Exploitation Factors",
+      "Likelihood of Exploit",
+      "Common Consequences",
+      "Detection Methods",
+      "Potential Mitigations",
+      "Observed Examples",
+      "Functional Areas",
+      "Affected Resources",
+      "Taxonomy Mappings",
+      "Related Attack Patterns",
+      "Notes"
+    ]
+  },
+  "table22": {
+    "initial": "E",
+    "steps": [
+      "05791fe6e1cec893a6c01dd4",
+      "5262c7a9d399b17fd9f0ea64"
+    ],
+    "count": 7,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description",
+      "Extended Description",
+      "Related Weaknesses",
+      "Weakness Ordinalities",
+      "Applicable Platforms",
+      "Background Details",
+      "Alternate Terms",
+      "Modes Of Introduction",
+      "Exploitation Factors",
+      "Likelihood of Exploit",
+      "Common Consequences",
+      "Detection Methods",
+      "Potential Mitigations",
+      "Observed Examples",
+      "Functional Areas",
+      "Affected Resources",
+      "Taxonomy Mappings",
+      "Related Attack Patterns",
+      "Notes"
+    ]
+  },
+  "table23": {
+    "initial": "E",
+    "steps": [
+      "05791fe6e1cec893a6c01dd4",
+      "5262c7a9d399b17fd9f0ea64"
+    ],
+    "count": 5,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description",
+      "Extended Description",
+      "Related Weaknesses",
+      "Weakness Ordinalities",
+      "Applicable Platforms",
+      "Background Details",
+      "Alternate Terms",
+      "Modes Of Introduction",
+      "Exploitation Factors",
+      "Likelihood of Exploit",
+      "Common Consequences",
+      "Detection Methods",
+      "Potential Mitigations",
+      "Observed Examples",
+      "Functional Areas",
+      "Affected Resources",
+      "Taxonomy Mappings",
+      "Related Attack Patterns",
+      "Notes"
+    ]
+  },
+  "table27": {
+    "initial": "E",
+    "steps": [
+      "05791fe6e1cec893a6c01dd4",
+      "5262c7a9d399b17fd9f0ea64"
+    ],
+    "count": 25,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description",
+      "Extended Description",
+      "Related Weaknesses",
+      "Weakness Ordinalities",
+      "Applicable Platforms",
+      "Background Details",
+      "Alternate Terms",
+      "Modes Of Introduction",
+      "Exploitation Factors",
+      "Likelihood of Exploit",
+      "Common Consequences",
+      "Detection Methods",
+      "Potential Mitigations",
+      "Observed Examples",
+      "Functional Areas",
+      "Affected Resources",
+      "Taxonomy Mappings",
+      "Related Attack Patterns",
+      "Notes"
+    ]
+  },
+  "table28": {
+    "initial": "E",
+    "steps": [
+      "05791fe6e1cec893a6c01dd4",
+      "5262c7a9d399b17fd9f0ea64"
+    ],
+    "count": 14,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description",
+      "Extended Description",
+      "Related Weaknesses",
+      "Weakness Ordinalities",
+      "Applicable Platforms",
+      "Background Details",
+      "Alternate Terms",
+      "Modes Of Introduction",
+      "Exploitation Factors",
+      "Likelihood of Exploit",
+      "Common Consequences",
+      "Detection Methods",
+      "Potential Mitigations",
+      "Observed Examples",
+      "Functional Areas",
+      "Affected Resources",
+      "Taxonomy Mappings",
+      "Related Attack Patterns",
+      "Notes"
+    ]
+  },
+  "table29": {
+    "initial": "E",
+    "steps": [
+      "05791fe6e1cec893a6c01dd4",
+      "5262c7a9d399b17fd9f0ea64"
+    ],
+    "count": 15,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description",
+      "Extended Description",
+      "Related Weaknesses",
+      "Weakness Ordinalities",
+      "Applicable Platforms",
+      "Background Details",
+      "Alternate Terms",
+      "Modes Of Introduction",
+      "Exploitation Factors",
+      "Likelihood of Exploit",
+      "Common Consequences",
+      "Detection Methods",
+      "Potential Mitigations",
+      "Observed Examples",
+      "Functional Areas",
+      "Affected Resources",
+      "Taxonomy Mappings",
+      "Related Attack Patterns",
+      "Notes"
+    ]
+  },
+  "table30": {
+    "initial": "E",
+    "steps": [
+      "05791fe6e1cec893a6c01dd4",
+      "5262c7a9d399b17fd9f0ea64"
+    ],
+    "count": 6,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description",
+      "Extended Description",
+      "Related Weaknesses",
+      "Weakness Ordinalities",
+      "Applicable Platforms",
+      "Background Details",
+      "Alternate Terms",
+      "Modes Of Introduction",
+      "Exploitation Factors",
+      "Likelihood of Exploit",
+      "Common Consequences",
+      "Detection Methods",
+      "Potential Mitigations",
+      "Observed Examples",
+      "Functional Areas",
+      "Affected Resources",
+      "Taxonomy Mappings",
+      "Related Attack Patterns",
+      "Notes"
+    ]
+  },
+  "table31": {
+    "initial": "E",
+    "steps": [
+      "05791fe6e1cec893a6c01dd4",
+      "5262c7a9d399b17fd9f0ea64"
+    ],
+    "count": 18,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description",
+      "Extended Description",
+      "Related Weaknesses",
+      "Weakness Ordinalities",
+      "Applicable Platforms",
+      "Background Details",
+      "Alternate Terms",
+      "Modes Of Introduction",
+      "Exploitation Factors",
+      "Likelihood of Exploit",
+      "Common Consequences",
+      "Detection Methods",
+      "Potential Mitigations",
+      "Observed Examples",
+      "Functional Areas",
+      "Affected Resources",
+      "Taxonomy Mappings",
+      "Related Attack Patterns",
+      "Notes"
+    ]
+  },
+  "table32": {
+    "initial": "E",
+    "steps": [
+      "05791fe6e1cec893a6c01dd4",
+      "5262c7a9d399b17fd9f0ea64"
+    ],
+    "count": 10,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description",
+      "Extended Description",
+      "Related Weaknesses",
+      "Weakness Ordinalities",
+      "Applicable Platforms",
+      "Background Details",
+      "Alternate Terms",
+      "Modes Of Introduction",
+      "Exploitation Factors",
+      "Likelihood of Exploit",
+      "Common Consequences",
+      "Detection Methods",
+      "Potential Mitigations",
+      "Observed Examples",
+      "Functional Areas",
+      "Affected Resources",
+      "Taxonomy Mappings",
+      "Related Attack Patterns",
+      "Notes"
+    ]
+  },
+  "table33": {
+    "initial": "E",
+    "steps": [
+      "05791fe6e1cec893a6c01dd4",
+      "5262c7a9d399b17fd9f0ea64"
+    ],
+    "count": 7,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description",
+      "Extended Description",
+      "Related Weaknesses",
+      "Weakness Ordinalities",
+      "Applicable Platforms",
+      "Background Details",
+      "Alternate Terms",
+      "Modes Of Introduction",
+      "Exploitation Factors",
+      "Likelihood of Exploit",
+      "Common Consequences",
+      "Detection Methods",
+      "Potential Mitigations",
+      "Observed Examples",
+      "Functional Areas",
+      "Affected Resources",
+      "Taxonomy Mappings",
+      "Related Attack Patterns",
+      "Notes"
+    ]
+  },
+  "table34": {
+    "initial": "E",
+    "steps": [
+      "05791fe6e1cec893a6c01dd4",
+      "5262c7a9d399b17fd9f0ea64"
+    ],
+    "count": 8,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description",
+      "Extended Description",
+      "Related Weaknesses",
+      "Weakness Ordinalities",
+      "Applicable Platforms",
+      "Background Details",
+      "Alternate Terms",
+      "Modes Of Introduction",
+      "Exploitation Factors",
+      "Likelihood of Exploit",
+      "Common Consequences",
+      "Detection Methods",
+      "Potential Mitigations",
+      "Observed Examples",
+      "Functional Areas",
+      "Affected Resources",
+      "Taxonomy Mappings",
+      "Related Attack Patterns",
+      "Notes"
+    ]
+  },
+  "table35": {
+    "initial": "E",
+    "steps": [
+      "05791fe6e1cec893a6c01dd4",
+      "5262c7a9d399b17fd9f0ea64"
+    ],
+    "count": 6,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description",
+      "Extended Description",
+      "Related Weaknesses",
+      "Weakness Ordinalities",
+      "Applicable Platforms",
+      "Background Details",
+      "Alternate Terms",
+      "Modes Of Introduction",
+      "Exploitation Factors",
+      "Likelihood of Exploit",
+      "Common Consequences",
+      "Detection Methods",
+      "Potential Mitigations",
+      "Observed Examples",
+      "Functional Areas",
+      "Affected Resources",
+      "Taxonomy Mappings",
+      "Related Attack Patterns",
+      "Notes"
+    ]
+  },
+  "table36": {
+    "initial": "E",
+    "steps": [
+      "05791fe6e1cec893a6c01dd4",
+      "5262c7a9d399b17fd9f0ea64"
+    ],
+    "count": 7,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description",
+      "Extended Description",
+      "Related Weaknesses",
+      "Weakness Ordinalities",
+      "Applicable Platforms",
+      "Background Details",
+      "Alternate Terms",
+      "Modes Of Introduction",
+      "Exploitation Factors",
+      "Likelihood of Exploit",
+      "Common Consequences",
+      "Detection Methods",
+      "Potential Mitigations",
+      "Observed Examples",
+      "Functional Areas",
+      "Affected Resources",
+      "Taxonomy Mappings",
+      "Related Attack Patterns",
+      "Notes"
+    ]
+  },
+  "table38": {
+    "initial": "E",
+    "steps": [
+      "05791fe6e1cec893a6c01dd4",
+      "5262c7a9d399b17fd9f0ea64"
+    ],
+    "count": 7,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description",
+      "Extended Description",
+      "Related Weaknesses",
+      "Weakness Ordinalities",
+      "Applicable Platforms",
+      "Background Details",
+      "Alternate Terms",
+      "Modes Of Introduction",
+      "Exploitation Factors",
+      "Likelihood of Exploit",
+      "Common Consequences",
+      "Detection Methods",
+      "Potential Mitigations",
+      "Observed Examples",
+      "Functional Areas",
+      "Affected Resources",
+      "Taxonomy Mappings",
+      "Related Attack Patterns",
+      "Notes"
+    ]
+  },
+  "table39": {
+    "initial": "E",
+    "steps": [
+      "05791fe6e1cec893a6c01dd4",
+      "5262c7a9d399b17fd9f0ea64"
+    ],
+    "count": 8,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description",
+      "Extended Description",
+      "Related Weaknesses",
+      "Weakness Ordinalities",
+      "Applicable Platforms",
+      "Background Details",
+      "Alternate Terms",
+      "Modes Of Introduction",
+      "Exploitation Factors",
+      "Likelihood of Exploit",
+      "Common Consequences",
+      "Detection Methods",
+      "Potential Mitigations",
+      "Observed Examples",
+      "Functional Areas",
+      "Affected Resources",
+      "Taxonomy Mappings",
+      "Related Attack Patterns",
+      "Notes"
+    ]
+  },
+  "table4": {
+    "initial": "A",
+    "steps": [
+      "0a01966b18a1386601cb67b5",
+      "e80789543dcd19b18eea4409"
+    ],
+    "count": 11,
+    "headers": [
+      "CWE-ID",
+      "Name"
+    ]
+  },
+  "table40": {
+    "initial": "E",
+    "steps": [
+      "05791fe6e1cec893a6c01dd4",
+      "5262c7a9d399b17fd9f0ea64"
+    ],
+    "count": 37,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description",
+      "Extended Description",
+      "Related Weaknesses",
+      "Weakness Ordinalities",
+      "Applicable Platforms",
+      "Background Details",
+      "Alternate Terms",
+      "Modes Of Introduction",
+      "Exploitation Factors",
+      "Likelihood of Exploit",
+      "Common Consequences",
+      "Detection Methods",
+      "Potential Mitigations",
+      "Observed Examples",
+      "Functional Areas",
+      "Affected Resources",
+      "Taxonomy Mappings",
+      "Related Attack Patterns",
+      "Notes"
+    ]
+  },
+  "table41": {
+    "initial": "E",
+    "steps": [
+      "05791fe6e1cec893a6c01dd4",
+      "5262c7a9d399b17fd9f0ea64"
+    ],
+    "count": 19,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description",
+      "Extended Description",
+      "Related Weaknesses",
+      "Weakness Ordinalities",
+      "Applicable Platforms",
+      "Background Details",
+      "Alternate Terms",
+      "Modes Of Introduction",
+      "Exploitation Factors",
+      "Likelihood of Exploit",
+      "Common Consequences",
+      "Detection Methods",
+      "Potential Mitigations",
+      "Observed Examples",
+      "Functional Areas",
+      "Affected Resources",
+      "Taxonomy Mappings",
+      "Related Attack Patterns",
+      "Notes"
+    ]
+  },
+  "table42": {
+    "initial": "E",
+    "steps": [
+      "05791fe6e1cec893a6c01dd4",
+      "5262c7a9d399b17fd9f0ea64"
+    ],
+    "count": 10,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description",
+      "Extended Description",
+      "Related Weaknesses",
+      "Weakness Ordinalities",
+      "Applicable Platforms",
+      "Background Details",
+      "Alternate Terms",
+      "Modes Of Introduction",
+      "Exploitation Factors",
+      "Likelihood of Exploit",
+      "Common Consequences",
+      "Detection Methods",
+      "Potential Mitigations",
+      "Observed Examples",
+      "Functional Areas",
+      "Affected Resources",
+      "Taxonomy Mappings",
+      "Related Attack Patterns",
+      "Notes"
+    ]
+  },
+  "table43": {
+    "initial": "E",
+    "steps": [
+      "05791fe6e1cec893a6c01dd4",
+      "5262c7a9d399b17fd9f0ea64"
+    ],
+    "count": 9,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description",
+      "Extended Description",
+      "Related Weaknesses",
+      "Weakness Ordinalities",
+      "Applicable Platforms",
+      "Background Details",
+      "Alternate Terms",
+      "Modes Of Introduction",
+      "Exploitation Factors",
+      "Likelihood of Exploit",
+      "Common Consequences",
+      "Detection Methods",
+      "Potential Mitigations",
+      "Observed Examples",
+      "Functional Areas",
+      "Affected Resources",
+      "Taxonomy Mappings",
+      "Related Attack Patterns",
+      "Notes"
+    ]
+  },
+  "table44": {
+    "initial": "E",
+    "steps": [
+      "05791fe6e1cec893a6c01dd4",
+      "5262c7a9d399b17fd9f0ea64"
+    ],
+    "count": 7,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description",
+      "Extended Description",
+      "Related Weaknesses",
+      "Weakness Ordinalities",
+      "Applicable Platforms",
+      "Background Details",
+      "Alternate Terms",
+      "Modes Of Introduction",
+      "Exploitation Factors",
+      "Likelihood of Exploit",
+      "Common Consequences",
+      "Detection Methods",
+      "Potential Mitigations",
+      "Observed Examples",
+      "Functional Areas",
+      "Affected Resources",
+      "Taxonomy Mappings",
+      "Related Attack Patterns",
+      "Notes"
+    ]
+  },
+  "table45": {
+    "initial": "E",
+    "steps": [
+      "05791fe6e1cec893a6c01dd4",
+      "5262c7a9d399b17fd9f0ea64"
+    ],
+    "count": 7,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description",
+      "Extended Description",
+      "Related Weaknesses",
+      "Weakness Ordinalities",
+      "Applicable Platforms",
+      "Background Details",
+      "Alternate Terms",
+      "Modes Of Introduction",
+      "Exploitation Factors",
+      "Likelihood of Exploit",
+      "Common Consequences",
+      "Detection Methods",
+      "Potential Mitigations",
+      "Observed Examples",
+      "Functional Areas",
+      "Affected Resources",
+      "Taxonomy Mappings",
+      "Related Attack Patterns",
+      "Notes"
+    ]
+  },
+  "table46": {
+    "initial": "E",
+    "steps": [
+      "05791fe6e1cec893a6c01dd4",
+      "5262c7a9d399b17fd9f0ea64"
+    ],
+    "count": 6,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description",
+      "Extended Description",
+      "Related Weaknesses",
+      "Weakness Ordinalities",
+      "Applicable Platforms",
+      "Background Details",
+      "Alternate Terms",
+      "Modes Of Introduction",
+      "Exploitation Factors",
+      "Likelihood of Exploit",
+      "Common Consequences",
+      "Detection Methods",
+      "Potential Mitigations",
+      "Observed Examples",
+      "Functional Areas",
+      "Affected Resources",
+      "Taxonomy Mappings",
+      "Related Attack Patterns",
+      "Notes"
+    ]
+  },
+  "table47": {
+    "initial": "E",
+    "steps": [
+      "05791fe6e1cec893a6c01dd4",
+      "5262c7a9d399b17fd9f0ea64"
+    ],
+    "count": 7,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description",
+      "Extended Description",
+      "Related Weaknesses",
+      "Weakness Ordinalities",
+      "Applicable Platforms",
+      "Background Details",
+      "Alternate Terms",
+      "Modes Of Introduction",
+      "Exploitation Factors",
+      "Likelihood of Exploit",
+      "Common Consequences",
+      "Detection Methods",
+      "Potential Mitigations",
+      "Observed Examples",
+      "Functional Areas",
+      "Affected Resources",
+      "Taxonomy Mappings",
+      "Related Attack Patterns",
+      "Notes"
+    ]
+  },
+  "table48": {
+    "initial": "E",
+    "steps": [
+      "05791fe6e1cec893a6c01dd4",
+      "5262c7a9d399b17fd9f0ea64"
+    ],
+    "count": 9,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description",
+      "Extended Description",
+      "Related Weaknesses",
+      "Weakness Ordinalities",
+      "Applicable Platforms",
+      "Background Details",
+      "Alternate Terms",
+      "Modes Of Introduction",
+      "Exploitation Factors",
+      "Likelihood of Exploit",
+      "Common Consequences",
+      "Detection Methods",
+      "Potential Mitigations",
+      "Observed Examples",
+      "Functional Areas",
+      "Affected Resources",
+      "Taxonomy Mappings",
+      "Related Attack Patterns",
+      "Notes"
+    ]
+  },
+  "table49": {
+    "initial": "E",
+    "steps": [
+      "05791fe6e1cec893a6c01dd4",
+      "5262c7a9d399b17fd9f0ea64"
+    ],
+    "count": 10,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description",
+      "Extended Description",
+      "Related Weaknesses",
+      "Weakness Ordinalities",
+      "Applicable Platforms",
+      "Background Details",
+      "Alternate Terms",
+      "Modes Of Introduction",
+      "Exploitation Factors",
+      "Likelihood of Exploit",
+      "Common Consequences",
+      "Detection Methods",
+      "Potential Mitigations",
+      "Observed Examples",
+      "Functional Areas",
+      "Affected Resources",
+      "Taxonomy Mappings",
+      "Related Attack Patterns",
+      "Notes"
+    ]
+  },
+  "table50": {
+    "initial": "E",
+    "steps": [
+      "05791fe6e1cec893a6c01dd4",
+      "5262c7a9d399b17fd9f0ea64"
+    ],
+    "count": 7,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description",
+      "Extended Description",
+      "Related Weaknesses",
+      "Weakness Ordinalities",
+      "Applicable Platforms",
+      "Background Details",
+      "Alternate Terms",
+      "Modes Of Introduction",
+      "Exploitation Factors",
+      "Likelihood of Exploit",
+      "Common Consequences",
+      "Detection Methods",
+      "Potential Mitigations",
+      "Observed Examples",
+      "Functional Areas",
+      "Affected Resources",
+      "Taxonomy Mappings",
+      "Related Attack Patterns",
+      "Notes"
+    ]
+  },
+  "table51": {
+    "initial": "E",
+    "steps": [
+      "05791fe6e1cec893a6c01dd4",
+      "5262c7a9d399b17fd9f0ea64"
+    ],
+    "count": 6,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description",
+      "Extended Description",
+      "Related Weaknesses",
+      "Weakness Ordinalities",
+      "Applicable Platforms",
+      "Background Details",
+      "Alternate Terms",
+      "Modes Of Introduction",
+      "Exploitation Factors",
+      "Likelihood of Exploit",
+      "Common Consequences",
+      "Detection Methods",
+      "Potential Mitigations",
+      "Observed Examples",
+      "Functional Areas",
+      "Affected Resources",
+      "Taxonomy Mappings",
+      "Related Attack Patterns",
+      "Notes"
+    ]
+  },
+  "table52": {
+    "initial": "E",
+    "steps": [
+      "05791fe6e1cec893a6c01dd4",
+      "5262c7a9d399b17fd9f0ea64"
+    ],
+    "count": 6,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description",
+      "Extended Description",
+      "Related Weaknesses",
+      "Weakness Ordinalities",
+      "Applicable Platforms",
+      "Background Details",
+      "Alternate Terms",
+      "Modes Of Introduction",
+      "Exploitation Factors",
+      "Likelihood of Exploit",
+      "Common Consequences",
+      "Detection Methods",
+      "Potential Mitigations",
+      "Observed Examples",
+      "Functional Areas",
+      "Affected Resources",
+      "Taxonomy Mappings",
+      "Related Attack Patterns",
+      "Notes"
+    ]
+  },
+  "table53": {
+    "initial": "E",
+    "steps": [
+      "05791fe6e1cec893a6c01dd4",
+      "5262c7a9d399b17fd9f0ea64"
+    ],
+    "count": 6,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description",
+      "Extended Description",
+      "Related Weaknesses",
+      "Weakness Ordinalities",
+      "Applicable Platforms",
+      "Background Details",
+      "Alternate Terms",
+      "Modes Of Introduction",
+      "Exploitation Factors",
+      "Likelihood of Exploit",
+      "Common Consequences",
+      "Detection Methods",
+      "Potential Mitigations",
+      "Observed Examples",
+      "Functional Areas",
+      "Affected Resources",
+      "Taxonomy Mappings",
+      "Related Attack Patterns",
+      "Notes"
+    ]
+  },
+  "table54": {
+    "initial": "E",
+    "steps": [
+      "05791fe6e1cec893a6c01dd4",
+      "5262c7a9d399b17fd9f0ea64"
+    ],
+    "count": 37,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description",
+      "Extended Description",
+      "Related Weaknesses",
+      "Weakness Ordinalities",
+      "Applicable Platforms",
+      "Background Details",
+      "Alternate Terms",
+      "Modes Of Introduction",
+      "Exploitation Factors",
+      "Likelihood of Exploit",
+      "Common Consequences",
+      "Detection Methods",
+      "Potential Mitigations",
+      "Observed Examples",
+      "Functional Areas",
+      "Affected Resources",
+      "Taxonomy Mappings",
+      "Related Attack Patterns",
+      "Notes"
+    ]
+  },
+  "table55": {
+    "initial": "A",
+    "steps": [
+      "0a01966b18a1386601cb67b5",
+      "e80789543dcd19b18eea4409"
+    ],
+    "count": 33,
+    "headers": [
+      "CWE-ID",
+      "Name"
+    ]
+  },
+  "table57": {
+    "initial": "E",
+    "steps": [
+      "05791fe6e1cec893a6c01dd4",
+      "5262c7a9d399b17fd9f0ea64"
+    ],
+    "count": 59,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description",
+      "Extended Description",
+      "Related Weaknesses",
+      "Weakness Ordinalities",
+      "Applicable Platforms",
+      "Background Details",
+      "Alternate Terms",
+      "Modes Of Introduction",
+      "Exploitation Factors",
+      "Likelihood of Exploit",
+      "Common Consequences",
+      "Detection Methods",
+      "Potential Mitigations",
+      "Observed Examples",
+      "Functional Areas",
+      "Affected Resources",
+      "Taxonomy Mappings",
+      "Related Attack Patterns",
+      "Notes"
+    ]
+  },
+  "table58": {
+    "initial": "A",
+    "steps": [
+      "0a01966b18a1386601cb67b5",
+      "e80789543dcd19b18eea4409"
+    ],
+    "count": 55,
+    "headers": [
+      "CWE-ID",
+      "Name"
+    ]
+  },
+  "table59": {
+    "initial": "A",
+    "steps": [
+      "0a584b6107a715daa3e8bae2",
+      "a6ef49fafcf65b6422a965db",
+      "47a67b4fdeb5f0de0dbccf17"
+    ],
+    "count": 58,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description",
+      "Extended Description"
+    ]
+  },
+  "table6": {
+    "initial": "E",
+    "steps": [
+      "c301d606e75d9e831a7775be",
+      "5c84ea70c478aa3cda8fe410"
+    ],
+    "count": 1,
+    "headers": [
+      "CWE-ID",
+      "Functional Areas",
+      "Affected Resources",
+      "Taxonomy Mappings",
+      "Related Attack Patterns"
+    ]
+  },
+  "table60": {
+    "initial": "E",
+    "steps": [
+      "f1ceab14c0331395988e41a4",
+      "7c8bef67a1d52b1b732dd639"
+    ],
+    "count": 3,
+    "headers": [
+      "CWE-ID",
+      "Description",
+      "Alternate Terms",
+      "Modes Of Introduction",
+      "Common Consequences",
+      "Potential Mitigations",
+      "Taxonomy Mappings",
+      "Related Attack Patterns",
+      "Notes"
+    ]
+  },
+  "table61": {
+    "initial": "A",
+    "steps": [
+      "0a01966b18a1386601cb67b5",
+      "e80789543dcd19b18eea4409"
+    ],
+    "count": 17,
+    "headers": [
+      "CWE-ID",
+      "Name"
+    ]
+  },
+  "table62": {
+    "initial": "A",
+    "steps": [
+      "0a01966b18a1386601cb67b5",
+      "e80789543dcd19b18eea4409"
+    ],
+    "count": 22,
+    "headers": [
+      "CWE-ID",
+      "Name"
+    ]
+  },
+  "table63": {
+    "initial": "A",
+    "steps": [
+      "0a01966b18a1386601cb67b5",
+      "e80789543dcd19b18eea4409"
+    ],
+    "count": 20,
+    "headers": [
+      "CWE-ID",
+      "Name"
+    ]
+  },
+  "table64": {
+    "initial": "A",
+    "steps": [
+      "0a01966b18a1386601cb67b5",
+      "e80789543dcd19b18eea4409"
+    ],
+    "count": 17,
+    "headers": [
+      "CWE-ID",
+      "Name"
+    ]
+  },
+  "table65": {
+    "initial": "A",
+    "steps": [
+      "0a01966b18a1386601cb67b5",
+      "e80789543dcd19b18eea4409"
+    ],
+    "count": 3,
+    "headers": [
+      "CWE-ID",
+      "Name"
+    ]
+  },
+  "table66": {
+    "initial": "A",
+    "steps": [
+      "0a584b6107a715daa3e8bae2",
+      "a6ef49fafcf65b6422a965db",
+      "47a67b4fdeb5f0de0dbccf17"
+    ],
+    "count": 29,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description",
+      "Extended Description"
+    ]
+  },
+  "table67": {
+    "initial": "A",
+    "steps": [
+      "0a584b6107a715daa3e8bae2",
+      "a6ef49fafcf65b6422a965db",
+      "47a67b4fdeb5f0de0dbccf17"
+    ],
+    "count": 18,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description",
+      "Extended Description"
+    ]
+  },
+  "table68": {
+    "initial": "A",
+    "steps": [
+      "0a584b6107a715daa3e8bae2",
+      "a6ef49fafcf65b6422a965db",
+      "47a67b4fdeb5f0de0dbccf17"
+    ],
+    "count": 18,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description",
+      "Extended Description"
+    ]
+  },
+  "table69": {
+    "initial": "A",
+    "steps": [
+      "0a584b6107a715daa3e8bae2",
+      "a6ef49fafcf65b6422a965db",
+      "47a67b4fdeb5f0de0dbccf17"
+    ],
+    "count": 8,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description",
+      "Extended Description"
+    ]
+  },
+  "table7": {
+    "initial": "E",
+    "steps": [
+      "05791fe6e1cec893a6c01dd4",
+      "5262c7a9d399b17fd9f0ea64"
+    ],
+    "count": 7,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description",
+      "Extended Description",
+      "Related Weaknesses",
+      "Weakness Ordinalities",
+      "Applicable Platforms",
+      "Background Details",
+      "Alternate Terms",
+      "Modes Of Introduction",
+      "Exploitation Factors",
+      "Likelihood of Exploit",
+      "Common Consequences",
+      "Detection Methods",
+      "Potential Mitigations",
+      "Observed Examples",
+      "Functional Areas",
+      "Affected Resources",
+      "Taxonomy Mappings",
+      "Related Attack Patterns",
+      "Notes"
+    ]
+  },
+  "table70": {
+    "initial": "E",
+    "steps": [
+      "05791fe6e1cec893a6c01dd4",
+      "5262c7a9d399b17fd9f0ea64"
+    ],
+    "count": 9,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description",
+      "Extended Description",
+      "Related Weaknesses",
+      "Weakness Ordinalities",
+      "Applicable Platforms",
+      "Background Details",
+      "Alternate Terms",
+      "Modes Of Introduction",
+      "Exploitation Factors",
+      "Likelihood of Exploit",
+      "Common Consequences",
+      "Detection Methods",
+      "Potential Mitigations",
+      "Observed Examples",
+      "Functional Areas",
+      "Affected Resources",
+      "Taxonomy Mappings",
+      "Related Attack Patterns",
+      "Notes"
+    ]
+  },
+  "table71": {
+    "initial": "E",
+    "steps": [
+      "05791fe6e1cec893a6c01dd4",
+      "5262c7a9d399b17fd9f0ea64"
+    ],
+    "count": 14,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description",
+      "Extended Description",
+      "Related Weaknesses",
+      "Weakness Ordinalities",
+      "Applicable Platforms",
+      "Background Details",
+      "Alternate Terms",
+      "Modes Of Introduction",
+      "Exploitation Factors",
+      "Likelihood of Exploit",
+      "Common Consequences",
+      "Detection Methods",
+      "Potential Mitigations",
+      "Observed Examples",
+      "Functional Areas",
+      "Affected Resources",
+      "Taxonomy Mappings",
+      "Related Attack Patterns",
+      "Notes"
+    ]
+  },
+  "table72": {
+    "initial": "E",
+    "steps": [
+      "05791fe6e1cec893a6c01dd4",
+      "5262c7a9d399b17fd9f0ea64"
+    ],
+    "count": 17,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description",
+      "Extended Description",
+      "Related Weaknesses",
+      "Weakness Ordinalities",
+      "Applicable Platforms",
+      "Background Details",
+      "Alternate Terms",
+      "Modes Of Introduction",
+      "Exploitation Factors",
+      "Likelihood of Exploit",
+      "Common Consequences",
+      "Detection Methods",
+      "Potential Mitigations",
+      "Observed Examples",
+      "Functional Areas",
+      "Affected Resources",
+      "Taxonomy Mappings",
+      "Related Attack Patterns",
+      "Notes"
+    ]
+  },
+  "table73": {
+    "initial": "E",
+    "steps": [
+      "05791fe6e1cec893a6c01dd4",
+      "5262c7a9d399b17fd9f0ea64"
+    ],
+    "count": 6,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description",
+      "Extended Description",
+      "Related Weaknesses",
+      "Weakness Ordinalities",
+      "Applicable Platforms",
+      "Background Details",
+      "Alternate Terms",
+      "Modes Of Introduction",
+      "Exploitation Factors",
+      "Likelihood of Exploit",
+      "Common Consequences",
+      "Detection Methods",
+      "Potential Mitigations",
+      "Observed Examples",
+      "Functional Areas",
+      "Affected Resources",
+      "Taxonomy Mappings",
+      "Related Attack Patterns",
+      "Notes"
+    ]
+  },
+  "table74": {
+    "initial": "E",
+    "steps": [
+      "05791fe6e1cec893a6c01dd4",
+      "5262c7a9d399b17fd9f0ea64"
+    ],
+    "count": 10,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description",
+      "Extended Description",
+      "Related Weaknesses",
+      "Weakness Ordinalities",
+      "Applicable Platforms",
+      "Background Details",
+      "Alternate Terms",
+      "Modes Of Introduction",
+      "Exploitation Factors",
+      "Likelihood of Exploit",
+      "Common Consequences",
+      "Detection Methods",
+      "Potential Mitigations",
+      "Observed Examples",
+      "Functional Areas",
+      "Affected Resources",
+      "Taxonomy Mappings",
+      "Related Attack Patterns",
+      "Notes"
+    ]
+  },
+  "table75": {
+    "initial": "E",
+    "steps": [
+      "05791fe6e1cec893a6c01dd4",
+      "5262c7a9d399b17fd9f0ea64"
+    ],
+    "count": 10,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description",
+      "Extended Description",
+      "Related Weaknesses",
+      "Weakness Ordinalities",
+      "Applicable Platforms",
+      "Background Details",
+      "Alternate Terms",
+      "Modes Of Introduction",
+      "Exploitation Factors",
+      "Likelihood of Exploit",
+      "Common Consequences",
+      "Detection Methods",
+      "Potential Mitigations",
+      "Observed Examples",
+      "Functional Areas",
+      "Affected Resources",
+      "Taxonomy Mappings",
+      "Related Attack Patterns",
+      "Notes"
+    ]
+  },
+  "table76": {
+    "initial": "E",
+    "steps": [
+      "05791fe6e1cec893a6c01dd4",
+      "5262c7a9d399b17fd9f0ea64"
+    ],
+    "count": 10,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description",
+      "Extended Description",
+      "Related Weaknesses",
+      "Weakness Ordinalities",
+      "Applicable Platforms",
+      "Background Details",
+      "Alternate Terms",
+      "Modes Of Introduction",
+      "Exploitation Factors",
+      "Likelihood of Exploit",
+      "Common Consequences",
+      "Detection Methods",
+      "Potential Mitigations",
+      "Observed Examples",
+      "Functional Areas",
+      "Affected Resources",
+      "Taxonomy Mappings",
+      "Related Attack Patterns",
+      "Notes"
+    ]
+  },
+  "table77": {
+    "initial": "E",
+    "steps": [
+      "05791fe6e1cec893a6c01dd4",
+      "5262c7a9d399b17fd9f0ea64"
+    ],
+    "count": 8,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description",
+      "Extended Description",
+      "Related Weaknesses",
+      "Weakness Ordinalities",
+      "Applicable Platforms",
+      "Background Details",
+      "Alternate Terms",
+      "Modes Of Introduction",
+      "Exploitation Factors",
+      "Likelihood of Exploit",
+      "Common Consequences",
+      "Detection Methods",
+      "Potential Mitigations",
+      "Observed Examples",
+      "Functional Areas",
+      "Affected Resources",
+      "Taxonomy Mappings",
+      "Related Attack Patterns",
+      "Notes"
+    ]
+  },
+  "table78": {
+    "initial": "E",
+    "steps": [
+      "05791fe6e1cec893a6c01dd4",
+      "5262c7a9d399b17fd9f0ea64"
+    ],
+    "count": 11,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description",
+      "Extended Description",
+      "Related Weaknesses",
+      "Weakness Ordinalities",
+      "Applicable Platforms",
+      "Background Details",
+      "Alternate Terms",
+      "Modes Of Introduction",
+      "Exploitation Factors",
+      "Likelihood of Exploit",
+      "Common Consequences",
+      "Detection Methods",
+      "Potential Mitigations",
+      "Observed Examples",
+      "Functional Areas",
+      "Affected Resources",
+      "Taxonomy Mappings",
+      "Related Attack Patterns",
+      "Notes"
+    ]
+  },
+  "table79": {
+    "initial": "E",
+    "steps": [
+      "05791fe6e1cec893a6c01dd4",
+      "5262c7a9d399b17fd9f0ea64"
+    ],
+    "count": 9,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description",
+      "Extended Description",
+      "Related Weaknesses",
+      "Weakness Ordinalities",
+      "Applicable Platforms",
+      "Background Details",
+      "Alternate Terms",
+      "Modes Of Introduction",
+      "Exploitation Factors",
+      "Likelihood of Exploit",
+      "Common Consequences",
+      "Detection Methods",
+      "Potential Mitigations",
+      "Observed Examples",
+      "Functional Areas",
+      "Affected Resources",
+      "Taxonomy Mappings",
+      "Related Attack Patterns",
+      "Notes"
+    ]
+  },
+  "table8": {
+    "initial": "A",
+    "steps": [
+      "0a01966b18a1386601cb67b5",
+      "e80789543dcd19b18eea4409"
+    ],
+    "count": 3,
+    "headers": [
+      "CWE-ID",
+      "Name"
+    ]
+  },
+  "table80": {
+    "initial": "E",
+    "steps": [
+      "05791fe6e1cec893a6c01dd4",
+      "5262c7a9d399b17fd9f0ea64"
+    ],
+    "count": 10,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description",
+      "Extended Description",
+      "Related Weaknesses",
+      "Weakness Ordinalities",
+      "Applicable Platforms",
+      "Background Details",
+      "Alternate Terms",
+      "Modes Of Introduction",
+      "Exploitation Factors",
+      "Likelihood of Exploit",
+      "Common Consequences",
+      "Detection Methods",
+      "Potential Mitigations",
+      "Observed Examples",
+      "Functional Areas",
+      "Affected Resources",
+      "Taxonomy Mappings",
+      "Related Attack Patterns",
+      "Notes"
+    ]
+  },
+  "table81": {
+    "initial": "E",
+    "steps": [
+      "05791fe6e1cec893a6c01dd4",
+      "5262c7a9d399b17fd9f0ea64"
+    ],
+    "count": 8,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description",
+      "Extended Description",
+      "Related Weaknesses",
+      "Weakness Ordinalities",
+      "Applicable Platforms",
+      "Background Details",
+      "Alternate Terms",
+      "Modes Of Introduction",
+      "Exploitation Factors",
+      "Likelihood of Exploit",
+      "Common Consequences",
+      "Detection Methods",
+      "Potential Mitigations",
+      "Observed Examples",
+      "Functional Areas",
+      "Affected Resources",
+      "Taxonomy Mappings",
+      "Related Attack Patterns",
+      "Notes"
+    ]
+  },
+  "table82": {
+    "initial": "E",
+    "steps": [
+      "05791fe6e1cec893a6c01dd4",
+      "5262c7a9d399b17fd9f0ea64"
+    ],
+    "count": 6,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description",
+      "Extended Description",
+      "Related Weaknesses",
+      "Weakness Ordinalities",
+      "Applicable Platforms",
+      "Background Details",
+      "Alternate Terms",
+      "Modes Of Introduction",
+      "Exploitation Factors",
+      "Likelihood of Exploit",
+      "Common Consequences",
+      "Detection Methods",
+      "Potential Mitigations",
+      "Observed Examples",
+      "Functional Areas",
+      "Affected Resources",
+      "Taxonomy Mappings",
+      "Related Attack Patterns",
+      "Notes"
+    ]
+  },
+  "table83": {
+    "initial": "E",
+    "steps": [
+      "05791fe6e1cec893a6c01dd4",
+      "5262c7a9d399b17fd9f0ea64"
+    ],
+    "count": 9,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description",
+      "Extended Description",
+      "Related Weaknesses",
+      "Weakness Ordinalities",
+      "Applicable Platforms",
+      "Background Details",
+      "Alternate Terms",
+      "Modes Of Introduction",
+      "Exploitation Factors",
+      "Likelihood of Exploit",
+      "Common Consequences",
+      "Detection Methods",
+      "Potential Mitigations",
+      "Observed Examples",
+      "Functional Areas",
+      "Affected Resources",
+      "Taxonomy Mappings",
+      "Related Attack Patterns",
+      "Notes"
+    ]
+  },
+  "table84": {
+    "initial": "E",
+    "steps": [
+      "05791fe6e1cec893a6c01dd4",
+      "5262c7a9d399b17fd9f0ea64"
+    ],
+    "count": 6,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status",
+      "Description",
+      "Extended Description",
+      "Related Weaknesses",
+      "Weakness Ordinalities",
+      "Applicable Platforms",
+      "Background Details",
+      "Alternate Terms",
+      "Modes Of Introduction",
+      "Exploitation Factors",
+      "Likelihood of Exploit",
+      "Common Consequences",
+      "Detection Methods",
+      "Potential Mitigations",
+      "Observed Examples",
+      "Functional Areas",
+      "Affected Resources",
+      "Taxonomy Mappings",
+      "Related Attack Patterns",
+      "Notes"
+    ]
+  },
+  "table9": {
+    "initial": "A",
+    "steps": [
+      "b238e1b3621672ca3d79d76d",
+      "50a2328f208cde8761d695ae",
+      "e2fd16ff0952f916a239feeb"
+    ],
+    "count": 5,
+    "headers": [
+      "CWE-ID",
+      "Name",
+      "Weakness Abstraction",
+      "Status"
+    ]
   }
 }

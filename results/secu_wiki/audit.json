@@ -1,0 +1,24 @@
+{
+  "historical": {
+    "ok": 190,
+    "no_en_label": 3,
+    "no_revision_by_cutoff": 21
+  },
+  "modified": 122,
+  "reviewed": 922,
+  "headers": {
+    "n": 376,
+    "before": 88,
+    "after": 107
+  },
+  "values": {
+    "n": 662,
+    "before": 230,
+    "after": 296
+  },
+  "modified_cells": {
+    "n": 122,
+    "before": 45,
+    "after": 59
+  }
+}
