@@ -5,7 +5,7 @@ import json
 from pathlib import Path
 
 from scripts.submission import coordinates
-from src.metrics import compare, measures
+from src.metrics import compare
 
 TRACKS = [
     ("mammotab", "cea"),
@@ -63,13 +63,9 @@ def experiment(track, task, names=None):
         before=initial,
         controls=controls,
         official_coordinates=submitted["predictions"],
-        including_unknown=measures(
-            final["correct"], submitted["predictions"], final["targets"]
-        ),
         after=final,
         fixed=len(a - b),
         regressed=len(b - a),
-        all_rows=measures(final["correct"], final["predictions"], final["targets"]),
     ), miss1
 
 
@@ -121,6 +117,9 @@ def main():
     from scripts.robustness import main as robustness
 
     robustness()
+    from scripts.validation import main as validate_outputs
+
+    validate_outputs()
 
 
 if __name__ == "__main__":

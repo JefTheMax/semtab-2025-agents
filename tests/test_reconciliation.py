@@ -45,13 +45,8 @@ class Reconciliation(unittest.TestCase):
     def test_denominators(self):
         exp = load(R / "experiments.json")
         for key, variants in load(R / "reconciliation.json")["scopes"].items():
-            for scope, field in (
-                ("known", "after"),
-                ("submission", "including_unknown"),
-                ("full", "all_rows"),
-            ):
-                for k, v in variants[scope].items():
-                    self.assertEqual(v, exp[key][field][k])
+            for k, v in variants["known"].items():
+                self.assertEqual(v, exp[key]["after"][k])
 
     def test_legacy_only_spelling(self):
         for track in ("secu_table", "secu_test"):

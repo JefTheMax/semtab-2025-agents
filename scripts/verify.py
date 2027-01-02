@@ -84,6 +84,8 @@ def inputs():
             "graphs/sepses/CWE-2019.ttl",
             "graphs/sepses/cve/CVE.ttl",
             "results/history/wikidata-20240720.jsonl.gz",
+            "results/secu_wiki/historical.jsonl.gz",
+            "results/secu_wiki/sources.json",
         )
     ]
     for base in (

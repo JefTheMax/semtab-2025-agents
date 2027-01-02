@@ -1,0 +1,26 @@
+{
+  "headers": {
+    "initial": "E",
+    "review": "K",
+    "steps": [
+      "9d84c45a4e3c52089a30b4bc",
+      "09b88ee9faa63eca304614b2",
+      "f4d9775b30eab0a4d49e06dd",
+      "cbd7b672e43c464654292bec",
+      "776d56b93dc00fe637aafac9"
+    ],
+    "count": 376
+  },
+  "weakness names": {
+    "initial": "E",
+    "review": "R",
+    "steps": [
+      "022fb0597e7c010532a250c4",
+      "5399d07d777a0a05f2bdde77",
+      "94d9256a0cdd226791e806c6",
+      "4f48277ac07a5d4472a70eed",
+      "4112ca98b6cb0e821897d7a1"
+    ],
+    "count": 662
+  }
+}

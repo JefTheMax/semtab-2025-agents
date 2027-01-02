@@ -185,7 +185,7 @@ def decide(session, index, coords, text, context, topic, classes, pool, initial)
     )
 
 
-def annotate_cells(session, index, t, out, before, isolated=False):
+def annotate_cells(session, index, t, out, before, isolated=False, targets=None):
     rows = t["rows"]
     plans = {}
     for j in range(max(map(len, rows))) if not isolated else ():
@@ -200,6 +200,8 @@ def annotate_cells(session, index, t, out, before, isolated=False):
     profile = {} if isolated else column_profile(index, rows)
     for i, row in enumerate(rows):
         for j, text in enumerate(row):
+            if targets is not None and (i, j) not in targets:
+                continue
             topic = plans.get(j, ("O", []))[0]
             context = "" if isolated else " ".join(row[:j] + row[j + 1 :])[:180]
             classes = profile.get(j, set())

@@ -122,44 +122,44 @@
   },
   "cost": {
     "secu_table": {
-      "tokens": 173,
-      "cached_tokens": 726258,
+      "tokens": 0,
+      "cached_tokens": 726431,
       "attempts": 1,
-      "elapsed": 10.203999999997905,
-      "calls": 1,
-      "cached": 3440
+      "elapsed": 4.25,
+      "calls": 0,
+      "cached": 3441
     },
     "secu_table/uncleaned": {
-      "tokens": 173,
-      "cached_tokens": 1474761,
+      "tokens": 0,
+      "cached_tokens": 1474934,
       "attempts": 1,
-      "elapsed": 11.906000000002678,
-      "calls": 1,
-      "cached": 7078
+      "elapsed": 4.280999999959022,
+      "calls": 0,
+      "cached": 7079
     },
     "secu_test": {
-      "tokens": 345,
-      "cached_tokens": 1604871,
+      "tokens": 0,
+      "cached_tokens": 1605216,
       "attempts": 1,
-      "elapsed": 42.328999999997905,
-      "calls": 2,
-      "cached": 7501
+      "elapsed": 29.90700000000652,
+      "calls": 0,
+      "cached": 7503
     },
     "mammotab": {
       "tokens": 0,
-      "cached_tokens": 7775774,
+      "cached_tokens": 4664412,
       "attempts": 1,
-      "elapsed": 83.32800000000134,
+      "elapsed": 9.875,
       "calls": 0,
-      "cached": 35250
+      "cached": 21385
     },
     "mammotab/blind": {
       "tokens": 0,
-      "cached_tokens": 2684190,
+      "cached_tokens": 1771576,
       "attempts": 1,
-      "elapsed": 33.93800000000192,
+      "elapsed": 7.1560000000172295,
       "calls": 0,
-      "cached": 13520
+      "cached": 8962
     },
     "external": {
       "tokens": 102439,

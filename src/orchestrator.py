@@ -46,7 +46,13 @@ def annotate(model, track, fresh=True, raw=False, isolated=False):
     )
     index = Index(graph, track)
     targets = defaultdict(list)
-    if track != "mammotab":
+    if track == "mammotab":
+        from scripts.submission import coordinates
+
+        targets = defaultdict(set)
+        for name, i, j in coordinates(track, "cea"):
+            targets[name].add((i, j))
+    else:
         ontology = schema.Ontology(graph)
         if track == "secu_test":
             cve = CVEIndex(LocalGraph("graphs/sepses/cve"))
@@ -73,7 +79,9 @@ def annotate(model, track, fresh=True, raw=False, isolated=False):
         if track == "mammotab":
             from src.agents.mammo import annotate_cells
 
-            plan = annotate_cells(session, index, t, out, before, isolated)
+            plan = annotate_cells(
+                session, index, t, out, before, isolated, targets[name]
+            )
             family = "Wikidata"
         else:
             family = (

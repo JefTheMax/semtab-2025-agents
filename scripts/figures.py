@@ -100,3 +100,21 @@ def scores(metrics, keys):
             d.rectangle((350, top - 13, x, top + 13), fill=colors[j])
             label(d, x + 18, top, f"{v:.4f}".replace(".", ","), 31, anchor="lm")
     im.save(DIR / "metrics.png")
+
+
+def comparison(series):
+    im, d = canvas(530)
+    for i, (name, x) in enumerate(series):
+        y = 75 + i * 95
+        label(d, 10, y + 15, name, 34, True, anchor="lm")
+        for j, (stage, color, title) in enumerate(
+            [("before", BLUE, "До проверки"), ("after", GREEN, "После проверки")]
+        ):
+            if not i:
+                label(d, 500 + j * 550, 23, title, 34, True, color)
+            v = x[stage]["f1"]
+            right = 365 + int(1030 * v)
+            top = y + 36 * j
+            d.rectangle((365, top - 12, right, top + 12), fill=color)
+            label(d, right + 16, top, f"{v:.4f}".replace(".", ","), 30, anchor="lm")
+    im.save(DIR / "comparison.png")

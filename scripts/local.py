@@ -14,12 +14,37 @@ def run():
     p = argparse.ArgumentParser()
     p.add_argument(
         "mode",
-        choices=["ready", "verify", "evaluate", "resume", "fresh", "smoke", "report"],
+        choices=[
+            "demo",
+            "wiki",
+            "replay",
+            "ready",
+            "verify",
+            "evaluate",
+            "resume",
+            "fresh",
+            "smoke",
+            "report",
+        ],
         nargs="?",
         default="verify",
     )
     args = p.parse_args()
+    if args.mode == "demo":
+        from scripts.demo import main
+
+        main()
+        return
     check()
+    if args.mode == "replay":
+        from scripts.replay import main
+
+        main()
+    if args.mode == "wiki":
+        from scripts.secu_wiki import experiment
+
+        experiment()
+
     if args.mode == "ready":
         from scripts.portable import members
 
@@ -55,6 +80,9 @@ def run():
         from main import experiment
 
         experiment(argparse.Namespace(fresh=args.mode == "fresh", track="all"))
+        from scripts.secu_wiki import experiment as wiki
+
+        wiki(args.mode == "fresh")
     if args.mode != "verify":
         evaluate()
     suite = unittest.defaultTestLoader.discover("tests")

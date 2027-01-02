@@ -1,0 +1,30 @@
+{
+  "before": {
+    "correct": 171,
+    "submitted": 1038,
+    "targets": 1038,
+    "precision": 0.16473988439306358,
+    "recall": 0.16473988439306358,
+    "f1": 0.16473988439306358,
+    "tables": 75,
+    "raw_gold": 1038,
+    "duplicates": 0,
+    "unscored": 0,
+    "predictions": 1038
+  },
+  "after": {
+    "correct": 305,
+    "submitted": 1038,
+    "targets": 1038,
+    "precision": 0.29383429672447015,
+    "recall": 0.29383429672447015,
+    "f1": 0.29383429672447015,
+    "tables": 75,
+    "raw_gold": 1038,
+    "duplicates": 0,
+    "unscored": 0,
+    "predictions": 1038
+  },
+  "fixed": 149,
+  "regressed": 15
+}

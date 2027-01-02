@@ -27,23 +27,9 @@ def paths():
 
 
 def device(server):
-    if settings()["accelerator"] == "CPU":
-        return ["--device", "none", "-ngl", "0"]
-    import re
-
-    res = subprocess.run(
-        [str(server), "--list-devices"],
-        capture_output=True,
-        text=True,
-        errors="replace",
-        timeout=30,
-        creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0),
-    )
-    for line in (res.stdout + res.stderr).splitlines():
-        hit = re.search(r"(Vulkan[0-9]+): (.*)", line)
-        if hit and settings()["accelerator"] in hit[2]:
-            return ["--device", hit[1], "-ngl", "99", "-fa", "on"]
-    return ["-ngl", "0"]
+    if settings()["accelerator"] != "CPU":
+        raise ValueError("Только CPU. Выгрузка на GPU отключена.")
+    return ["--device", "none", "-ngl", "0"]
 
 
 def command(server, model):
@@ -96,12 +82,9 @@ def running():
                 return False
 
         if ready():
-            if settings()["accelerator"] == "CPU":
-                raise RuntimeError(
-                    "Порт занят. Нельзя подтвердить режим CPU существующего сервера."
-                )
-            yield
-            return
+            raise RuntimeError(
+                "Порт занят. Нельзя подтвердить режим CPU существующего сервера."
+            )
         Path("results").mkdir(exist_ok=True)
         with open("results/server.log", "w", encoding="utf8") as log:
             proc = subprocess.Popen(

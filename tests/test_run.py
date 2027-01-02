@@ -13,17 +13,12 @@ class Experiment(unittest.TestCase):
             track, task = key.rsplit("_", 1)
             self.assertEqual(evaluate(track, task)[0], reference)
 
-    def test_every_cell(self):
+    def test_only_target_cells(self):
         with open("results/mammotab/cea.csv", encoding="utf8", newline="") as f:
             rows = list(csv.DictReader(f))
-        from src.orchestrator import tables
+        from scripts.submission import coordinates
 
-        expected = {
-            (t["name"] + ".csv", i, j)
-            for t in tables("mammotab")
-            for i, row in enumerate(t["rows"])
-            for j in range(len(row))
-        }
+        expected = {(t + ".csv", i, j) for t, i, j in coordinates("mammotab", "cea")}
         self.assertEqual(len(rows), len(expected))
         self.assertEqual(
             {(r["table"], int(r["row"]), int(r["column"])) for r in rows}, expected

@@ -7,48 +7,48 @@
       "P": 91
     },
     "cea": {
-      "examined": 20966,
-      "verified": 8118,
-      "stable": 4587,
-      "first_position": 3352,
-      "other_position": 4766,
-      "changed": 1902,
+      "examined": 10510,
+      "verified": 4515,
+      "stable": 2561,
+      "first_position": 1942,
+      "other_position": 2573,
+      "changed": 900,
       "graph_resolved": 0,
       "adjudication": 0,
       "confirmed": 0,
-      "stable_alternative": 483,
-      "stable_abstain": 51,
-      "multi_entity": 5506,
-      "empty_pool": 12848,
-      "unique_questions": 7963
+      "stable_alternative": 214,
+      "stable_abstain": 10,
+      "multi_entity": 2950,
+      "empty_pool": 5995,
+      "unique_questions": 4412
     },
     "tool_choices": {
-      "S": 4523,
-      "L": 7643,
-      "P": 434
+      "S": 3059,
+      "L": 4863,
+      "P": 243
     }
   },
   "mammotab/blind": {
     "cea": {
-      "examined": 22983,
-      "verified": 10083,
-      "stable": 6725,
-      "first_position": 4691,
-      "other_position": 5392,
-      "changed": 1980,
+      "examined": 11779,
+      "verified": 5734,
+      "stable": 3885,
+      "first_position": 2723,
+      "other_position": 3011,
+      "changed": 1007,
       "graph_resolved": 0,
       "adjudication": 0,
       "confirmed": 0,
-      "stable_alternative": 554,
-      "stable_abstain": 13,
-      "multi_entity": 5605,
-      "empty_pool": 12900,
-      "unique_questions": 4602
+      "stable_alternative": 304,
+      "stable_abstain": 5,
+      "multi_entity": 3009,
+      "empty_pool": 6045,
+      "unique_questions": 2969
     },
     "tool_choices": {
-      "L": 1775,
-      "S": 1601,
-      "P": 121
+      "L": 1279,
+      "S": 961,
+      "P": 70
     }
   },
   "secu_table": {

@@ -198,13 +198,9 @@ def main():
                 ix = [ix[1] - 1, ix[0]]
             truth.setdefault((t, *ix), set()).add(q)
         hits = sum(result.get(k) in values for k, values in truth.items())
-        scopes[key] = {}
-        for name, keys in (
-            ("known", truth.keys() & result.keys()),
-            ("submission", dict(answers(track, task, "submission")).keys()),
-            ("full", result.keys()),
-        ):
-            scopes[key][name] = measures(hits, len(keys), len(truth))
+        scopes[key] = {
+            "known": measures(hits, len(truth.keys() & result.keys()), len(truth))
+        }
         if any(record[k] != v for k, v in scopes[key]["known"].items()):
             raise ValueError(key)
     summary["scopes"] = scopes

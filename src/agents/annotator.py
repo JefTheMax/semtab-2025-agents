@@ -42,7 +42,9 @@ class Session:
         if key in self.calls:
             self.reused += 1
         else:
-            if key in self.ledger.previous:
+            if hasattr(self.model, "replay"):
+                result = self.model.replay(role, msg, options)
+            elif key in self.ledger.previous:
                 result = self.ledger.previous[key]
                 self.restored += 1
             elif not self.fresh and p.exists():

@@ -9,8 +9,8 @@
     "tables": 500,
     "raw_gold": 13177,
     "duplicates": 0,
-    "unscored": 42309,
-    "predictions": 55486
+    "unscored": 7984,
+    "predictions": 21161
   },
   "secu_table_cea": {
     "correct": 7931,

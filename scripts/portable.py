@@ -34,6 +34,7 @@ def members():
                 yield f.as_posix()
     yield from [
         "README.md",
+        "DEFENSE.md",
         "main.py",
         "run_local.cmd",
         "requirements.txt",

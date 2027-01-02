@@ -1,0 +1,82 @@
+{
+ "9d84c45a4e3c52089a30b4bc": {
+  "role": "annotator",
+  "message": "Wikidata CEA for CWE headers. Choose a rule for this group. Examples: ['CWE-ID', 'Name', 'Weakness Abstraction']\nL=label search S=SPARQL P=properties",
+  "action": "L",
+  "input": 153,
+  "output": 2,
+  "seconds": 7.547000000020489
+ },
+ "09b88ee9faa63eca304614b2": {
+  "role": "annotator",
+  "message": "Wikidata CEA for CWE headers. Choose a rule for this group. Examples: ['CWE-ID', 'Name', 'Weakness Abstraction']\nlabel search -> ['Common Weakness Enumeration', 'Common Weakness Enumeration ID']\nE=exact label only A=allow exact aliases too S=SPARQL P=properties",
+  "action": "E",
+  "input": 177,
+  "output": 2,
+  "seconds": 2.202999999979511
+ },
+ "f4d9775b30eab0a4d49e06dd": {
+  "role": "reviewer",
+  "message": "Wikidata CEA for CWE headers. Choose a rule for this group. Examples: ['CWE-ID', 'Name', 'Weakness Abstraction'] Initial rule E may miss synonyms.\nL=label search S=SPARQL P=properties",
+  "action": "L",
+  "input": 178,
+  "output": 2,
+  "seconds": 8.187000000034459
+ },
+ "cbd7b672e43c464654292bec": {
+  "role": "reviewer",
+  "message": "Wikidata CEA for CWE headers. Choose a rule for this group. Examples: ['CWE-ID', 'Name', 'Weakness Abstraction'] Initial rule E may miss synonyms.\nlabel search -> ['Common Weakness Enumeration', 'Common Weakness Enumeration ID']\nV=decide using evidence S=SPARQL P=properties",
+  "action": "V",
+  "input": 197,
+  "output": 2,
+  "seconds": 2.312999999965541
+ },
+ "776d56b93dc00fe637aafac9": {
+  "role": "reviewer",
+  "message": "Wikidata CEA for CWE headers. Choose a rule for this group. Examples: ['CWE-ID', 'Name', 'Weakness Abstraction'] Initial rule E may miss synonyms.\nlabel search -> ['Common Weakness Enumeration', 'Common Weakness Enumeration ID']\nK=keep R=rerank by security description and expanded terms",
+  "action": "K",
+  "input": 196,
+  "output": 2,
+  "seconds": 1.2650000000139698
+ },
+ "022fb0597e7c010532a250c4": {
+  "role": "annotator",
+  "message": "Wikidata CEA for CWE weakness names. Choose a rule for this group. Examples: ['Improper Input Validation', \"Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')\", \"Improper Neutralization of Input During Web Page Generation ('Cross-site Scri\nL=label search S=SPARQL P=properties",
+  "action": "L",
+  "input": 181,
+  "output": 2,
+  "seconds": 3.6089999999967404
+ },
+ "5399d07d777a0a05f2bdde77": {
+  "role": "annotator",
+  "message": "Wikidata CEA for CWE weakness names. Choose a rule for this group. Examples: ['Improper Input Validation', \"Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')\", \"Improper Neutralization of Input During Web Page Generation ('Cross-site Scri\nlabel search -> ['validation', 'validation', 'improper input validation']\nE=exact label only A=allow exact aliases too S=SPARQL P=properties",
+  "action": "E",
+  "input": 204,
+  "output": 2,
+  "seconds": 2.2969999999622814
+ },
+ "94d9256a0cdd226791e806c6": {
+  "role": "reviewer",
+  "message": "Wikidata CEA for CWE weakness names. Choose a rule for this group. Examples: ['Improper Input Validation', \"Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')\", \"Improper Neutralization of Input During Web Page Generation ('Cross-site Scri Initial rule E may miss synonyms.\nL=label search S=SPARQL P=properties",
+  "action": "L",
+  "input": 205,
+  "output": 2,
+  "seconds": 4.078000000037719
+ },
+ "4f48277ac07a5d4472a70eed": {
+  "role": "reviewer",
+  "message": "Wikidata CEA for CWE weakness names. Choose a rule for this group. Examples: ['Improper Input Validation', \"Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')\", \"Improper Neutralization of Input During Web Page Generation ('Cross-site Scri Initial rule E may miss synonyms.\nlabel search -> ['validation', 'validation', 'improper input validation']\nV=decide using evidence S=SPARQL P=properties",
+  "action": "V",
+  "input": 223,
+  "output": 2,
+  "seconds": 2.062999999965541
+ },
+ "4112ca98b6cb0e821897d7a1": {
+  "role": "reviewer",
+  "message": "Wikidata CEA for CWE weakness names. Choose a rule for this group. Examples: ['Improper Input Validation', \"Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')\", \"Improper Neutralization of Input During Web Page Generation ('Cross-site Scri Initial rule E may miss synonyms.\nlabel search -> ['validation', 'validation', 'improper input validation']\nK=keep R=rerank by security description and expanded terms",
+  "action": "R",
+  "input": 222,
+  "output": 2,
+  "seconds": 1.2810000000172295
+ }
+}

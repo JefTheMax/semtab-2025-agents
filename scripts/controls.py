@@ -34,6 +34,10 @@ def control(track):
         requests = defaultdict(list)
         for name, col, row in json.loads(Path("data/targets/cea.json").read_text()):
             requests[name].append((int(row) - 1, int(col)))
+    else:
+        from scripts.submission import coordinates
+
+        targets = coordinates(track, "cea")
     for t in tables(track):
         name = t["name"]
         if track == "secu_table":
@@ -47,6 +51,8 @@ def control(track):
             profile = column_profile(idx, t["rows"])
             for i, row in enumerate(t["rows"]):
                 for j, v in enumerate(row):
+                    if (name, i, j) not in targets:
+                        continue
                     for mode in ["rules", "isolated"]:
                         context = (
                             " ".join(row[:j] + row[j + 1 :])[:180]
