@@ -2,6 +2,7 @@
 
 import csv
 import gzip
+import hashlib
 import io
 import json
 import zipfile
@@ -85,6 +86,19 @@ def complete():
         )
         stats[stage]["correct_nil"] = sum(q == answers[k] == "NIL" for k, q in truth)
     a, b = outputs
+    raw = {k: v["entity_id"] for k, v in predictions(ROOT / "reviewer").items()}
+    if raw.keys() != a.keys():
+        raise ValueError("Reviewer coverage")
+    stats["reviewer"] = compare(truth, list(raw.items()))[0]
+    dev = set(sorted({k[0] for k in a}, key=lambda t: hashlib.sha256(t.encode()).digest())[:150])
+    stats["splits"] = {}
+    for name, flag in [("development", True), ("check", False)]:
+        subset = [(k, q) for k, q in truth if (k[0] in dev) == flag]
+        stats["splits"][name] = {
+            stage: compare(subset, [(k, ans[k]) for k, _ in subset])[0]
+            for stage, ans in [("before", a), ("reviewer", raw), ("after", b)]
+        }
+    stats["retained"] = sum(b[k] != raw[k] for k in a)
     changes = [
         [*k, a[k], b[k], q, "fixed" if b[k] == q else "regressed"]
         for k, q in truth

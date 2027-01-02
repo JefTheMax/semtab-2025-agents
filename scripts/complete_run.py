@@ -7,6 +7,7 @@ import time
 from collections import Counter, defaultdict
 
 from scripts.complete_graph import PACK
+from scripts.guard import apply
 from scripts.complete_sample import DEST, ROOT, TARGET
 from scripts.snapshot import facts, validate
 from scripts.start_model import contextual_settings as settings
@@ -194,9 +195,10 @@ def experiment(fresh=True):
                 menu=menu,
                 candidates=pool[:3],
             )
-        export(ROOT, "cea", after)
+        export(ROOT / "reviewer", "cea", after)
         (ROOT / "decisions.json").write_text(json.dumps(plans, indent=1))
         stats = session.save()
+        apply()
     stats.update(
         elapsed_seconds=time.monotonic() - start + stats["prior_elapsed"],
         device="CPU",

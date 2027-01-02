@@ -23,6 +23,20 @@
     "correct_nil": 6367
   },
   "after": {
+    "correct": 8929,
+    "submitted": 14975,
+    "targets": 14975,
+    "precision": 0.5962604340567613,
+    "recall": 0.5962604340567613,
+    "f1": 0.5962604340567613,
+    "tables": 500,
+    "raw_gold": 14975,
+    "duplicates": 0,
+    "unscored": 0,
+    "predictions": 14975,
+    "correct_nil": 6344
+  },
+  "reviewer": {
     "correct": 8803,
     "submitted": 14975,
     "targets": 14975,
@@ -33,9 +47,93 @@
     "raw_gold": 14975,
     "duplicates": 0,
     "unscored": 0,
-    "predictions": 14975,
-    "correct_nil": 6350
+    "predictions": 14975
   },
-  "fixed": 28,
-  "regressed": 172
+  "splits": {
+    "development": {
+      "before": {
+        "correct": 4458,
+        "submitted": 6245,
+        "targets": 6245,
+        "precision": 0.7138510808646917,
+        "recall": 0.7138510808646917,
+        "f1": 0.7138510808646916,
+        "tables": 150,
+        "raw_gold": 6245,
+        "duplicates": 0,
+        "unscored": 0,
+        "predictions": 6245
+      },
+      "reviewer": {
+        "correct": 4366,
+        "submitted": 6245,
+        "targets": 6245,
+        "precision": 0.6991192954363491,
+        "recall": 0.6991192954363491,
+        "f1": 0.6991192954363491,
+        "tables": 150,
+        "raw_gold": 6245,
+        "duplicates": 0,
+        "unscored": 0,
+        "predictions": 6245
+      },
+      "after": {
+        "correct": 4452,
+        "submitted": 6245,
+        "targets": 6245,
+        "precision": 0.7128903122497998,
+        "recall": 0.7128903122497998,
+        "f1": 0.7128903122497998,
+        "tables": 150,
+        "raw_gold": 6245,
+        "duplicates": 0,
+        "unscored": 0,
+        "predictions": 6245
+      }
+    },
+    "check": {
+      "before": {
+        "correct": 4489,
+        "submitted": 8730,
+        "targets": 8730,
+        "precision": 0.5142038946162657,
+        "recall": 0.5142038946162657,
+        "f1": 0.5142038946162657,
+        "tables": 350,
+        "raw_gold": 8730,
+        "duplicates": 0,
+        "unscored": 0,
+        "predictions": 8730
+      },
+      "reviewer": {
+        "correct": 4437,
+        "submitted": 8730,
+        "targets": 8730,
+        "precision": 0.5082474226804123,
+        "recall": 0.5082474226804123,
+        "f1": 0.5082474226804123,
+        "tables": 350,
+        "raw_gold": 8730,
+        "duplicates": 0,
+        "unscored": 0,
+        "predictions": 8730
+      },
+      "after": {
+        "correct": 4477,
+        "submitted": 8730,
+        "targets": 8730,
+        "precision": 0.5128293241695303,
+        "recall": 0.5128293241695303,
+        "f1": 0.5128293241695303,
+        "tables": 350,
+        "raw_gold": 8730,
+        "duplicates": 0,
+        "unscored": 0,
+        "predictions": 8730
+      }
+    }
+  },
+  "retained": 368,
+  "fixed": 6,
+  "regressed": 24
 }

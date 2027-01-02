@@ -23,6 +23,7 @@ def examples():
             err = errors.get((t, i, j))
             if not err or not r["value"] or not r["context"]:
                 continue
+            r["after"] = err["actual"]
             q = err["expected"]
             prefix = f"{t} [{i}, {j}]. «{short(r['value'], 34)}», рядом «{short(r['context'], 42)}». "
             if q == "NIL" and r["after"] != "NIL":

@@ -125,7 +125,7 @@ table,row,column,entity_id,entity_name
 0T3RDHZV.csv,65,0,NIL,
 0T3RDHZV.csv,66,0,NIL,
 0VPJG4ON.csv,0,0,Q1261,Colorado
-0VPJG4ON.csv,1,0,NIL,
+0VPJG4ON.csv,1,0,Q1076696,Tim Drake
 0VPJG4ON.csv,2,0,NIL,
 0VPJG4ON.csv,3,0,Q1546,Iowa
 0VPJG4ON.csv,4,0,NIL,
@@ -138,7 +138,7 @@ table,row,column,entity_id,entity_name
 0VPJG4ON.csv,11,0,Q1223,Washington
 0WO9RXAE.csv,0,1,Q184469,County Kerry
 0WO9RXAE.csv,1,1,Q169923,County Galway
-0WO9RXAE.csv,2,1,NIL,
+0WO9RXAE.csv,2,1,Q179424,County Donegal
 0WO9RXAE.csv,3,1,NIL,
 0WO9RXAE.csv,4,1,NIL,
 0WO9RXAE.csv,5,1,Q178626,County Mayo
@@ -414,7 +414,7 @@ table,row,column,entity_id,entity_name
 1XDN234U.csv,1,1,Q78,Basel
 1XDN234U.csv,2,1,Q78,Basel
 1XDN234U.csv,3,1,Q78,Basel
-1XDN234U.csv,4,1,NIL,
+1XDN234U.csv,4,1,Q78,Basel
 1XDN234U.csv,5,1,Q78,Basel
 25JFWH2X.csv,0,0,NIL,
 25JFWH2X.csv,1,0,NIL,
@@ -660,7 +660,7 @@ table,row,column,entity_id,entity_name
 3NGIOOR1.csv,0,1,Q183,Germany
 3NGIOOR1.csv,1,1,Q145,United Kingdom
 3NGIOOR1.csv,2,1,Q22890,Ireland
-3NGIOOR1.csv,3,1,Q29999,Kingdom of the Netherlands
+3NGIOOR1.csv,3,1,Q55,Netherlands
 3NGIOOR1.csv,4,1,Q36,Poland
 3NGIOOR1.csv,5,1,Q213,Czech Republic
 3NGIOOR1.csv,6,1,Q142,France
@@ -730,11 +730,11 @@ table,row,column,entity_id,entity_name
 56PIHPMM.csv,3,0,Q1400,Pennsylvania
 56PIHPMM.csv,4,0,Q1393,Delaware
 56PIHPMM.csv,5,0,Q1391,Maryland
-56PIHPMM.csv,6,0,Q1733,Magdeburg
+56PIHPMM.csv,6,0,Q1391,Maryland
 56PIHPMM.csv,7,0,Q3551781,District of Columbia
 56PIHPMM.csv,8,0,Q1370,Virginia
 56PIHPMM.csv,9,0,Q1370,Virginia
-56PIHPMM.csv,10,0,Q3108914,various artists
+56PIHPMM.csv,10,0,Q1370,Virginia
 56PIHPMM.csv,11,0,Q1370,Virginia
 56PIHPMM.csv,12,0,Q1370,Virginia
 56PIHPMM.csv,13,0,Q1370,Virginia
@@ -743,19 +743,19 @@ table,row,column,entity_id,entity_name
 56PIHPMM.csv,16,0,Q1454,North Carolina
 56PIHPMM.csv,17,0,Q1454,North Carolina
 56PIHPMM.csv,18,0,Q1454,North Carolina
-56PIHPMM.csv,19,0,Q1024426,University of South Carolina
+56PIHPMM.csv,19,0,Q1456,South Carolina
 56PIHPMM.csv,20,0,Q1456,South Carolina
 56PIHPMM.csv,21,0,Q1456,South Carolina
 56PIHPMM.csv,22,0,Q1428,Georgia
-56PIHPMM.csv,23,0,Q9142,Irish
+56PIHPMM.csv,23,0,Q1428,Georgia
 56PIHPMM.csv,24,0,Q1428,Georgia
-56PIHPMM.csv,25,0,NIL,
+56PIHPMM.csv,25,0,Q173,Alabama
 56PIHPMM.csv,26,0,Q173,Alabama
 56PIHPMM.csv,27,0,Q173,Alabama
-56PIHPMM.csv,28,0,Q13353,Montserrat
-56PIHPMM.csv,29,0,NIL,
-56PIHPMM.csv,30,0,Q13353,Montserrat
-56PIHPMM.csv,31,0,Q13353,Montserrat
+56PIHPMM.csv,28,0,Q1494,Mississippi
+56PIHPMM.csv,29,0,Q1494,Mississippi
+56PIHPMM.csv,30,0,Q1494,Mississippi
+56PIHPMM.csv,31,0,Q1494,Mississippi
 56PIHPMM.csv,32,0,Q1588,Louisiana
 56PIHPMM.csv,33,0,Q1588,Louisiana
 56PIHPMM.csv,0,1,Q60,New York City
@@ -765,8 +765,8 @@ table,row,column,entity_id,entity_name
 56PIHPMM.csv,4,1,Q576212,Wilmington
 56PIHPMM.csv,5,1,Q5092,Baltimore
 56PIHPMM.csv,6,1,Q1715,Hanover
-56PIHPMM.csv,7,1,Q61,"Washington, D.C."
-56PIHPMM.csv,8,1,Q88,Alexandria
+56PIHPMM.csv,7,1,Q1223,Washington
+56PIHPMM.csv,8,1,Q87,Alexandria
 56PIHPMM.csv,9,1,NIL,
 56PIHPMM.csv,10,1,NIL,
 56PIHPMM.csv,11,1,NIL,
@@ -808,14 +808,14 @@ table,row,column,entity_id,entity_name
 57IC3MMD.csv,13,0,NIL,
 57IC3MMD.csv,14,0,NIL,
 57IC3MMD.csv,15,0,NIL,
-5B7BLEIA.csv,0,1,NIL,
+5B7BLEIA.csv,0,1,Q19446,Blackburn Rovers F.C.
 5B7BLEIA.csv,1,1,Q18721,Norwich City F.C.
 5B7BLEIA.csv,2,1,Q18741,Tottenham Hotspur F.C.
 5B7BLEIA.csv,3,1,Q9653,Ipswich Town F.C.
 5B7BLEIA.csv,0,3,Q19490,Nottingham Forest F.C.
 5B7BLEIA.csv,1,3,Q18716,Newcastle United F.C.
 5B7BLEIA.csv,2,3,Q9616,Chelsea F.C.
-5B7BLEIA.csv,3,3,NIL,
+5B7BLEIA.csv,3,3,Q19449,Blackpool F.C.
 5BODV8OS.csv,0,2,NIL,
 5BODV8OS.csv,1,2,NIL,
 5BODV8OS.csv,2,2,NIL,
@@ -891,7 +891,7 @@ table,row,column,entity_id,entity_name
 5VACMOKV.csv,10,0,Q3244212,Jeff Conine
 5VACMOKV.csv,11,0,NIL,
 5VACMOKV.csv,12,0,NIL,
-5VACMOKV.csv,13,0,NIL,
+5VACMOKV.csv,13,0,Q100838902,Ben Johnson
 5VACMOKV.csv,14,0,NIL,
 5VACMOKV.csv,15,0,NIL,
 5VACMOKV.csv,16,0,NIL,
@@ -1062,7 +1062,7 @@ table,row,column,entity_id,entity_name
 6LU78JNG.csv,6,0,NIL,
 6LU78JNG.csv,7,0,Q7817995,Tom Wasow
 6LUL7ZQK.csv,0,1,Q10962,rugby league
-6LUL7ZQK.csv,1,1,Q5378,rugby
+6LUL7ZQK.csv,1,1,Q5849,rugby union
 6LUL7ZQK.csv,2,1,Q41323,American football
 6LUL7ZQK.csv,3,1,Q131471,darts
 6LUL7ZQK.csv,4,1,Q5386,auto racing
@@ -1077,7 +1077,7 @@ table,row,column,entity_id,entity_name
 6NEKYIZX.csv,5,1,NIL,
 6OX5EFCB.csv,0,0,Q525,Sun
 6OX5EFCB.csv,1,0,NIL,
-6OX5EFCB.csv,2,0,Q313,Venus
+6OX5EFCB.csv,2,0,Q15068531,Venus
 6OX5EFCB.csv,3,0,Q1755607,La Terre
 6OX5EFCB.csv,4,0,NIL,
 6OX5EFCB.csv,5,0,Q111,Mars
@@ -1090,7 +1090,7 @@ table,row,column,entity_id,entity_name
 6TXPMBTT.csv,4,0,Q180420,Ross County F.C.
 6TXPMBTT.csv,5,0,NIL,
 6TXPMBTT.csv,6,0,Q576562,Kilmarnock
-6TXPMBTT.csv,7,0,NIL,
+6TXPMBTT.csv,7,0,Q19593,Celtic F.C.
 6TXPMBTT.csv,8,0,Q36405,Aberdeen
 6ZXQNOQL.csv,0,0,NIL,
 6ZXQNOQL.csv,1,0,NIL,
@@ -1211,7 +1211,7 @@ table,row,column,entity_id,entity_name
 7UMCTEWW.csv,1,1,NIL,
 7UMCTEWW.csv,2,1,NIL,
 7UMCTEWW.csv,0,2,Q1221,Idaho
-7UMCTEWW.csv,1,2,Q1204,Illinois
+7UMCTEWW.csv,1,2,Q1196074,he
 7UMCTEWW.csv,2,2,Q1581,Missouri
 7UTTBIHH.csv,0,0,NIL,
 7UTTBIHH.csv,1,0,NIL,
@@ -1221,7 +1221,7 @@ table,row,column,entity_id,entity_name
 7UTTBIHH.csv,5,0,Q1375037,Amherst
 7UTTBIHH.csv,6,0,NIL,
 7UTTBIHH.csv,7,0,NIL,
-7UTTBIHH.csv,8,0,Q84,London
+7UTTBIHH.csv,8,0,Q2749,Augsburg
 7UTTBIHH.csv,9,0,NIL,
 7UTTBIHH.csv,10,0,NIL,
 7UTTBIHH.csv,11,0,NIL,
@@ -1258,7 +1258,7 @@ table,row,column,entity_id,entity_name
 7UTTBIHH.csv,42,0,NIL,
 7UTTBIHH.csv,43,0,NIL,
 7UTTBIHH.csv,44,0,NIL,
-7UTTBIHH.csv,45,0,NIL,
+7UTTBIHH.csv,45,0,Q34969,Benjamin Franklin
 7UTTBIHH.csv,46,0,Q472675,Frederick
 7UTTBIHH.csv,47,0,NIL,
 7UTTBIHH.csv,48,0,NIL,
@@ -1269,7 +1269,7 @@ table,row,column,entity_id,entity_name
 7UTTBIHH.csv,53,0,Q3133,green
 7UTTBIHH.csv,54,0,Q2092701,Greenville
 7UTTBIHH.csv,55,0,Q2141,Halifax
-7UTTBIHH.csv,56,0,Q342043,Hampton
+7UTTBIHH.csv,56,0,Q16870472,Hampton
 7UTTBIHH.csv,57,0,Q1715,Hanover
 7UTTBIHH.csv,58,0,NIL,
 7UTTBIHH.csv,59,0,NIL,
@@ -1283,7 +1283,7 @@ table,row,column,entity_id,entity_name
 7UTTBIHH.csv,67,0,NIL,
 7UTTBIHH.csv,68,0,NIL,
 7UTTBIHH.csv,69,0,NIL,
-7UTTBIHH.csv,70,0,Q501761,Lexington
+7UTTBIHH.csv,70,0,Q49241,Lexington
 7UTTBIHH.csv,71,0,NIL,
 7UTTBIHH.csv,72,0,NIL,
 7UTTBIHH.csv,73,0,Q84,London
@@ -1299,7 +1299,7 @@ table,row,column,entity_id,entity_name
 7UTTBIHH.csv,83,0,Q1857774,Nelson
 7UTTBIHH.csv,84,0,NIL,
 7UTTBIHH.csv,85,0,NIL,
-7UTTBIHH.csv,86,0,Q49231,Norfolk
+7UTTBIHH.csv,86,0,Q23109,Norfolk
 7UTTBIHH.csv,87,0,Q192240,Northampton
 7UTTBIHH.csv,88,0,Q23079,Northumberland
 7UTTBIHH.csv,89,0,NIL,
@@ -1307,7 +1307,7 @@ table,row,column,entity_id,entity_name
 7UTTBIHH.csv,91,0,Q3355089,Syracuse Orange
 7UTTBIHH.csv,92,0,NIL,
 7UTTBIHH.csv,93,0,NIL,
-7UTTBIHH.csv,94,0,Q80027,Petersburg
+7UTTBIHH.csv,94,0,Q511964,Petersburg
 7UTTBIHH.csv,95,0,NIL,
 7UTTBIHH.csv,96,0,NIL,
 7UTTBIHH.csv,97,0,Q72259,Portsmouth
@@ -1319,7 +1319,7 @@ table,row,column,entity_id,entity_name
 7UTTBIHH.csv,103,0,NIL,
 7UTTBIHH.csv,104,0,NIL,
 7UTTBIHH.csv,105,0,NIL,
-7UTTBIHH.csv,106,0,Q2500974,Richmond
+7UTTBIHH.csv,106,0,Q1009324,Richmond
 7UTTBIHH.csv,107,0,NIL,
 7UTTBIHH.csv,108,0,NIL,
 7UTTBIHH.csv,109,0,NIL,
@@ -1339,7 +1339,7 @@ table,row,column,entity_id,entity_name
 7UTTBIHH.csv,123,0,NIL,
 7UTTBIHH.csv,124,0,NIL,
 7UTTBIHH.csv,125,0,NIL,
-7UTTBIHH.csv,126,0,Q61,"Washington, D.C."
+7UTTBIHH.csv,126,0,Q1223,Washington
 7UTTBIHH.csv,127,0,Q1282929,Waynesboro
 7UTTBIHH.csv,128,0,Q23326,Westmorland
 7UTTBIHH.csv,129,0,Q492346,Williamsburg
@@ -1453,20 +1453,20 @@ table,row,column,entity_id,entity_name
 8TABYJIS.csv,4,0,Q1546,Iowa
 8TABYJIS.csv,5,0,Q1553,Nebraska
 8TABYJIS.csv,6,0,NIL,
-8TABYJIS.csv,7,0,Q178848,University of Notre Dame
+8TABYJIS.csv,7,0,Q746071,Notre Dame
 8TABYJIS.csv,8,0,Q1782948,Tennessee State University
 8TABYJIS.csv,9,0,Q1342,Pittsburgh
 8TABYJIS.csv,10,0,NIL,
 8TABYJIS.csv,11,0,Q1537,Wisconsin
 8TABYJIS.csv,0,1,NIL,
-8TABYJIS.csv,1,1,Q4905641,Big Eight
+8TABYJIS.csv,1,1,Q4905642,Big Eight Conference
 8TABYJIS.csv,2,1,NIL,
 8TABYJIS.csv,3,1,Q729478,Big Ten Conference
-8TABYJIS.csv,4,1,NIL,
-8TABYJIS.csv,5,1,NIL,
+8TABYJIS.csv,4,1,Q729478,Big Ten Conference
+8TABYJIS.csv,5,1,Q4905642,Big Eight Conference
 8TABYJIS.csv,6,1,NIL,
 8TABYJIS.csv,7,1,NIL,
-8TABYJIS.csv,8,1,NIL,
+8TABYJIS.csv,8,1,Q729478,Big Ten Conference
 8TABYJIS.csv,9,1,Q7820700,Big East Conference
 8TABYJIS.csv,10,1,NIL,
 8TABYJIS.csv,11,1,Q729478,Big Ten Conference
@@ -1553,13 +1553,13 @@ table,row,column,entity_id,entity_name
 9HTVXBWK.csv,0,2,NIL,
 9HTVXBWK.csv,1,2,Q109092,Kilkenny
 9HTVXBWK.csv,2,2,Q7079018,Offaly
-9HTVXBWK.csv,3,2,Q6487881,Laois
+9HTVXBWK.csv,3,2,Q17577683,Laois
 9HTVXBWK.csv,4,2,Q109092,Kilkenny
-9HTVXBWK.csv,5,2,Q55299,County Laois
-9HTVXBWK.csv,6,2,Q36647,Cork
-9HTVXBWK.csv,7,2,Q52351751,Kerry
+9HTVXBWK.csv,5,2,Q17577683,Laois
+9HTVXBWK.csv,6,2,Q16865761,Cork
+9HTVXBWK.csv,7,2,Q1739593,Kerry
 9HTVXBWK.csv,8,2,Q1739593,Kerry
-9HTVXBWK.csv,9,2,Q49444,cork
+9HTVXBWK.csv,9,2,Q16865761,Cork
 9HTVXBWK.csv,0,5,Q1761,Dublin
 9HTVXBWK.csv,1,5,Q183551,Waterford
 9HTVXBWK.csv,2,5,NIL,
@@ -1567,7 +1567,7 @@ table,row,column,entity_id,entity_name
 9HTVXBWK.csv,4,5,Q209126,Wexford
 9HTVXBWK.csv,5,5,Q1739593,Kerry
 9HTVXBWK.csv,6,5,Q1095787,Clarke
-9HTVXBWK.csv,7,5,Q55299,County Laois
+9HTVXBWK.csv,7,5,Q17577683,Laois
 9HTVXBWK.csv,8,5,NIL,
 9HTVXBWK.csv,9,5,Q183551,Waterford
 9S0VM8LI.csv,0,0,NIL,
@@ -1589,7 +1589,7 @@ table,row,column,entity_id,entity_name
 9ZZLTCS1.csv,2,0,NIL,
 9ZZLTCS1.csv,3,0,Q102349530,2B
 9ZZLTCS1.csv,4,0,Q1368170,third baseman
-9ZZLTCS1.csv,5,0,Q958,South Sudan
+9ZZLTCS1.csv,5,0,Q1143358,shortstop
 9ZZLTCS1.csv,6,0,Q1142885,outfielder
 9ZZLTCS1.csv,7,0,Q1142885,outfielder
 9ZZLTCS1.csv,8,0,Q1142885,outfielder
@@ -1603,13 +1603,13 @@ table,row,column,entity_id,entity_name
 9ZZLTCS1.csv,7,1,Q684020,Roberto Clemente
 9ZZLTCS1.csv,8,1,Q561852,Willie Mays
 9ZZLTCS1.csv,0,2,Q826751,Cincinnati Reds
-9ZZLTCS1.csv,1,2,Q10729326,pirate
+9ZZLTCS1.csv,1,2,Q653772,Pittsburgh Pirates
 9ZZLTCS1.csv,2,2,Q504309,St. Louis Cardinals
 9ZZLTCS1.csv,3,2,Q461595,Atlanta Braves
 9ZZLTCS1.csv,4,2,Q461595,Atlanta Braves
 9ZZLTCS1.csv,5,2,Q334634,Los Angeles Dodgers
-9ZZLTCS1.csv,6,2,Q190618,New York Giants
-9ZZLTCS1.csv,7,2,Q10729326,pirate
+9ZZLTCS1.csv,6,2,Q308966,San Francisco Giants
+9ZZLTCS1.csv,7,2,Q653772,Pittsburgh Pirates
 9ZZLTCS1.csv,8,2,Q308966,San Francisco Giants
 A1XJV1BH.csv,0,0,NIL,
 A1XJV1BH.csv,1,0,NIL,
@@ -1716,14 +1716,14 @@ ADZSH08E.csv,0,2,Q4970,Hangzhou
 ADZSH08E.csv,1,2,Q58178,Jiaxing
 ADZSH08E.csv,2,2,Q58178,Jiaxing
 ADZSH08E.csv,3,2,Q58178,Jiaxing
-ADZSH08E.csv,4,2,NIL,
+ADZSH08E.csv,4,2,Q58178,Jiaxing
 ADZSH08E.csv,5,2,Q58178,Jiaxing
 ADZSH08E.csv,6,2,Q58178,Jiaxing
-ADZSH08E.csv,7,2,NIL,
+ADZSH08E.csv,7,2,Q58178,Jiaxing
 ADZSH08E.csv,8,2,Q58178,Jiaxing
 ADZSH08E.csv,9,2,Q58178,Jiaxing
 ADZSH08E.csv,10,2,Q58178,Jiaxing
-ADZSH08E.csv,11,2,NIL,
+ADZSH08E.csv,11,2,Q58178,Jiaxing
 ADZSH08E.csv,0,3,NIL,
 ADZSH08E.csv,1,3,Q286266,Haining
 ADZSH08E.csv,2,3,Q286266,Haining
@@ -1900,19 +1900,19 @@ BMB2V44N.csv,1,1,Q18721,Norwich City F.C.
 BMB2V44N.csv,2,1,NIL,
 BMB2V44N.csv,3,1,Q18515,Grimsby Town F.C.
 BMB2V44N.csv,4,1,Q19580,Coventry City F.C.
-BMB2V44N.csv,5,1,NIL,
+BMB2V44N.csv,5,1,Q19571,Brentford F.C.
 BMB2V44N.csv,6,1,NIL,
 BMB2V44N.csv,7,1,Q18723,Queens Park Rangers F.C.
 BMB2V44N.csv,8,1,Q19578,Colchester United F.C.
 BMB2V44N.csv,9,1,Q19568,AFC Bournemouth
-BMB2V44N.csv,10,1,Q199657,reading
+BMB2V44N.csv,10,1,Q18729,Reading F.C.
 BMB2V44N.csv,11,1,NIL,
 BMB2V44N.csv,12,1,Q54260,Newport County
 BMB2V44N.csv,13,1,Q48948,Port Vale F.C.
 BMB2V44N.csv,14,1,Q5214935,FC Halifax Town
 BMB2V44N.csv,15,1,Q19634,Swindon Town F.C.
 BMB2V44N.csv,16,1,Q54212,Barnsley
-BMB2V44N.csv,17,1,Q20989091,Chesterfield
+BMB2V44N.csv,17,1,Q2063962,Chesterfield
 BMB2V44N.csv,18,1,NIL,
 BMB2V44N.csv,19,1,NIL,
 BMB2V44N.csv,20,1,NIL,
@@ -2090,7 +2090,7 @@ CEAG97NJ.csv,12,2,NIL,
 CEYA7GDC.csv,0,2,Q35572,UEFA
 CEYA7GDC.csv,1,2,NIL,
 CEYA7GDC.csv,2,2,Q35572,UEFA
-CEYA7GDC.csv,3,2,NIL,
+CEYA7GDC.csv,3,2,Q929,Central African Republic
 CGKM4VHF.csv,0,0,NIL,
 CGKM4VHF.csv,1,0,NIL,
 CGKM4VHF.csv,2,0,NIL,
@@ -2268,8 +2268,8 @@ CVFB5TP8.csv,9,2,NIL,
 CWOTNRAT.csv,0,0,NIL,
 CWOTNRAT.csv,1,0,Q54212,Barnsley
 CWOTNRAT.csv,2,0,Q19481,Leicester City F.C.
-CWOTNRAT.csv,3,0,Q19571,Brentford F.C.
-CWOTNRAT.csv,4,0,NIL,
+CWOTNRAT.csv,3,0,Q19449,Blackpool F.C.
+CWOTNRAT.csv,4,0,Q19444,Birmingham City F.C.
 CWOTNRAT.csv,5,0,Q18716,Newcastle United F.C.
 CWOTNRAT.csv,6,0,NIL,
 CWOTNRAT.csv,7,0,Q18747,West Ham United F.C.
@@ -2298,7 +2298,7 @@ CWOTNRAT.csv,29,0,Q19444,Birmingham City F.C.
 CWOTNRAT.csv,30,0,Q19481,Leicester City F.C.
 CWOTNRAT.csv,31,0,Q19634,Swindon Town F.C.
 CWOTNRAT.csv,32,0,NIL,
-CWOTNRAT.csv,33,0,NIL,
+CWOTNRAT.csv,33,0,Q2714,Watford F.C.
 CWOTNRAT.csv,34,0,NIL,
 CWOTNRAT.csv,35,0,Q19462,Charlton Athletic F.C.
 CWOTNRAT.csv,36,0,NIL,
@@ -2409,38 +2409,38 @@ DCGHWNJS.csv,15,0,NIL,
 DCGHWNJS.csv,16,0,Q64738561,Colin Poche
 DCGHWNJS.csv,17,0,NIL,
 DCGHWNJS.csv,18,0,NIL,
-DECPLMXB.csv,0,0,NIL,
-DECPLMXB.csv,1,0,NIL,
-DECPLMXB.csv,2,0,Q36647,Cork
-DECPLMXB.csv,3,0,Q36647,Cork
-DECPLMXB.csv,4,0,Q49444,cork
+DECPLMXB.csv,0,0,Q16865761,Cork
+DECPLMXB.csv,1,0,Q16865761,Cork
+DECPLMXB.csv,2,0,Q16865761,Cork
+DECPLMXB.csv,3,0,Q16865761,Cork
+DECPLMXB.csv,4,0,Q16865761,Cork
 DECPLMXB.csv,5,0,Q16865761,Cork
 DECPLMXB.csv,6,0,Q16865761,Cork
 DECPLMXB.csv,7,0,Q16865761,Cork
 DECPLMXB.csv,8,0,Q16865761,Cork
-DECPLMXB.csv,9,0,Q36647,Cork
-DECPLMXB.csv,10,0,Q36647,Cork
-DECPLMXB.csv,11,0,Q36647,Cork
-DECPLMXB.csv,12,0,Q36647,Cork
-DECPLMXB.csv,13,0,Q36647,Cork
-DECPLMXB.csv,14,0,Q36647,Cork
+DECPLMXB.csv,9,0,Q16865761,Cork
+DECPLMXB.csv,10,0,Q16865761,Cork
+DECPLMXB.csv,11,0,Q16865761,Cork
+DECPLMXB.csv,12,0,Q16865761,Cork
+DECPLMXB.csv,13,0,Q16865761,Cork
+DECPLMXB.csv,14,0,Q16865761,Cork
 DECPLMXB.csv,15,0,Q16865761,Cork
 DECPLMXB.csv,0,2,Q216022,Belgian First Division A
-DECPLMXB.csv,1,2,Q216022,Belgian First Division A
-DECPLMXB.csv,2,2,Q216022,Belgian First Division A
-DECPLMXB.csv,3,2,Q216022,Belgian First Division A
-DECPLMXB.csv,4,2,NIL,
+DECPLMXB.csv,1,2,Q233199,Belgian First Division B
+DECPLMXB.csv,2,2,Q233199,Belgian First Division B
+DECPLMXB.csv,3,2,Q233199,Belgian First Division B
+DECPLMXB.csv,4,2,Q233199,Belgian First Division B
 DECPLMXB.csv,5,2,Q233199,Belgian First Division B
-DECPLMXB.csv,6,2,NIL,
-DECPLMXB.csv,7,2,NIL,
+DECPLMXB.csv,6,2,Q216022,Belgian First Division A
+DECPLMXB.csv,7,2,Q216022,Belgian First Division A
 DECPLMXB.csv,8,2,Q216022,Belgian First Division A
-DECPLMXB.csv,9,2,NIL,
+DECPLMXB.csv,9,2,Q216022,Belgian First Division A
 DECPLMXB.csv,10,2,Q216022,Belgian First Division A
 DECPLMXB.csv,11,2,Q216022,Belgian First Division A
 DECPLMXB.csv,12,2,Q216022,Belgian First Division A
-DECPLMXB.csv,13,2,NIL,
+DECPLMXB.csv,13,2,Q216022,Belgian First Division A
 DECPLMXB.csv,14,2,Q216022,Belgian First Division A
-DECPLMXB.csv,15,2,Q155965,Cypriot First Division
+DECPLMXB.csv,15,2,Q216022,Belgian First Division A
 DIEMFXZH.csv,0,0,NIL,
 DIEMFXZH.csv,1,0,NIL,
 DIEMFXZH.csv,2,0,NIL,
@@ -2661,7 +2661,7 @@ DIEMFXZH.csv,216,0,NIL,
 DIEMFXZH.csv,217,0,NIL,
 DIEMFXZH.csv,218,0,Q5984824,Ibrahima Moctar Sarr
 DIEMFXZH.csv,219,0,Q5984824,Ibrahima Moctar Sarr
-DIEMFXZH.csv,220,0,NIL,
+DIEMFXZH.csv,220,0,Q5984824,Ibrahima Moctar Sarr
 DIEMFXZH.csv,221,0,NIL,
 DIEMFXZH.csv,222,0,NIL,
 DIEMFXZH.csv,223,0,NIL,
@@ -3672,7 +3672,7 @@ DTSM7T18.csv,11,0,NIL,
 DTSM7T18.csv,12,0,NIL,
 DTSM7T18.csv,13,0,NIL,
 DTSM7T18.csv,14,0,Q23661812,Maike Naomi Schnittger
-DTSM7T18.csv,15,0,NIL,
+DTSM7T18.csv,15,0,Q23661812,Maike Naomi Schnittger
 DTSM7T18.csv,16,0,Q23661812,Maike Naomi Schnittger
 DTSM7T18.csv,17,0,Q23661812,Maike Naomi Schnittger
 DTSM7T18.csv,18,0,Q15852629,Verena Schott
@@ -3793,7 +3793,7 @@ E4DMUEUW.csv,1,0,Q26,Northern Ireland
 E4DMUEUW.csv,2,0,Q48015,South East England
 E4DMUEUW.csv,3,0,Q48015,South East England
 E4DMUEUW.csv,4,0,Q47967,North West England
-E4DMUEUW.csv,5,0,Q84,London
+E4DMUEUW.csv,5,0,Q3061911,London
 E4DMUEUW.csv,6,0,Q48015,South East England
 E4DMUEUW.csv,7,0,Q48038,West Midlands
 E4DMUEUW.csv,8,0,Q48063,Yorkshire and the Humber
@@ -3824,23 +3824,23 @@ E4DMUEUW.csv,32,0,Q47983,North East England
 E4DMUEUW.csv,33,0,NIL,
 E4DMUEUW.csv,34,0,Q48038,West Midlands
 E4DMUEUW.csv,35,0,Q47994,East Midlands
-E4DMUEUW.csv,36,0,Q84,London
+E4DMUEUW.csv,36,0,Q3061911,London
 E4DMUEUW.csv,37,0,Q48006,East of England
-E4DMUEUW.csv,38,0,NIL,
+E4DMUEUW.csv,38,0,Q22,Scotland
 E4DMUEUW.csv,39,0,Q47983,North East England
-E4DMUEUW.csv,40,0,Q84,London
+E4DMUEUW.csv,40,0,Q3061911,London
 E4DMUEUW.csv,41,0,Q47967,North West England
 E4DMUEUW.csv,42,0,Q48063,Yorkshire and the Humber
-E4DMUEUW.csv,43,0,Q92561,London
-E4DMUEUW.csv,44,0,Q84,London
-E4DMUEUW.csv,45,0,NIL,
+E4DMUEUW.csv,43,0,Q84,London
+E4DMUEUW.csv,44,0,Q3061911,London
+E4DMUEUW.csv,45,0,Q22,Scotland
 E4DMUEUW.csv,46,0,Q22,Scotland
 E4DMUEUW.csv,47,0,Q48063,Yorkshire and the Humber
 E4DMUEUW.csv,48,0,Q47967,North West England
 E4DMUEUW.csv,49,0,Q47994,East Midlands
 E4DMUEUW.csv,50,0,Q48063,Yorkshire and the Humber
 E4DMUEUW.csv,51,0,Q48038,West Midlands
-E4DMUEUW.csv,52,0,Q84,London
+E4DMUEUW.csv,52,0,Q3061911,London
 E4DMUEUW.csv,53,0,Q48038,West Midlands
 E4DMUEUW.csv,54,0,Q47994,East Midlands
 E4DMUEUW.csv,55,0,Q26,Northern Ireland
@@ -3848,19 +3848,19 @@ E4DMUEUW.csv,56,0,Q47967,North West England
 E4DMUEUW.csv,57,0,Q47967,North West England
 E4DMUEUW.csv,58,0,Q48038,West Midlands
 E4DMUEUW.csv,59,0,Q48015,South East England
-E4DMUEUW.csv,60,0,NIL,
-E4DMUEUW.csv,61,0,NIL,
+E4DMUEUW.csv,60,0,Q22,Scotland
+E4DMUEUW.csv,61,0,Q22,Scotland
 E4DMUEUW.csv,62,0,Q22,Scotland
 E4DMUEUW.csv,63,0,Q48006,East of England
 E4DMUEUW.csv,64,0,Q25,Wales
-E4DMUEUW.csv,65,0,Q84,London
+E4DMUEUW.csv,65,0,Q3061911,London
 E4DMUEUW.csv,66,0,NIL,
 E4DMUEUW.csv,67,0,Q48063,Yorkshire and the Humber
 E4DMUEUW.csv,68,0,Q48006,East of England
 E4DMUEUW.csv,69,0,Q25,Wales
 E4DMUEUW.csv,70,0,Q48026,South West England
 E4DMUEUW.csv,71,0,Q47994,East Midlands
-E4DMUEUW.csv,72,0,Q84,London
+E4DMUEUW.csv,72,0,Q3061911,London
 EAOKTZHB.csv,0,1,NIL,
 EAOKTZHB.csv,1,1,NIL,
 EAOKTZHB.csv,2,1,NIL,
@@ -4873,7 +4873,7 @@ FPEPTJNO.csv,37,2,NIL,
 FPEPTJNO.csv,38,2,NIL,
 FQ70VCSA.csv,0,0,Q324867,LaLiga
 FQ70VCSA.csv,1,0,Q35615,LaLiga 2
-FQ70VCSA.csv,2,0,NIL,
+FQ70VCSA.csv,2,0,Q751826,Segunda Federación
 FQ70VCSA.csv,3,0,Q324867,LaLiga
 FTZ7GBHG.csv,0,1,Q229619,Hope Solo
 FTZ7GBHG.csv,1,1,NIL,
@@ -5618,7 +5618,7 @@ GR05XTHL.csv,3,0,Q5068119,Chairul Tanjung
 GR05XTHL.csv,4,0,NIL,
 GR05XTHL.csv,5,0,NIL,
 GR05XTHL.csv,6,0,NIL,
-HBPC4CNQ.csv,0,1,Q972741,Fort Lauderdale Strikers
+HBPC4CNQ.csv,0,1,Q280658,forward
 HBPC4CNQ.csv,1,1,Q193592,midfielder
 HBPC4CNQ.csv,2,1,Q172964,goalkeeper
 HBPC4CNQ.csv,3,1,Q193592,midfielder
@@ -5827,22 +5827,22 @@ HPZFTV86.csv,30,2,NIL,
 HPZFTV86.csv,31,2,NIL,
 HPZFTV86.csv,32,2,NIL,
 HPZFTV86.csv,33,2,NIL,
-HPZFTV86.csv,34,2,Q5,human
-HPZFTV86.csv,35,2,Q9676,Isle of Man
-HPZFTV86.csv,36,2,Q5,human
-HPZFTV86.csv,37,2,Q5,human
-HPZFTV86.csv,38,2,Q9676,Isle of Man
-HPZFTV86.csv,39,2,NIL,
-HPZFTV86.csv,40,2,NIL,
-HPZFTV86.csv,41,2,NIL,
+HPZFTV86.csv,34,2,Q1948,Manitoba
+HPZFTV86.csv,35,2,Q1948,Manitoba
+HPZFTV86.csv,36,2,Q1948,Manitoba
+HPZFTV86.csv,37,2,Q1948,Manitoba
+HPZFTV86.csv,38,2,Q1948,Manitoba
+HPZFTV86.csv,39,2,Q1948,Manitoba
+HPZFTV86.csv,40,2,Q754,Trinidad and Tobago
+HPZFTV86.csv,41,2,Q754,Trinidad and Tobago
 HPZFTV86.csv,42,2,Q754,Trinidad and Tobago
 HPZFTV86.csv,43,2,Q754,Trinidad and Tobago
 HPZFTV86.csv,44,2,Q754,Trinidad and Tobago
 HPZFTV86.csv,45,2,NIL,
-HPZFTV86.csv,46,2,Q82955,politician
+HPZFTV86.csv,46,2,Q36,Poland
 HPZFTV86.csv,47,2,NIL,
 HPZFTV86.csv,48,2,Q188536,Anu
-HPZFTV86.csv,49,2,Q82955,politician
+HPZFTV86.csv,49,2,Q36,Poland
 HWXGWXGV.csv,0,0,NIL,
 HWXGWXGV.csv,1,0,NIL,
 HWXGWXGV.csv,2,0,NIL,
@@ -5854,7 +5854,7 @@ HWXGWXGV.csv,7,0,NIL,
 HWXGWXGV.csv,8,0,NIL,
 HYDA5FBG.csv,0,0,Q3236990,self
 HYDA5FBG.csv,1,0,NIL,
-HYDA5FBG.csv,2,0,Q24887,III
+HYDA5FBG.csv,2,0,Q2364449,III
 HYDA5FBG.csv,3,0,Q67785862,Italy Alive
 HYDA5FBG.csv,4,0,NIL,
 HYDA5FBG.csv,5,0,Q26262,Virgin Islands
@@ -6113,8 +6113,8 @@ IMLS2SDH.csv,9,0,NIL,
 IMLS2SDH.csv,10,0,NIL,
 IMLS2SDH.csv,11,0,NIL,
 IMLS2SDH.csv,12,0,NIL,
-IMLS2SDH.csv,13,0,NIL,
-IMLS2SDH.csv,14,0,NIL,
+IMLS2SDH.csv,13,0,Q1625198,Platanias Municipality
+IMLS2SDH.csv,14,0,Q1625198,Platanias Municipality
 IMLS2SDH.csv,15,0,NIL,
 IMLS2SDH.csv,16,0,NIL,
 IMLS2SDH.csv,17,0,Q19628,Olympiacos F.C.
@@ -6302,12 +6302,12 @@ JHOCICLH.csv,11,0,NIL,
 JHOCICLH.csv,12,0,NIL,
 JHOCICLH.csv,13,0,NIL,
 JHOCICLH.csv,14,0,NIL,
-JHOCICLH.csv,0,1,Q9584,Honda
-JHOCICLH.csv,1,1,NIL,
-JHOCICLH.csv,2,1,Q9584,Honda
+JHOCICLH.csv,0,1,Q14497179,Honda
+JHOCICLH.csv,1,1,Q9584,Honda
+JHOCICLH.csv,2,1,Q14497179,Honda
 JHOCICLH.csv,3,1,Q14497179,Honda
 JHOCICLH.csv,4,1,Q14497179,Honda
-JHOCICLH.csv,5,1,Q9584,Honda
+JHOCICLH.csv,5,1,Q14497179,Honda
 JHOCICLH.csv,6,1,Q14497179,Honda
 JHOCICLH.csv,7,1,Q20165,Nissan Motor Co. Ltd.
 JHOCICLH.csv,8,1,Q854932,Yokohama F. Marinos
@@ -6471,9 +6471,9 @@ JWXKUZC6.csv,11,1,Q5266,Novo Mesto
 JWXKUZC6.csv,12,1,Q489205,Dos Hermanas
 JWXKUZC6.csv,13,1,Q489205,Dos Hermanas
 JWXKUZC6.csv,14,1,Q489205,Dos Hermanas
-JWXKUZC6.csv,15,1,NIL,
-JWXKUZC6.csv,16,1,Q350,Cambridge
-JWXKUZC6.csv,17,1,Q350,Cambridge
+JWXKUZC6.csv,15,1,Q249454,Cambridge
+JWXKUZC6.csv,16,1,Q249454,Cambridge
+JWXKUZC6.csv,17,1,Q249454,Cambridge
 JWXKUZC6.csv,18,1,Q33935,Tel Aviv
 JWXKUZC6.csv,19,1,Q33935,Tel Aviv
 JWXKUZC6.csv,20,1,Q33935,Tel Aviv
@@ -6483,12 +6483,12 @@ JWXKUZC6.csv,23,1,Q5465,Cape Town
 JWXKUZC6.csv,24,1,Q269,Tashkent
 JWXKUZC6.csv,25,1,Q269,Tashkent
 JWXKUZC6.csv,26,1,Q269,Tashkent
-JWXKUZC6.csv,27,1,Q84,London
-JWXKUZC6.csv,28,1,Q84,London
-JWXKUZC6.csv,29,1,Q84,London
-JYAD7T83.csv,0,0,NIL,
-JYAD7T83.csv,1,0,Q7838,Swahili
-JYAD7T83.csv,2,0,Q2381698,southwest
+JWXKUZC6.csv,27,1,Q3061911,London
+JWXKUZC6.csv,28,1,Q3061911,London
+JWXKUZC6.csv,29,1,Q3061911,London
+JYAD7T83.csv,0,0,Q34,Sweden
+JYAD7T83.csv,1,0,Q13679,Wikispecies
+JYAD7T83.csv,2,0,Q13679,Wikispecies
 JYAD7T83.csv,3,0,Q23444,white
 JYAD7T83.csv,4,0,Q23444,white
 JYAD7T83.csv,5,0,NIL,
@@ -6562,7 +6562,7 @@ KJMLIOTF.csv,3,0,Q240,Brussels-Capital Region
 KJMLIOTF.csv,4,0,Q19660,Bucharest
 KJMLIOTF.csv,5,0,Q472,Sofia
 KJMLIOTF.csv,6,0,Q240,Brussels-Capital Region
-KJMLIOTF.csv,7,0,Q84,London
+KJMLIOTF.csv,7,0,Q3061911,London
 KJMLIOTF.csv,8,0,Q240,Brussels-Capital Region
 KJMLIOTF.csv,9,0,Q84,London
 KJMLIOTF.csv,10,0,Q240,Brussels-Capital Region
@@ -6697,7 +6697,7 @@ KSNJB3NO.csv,12,0,Q139918,Waikato Region
 KSNJB3NO.csv,13,0,Q23661,Wellington
 KT9GI7JR.csv,0,0,Q12716218,conservative
 KT9GI7JR.csv,1,0,Q20682633,Social Democrats
-KT9GI7JR.csv,2,0,Q1062471,Green left
+KT9GI7JR.csv,2,0,Q615603,Green Left
 KT9GI7JR.csv,3,0,Q2569870,Left Socialists
 KT9GI7JR.csv,4,0,NIL,
 KT9GI7JR.csv,5,0,NIL,
@@ -6839,7 +6839,7 @@ KTJHZ4WV.csv,127,2,NIL,
 KTJHZ4WV.csv,128,2,NIL,
 KTWCVILX.csv,0,0,NIL,
 KTWCVILX.csv,1,0,NIL,
-KTWCVILX.csv,2,0,Q1848748,Anderson
+KTWCVILX.csv,2,0,Q16274894,Anderson
 KTWCVILX.csv,3,0,NIL,
 KTWCVILX.csv,4,0,Q692104,parallel bars
 KTWCVILX.csv,5,0,NIL,
@@ -6863,7 +6863,7 @@ KTWCVILX.csv,22,0,NIL,
 KTWCVILX.csv,23,0,Q585,Oslo
 KTWCVILX.csv,24,0,Q1119151,Clark
 KTWCVILX.csv,25,0,Q42302,clay
-KTWCVILX.csv,26,0,NIL,
+KTWCVILX.csv,26,0,Q11003143,Clinton
 KTWCVILX.csv,27,0,NIL,
 KTWCVILX.csv,28,0,Q23360,Cumberland
 KTWCVILX.csv,29,0,NIL,
@@ -6873,7 +6873,7 @@ KTWCVILX.csv,32,0,NIL,
 KTWCVILX.csv,33,0,NIL,
 KTWCVILX.csv,34,0,NIL,
 KTWCVILX.csv,35,0,NIL,
-KTWCVILX.csv,36,0,NIL,
+KTWCVILX.csv,36,0,Q34969,Benjamin Franklin
 KTWCVILX.csv,37,0,NIL,
 KTWCVILX.csv,38,0,NIL,
 KTWCVILX.csv,39,0,NIL,
@@ -6890,7 +6890,7 @@ KTWCVILX.csv,49,0,NIL,
 KTWCVILX.csv,50,0,Q12891494,Henderson
 KTWCVILX.csv,51,0,NIL,
 KTWCVILX.csv,52,0,NIL,
-KTWCVILX.csv,53,0,NIL,
+KTWCVILX.csv,53,0,Q193727,Johns Hopkins University
 KTWCVILX.csv,54,0,NIL,
 KTWCVILX.csv,55,0,NIL,
 KTWCVILX.csv,56,0,NIL,
@@ -6905,16 +6905,16 @@ KTWCVILX.csv,64,0,NIL,
 KTWCVILX.csv,65,0,NIL,
 KTWCVILX.csv,66,0,NIL,
 KTWCVILX.csv,67,0,NIL,
-KTWCVILX.csv,68,0,Q20989075,Lincoln
+KTWCVILX.csv,68,0,Q180057,Lincoln
 KTWCVILX.csv,69,0,NIL,
 KTWCVILX.csv,70,0,Q24053263,Logan
 KTWCVILX.csv,71,0,Q456,Lyon
-KTWCVILX.csv,72,0,Q979251,Madison
+KTWCVILX.csv,72,0,Q43788,Madison
 KTWCVILX.csv,73,0,NIL,
 KTWCVILX.csv,74,0,NIL,
 KTWCVILX.csv,75,0,Q111837,marshal
 KTWCVILX.csv,76,0,NIL,
-KTWCVILX.csv,77,0,Q3947,house
+KTWCVILX.csv,77,0,Q1411222,George Mason University
 KTWCVILX.csv,78,0,NIL,
 KTWCVILX.csv,79,0,Q21449639,McCreary
 KTWCVILX.csv,80,0,NIL,
@@ -6924,9 +6924,9 @@ KTWCVILX.csv,83,0,NIL,
 KTWCVILX.csv,84,0,NIL,
 KTWCVILX.csv,85,0,NIL,
 KTWCVILX.csv,86,0,NIL,
-KTWCVILX.csv,87,0,Q1260128,Morgan
+KTWCVILX.csv,87,0,Q1058731,Morgan
 KTWCVILX.csv,88,0,NIL,
-KTWCVILX.csv,89,0,NIL,
+KTWCVILX.csv,89,0,Q1857774,Nelson
 KTWCVILX.csv,90,0,Q42771,Nicholas
 KTWCVILX.csv,91,0,Q1397,Ohio
 KTWCVILX.csv,92,0,Q19601,Oldham Athletic A.F.C.
@@ -6949,11 +6949,11 @@ KTWCVILX.csv,108,0,NIL,
 KTWCVILX.csv,109,0,NIL,
 KTWCVILX.csv,110,0,NIL,
 KTWCVILX.csv,111,0,NIL,
-KTWCVILX.csv,112,0,NIL,
+KTWCVILX.csv,112,0,Q689874,Philadelphia Union
 KTWCVILX.csv,113,0,NIL,
 KTWCVILX.csv,114,0,Q1223,Washington
 KTWCVILX.csv,115,0,NIL,
-KTWCVILX.csv,116,0,Q2417229,Webster
+KTWCVILX.csv,116,0,Q21484845,Webster
 KTWCVILX.csv,117,0,NIL,
 KTWCVILX.csv,118,0,NIL,
 KTWCVILX.csv,119,0,NIL,
@@ -6961,8 +6961,8 @@ KXZAVBWR.csv,0,5,Q602073,2007 Nehru Cup
 KXZAVBWR.csv,1,5,Q493386,friendly match
 KXZAVBWR.csv,2,5,Q493386,friendly match
 KY1YPUCO.csv,0,1,Q1061,Gujarat
-KY1YPUCO.csv,1,1,NIL,
-KY1YPUCO.csv,2,1,Q3176886,University of the Philippines Diliman
+KY1YPUCO.csv,1,1,Q22424,Punjab
+KY1YPUCO.csv,2,1,Q1498,Uttar Pradesh
 KY1YPUCO.csv,3,1,Q1356,West Bengal
 KY1YPUCO.csv,4,1,Q1498,Uttar Pradesh
 KY1YPUCO.csv,5,1,Q1356,West Bengal
@@ -7004,7 +7004,7 @@ KY1YPUCO.csv,40,1,Q1184,Jharkhand
 KY1YPUCO.csv,41,1,Q1165,Bihar
 KY1YPUCO.csv,42,1,Q1356,West Bengal
 KY1YPUCO.csv,43,1,Q22424,Punjab
-KY1YPUCO.csv,44,1,Q169132,Punjab
+KY1YPUCO.csv,44,1,Q22424,Punjab
 KY1YPUCO.csv,45,1,Q1185,Karnataka
 KY1YPUCO.csv,46,1,Q1165,Bihar
 KY1YPUCO.csv,47,1,Q1061,Gujarat
@@ -7043,7 +7043,7 @@ KY1YPUCO.csv,79,1,Q1061,Gujarat
 KY1YPUCO.csv,80,1,Q1061,Gujarat
 KY1YPUCO.csv,81,1,Q1159,Andhra Pradesh
 KY1YPUCO.csv,82,1,Q1061,Gujarat
-KY1YPUCO.csv,83,1,Q169132,Punjab
+KY1YPUCO.csv,83,1,Q22424,Punjab
 KY1YPUCO.csv,84,1,Q1445,Tamil Nadu
 KY1YPUCO.csv,85,1,Q1191,Maharashtra
 KY1YPUCO.csv,86,1,Q677037,Telangana
@@ -7055,7 +7055,7 @@ KY1YPUCO.csv,91,1,Q1498,Uttar Pradesh
 KY1YPUCO.csv,92,1,Q1498,Uttar Pradesh
 KY1YPUCO.csv,93,1,Q1165,Bihar
 KY1YPUCO.csv,94,1,Q22424,Punjab
-KY1YPUCO.csv,95,1,NIL,
+KY1YPUCO.csv,95,1,Q22424,Punjab
 KY1YPUCO.csv,96,1,Q1185,Karnataka
 KY1YPUCO.csv,97,1,Q1061,Gujarat
 KY1YPUCO.csv,98,1,Q1184,Jharkhand
@@ -7064,7 +7064,7 @@ KY1YPUCO.csv,100,1,Q1061,Gujarat
 KY1YPUCO.csv,101,1,Q1184,Jharkhand
 KY1YPUCO.csv,102,1,Q1191,Maharashtra
 KY1YPUCO.csv,103,1,Q1159,Andhra Pradesh
-KY1YPUCO.csv,104,1,Q3176886,University of the Philippines Diliman
+KY1YPUCO.csv,104,1,Q1498,Uttar Pradesh
 KY1YPUCO.csv,105,1,Q1159,Andhra Pradesh
 KY1YPUCO.csv,106,1,Q1159,Andhra Pradesh
 KY1YPUCO.csv,107,1,Q1159,Andhra Pradesh
@@ -7079,21 +7079,21 @@ KY1YPUCO.csv,115,1,Q1174,Haryana
 KY1YPUCO.csv,116,1,Q1191,Maharashtra
 KY1YPUCO.csv,117,1,Q1356,West Bengal
 KY1YPUCO.csv,118,1,Q1185,Karnataka
-KY1YPUCO.csv,119,1,Q746592,University of the Philippines
+KY1YPUCO.csv,119,1,Q1498,Uttar Pradesh
 KY1YPUCO.csv,120,1,Q1188,Madhya Pradesh
 KY1YPUCO.csv,121,1,Q1445,Tamil Nadu
 KY1YPUCO.csv,122,1,Q1188,Madhya Pradesh
 KY1YPUCO.csv,123,1,Q1188,Madhya Pradesh
 KY1YPUCO.csv,124,1,Q1437,Rajasthan
 KY1YPUCO.csv,125,1,Q1174,Haryana
-KY1YPUCO.csv,126,1,Q2354639,East Punjab
+KY1YPUCO.csv,126,1,Q22424,Punjab
 KY1YPUCO.csv,127,1,Q1191,Maharashtra
 KY1YPUCO.csv,128,1,Q1165,Bihar
 KY1YPUCO.csv,129,1,Q677037,Telangana
 KY1YPUCO.csv,130,1,Q1184,Jharkhand
 KY1YPUCO.csv,131,1,Q1498,Uttar Pradesh
 KY1YPUCO.csv,132,1,Q1061,Gujarat
-KY1YPUCO.csv,133,1,Q746592,University of the Philippines
+KY1YPUCO.csv,133,1,Q1498,Uttar Pradesh
 KY1YPUCO.csv,134,1,Q22048,Odisha
 KY1YPUCO.csv,135,1,Q1174,Haryana
 KY1YPUCO.csv,136,1,Q1437,Rajasthan
@@ -7147,7 +7147,7 @@ KY1YPUCO.csv,183,1,Q1191,Maharashtra
 KY1YPUCO.csv,184,1,Q1188,Madhya Pradesh
 KY1YPUCO.csv,185,1,Q1445,Tamil Nadu
 KY1YPUCO.csv,186,1,Q1185,Karnataka
-KY1YPUCO.csv,187,1,Q3176886,University of the Philippines Diliman
+KY1YPUCO.csv,187,1,Q1498,Uttar Pradesh
 KY1YPUCO.csv,188,1,Q1191,Maharashtra
 KY1YPUCO.csv,189,1,Q1165,Bihar
 KY1YPUCO.csv,190,1,Q1165,Bihar
@@ -7193,7 +7193,7 @@ KY1YPUCO.csv,229,1,Q22424,Punjab
 KY1YPUCO.csv,230,1,Q677037,Telangana
 KY1YPUCO.csv,231,1,Q1159,Andhra Pradesh
 KY1YPUCO.csv,232,1,Q1445,Tamil Nadu
-KY1YPUCO.csv,233,1,NIL,
+KY1YPUCO.csv,233,1,Q22424,Punjab
 KY1YPUCO.csv,234,1,Q22424,Punjab
 KY1YPUCO.csv,235,1,Q1498,Uttar Pradesh
 KY1YPUCO.csv,236,1,Q1437,Rajasthan
@@ -7201,10 +7201,10 @@ KY1YPUCO.csv,237,1,Q1498,Uttar Pradesh
 KY1YPUCO.csv,238,1,Q1445,Tamil Nadu
 KY1YPUCO.csv,239,1,Q1445,Tamil Nadu
 KY1YPUCO.csv,240,1,Q1061,Gujarat
-KY1YPUCO.csv,241,1,Q3176886,University of the Philippines Diliman
+KY1YPUCO.csv,241,1,Q1498,Uttar Pradesh
 KY1YPUCO.csv,242,1,Q1191,Maharashtra
 KY1YPUCO.csv,243,1,Q1191,Maharashtra
-KY1YPUCO.csv,244,1,Q746592,University of the Philippines
+KY1YPUCO.csv,244,1,Q1498,Uttar Pradesh
 KY1YPUCO.csv,245,1,Q1191,Maharashtra
 KY1YPUCO.csv,246,1,Q1356,West Bengal
 KY1YPUCO.csv,247,1,Q1168,Chhattisgarh
@@ -7266,7 +7266,7 @@ KY1YPUCO.csv,302,1,Q1184,Jharkhand
 KY1YPUCO.csv,303,1,Q1191,Maharashtra
 KY1YPUCO.csv,304,1,Q1061,Gujarat
 KY1YPUCO.csv,305,1,Q1188,Madhya Pradesh
-KY1YPUCO.csv,306,1,Q746592,University of the Philippines
+KY1YPUCO.csv,306,1,Q1498,Uttar Pradesh
 KY1YPUCO.csv,307,1,Q1445,Tamil Nadu
 KY1YPUCO.csv,308,1,Q1498,Uttar Pradesh
 KY1YPUCO.csv,309,1,Q1061,Gujarat
@@ -7358,25 +7358,25 @@ LCMKSEOI.csv,3,2,NIL,
 LCMKSEOI.csv,4,2,NIL,
 LCMKSEOI.csv,5,2,NIL,
 LCMKSEOI.csv,6,2,NIL,
-LE4ENQNL.csv,0,2,NIL,
+LE4ENQNL.csv,0,2,Q713750,West Germany
 LE4ENQNL.csv,1,2,Q713750,West Germany
 LE4ENQNL.csv,2,2,Q39,Switzerland
 LE4ENQNL.csv,3,2,Q55,Netherlands
 LE4ENQNL.csv,4,2,Q17,Japan
-LE4ENQNL.csv,5,2,Q174193,United Kingdom of Great Britain and Ireland
+LE4ENQNL.csv,5,2,Q145,United Kingdom
 LE4ENQNL.csv,6,2,Q664,New Zealand
-LE4ENQNL.csv,7,2,Q188712,Empire of Japan
+LE4ENQNL.csv,7,2,Q17,Japan
 LE4ENQNL.csv,8,2,Q17,Japan
-LE4ENQNL.csv,9,2,NIL,
+LE4ENQNL.csv,9,2,Q42267,Spain national association football team
 LE4ENQNL.csv,10,2,Q713750,West Germany
-LE4ENQNL.csv,11,2,Q188712,Empire of Japan
-LE4ENQNL.csv,12,2,Q188712,Empire of Japan
+LE4ENQNL.csv,11,2,Q17,Japan
+LE4ENQNL.csv,12,2,Q17,Japan
 LE4ENQNL.csv,13,2,Q17,Japan
 LE4ENQNL.csv,14,2,Q145,United Kingdom
 LE4ENQNL.csv,15,2,Q713750,West Germany
 LE4ENQNL.csv,0,3,Q181642,Suzuki
 LE4ENQNL.csv,1,3,Q832249,Kreidler
-LE4ENQNL.csv,2,3,Q9584,Honda
+LE4ENQNL.csv,2,3,Q14497179,Honda
 LE4ENQNL.csv,3,3,Q832249,Kreidler
 LE4ENQNL.csv,4,3,Q181642,Suzuki
 LE4ENQNL.csv,5,3,Q9584,Honda
@@ -7386,7 +7386,7 @@ LE4ENQNL.csv,8,3,Q9584,Honda
 LE4ENQNL.csv,9,3,NIL,
 LE4ENQNL.csv,10,3,Q832249,Kreidler
 LE4ENQNL.csv,11,3,Q181642,Suzuki
-LE4ENQNL.csv,12,3,Q14497179,Honda
+LE4ENQNL.csv,12,3,Q9584,Honda
 LE4ENQNL.csv,13,3,Q181642,Suzuki
 LE4ENQNL.csv,14,3,Q832249,Kreidler
 LE4ENQNL.csv,15,3,Q832249,Kreidler
@@ -7436,8 +7436,8 @@ LL4LCTXY.csv,0,0,Q5885,Tamil
 LL4LCTXY.csv,1,0,Q33673,Kannada
 LL4LCTXY.csv,2,0,Q36236,Malayalam
 LL4LCTXY.csv,3,0,Q1568,Hindi
-LL4LCTXY.csv,4,0,Q1751502,Telugu
-LL4LCTXY.csv,0,3,Q132,Sunday
+LL4LCTXY.csv,4,0,Q8097,Telugu
+LL4LCTXY.csv,0,3,Q525,Sun
 LL4LCTXY.csv,1,3,NIL,
 LL4LCTXY.csv,2,3,NIL,
 LL4LCTXY.csv,3,3,NIL,
@@ -7447,7 +7447,7 @@ LNIY5K35.csv,1,0,Q19593,Celtic F.C.
 LNIY5K35.csv,2,0,Q192873,Dundee United F.C.
 LNIY5K35.csv,3,0,Q390256,Dunfermline Athletic F.C.
 LNIY5K35.csv,4,0,Q623687,Falkirk
-LNIY5K35.csv,5,0,Q2091094,The Heart of Midlothian
+LNIY5K35.csv,5,0,Q202093,Heart of Midlothian F.C.
 LNIY5K35.csv,6,0,NIL,
 LNIY5K35.csv,7,0,NIL,
 LNIY5K35.csv,8,0,Q576562,Kilmarnock
@@ -7490,7 +7490,7 @@ LQ1G1VBH.csv,19,0,Q23204,Hampshire
 LQ1G1VBH.csv,20,0,Q23129,Herefordshire
 LQ1G1VBH.csv,21,0,Q3410,Hertfordshire
 LQ1G1VBH.csv,22,0,Q9679,Isle of Wight
-LQ1G1VBH.csv,23,0,Q989949,Kent
+LQ1G1VBH.csv,23,0,Q23298,Kent
 LQ1G1VBH.csv,24,0,Q23077,Lancashire
 LQ1G1VBH.csv,25,0,Q23106,Leicestershire
 LQ1G1VBH.csv,26,0,Q23090,Lincolnshire
@@ -7584,10 +7584,10 @@ LZNJ3AXM.csv,9,1,Q3611622,Ali Samereh
 LZXJMGUV.csv,0,7,Q61099425,Ion Perez
 LZXJMGUV.csv,1,7,Q61099425,Ion Perez
 LZXJMGUV.csv,2,7,Q61099425,Ion Perez
-LZXJMGUV.csv,3,7,NIL,
+LZXJMGUV.csv,3,7,Q7383857,Ryan Bang
 LZXJMGUV.csv,4,7,Q7383857,Ryan Bang
 LZXJMGUV.csv,5,7,Q7383857,Ryan Bang
-LZXJMGUV.csv,6,7,NIL,
+LZXJMGUV.csv,6,7,Q7383857,Ryan Bang
 LZXJMGUV.csv,7,7,Q7383857,Ryan Bang
 LZXJMGUV.csv,8,7,Q7383857,Ryan Bang
 LZXJMGUV.csv,9,7,Q7383857,Ryan Bang
@@ -7616,7 +7616,7 @@ M2TWJZX6.csv,1,4,Q13974,NBC
 M2TWJZX6.csv,2,4,Q169889,American Broadcasting Company
 M2TWJZX6.csv,3,4,Q13974,NBC
 M2TWJZX6.csv,4,4,Q4650114,ABC
-M2TWJZX6.csv,5,4,Q1057802,ABC
+M2TWJZX6.csv,5,4,Q4650114,ABC
 M2TWJZX6.csv,6,4,Q8331,fox
 M2TWJZX6.csv,7,4,NIL,
 M2TWJZX6.csv,8,4,Q43380,CBS
@@ -7715,14 +7715,14 @@ MPVFGAMT.csv,2,0,NIL,
 MPVFGAMT.csv,3,0,NIL,
 MPVFGAMT.csv,4,0,NIL,
 MPYWMWOZ.csv,0,0,Q10686,Belfast
-MPYWMWOZ.csv,1,0,Q36647,Cork
+MPYWMWOZ.csv,1,0,Q16865761,Cork
 MPYWMWOZ.csv,2,0,Q1761,Dublin
 MPYWMWOZ.csv,3,0,Q133315,Limerick
 MPYWMWOZ.csv,4,0,Q163584,Derry
 MPYWMWOZ.csv,5,0,Q183551,Waterford
 MSGQSJ93.csv,0,1,Q9149136,Altangadasyn Sodnomdardżaa
 MSGQSJ93.csv,1,1,Q9149136,Altangadasyn Sodnomdardżaa
-MSGQSJ93.csv,2,1,NIL,
+MSGQSJ93.csv,2,1,Q11792571,Njamdondowyn Ganbold
 MSGQSJ93.csv,3,1,Q11792571,Njamdondowyn Ganbold
 MSVI0YPP.csv,0,2,NIL,
 MSVI0YPP.csv,1,2,NIL,
@@ -7952,7 +7952,7 @@ NPU5GHOQ.csv,0,1,Q54260,Newport County
 NPU5GHOQ.csv,1,1,Q19467,Crystal Palace F.C.
 NPU5GHOQ.csv,2,1,Q19453,Brighton & Hove Albion F.C.
 NPU5GHOQ.csv,3,1,Q2714,Watford F.C.
-NPU5GHOQ.csv,4,1,NIL,
+NPU5GHOQ.csv,4,1,Q18729,Reading F.C.
 NPU5GHOQ.csv,5,1,Q18723,Queens Park Rangers F.C.
 NPU5GHOQ.csv,6,1,Q9653,Ipswich Town F.C.
 NPU5GHOQ.csv,7,1,NIL,
@@ -7990,7 +7990,7 @@ NTAH9H6E.csv,3,1,Q783210,Bracknell
 NTAH9H6E.csv,4,1,Q783210,Bracknell
 NTAH9H6E.csv,5,1,Q783210,Bracknell
 NTAH9H6E.csv,6,1,Q1128631,Leeds United F.C.
-NTAH9H6E.csv,7,1,NIL,
+NTAH9H6E.csv,7,1,Q1128631,Leeds United F.C.
 NTAH9H6E.csv,8,1,Q783210,Bracknell
 NTAH9H6E.csv,9,1,Q504530,Walsall
 NTAH9H6E.csv,10,1,Q2096,Edmonton
@@ -7998,33 +7998,33 @@ NTAH9H6E.csv,11,1,Q2096,Edmonton
 NTAH9H6E.csv,12,1,Q128468,Wembley Stadium
 NTAH9H6E.csv,13,1,Q128468,Wembley Stadium
 NTAH9H6E.csv,14,1,NIL,
-NTAH9H6E.csv,15,1,NIL,
-NTAH9H6E.csv,16,1,NIL,
-NTAH9H6E.csv,17,1,NIL,
+NTAH9H6E.csv,15,1,Q128468,Wembley Stadium
+NTAH9H6E.csv,16,1,Q128468,Wembley Stadium
+NTAH9H6E.csv,17,1,Q128468,Wembley Stadium
 NTAH9H6E.csv,18,1,Q128468,Wembley Stadium
-NTAH9H6E.csv,19,1,NIL,
-NTAH9H6E.csv,20,1,NIL,
+NTAH9H6E.csv,19,1,Q128468,Wembley Stadium
+NTAH9H6E.csv,20,1,Q128468,Wembley Stadium
 NTAH9H6E.csv,21,1,Q128468,Wembley Stadium
 NTAH9H6E.csv,22,1,Q128468,Wembley Stadium
 NTAH9H6E.csv,23,1,Q128468,Wembley Stadium
-NTAH9H6E.csv,24,1,Q2256,Birmingham
-NTAH9H6E.csv,25,1,NIL,
+NTAH9H6E.csv,24,1,Q19444,Birmingham City F.C.
+NTAH9H6E.csv,25,1,Q19444,Birmingham City F.C.
 NTAH9H6E.csv,26,1,Q19444,Birmingham City F.C.
-NTAH9H6E.csv,27,1,NIL,
-NTAH9H6E.csv,28,1,NIL,
-NTAH9H6E.csv,29,1,NIL,
-NTAH9H6E.csv,30,1,NIL,
+NTAH9H6E.csv,27,1,Q128468,Wembley Stadium
+NTAH9H6E.csv,28,1,Q128468,Wembley Stadium
+NTAH9H6E.csv,29,1,Q128468,Wembley Stadium
+NTAH9H6E.csv,30,1,Q128468,Wembley Stadium
 NTAH9H6E.csv,31,1,Q128468,Wembley Stadium
-NTAH9H6E.csv,32,1,NIL,
+NTAH9H6E.csv,32,1,Q128468,Wembley Stadium
 NTAH9H6E.csv,33,1,Q18125,Manchester
 NTAH9H6E.csv,34,1,Q213465,Guildford
 NTAH9H6E.csv,35,1,Q128468,Wembley Stadium
 NTAH9H6E.csv,36,1,Q128468,Wembley Stadium
-NTAH9H6E.csv,37,1,NIL,
+NTAH9H6E.csv,37,1,Q19580,Coventry City F.C.
 NTAH9H6E.csv,38,1,Q19444,Birmingham City F.C.
 NTAH9H6E.csv,39,1,Q19444,Birmingham City F.C.
-NTAH9H6E.csv,40,1,NIL,
-NTAH9H6E.csv,41,1,NIL,
+NTAH9H6E.csv,40,1,Q19444,Birmingham City F.C.
+NTAH9H6E.csv,41,1,Q19444,Birmingham City F.C.
 NTAH9H6E.csv,42,1,Q1425428,Newcastle upon Tyne
 NTAH9H6E.csv,43,1,Q42448,Sheffield
 NTAH9H6E.csv,44,1,Q18125,Manchester
@@ -8059,7 +8059,7 @@ NTAH9H6E.csv,22,2,Q192240,Northampton
 NTAH9H6E.csv,23,2,Q18655,Stockport
 NTAH9H6E.csv,24,2,Q192240,Northampton
 NTAH9H6E.csv,25,2,Q192240,Northampton
-NTAH9H6E.csv,26,2,Q676281,Crystal Palace railway station
+NTAH9H6E.csv,26,2,Q19467,Crystal Palace F.C.
 NTAH9H6E.csv,27,2,Q7709940,Thames Valley Tigers
 NTAH9H6E.csv,28,2,NIL,
 NTAH9H6E.csv,29,2,Q7709940,Thames Valley Tigers
@@ -8360,7 +8360,7 @@ NU5GDVM7.csv,223,0,NIL,
 NU5GDVM7.csv,224,0,NIL,
 NU5GDVM7.csv,225,0,Q5984824,Ibrahima Moctar Sarr
 NU5GDVM7.csv,226,0,Q5984824,Ibrahima Moctar Sarr
-NU5GDVM7.csv,227,0,NIL,
+NU5GDVM7.csv,227,0,Q5984824,Ibrahima Moctar Sarr
 NU5GDVM7.csv,228,0,NIL,
 NU5GDVM7.csv,229,0,NIL,
 NU5GDVM7.csv,230,0,NIL,
@@ -8697,7 +8697,7 @@ NXLIGTRA.csv,19,1,NIL,
 NXLIGTRA.csv,20,1,NIL,
 NXLIGTRA.csv,21,1,NIL,
 NZZD2BOS.csv,0,1,Q1003630,Liberal
-NZZD2BOS.csv,1,1,Q1188651,Independents
+NZZD2BOS.csv,1,1,Q327591,independent politician
 NZZD2BOS.csv,2,1,Q327591,independent politician
 NZZD2BOS.csv,3,1,Q327591,independent politician
 NZZD2BOS.csv,4,1,Q327591,independent politician
@@ -8874,7 +8874,7 @@ OK1DXKHW.csv,19,1,Q797,Alaska
 OK1DXKHW.csv,20,1,Q797,Alaska
 OK1DXKHW.csv,21,1,Q797,Alaska
 OK1DXKHW.csv,22,1,Q2009,Yukon
-OK1DXKHW.csv,23,1,NIL,
+OK1DXKHW.csv,23,1,Q2009,Yukon
 OK1DXKHW.csv,24,1,Q2009,Yukon
 OK1DXKHW.csv,25,1,Q2007,Northwest Territories
 OK1DXKHW.csv,26,1,Q2007,Northwest Territories
@@ -8882,66 +8882,66 @@ OK1DXKHW.csv,27,1,Q2007,Northwest Territories
 OK1DXKHW.csv,28,1,Q2007,Northwest Territories
 OK1DXKHW.csv,29,1,Q2007,Northwest Territories
 OK1DXKHW.csv,30,1,Q2007,Northwest Territories
-OK1DXKHW.csv,31,1,NIL,
+OK1DXKHW.csv,31,1,Q2007,Northwest Territories
 OK1DXKHW.csv,32,1,Q2007,Northwest Territories
 OK1DXKHW.csv,33,1,Q2007,Northwest Territories
-OK1DXKHW.csv,34,1,NIL,
+OK1DXKHW.csv,34,1,Q1973,British Columbia
 OK1DXKHW.csv,35,1,Q2007,Northwest Territories
 OK1DXKHW.csv,36,1,Q2007,Northwest Territories
-OK1DXKHW.csv,37,1,NIL,
-OK1DXKHW.csv,38,1,NIL,
+OK1DXKHW.csv,37,1,Q2023,Nunavut
+OK1DXKHW.csv,38,1,Q2023,Nunavut
 OK1DXKHW.csv,39,1,Q2023,Nunavut
-OK1DXKHW.csv,40,1,Q34020,Niue
+OK1DXKHW.csv,40,1,Q2023,Nunavut
 OK1DXKHW.csv,41,1,Q2023,Nunavut
-OK1DXKHW.csv,42,1,NIL,
-OK1DXKHW.csv,43,1,Q34020,Niue
-OK1DXKHW.csv,44,1,NIL,
-OK1DXKHW.csv,45,1,NIL,
+OK1DXKHW.csv,42,1,Q2023,Nunavut
+OK1DXKHW.csv,43,1,Q2023,Nunavut
+OK1DXKHW.csv,44,1,Q2023,Nunavut
+OK1DXKHW.csv,45,1,Q1951,Alberta
 OK1DXKHW.csv,46,1,Q2023,Nunavut
-OK1DXKHW.csv,47,1,NIL,
-OK1DXKHW.csv,48,1,NIL,
-OK1DXKHW.csv,49,1,NIL,
-OK1DXKHW.csv,50,1,Q34020,Niue
+OK1DXKHW.csv,47,1,Q2023,Nunavut
+OK1DXKHW.csv,48,1,Q2023,Nunavut
+OK1DXKHW.csv,49,1,Q2023,Nunavut
+OK1DXKHW.csv,50,1,Q2023,Nunavut
 OK1DXKHW.csv,51,1,Q2023,Nunavut
-OK1DXKHW.csv,52,1,NIL,
-OK1DXKHW.csv,53,1,Q37548,Northeastern University
-OK1DXKHW.csv,54,1,NIL,
-OK1DXKHW.csv,55,1,Q34020,Niue
-OK1DXKHW.csv,56,1,NIL,
-OK1DXKHW.csv,57,1,Q37548,Northeastern University
-OK1DXKHW.csv,58,1,NIL,
+OK1DXKHW.csv,52,1,Q2023,Nunavut
+OK1DXKHW.csv,53,1,Q2023,Nunavut
+OK1DXKHW.csv,54,1,Q2023,Nunavut
+OK1DXKHW.csv,55,1,Q2023,Nunavut
+OK1DXKHW.csv,56,1,Q2023,Nunavut
+OK1DXKHW.csv,57,1,Q2023,Nunavut
+OK1DXKHW.csv,58,1,Q2023,Nunavut
 OK1DXKHW.csv,59,1,Q1948,Manitoba
 OK1DXKHW.csv,60,1,Q2023,Nunavut
-OK1DXKHW.csv,61,1,NIL,
-OK1DXKHW.csv,62,1,Q37548,Northeastern University
-OK1DXKHW.csv,63,1,NIL,
-OK1DXKHW.csv,64,1,NIL,
-OK1DXKHW.csv,65,1,NIL,
+OK1DXKHW.csv,61,1,Q2023,Nunavut
+OK1DXKHW.csv,62,1,Q2023,Nunavut
+OK1DXKHW.csv,63,1,Q2023,Nunavut
+OK1DXKHW.csv,64,1,Q2023,Nunavut
+OK1DXKHW.csv,65,1,Q2023,Nunavut
 OK1DXKHW.csv,66,1,Q2023,Nunavut
-OK1DXKHW.csv,67,1,NIL,
-OK1DXKHW.csv,68,1,Q34020,Niue
-OK1DXKHW.csv,69,1,NIL,
-OK1DXKHW.csv,70,1,Q34020,Niue
+OK1DXKHW.csv,67,1,Q2023,Nunavut
+OK1DXKHW.csv,68,1,Q2023,Nunavut
+OK1DXKHW.csv,69,1,Q2023,Nunavut
+OK1DXKHW.csv,70,1,Q2023,Nunavut
 OK1DXKHW.csv,71,1,Q2023,Nunavut
-OK1DXKHW.csv,72,1,NIL,
+OK1DXKHW.csv,72,1,Q2023,Nunavut
 OK1DXKHW.csv,73,1,Q2023,Nunavut
 OK1DXKHW.csv,74,1,Q2023,Nunavut
-OK1DXKHW.csv,75,1,NIL,
-OK1DXKHW.csv,76,1,Q37548,Northeastern University
-OK1DXKHW.csv,77,1,NIL,
-OK1DXKHW.csv,78,1,NIL,
+OK1DXKHW.csv,75,1,Q2023,Nunavut
+OK1DXKHW.csv,76,1,Q2023,Nunavut
+OK1DXKHW.csv,77,1,Q2023,Nunavut
+OK1DXKHW.csv,78,1,Q2023,Nunavut
 OK1DXKHW.csv,79,1,Q2023,Nunavut
-OK1DXKHW.csv,80,1,NIL,
-OK1DXKHW.csv,81,1,Q37548,Northeastern University
-OK1DXKHW.csv,82,1,NIL,
-OK1DXKHW.csv,83,1,NIL,
-OK1DXKHW.csv,84,1,NIL,
-OK1DXKHW.csv,85,1,NIL,
+OK1DXKHW.csv,80,1,Q2003,Newfoundland and Labrador
+OK1DXKHW.csv,81,1,Q2023,Nunavut
+OK1DXKHW.csv,82,1,Q2023,Nunavut
+OK1DXKHW.csv,83,1,Q2023,Nunavut
+OK1DXKHW.csv,84,1,Q2003,Newfoundland and Labrador
+OK1DXKHW.csv,85,1,Q2023,Nunavut
 OK1DXKHW.csv,86,1,Q2003,Newfoundland and Labrador
-OK1DXKHW.csv,87,1,NIL,
-OK1DXKHW.csv,88,1,NIL,
-OK1DXKHW.csv,89,1,Q29999,Kingdom of the Netherlands
-OK1DXKHW.csv,90,1,NIL,
+OK1DXKHW.csv,87,1,Q2023,Nunavut
+OK1DXKHW.csv,88,1,Q2003,Newfoundland and Labrador
+OK1DXKHW.csv,89,1,Q2003,Newfoundland and Labrador
+OK1DXKHW.csv,90,1,Q2003,Newfoundland and Labrador
 OK1DXKHW.csv,91,1,Q9307,Galician
 OK1DXKHW.csv,92,1,Q9307,Galician
 OK1DXKHW.csv,93,1,Q9307,Galician
@@ -9134,12 +9134,12 @@ PCHBS79H.csv,8,1,Q15870576,Bethwell Birgen
 PCHBS79H.csv,9,1,NIL,
 PCOYNXHN.csv,0,2,Q280658,forward
 PCOYNXHN.csv,1,2,Q280658,forward
-PCOYNXHN.csv,2,2,NIL,
+PCOYNXHN.csv,2,2,Q280658,forward
 PCOYNXHN.csv,3,2,Q280658,forward
 PCOYNXHN.csv,4,2,Q280658,forward
 PCOYNXHN.csv,5,2,Q280658,forward
 PCOYNXHN.csv,6,2,Q193592,midfielder
-PCOYNXHN.csv,7,2,Q972741,Fort Lauderdale Strikers
+PCOYNXHN.csv,7,2,Q280658,forward
 PCOYNXHN.csv,8,2,Q193592,midfielder
 PCOYNXHN.csv,9,2,Q280658,forward
 PDCULJWE.csv,0,0,NIL,
@@ -9149,7 +9149,7 @@ PDCULJWE.csv,3,0,NIL,
 PDCULJWE.csv,4,0,NIL,
 PDCULJWE.csv,5,0,NIL,
 PDCULJWE.csv,6,0,Q123709,Dundee
-PDCULJWE.csv,7,0,NIL,
+PDCULJWE.csv,7,0,Q1059430,East Fife F.C.
 PDCULJWE.csv,8,0,Q623687,Falkirk
 PDCULJWE.csv,9,0,Q576562,Kilmarnock
 PDCULJWE.csv,10,0,Q13570390,Morton
@@ -9290,8 +9290,8 @@ PPRLKZJT.csv,5,1,NIL,
 PPRLKZJT.csv,6,1,NIL,
 PT7PT3EB.csv,0,0,Q1466001,Villanova University
 PT7PT3EB.csv,1,0,NIL,
-PT7PT3EB.csv,2,0,Q503419,University of Arizona
-PT7PT3EB.csv,3,0,NIL,
+PT7PT3EB.csv,2,0,Q816,Arizona
+PT7PT3EB.csv,3,0,Q166886,duke
 PT7PT3EB.csv,4,0,Q1558,Kansas
 PT7PT3EB.csv,5,0,Q270222,Michigan State University
 PT7PT3EB.csv,6,0,Q1509,Tennessee
@@ -9525,7 +9525,7 @@ Q0EXYBD8.csv,21,2,Q21368803,watercraft rowing
 Q0EXYBD8.csv,22,2,Q21368803,watercraft rowing
 Q0EXYBD8.csv,23,2,Q542,athletics
 Q0EXYBD8.csv,24,2,Q21368803,watercraft rowing
-Q0EXYBD8.csv,25,2,Q41466,ice hockey
+Q0EXYBD8.csv,25,2,Q1455,field hockey
 Q0EXYBD8.csv,26,2,Q542,athletics
 Q0EXYBD8.csv,27,2,Q542,athletics
 Q0EXYBD8.csv,28,2,NIL,
@@ -9556,14 +9556,14 @@ Q0EXYBD8.csv,52,2,Q186222,alpine skiing
 Q0EXYBD8.csv,53,2,Q53121,cycling
 Q0EXYBD8.csv,54,2,NIL,
 Q0EXYBD8.csv,55,2,NIL,
-Q0EXYBD8.csv,56,2,Q6388,swimming
+Q0EXYBD8.csv,56,2,Q31920,swimming
 Q0EXYBD8.csv,57,2,Q542,athletics
 Q0EXYBD8.csv,58,2,Q192520,sailing
 Q0EXYBD8.csv,59,2,Q192520,sailing
 Q0EXYBD8.csv,60,2,Q192520,sailing
 Q0EXYBD8.csv,61,2,Q192520,sailing
 Q0EXYBD8.csv,62,2,Q32112,boxing
-Q0EXYBD8.csv,63,2,Q6388,swimming
+Q0EXYBD8.csv,63,2,Q31920,swimming
 Q0EXYBD8.csv,64,2,Q31920,swimming
 Q0EXYBD8.csv,65,2,NIL,
 Q0EXYBD8.csv,66,2,NIL,
@@ -10024,7 +10024,7 @@ QD2KJ4HW.csv,0,0,NIL,
 QD2KJ4HW.csv,1,0,Q1713509,June Movement
 QD2KJ4HW.csv,2,0,Q12716218,conservative
 QD2KJ4HW.csv,3,0,NIL,
-QD2KJ4HW.csv,4,0,Q121254,social democracy
+QD2KJ4HW.csv,4,0,Q212101,Social Democrats
 QD2KJ4HW.csv,5,0,Q1435460,People's Movement against the EU
 QD2KJ4HW.csv,6,0,Q615603,Green Left
 QD2KJ4HW.csv,7,0,Q507170,Danish People's Party
@@ -10229,7 +10229,7 @@ R6HTTGKF.csv,11,4,Q391342,Subaru Impreza
 R6HTTGKF.csv,12,4,Q15660834,Mitsubishi Lancer Evolution X
 R6HTTGKF.csv,13,4,NIL,
 R6HTTGKF.csv,14,4,Q391342,Subaru Impreza
-R6HTTGKF.csv,15,4,Q15660834,Mitsubishi Lancer Evolution X
+R6HTTGKF.csv,15,4,Q44591,Mitsubishi Lancer Evolution
 R6HTTGKF.csv,16,4,NIL,
 R6HTTGKF.csv,17,4,NIL,
 R6HTTGKF.csv,18,4,Q44591,Mitsubishi Lancer Evolution
@@ -10271,7 +10271,7 @@ REXRNVIT.csv,3,3,NIL,
 REXRNVIT.csv,4,3,NIL,
 REXRNVIT.csv,5,3,Q106401600,Harvard
 REXRNVIT.csv,6,3,NIL,
-REXRNVIT.csv,7,3,Q180057,Lincoln
+REXRNVIT.csv,7,3,Q28260,Lincoln
 REXRNVIT.csv,8,3,NIL,
 REXRNVIT.csv,9,3,NIL,
 REXRNVIT.csv,10,3,NIL,
@@ -10292,8 +10292,8 @@ RJHWONNC.csv,3,3,NIL,
 RJHWONNC.csv,4,3,Q1533,Caracas
 RJHWONNC.csv,5,3,Q1533,Caracas
 RJHWONNC.csv,6,3,NIL,
-RJHWONNC.csv,7,3,Q8818,Valencia
-RJHWONNC.csv,8,3,Q7026,Catalan
+RJHWONNC.csv,7,3,Q30440696,Valencia
+RJHWONNC.csv,8,3,Q30440696,Valencia
 RJHWONNC.csv,9,3,Q1533,Caracas
 RJHWONNC.csv,10,3,NIL,
 RJHWONNC.csv,11,3,NIL,
@@ -10345,18 +10345,18 @@ RVYM0PPA.csv,10,0,Q959,Vladivostok
 RVYM0PPA.csv,11,0,Q3927,Astrakhan
 RVYM0PPA.csv,12,0,Q900,Kazan
 RVYM0PPA.csv,13,0,Q4454,Khabarovsk
-RVYM0PPA.csv,14,0,NIL,
+RVYM0PPA.csv,14,0,Q959,Vladivostok
 RVYM0PPA.csv,15,0,NIL,
 RVYM0PPA.csv,16,0,Q3927,Astrakhan
 RVYM0PPA.csv,17,0,NIL,
-RVYM0PPA.csv,18,0,Q5851,Novosibirsk Oblast
+RVYM0PPA.csv,18,0,Q883,Novosibirsk
 RVYM0PPA.csv,19,0,Q1829,Kaliningrad
 RVYM0PPA.csv,20,0,NIL,
-RVYM0PPA.csv,21,0,NIL,
+RVYM0PPA.csv,21,0,Q6576,Irkutsk
 RVYM0PPA.csv,22,0,NIL,
 RVYM0PPA.csv,23,0,Q4454,Khabarovsk
 RVYM0PPA.csv,24,0,Q156658,Nakhodka
-RVYM0PPA.csv,25,0,Q5851,Novosibirsk Oblast
+RVYM0PPA.csv,25,0,Q883,Novosibirsk
 RVYM0PPA.csv,26,0,Q1829,Kaliningrad
 RVYM0PPA.csv,27,0,Q908,Rostov-on-Don
 RVYM0PPA.csv,28,0,Q6576,Irkutsk
@@ -10365,7 +10365,7 @@ RVYM0PPA.csv,30,0,Q900,Kazan
 RVYM0PPA.csv,31,0,Q48256,Dnipro
 RVYM0PPA.csv,32,0,Q3927,Astrakhan
 RVYM0PPA.csv,33,0,Q883,Novosibirsk
-RVYM0PPA.csv,34,0,NIL,
+RVYM0PPA.csv,34,0,Q959,Vladivostok
 RWPFX4W6.csv,0,1,NIL,
 RWPFX4W6.csv,1,1,NIL,
 RWPFX4W6.csv,2,1,Q115503,Nikolay Morilov
@@ -10405,16 +10405,16 @@ RXDEPF8S.csv,5,1,Q31920,swimming
 RXDEPF8S.csv,6,1,Q542,athletics
 RXDEPF8S.csv,7,1,Q542,athletics
 RXDEPF8S.csv,8,1,Q31920,swimming
-RXDEPF8S.csv,9,1,Q6388,swimming
+RXDEPF8S.csv,9,1,Q31920,swimming
 RXDEPF8S.csv,10,1,Q542,athletics
 RXDEPF8S.csv,11,1,Q542,athletics
 RXDEPF8S.csv,12,1,Q542,athletics
-RXDEPF8S.csv,13,1,Q6388,swimming
+RXDEPF8S.csv,13,1,Q31920,swimming
 RXDEPF8S.csv,14,1,Q542,athletics
 RXDEPF8S.csv,15,1,Q542,athletics
-RXDEPF8S.csv,16,1,Q6388,swimming
+RXDEPF8S.csv,16,1,Q31920,swimming
 RXDEPF8S.csv,17,1,Q31920,swimming
-RXDEPF8S.csv,18,1,Q6388,swimming
+RXDEPF8S.csv,18,1,Q31920,swimming
 RXJSVJNO.csv,0,1,Q182736,Ivan Lendl
 RXJSVJNO.csv,1,1,NIL,
 RXJSVJNO.csv,2,1,Q189542,Stefan Edberg
@@ -10499,40 +10499,40 @@ S69P54JL.csv,22,2,NIL,
 S6QSAWUW.csv,0,2,NIL,
 S6QSAWUW.csv,1,2,Q7261255,PNP
 S6QSAWUW.csv,2,2,Q7261255,PNP
-S6QSAWUW.csv,3,2,Q837,Nepal
+S6QSAWUW.csv,3,2,Q7261255,PNP
 S6QSAWUW.csv,4,2,NIL,
 S6QSAWUW.csv,5,2,Q7261255,PNP
-S6QSAWUW.csv,6,2,Q837,Nepal
+S6QSAWUW.csv,6,2,Q7261255,PNP
 S6QSAWUW.csv,7,2,NIL,
 S6QSAWUW.csv,8,2,NIL,
 S6QSAWUW.csv,9,2,NIL,
 S6QSAWUW.csv,10,2,Q7261255,PNP
-S6QSAWUW.csv,11,2,Q837,Nepal
+S6QSAWUW.csv,11,2,Q7261255,PNP
 S6QSAWUW.csv,12,2,NIL,
 S6QSAWUW.csv,13,2,NIL,
 S6QSAWUW.csv,14,2,NIL,
-S6QSAWUW.csv,15,2,Q837,Nepal
+S6QSAWUW.csv,15,2,Q7261255,PNP
 S6QSAWUW.csv,16,2,Q2615178,Ninian Park railway station
-S6QSAWUW.csv,17,2,Q837,Nepal
-S6QSAWUW.csv,18,2,Q837,Nepal
+S6QSAWUW.csv,17,2,Q7261255,PNP
+S6QSAWUW.csv,18,2,Q7261255,PNP
 S6QSAWUW.csv,19,2,NIL,
 S6QSAWUW.csv,20,2,Q7261255,PNP
 S6QSAWUW.csv,21,2,NIL,
 S6QSAWUW.csv,22,2,NIL,
 S6QSAWUW.csv,23,2,Q7261255,PNP
-S6QSAWUW.csv,24,2,Q837,Nepal
+S6QSAWUW.csv,24,2,Q7261255,PNP
 S6QSAWUW.csv,25,2,NIL,
 S6QSAWUW.csv,26,2,Q7261255,PNP
 S6QSAWUW.csv,27,2,Q7261255,PNP
 S6QSAWUW.csv,28,2,Q7261255,PNP
 S6QSAWUW.csv,29,2,NIL,
-S6QSAWUW.csv,30,2,NIL,
+S6QSAWUW.csv,30,2,Q2615178,Ninian Park railway station
 S6QSAWUW.csv,31,2,Q7261255,PNP
 S6QSAWUW.csv,32,2,NIL,
-S6QSAWUW.csv,33,2,NIL,
-S6QSAWUW.csv,34,2,Q837,Nepal
+S6QSAWUW.csv,33,2,Q2615178,Ninian Park railway station
+S6QSAWUW.csv,34,2,Q7261255,PNP
 S6QSAWUW.csv,35,2,NIL,
-S6QSAWUW.csv,36,2,Q837,Nepal
+S6QSAWUW.csv,36,2,Q7261255,PNP
 S6QSAWUW.csv,37,2,Q7261255,PNP
 S6QSAWUW.csv,38,2,NIL,
 S6QSAWUW.csv,39,2,NIL,
@@ -10543,9 +10543,9 @@ S6QSAWUW.csv,43,2,NIL,
 S6QSAWUW.csv,44,2,Q7261255,PNP
 S6QSAWUW.csv,45,2,Q7261255,PNP
 S6QSAWUW.csv,46,2,Q7261255,PNP
-S6QSAWUW.csv,47,2,Q837,Nepal
-S6QSAWUW.csv,48,2,Q837,Nepal
-S6QSAWUW.csv,49,2,Q837,Nepal
+S6QSAWUW.csv,47,2,Q7261255,PNP
+S6QSAWUW.csv,48,2,Q7261255,PNP
+S6QSAWUW.csv,49,2,Q7261255,PNP
 S6QSAWUW.csv,50,2,Q7261255,PNP
 S6QSAWUW.csv,51,2,Q7261255,PNP
 S6QSAWUW.csv,52,2,NIL,
@@ -10563,12 +10563,12 @@ S6QSAWUW.csv,63,2,Q2615178,Ninian Park railway station
 S6QSAWUW.csv,64,2,Q7261255,PNP
 S6QSAWUW.csv,65,2,Q7261255,PNP
 S6QSAWUW.csv,66,2,Q7261255,PNP
-S6QSAWUW.csv,67,2,Q837,Nepal
+S6QSAWUW.csv,67,2,Q7261255,PNP
 S6QSAWUW.csv,68,2,Q7261255,PNP
 S6QSAWUW.csv,69,2,NIL,
 S6QSAWUW.csv,70,2,NIL,
 S6QSAWUW.csv,71,2,NIL,
-S6QSAWUW.csv,72,2,Q837,Nepal
+S6QSAWUW.csv,72,2,Q7261255,PNP
 S6QSAWUW.csv,73,2,NIL,
 S6QSAWUW.csv,74,2,NIL,
 S6QSAWUW.csv,75,2,NIL,
@@ -10577,9 +10577,9 @@ S6QSAWUW.csv,1,3,NIL,
 S6QSAWUW.csv,2,3,Q7261255,PNP
 S6QSAWUW.csv,3,3,NIL,
 S6QSAWUW.csv,4,3,Q7261255,PNP
-S6QSAWUW.csv,5,3,NIL,
+S6QSAWUW.csv,5,3,Q7261255,PNP
 S6QSAWUW.csv,6,3,NIL,
-S6QSAWUW.csv,7,3,NIL,
+S6QSAWUW.csv,7,3,Q837,Nepal
 S6QSAWUW.csv,8,3,NIL,
 S6QSAWUW.csv,9,3,NIL,
 S6QSAWUW.csv,10,3,NIL,
@@ -10588,42 +10588,42 @@ S6QSAWUW.csv,12,3,Q7261255,PNP
 S6QSAWUW.csv,13,3,NIL,
 S6QSAWUW.csv,14,3,Q7261255,PNP
 S6QSAWUW.csv,15,3,Q7261255,PNP
-S6QSAWUW.csv,16,3,Q837,Nepal
+S6QSAWUW.csv,16,3,Q7261255,PNP
 S6QSAWUW.csv,17,3,Q7261255,PNP
 S6QSAWUW.csv,18,3,Q7261255,PNP
 S6QSAWUW.csv,19,3,Q837,Nepal
 S6QSAWUW.csv,20,3,Q7261255,PNP
 S6QSAWUW.csv,21,3,NIL,
 S6QSAWUW.csv,22,3,NIL,
-S6QSAWUW.csv,23,3,Q837,Nepal
+S6QSAWUW.csv,23,3,Q7261255,PNP
 S6QSAWUW.csv,24,3,Q7261255,PNP
 S6QSAWUW.csv,25,3,NIL,
 S6QSAWUW.csv,26,3,Q7261255,PNP
 S6QSAWUW.csv,27,3,Q7261255,PNP
 S6QSAWUW.csv,28,3,Q7261255,PNP
 S6QSAWUW.csv,29,3,Q7261255,PNP
-S6QSAWUW.csv,30,3,Q837,Nepal
+S6QSAWUW.csv,30,3,Q7261255,PNP
 S6QSAWUW.csv,31,3,Q7261255,PNP
 S6QSAWUW.csv,32,3,NIL,
 S6QSAWUW.csv,33,3,NIL,
 S6QSAWUW.csv,34,3,Q7261255,PNP
 S6QSAWUW.csv,35,3,Q837,Nepal
-S6QSAWUW.csv,36,3,Q837,Nepal
+S6QSAWUW.csv,36,3,Q7261255,PNP
 S6QSAWUW.csv,37,3,NIL,
-S6QSAWUW.csv,38,3,NIL,
+S6QSAWUW.csv,38,3,Q7261255,PNP
 S6QSAWUW.csv,39,3,Q7261255,PNP
 S6QSAWUW.csv,40,3,NIL,
-S6QSAWUW.csv,41,3,Q837,Nepal
+S6QSAWUW.csv,41,3,Q7261255,PNP
 S6QSAWUW.csv,42,3,NIL,
 S6QSAWUW.csv,43,3,NIL,
 S6QSAWUW.csv,44,3,NIL,
 S6QSAWUW.csv,45,3,Q7261255,PNP
 S6QSAWUW.csv,46,3,NIL,
 S6QSAWUW.csv,47,3,Q7261255,PNP
-S6QSAWUW.csv,48,3,Q837,Nepal
+S6QSAWUW.csv,48,3,Q7261255,PNP
 S6QSAWUW.csv,49,3,Q7261255,PNP
 S6QSAWUW.csv,50,3,Q7261255,PNP
-S6QSAWUW.csv,51,3,Q9240,Indonesian
+S6QSAWUW.csv,51,3,Q1415,Indiana
 S6QSAWUW.csv,52,3,NIL,
 S6QSAWUW.csv,53,3,Q7261255,PNP
 S6QSAWUW.csv,54,3,Q7261255,PNP
@@ -10635,7 +10635,7 @@ S6QSAWUW.csv,59,3,NIL,
 S6QSAWUW.csv,60,3,NIL,
 S6QSAWUW.csv,61,3,Q7261255,PNP
 S6QSAWUW.csv,62,3,NIL,
-S6QSAWUW.csv,63,3,Q837,Nepal
+S6QSAWUW.csv,63,3,Q7261255,PNP
 S6QSAWUW.csv,64,3,Q7261255,PNP
 S6QSAWUW.csv,65,3,Q7261255,PNP
 S6QSAWUW.csv,66,3,Q7261255,PNP
@@ -10643,7 +10643,7 @@ S6QSAWUW.csv,67,3,NIL,
 S6QSAWUW.csv,68,3,Q7261255,PNP
 S6QSAWUW.csv,69,3,Q7261255,PNP
 S6QSAWUW.csv,70,3,NIL,
-S6QSAWUW.csv,71,3,Q837,Nepal
+S6QSAWUW.csv,71,3,Q7261255,PNP
 S6QSAWUW.csv,72,3,Q7261255,PNP
 S6QSAWUW.csv,73,3,NIL,
 S6QSAWUW.csv,74,3,Q7261255,PNP
@@ -10666,7 +10666,7 @@ S77RIMQU.csv,3,0,Q1204,Illinois
 S77RIMQU.csv,4,0,Q1204,Illinois
 S77RIMQU.csv,5,0,Q1204,Illinois
 S77RIMQU.csv,6,0,Q1204,Illinois
-S77RIMQU.csv,7,0,Q1196074,he
+S77RIMQU.csv,7,0,Q1204,Illinois
 S77RIMQU.csv,8,0,Q1204,Illinois
 S77RIMQU.csv,9,0,Q1204,Illinois
 S77RIMQU.csv,10,0,Q1204,Illinois
@@ -10675,13 +10675,13 @@ S77RIMQU.csv,12,0,Q1204,Illinois
 S77RIMQU.csv,13,0,Q1204,Illinois
 S77RIMQU.csv,14,0,Q1204,Illinois
 S77RIMQU.csv,15,0,Q1204,Illinois
-S77RIMQU.csv,16,0,NIL,
+S77RIMQU.csv,16,0,Q1204,Illinois
 S77RIMQU.csv,17,0,Q1204,Illinois
 S77RIMQU.csv,18,0,Q1204,Illinois
 S77RIMQU.csv,19,0,Q1204,Illinois
 S77RIMQU.csv,20,0,Q1204,Illinois
 S77RIMQU.csv,21,0,Q1204,Illinois
-S77RIMQU.csv,22,0,Q1196074,he
+S77RIMQU.csv,22,0,Q1204,Illinois
 S77RIMQU.csv,23,0,Q1204,Illinois
 S77RIMQU.csv,24,0,Q1204,Illinois
 S77RIMQU.csv,25,0,Q1204,Illinois
@@ -10705,20 +10705,20 @@ S77RIMQU.csv,12,1,Q23397,lake
 S77RIMQU.csv,13,1,Q23397,lake
 S77RIMQU.csv,14,1,Q23397,lake
 S77RIMQU.csv,15,1,Q23397,lake
-S77RIMQU.csv,16,1,NIL,
-S77RIMQU.csv,17,1,NIL,
+S77RIMQU.csv,16,1,Q7324,James Cook
+S77RIMQU.csv,17,1,Q7324,James Cook
 S77RIMQU.csv,18,1,Q7324,James Cook
 S77RIMQU.csv,19,1,Q7324,James Cook
-S77RIMQU.csv,20,1,NIL,
+S77RIMQU.csv,20,1,Q7324,James Cook
 S77RIMQU.csv,21,1,Q7324,James Cook
-S77RIMQU.csv,22,1,NIL,
-S77RIMQU.csv,23,1,NIL,
+S77RIMQU.csv,22,1,Q7324,James Cook
+S77RIMQU.csv,23,1,Q7324,James Cook
 S77RIMQU.csv,24,1,Q7324,James Cook
 S77RIMQU.csv,25,1,Q7324,James Cook
-S77RIMQU.csv,26,1,NIL,
-S77RIMQU.csv,27,1,NIL,
-S77RIMQU.csv,28,1,NIL,
-S77RIMQU.csv,29,1,NIL,
+S77RIMQU.csv,26,1,Q7324,James Cook
+S77RIMQU.csv,27,1,Q7324,James Cook
+S77RIMQU.csv,28,1,Q7324,James Cook
+S77RIMQU.csv,29,1,Q7324,James Cook
 S77RIMQU.csv,0,3,Q1231883,Walworth
 S77RIMQU.csv,1,3,NIL,
 S77RIMQU.csv,2,3,NIL,
@@ -10926,7 +10926,7 @@ SUMI951W.csv,2,1,Q542,athletics
 SUMI951W.csv,3,1,Q41323,American football
 SUMI951W.csv,4,1,Q5849,rugby union
 SUMI951W.csv,5,1,Q542,athletics
-SVXGSD08.csv,0,1,Q14497179,Honda
+SVXGSD08.csv,0,1,Q9584,Honda
 SVXGSD08.csv,1,1,Q9584,Honda
 SVXGSD08.csv,2,1,Q9584,Honda
 SVXGSD08.csv,3,1,Q9584,Honda
@@ -10939,25 +10939,25 @@ SVXGSD08.csv,9,1,NIL,
 SVXGSD08.csv,10,1,NIL,
 SVXGSD08.csv,11,1,Q188454,Yamaha
 SVXGSD08.csv,12,1,Q188454,Yamaha
-SVXGSD08.csv,13,1,Q125054684,Yamaha
+SVXGSD08.csv,13,1,Q188454,Yamaha
 SVXGSD08.csv,14,1,Q188454,Yamaha
-SVXGSD08.csv,15,1,Q125054684,Yamaha
+SVXGSD08.csv,15,1,Q188454,Yamaha
 SVXGSD08.csv,16,1,Q215657,KTM AG
 SVXGSD08.csv,17,1,Q215657,KTM AG
 SVXGSD08.csv,18,1,Q215657,KTM AG
 SVXGSD08.csv,19,1,Q215657,KTM AG
 SVXGSD08.csv,20,1,Q215657,KTM AG
 SVXGSD08.csv,21,1,Q181642,Suzuki
-SVXGSD08.csv,22,1,Q125054684,Yamaha
-SVXGSD08.csv,23,1,Q125054684,Yamaha
+SVXGSD08.csv,22,1,Q188454,Yamaha
+SVXGSD08.csv,23,1,Q188454,Yamaha
 SVXGSD08.csv,24,1,Q188454,Yamaha
-SVXGSD08.csv,25,1,Q125054684,Yamaha
+SVXGSD08.csv,25,1,Q188454,Yamaha
 SVXGSD08.csv,26,1,Q188454,Yamaha
 SVXGSD08.csv,27,1,Q188454,Yamaha
 SVXGSD08.csv,28,1,Q188454,Yamaha
 SVXGSD08.csv,29,1,Q899356,Husqvarna Group
 SVXGSD08.csv,30,1,Q215657,KTM AG
-SVXGSD08.csv,31,1,Q14497179,Honda
+SVXGSD08.csv,31,1,Q9584,Honda
 SVXGSD08.csv,32,1,Q215657,KTM AG
 SVXGSD08.csv,33,1,NIL,
 SVXGSD08.csv,34,1,Q188454,Yamaha
@@ -10968,19 +10968,19 @@ SVXGSD08.csv,38,1,Q215657,KTM AG
 SVXGSD08.csv,39,1,Q215657,KTM AG
 SVXGSD08.csv,40,1,Q215657,KTM AG
 SVXGSD08.csv,41,1,Q9584,Honda
-SVXGSD08.csv,42,1,Q125054684,Yamaha
-SVXGSD08.csv,43,1,Q125054684,Yamaha
+SVXGSD08.csv,42,1,Q188454,Yamaha
+SVXGSD08.csv,43,1,Q188454,Yamaha
 SVXGSD08.csv,44,1,Q188454,Yamaha
 SVXGSD08.csv,45,1,NIL,
-SVXGSD08.csv,46,1,NIL,
-SVXGSD08.csv,47,1,Q14497179,Honda
+SVXGSD08.csv,46,1,Q215657,KTM AG
+SVXGSD08.csv,47,1,Q9584,Honda
 SVXGSD08.csv,48,1,Q215657,KTM AG
 SVXGSD08.csv,49,1,Q9584,Honda
-SVXGSD08.csv,50,1,Q125054684,Yamaha
+SVXGSD08.csv,50,1,Q188454,Yamaha
 SVXGSD08.csv,51,1,Q181642,Suzuki
 SVXGSD08.csv,52,1,Q215657,KTM AG
 SVXGSD08.csv,53,1,NIL,
-SVXGSD08.csv,54,1,Q125054684,Yamaha
+SVXGSD08.csv,54,1,Q188454,Yamaha
 SVXGSD08.csv,55,1,Q215657,KTM AG
 SVXGSD08.csv,56,1,NIL,
 SVXGSD08.csv,57,1,NIL,
@@ -10992,15 +10992,15 @@ SVXGSD08.csv,62,1,NIL,
 SVXGSD08.csv,63,1,Q9584,Honda
 SVXGSD08.csv,64,1,NIL,
 SVXGSD08.csv,65,1,Q188454,Yamaha
-SVXGSD08.csv,66,1,Q125054684,Yamaha
+SVXGSD08.csv,66,1,Q188454,Yamaha
 SVXGSD08.csv,67,1,Q215657,KTM AG
 SVXGSD08.csv,68,1,NIL,
-SVXGSD08.csv,69,1,Q125054684,Yamaha
+SVXGSD08.csv,69,1,Q188454,Yamaha
 SVXGSD08.csv,70,1,Q215657,KTM AG
 SVXGSD08.csv,71,1,Q215657,KTM AG
 SVXGSD08.csv,72,1,Q188454,Yamaha
 SVXGSD08.csv,73,1,NIL,
-SVXGSD08.csv,74,1,NIL,
+SVXGSD08.csv,74,1,Q899356,Husqvarna Group
 SVXGSD08.csv,75,1,Q188454,Yamaha
 SVXGSD08.csv,76,1,Q215657,KTM AG
 SVXGSD08.csv,77,1,Q181642,Suzuki
@@ -11010,9 +11010,9 @@ SVXGSD08.csv,80,1,Q215657,KTM AG
 SVXGSD08.csv,81,1,Q899356,Husqvarna Group
 SVXGSD08.csv,82,1,Q9584,Honda
 SVXGSD08.csv,83,1,Q188454,Yamaha
-SVXGSD08.csv,84,1,Q125054684,Yamaha
+SVXGSD08.csv,84,1,Q188454,Yamaha
 SVXGSD08.csv,85,1,Q899356,Husqvarna Group
-SVXGSD08.csv,86,1,Q125054684,Yamaha
+SVXGSD08.csv,86,1,Q188454,Yamaha
 SVXGSD08.csv,87,1,Q9584,Honda
 SVXGSD08.csv,88,1,Q9584,Honda
 SVXGSD08.csv,89,1,Q9584,Honda
@@ -11026,18 +11026,18 @@ SVXGSD08.csv,96,1,Q9584,Honda
 SVXGSD08.csv,97,1,Q188454,Yamaha
 SVXGSD08.csv,98,1,Q188454,Yamaha
 SVXGSD08.csv,99,1,Q9584,Honda
-SVXGSD08.csv,100,1,Q125054684,Yamaha
-SVXGSD08.csv,101,1,Q125054684,Yamaha
-SVXGSD08.csv,102,1,Q125054684,Yamaha
+SVXGSD08.csv,100,1,Q188454,Yamaha
+SVXGSD08.csv,101,1,Q188454,Yamaha
+SVXGSD08.csv,102,1,Q188454,Yamaha
 SVXGSD08.csv,103,1,Q215657,KTM AG
-SVXGSD08.csv,104,1,Q125054684,Yamaha
+SVXGSD08.csv,104,1,Q188454,Yamaha
 SVXGSD08.csv,105,1,Q899356,Husqvarna Group
 SVXGSD08.csv,106,1,Q215657,KTM AG
 SVXGSD08.csv,107,1,Q9584,Honda
 SVXGSD08.csv,108,1,Q9584,Honda
 SVXGSD08.csv,109,1,Q9584,Honda
-SVXGSD08.csv,110,1,Q14497179,Honda
-SVXGSD08.csv,111,1,Q125054684,Yamaha
+SVXGSD08.csv,110,1,Q9584,Honda
+SVXGSD08.csv,111,1,Q188454,Yamaha
 SVXGSD08.csv,112,1,Q9584,Honda
 SVXGSD08.csv,113,1,Q215657,KTM AG
 SVXGSD08.csv,114,1,Q181642,Suzuki
@@ -11047,43 +11047,43 @@ SVXGSD08.csv,117,1,NIL,
 SVXGSD08.csv,118,1,NIL,
 SVXGSD08.csv,119,1,Q215657,KTM AG
 SVXGSD08.csv,120,1,Q215657,KTM AG
-SVXGSD08.csv,121,1,Q14497179,Honda
+SVXGSD08.csv,121,1,Q9584,Honda
 SVXGSD08.csv,122,1,NIL,
 SVXGSD08.csv,123,1,Q181642,Suzuki
 SVXGSD08.csv,124,1,Q188454,Yamaha
-SVXGSD08.csv,125,1,NIL,
+SVXGSD08.csv,125,1,Q899356,Husqvarna Group
 SVXGSD08.csv,126,1,Q188454,Yamaha
 SVXGSD08.csv,127,1,NIL,
 SVXGSD08.csv,128,1,Q188454,Yamaha
 SVXGSD08.csv,129,1,Q215657,KTM AG
-SVXGSD08.csv,130,1,Q125054684,Yamaha
+SVXGSD08.csv,130,1,Q188454,Yamaha
 SVXGSD08.csv,131,1,Q899356,Husqvarna Group
 SVXGSD08.csv,132,1,Q188454,Yamaha
 SVXGSD08.csv,133,1,Q9584,Honda
 SVXGSD08.csv,134,1,Q215657,KTM AG
 SVXGSD08.csv,135,1,Q899356,Husqvarna Group
 SVXGSD08.csv,136,1,Q181642,Suzuki
-SVXGSD08.csv,137,1,Q14497179,Honda
+SVXGSD08.csv,137,1,Q9584,Honda
 SVXGSD08.csv,138,1,Q188454,Yamaha
 SVXGSD08.csv,139,1,NIL,
 SVXGSD08.csv,140,1,Q188454,Yamaha
 SVXGSD08.csv,141,1,Q188454,Yamaha
 SVXGSD08.csv,142,1,Q215657,KTM AG
 SVXGSD08.csv,143,1,Q9584,Honda
-SVXGSD08.csv,144,1,Q125054684,Yamaha
+SVXGSD08.csv,144,1,Q188454,Yamaha
 SVXGSD08.csv,145,1,Q9584,Honda
 SVXGSD08.csv,146,1,Q215657,KTM AG
 SVXGSD08.csv,147,1,Q9584,Honda
 SVXGSD08.csv,148,1,Q215657,KTM AG
 SVXGSD08.csv,149,1,Q188454,Yamaha
 SVXGSD08.csv,150,1,NIL,
-SVXGSD08.csv,151,1,Q125054684,Yamaha
+SVXGSD08.csv,151,1,Q188454,Yamaha
 SVXGSD08.csv,152,1,Q188454,Yamaha
 SVXGSD08.csv,153,1,Q181642,Suzuki
 SVXGSD08.csv,154,1,Q215657,KTM AG
-SVXGSD08.csv,155,1,Q14497179,Honda
-SVXGSD08.csv,156,1,Q125054684,Yamaha
-SVXGSD08.csv,157,1,Q125054684,Yamaha
+SVXGSD08.csv,155,1,Q9584,Honda
+SVXGSD08.csv,156,1,Q188454,Yamaha
+SVXGSD08.csv,157,1,Q188454,Yamaha
 SVXGSD08.csv,158,1,Q899356,Husqvarna Group
 SVXGSD08.csv,159,1,NIL,
 SVXGSD08.csv,160,1,Q215657,KTM AG
@@ -11226,7 +11226,7 @@ TIVZ00HR.csv,30,1,Q1546,Iowa
 TIVZ00HR.csv,31,1,Q99,California
 TIVZ00HR.csv,32,1,Q1553,Nebraska
 TIVZ00HR.csv,33,1,Q1261,Colorado
-TIVZ00HR.csv,34,1,Q2720168,New York
+TIVZ00HR.csv,34,1,Q1384,New York
 TIVZ00HR.csv,35,1,Q1456,South Carolina
 TIVZ00HR.csv,36,1,Q1546,Iowa
 TIVZ00HR.csv,37,1,Q99,California
@@ -11239,7 +11239,7 @@ TIVZ00HR.csv,43,1,Q1494,Mississippi
 TIVZ00HR.csv,44,1,Q1649,Oklahoma
 TIVZ00HR.csv,45,1,Q1537,Wisconsin
 TIVZ00HR.csv,46,1,Q173,Alabama
-TIVZ00HR.csv,47,1,NIL,
+TIVZ00HR.csv,47,1,Q1370,Virginia
 TIVZ00HR.csv,48,1,Q1588,Louisiana
 TIVZ00HR.csv,49,1,Q724,Maine
 TIVZ00HR.csv,50,1,Q1527,Minnesota
@@ -11250,7 +11250,7 @@ TIVZ00HR.csv,54,1,Q1428,Georgia
 TIVZ00HR.csv,55,1,Q1371,West Virginia
 TIVZ00HR.csv,56,1,Q771,Massachusetts
 TIVZ00HR.csv,57,1,Q1603,Kentucky
-TIVZ00HR.csv,58,1,Q503419,University of Arizona
+TIVZ00HR.csv,58,1,Q816,Arizona
 TIVZ00HR.csv,59,1,Q1408,New Jersey
 TIVZ00HR.csv,60,1,Q824,Oregon
 TIVZ00HR.csv,61,1,Q1558,Kansas
@@ -11271,7 +11271,7 @@ TIVZ00HR.csv,75,1,Q812,Florida
 TIVZ00HR.csv,76,1,Q16551,Vermont
 TIVZ00HR.csv,77,1,Q1553,Nebraska
 TIVZ00HR.csv,78,1,Q782,Hawaii
-TIVZ00HR.csv,79,1,Q2720168,New York
+TIVZ00HR.csv,79,1,Q1384,New York
 TIVZ00HR.csv,80,1,Q812,Florida
 TIVZ00HR.csv,81,1,Q1456,South Carolina
 TIVZ00HR.csv,82,1,Q759,New Hampshire
@@ -11286,7 +11286,7 @@ TIVZ00HR.csv,90,1,Q1454,North Carolina
 TIVZ00HR.csv,91,1,Q1400,Pennsylvania
 TIVZ00HR.csv,92,1,Q1522,New Mexico
 TIVZ00HR.csv,93,1,Q1391,Maryland
-TIVZ00HR.csv,94,1,NIL,
+TIVZ00HR.csv,94,1,Q1370,Virginia
 TIVZ00HR.csv,95,1,Q771,Massachusetts
 TIVZ00HR.csv,96,1,Q1387,Rhode Island
 TIVZ00HR.csv,97,1,Q1494,Mississippi
@@ -11297,7 +11297,7 @@ TK5NSEKB.csv,1,1,Q1861,Bangkok
 TK5NSEKB.csv,2,1,Q1861,Bangkok
 TK5NSEKB.csv,3,1,Q1861,Bangkok
 TK5NSEKB.csv,4,1,Q1861,Bangkok
-TK5NSEKB.csv,5,1,NIL,
+TK5NSEKB.csv,5,1,Q1861,Bangkok
 TK5NSEKB.csv,6,1,Q1861,Bangkok
 TK5NSEKB.csv,7,1,Q1861,Bangkok
 TK5NSEKB.csv,8,1,Q1861,Bangkok
@@ -11316,7 +11316,7 @@ TK5NSEKB.csv,20,1,Q1223,Washington
 TK5NSEKB.csv,21,1,Q1223,Washington
 TK5NSEKB.csv,22,1,Q1223,Washington
 TK5NSEKB.csv,23,1,Q1223,Washington
-TK5NSEKB.csv,24,1,Q1999182,Washington
+TK5NSEKB.csv,24,1,Q1223,Washington
 TK5NSEKB.csv,25,1,Q3861,Doha
 TK5NSEKB.csv,26,1,Q3861,Doha
 TK5NSEKB.csv,27,1,Q3861,Doha
@@ -11470,7 +11470,7 @@ U8ZJUNT2.csv,7,0,Q6522679,Lenka Kebrlová
 U8ZJUNT2.csv,8,0,Q6522679,Lenka Kebrlová
 U8ZJUNT2.csv,0,1,Q319899,downhill
 U8ZJUNT2.csv,1,1,NIL,
-U8ZJUNT2.csv,2,1,Q6296588,Slalom
+U8ZJUNT2.csv,2,1,Q4117409,slalom skiing
 U8ZJUNT2.csv,3,1,NIL,
 U8ZJUNT2.csv,4,1,Q1129021,super-G
 U8ZJUNT2.csv,5,1,Q338208,giant slalom
@@ -11487,16 +11487,16 @@ U9VPHU8B.csv,6,1,NIL,
 U9VPHU8B.csv,7,1,NIL,
 U9VPHU8B.csv,8,1,NIL,
 U9VPHU8B.csv,9,1,NIL,
-UB2DGDDC.csv,0,0,Q21,England
+UB2DGDDC.csv,0,0,Q11111401,England
 UB2DGDDC.csv,1,0,Q11111401,England
-UB2DGDDC.csv,2,0,NIL,
-UB2DGDDC.csv,3,0,NIL,
+UB2DGDDC.csv,2,0,Q11111401,England
+UB2DGDDC.csv,3,0,Q11111401,England
 UB2DGDDC.csv,4,0,Q11111401,England
 UB2DGDDC.csv,5,0,Q11111401,England
-UB2DGDDC.csv,6,0,NIL,
+UB2DGDDC.csv,6,0,Q11111401,England
 UB2DGDDC.csv,7,0,Q11111401,England
 UB2DGDDC.csv,8,0,Q11111401,England
-UB2DGDDC.csv,9,0,Q21,England
+UB2DGDDC.csv,9,0,Q11111401,England
 UB9BEFO7.csv,0,0,Q1445,Tamil Nadu
 UB9BEFO7.csv,1,0,Q1156,Mumbai
 UB9BEFO7.csv,2,0,Q1061,Gujarat
@@ -11550,7 +11550,7 @@ UJ77OEBQ.csv,3,0,NIL,
 UJ77OEBQ.csv,4,0,NIL,
 UJ77OEBQ.csv,5,0,NIL,
 UJXCTI7P.csv,0,0,NIL,
-UJXCTI7P.csv,1,0,Q21,England
+UJXCTI7P.csv,1,0,Q11111401,England
 UJXCTI7P.csv,2,0,NIL,
 UJXCTI7P.csv,3,0,NIL,
 ULPIJWDT.csv,0,2,NIL,
@@ -11590,24 +11590,24 @@ UMA43OXP.csv,21,1,Q1066966,Charlie Oatway
 UNBXJFIY.csv,0,1,Q19612,Preston North End F.C.
 UNBXJFIY.csv,1,1,Q19458,Burnley F.C.
 UNBXJFIY.csv,2,1,Q19612,Preston North End F.C.
-UNBXJFIY.csv,3,1,Q209096,Burnley
+UNBXJFIY.csv,3,1,Q19458,Burnley F.C.
 UNBXJFIY.csv,4,1,NIL,
 UNBXJFIY.csv,5,1,NIL,
 UNBXJFIY.csv,6,1,Q18739,Sunderland A.F.C.
 UNBXJFIY.csv,7,1,Q18739,Sunderland A.F.C.
 UNBXJFIY.csv,8,1,Q5794,Everton F.C.
-UNBXJFIY.csv,9,1,NIL,
+UNBXJFIY.csv,9,1,Q5794,Everton F.C.
 UNBXJFIY.csv,10,1,Q18744,West Bromwich Albion F.C.
 UNBXJFIY.csv,11,1,Q18744,West Bromwich Albion F.C.
 UNBXJFIY.csv,12,1,Q50602,Manchester City F.C.
 UNBXJFIY.csv,13,1,Q50602,Manchester City F.C.
 UNBXJFIY.csv,14,1,Q81669,arsenal
 UNBXJFIY.csv,15,1,Q81669,arsenal
-UNBXJFIY.csv,16,1,NIL,
-UNBXJFIY.csv,17,1,NIL,
+UNBXJFIY.csv,16,1,Q19451,Bolton Wanderers F.C.
+UNBXJFIY.csv,17,1,Q19451,Bolton Wanderers F.C.
 UNBXJFIY.csv,18,1,Q19470,Derby County F.C.
-UNBXJFIY.csv,19,1,Q171866,Middlesbrough
-UNBXJFIY.csv,20,1,NIL,
+UNBXJFIY.csv,19,1,Q18661,Middlesbrough F.C.
+UNBXJFIY.csv,20,1,Q18661,Middlesbrough F.C.
 UNBXJFIY.csv,21,1,Q19607,Sheffield United F.C.
 UNBXJFIY.csv,22,1,Q19470,Derby County F.C.
 UNBXJFIY.csv,23,1,NIL,
@@ -11773,7 +11773,7 @@ V7PXWD8E.csv,2,0,NIL,
 V7PXWD8E.csv,3,0,NIL,
 V7PXWD8E.csv,0,1,NIL,
 V7PXWD8E.csv,1,1,Q271008,800 metres
-V7PXWD8E.csv,2,1,NIL,
+V7PXWD8E.csv,2,1,Q191691,1500 metres
 V7PXWD8E.csv,3,1,Q223779,3000 metres
 VBHJQO5D.csv,0,0,NIL,
 VBHJQO5D.csv,1,0,NIL,
@@ -12034,7 +12034,7 @@ W9W2R2MX.csv,2,1,Q285389,World Figure Skating Championships
 W9W2R2MX.csv,3,1,Q5389,Olympic Games
 W9W2R2MX.csv,4,1,Q5389,Olympic Games
 W9W2R2MX.csv,5,1,NIL,
-W9W2R2MX.csv,6,1,Q63891765,world championship
+W9W2R2MX.csv,6,1,Q285389,World Figure Skating Championships
 W9W2R2MX.csv,0,5,NIL,
 W9W2R2MX.csv,1,5,NIL,
 W9W2R2MX.csv,2,5,NIL,
@@ -12048,11 +12048,11 @@ WCQED30X.csv,2,0,Q241149,Liberal Party of Australia
 WCQED30X.csv,3,0,Q241149,Liberal Party of Australia
 WCQED30X.csv,4,0,Q1003630,Liberal
 WCQED30X.csv,5,0,Q241149,Liberal Party of Australia
-WCQED30X.csv,6,0,NIL,
-WCQED30X.csv,7,0,NIL,
+WCQED30X.csv,6,0,Q1003630,Liberal
+WCQED30X.csv,7,0,Q825838,Washington Nationals
 WCQED30X.csv,8,0,NIL,
 WCQED30X.csv,9,0,NIL,
-WCQED30X.csv,10,0,Q622441,Liberal Party
+WCQED30X.csv,10,0,Q25393235,Liberal
 WCQED30X.csv,11,0,Q25393235,Liberal
 WCQED30X.csv,12,0,Q825838,Washington Nationals
 WCQED30X.csv,13,0,Q622441,Liberal Party
@@ -12178,7 +12178,7 @@ WSXGM7HD.csv,23,1,NIL,
 WSXGM7HD.csv,24,1,NIL,
 WSXGM7HD.csv,25,1,NIL,
 WSXGM7HD.csv,26,1,Q29834523,Treyvon Hester
-WSXGM7HD.csv,27,1,NIL,
+WSXGM7HD.csv,27,1,Q108276969,Steven Taylor
 WSXGM7HD.csv,28,1,NIL,
 WSXGM7HD.csv,0,4,Q174710,"University of California, Los Angeles"
 WSXGM7HD.csv,1,4,Q174710,"University of California, Los Angeles"
@@ -12191,9 +12191,9 @@ WSXGM7HD.csv,7,4,Q1984097,Clemson
 WSXGM7HD.csv,8,4,NIL,
 WSXGM7HD.csv,9,4,NIL,
 WSXGM7HD.csv,10,4,Q1261,Colorado
-WSXGM7HD.csv,11,4,Q4614,University of Southern California
+WSXGM7HD.csv,11,4,Q1024426,University of South Carolina
 WSXGM7HD.csv,12,4,Q1111640,Colorado State University
-WSXGM7HD.csv,13,4,Q503419,University of Arizona
+WSXGM7HD.csv,13,4,Q816,Arizona
 WSXGM7HD.csv,14,4,Q1204,Illinois
 WSXGM7HD.csv,15,4,Q829,Utah
 WSXGM7HD.csv,16,4,NIL,
@@ -12265,11 +12265,11 @@ XA5T7VJV.csv,0,1,NIL,
 XA5T7VJV.csv,1,1,NIL,
 XA5T7VJV.csv,2,1,NIL,
 XC6I2XMG.csv,0,1,Q822722,Partick Thistle F.C.
-XC6I2XMG.csv,1,1,NIL,
+XC6I2XMG.csv,1,1,Q19597,Rangers F.C.
 XC6I2XMG.csv,2,1,Q123709,Dundee
 XC6I2XMG.csv,3,1,Q268776,St Johnstone F.C.
 XC6I2XMG.csv,4,1,Q623687,Falkirk
-XC6I2XMG.csv,5,1,Q131371,Boston Celtics
+XC6I2XMG.csv,5,1,Q19593,Celtic F.C.
 XC6I2XMG.csv,6,1,Q36405,Aberdeen
 XC6I2XMG.csv,7,1,Q192873,Dundee United F.C.
 XC6I2XMG.csv,8,1,NIL,
@@ -12290,7 +12290,7 @@ XC6I2XMG.csv,22,1,Q822722,Partick Thistle F.C.
 XC6I2XMG.csv,23,1,Q268776,St Johnstone F.C.
 XC6I2XMG.csv,24,1,Q623687,Falkirk
 XC6I2XMG.csv,25,1,Q36405,Aberdeen
-XC6I2XMG.csv,26,1,Q131371,Boston Celtics
+XC6I2XMG.csv,26,1,Q19593,Celtic F.C.
 XC6I2XMG.csv,27,1,Q123709,Dundee
 XC6I2XMG.csv,28,1,Q737547,Motherwell
 XC6I2XMG.csv,29,1,Q19597,Rangers F.C.
@@ -12301,7 +12301,7 @@ XC6I2XMG.csv,33,1,Q822722,Partick Thistle F.C.
 XC6I2XMG.csv,34,1,Q123709,Dundee
 XC6I2XMG.csv,35,1,Q623687,Falkirk
 XC6I2XMG.csv,36,1,Q268776,St Johnstone F.C.
-XC6I2XMG.csv,37,1,NIL,
+XC6I2XMG.csv,37,1,Q19593,Celtic F.C.
 XC6I2XMG.csv,38,1,Q36405,Aberdeen
 XC6I2XMG.csv,39,1,Q192873,Dundee United F.C.
 XC6I2XMG.csv,40,1,NIL,
@@ -12309,7 +12309,7 @@ XC6I2XMG.csv,41,1,Q19597,Rangers F.C.
 XC6I2XMG.csv,42,1,Q202093,Heart of Midlothian F.C.
 XC6I2XMG.csv,43,1,Q737547,Motherwell
 XDJK5BIZ.csv,0,0,Q17,Japan
-XDJK5BIZ.csv,1,0,Q41304,Weimar Republic
+XDJK5BIZ.csv,1,0,Q183,Germany
 XDJK5BIZ.csv,2,0,Q458,European Union
 XDJK5BIZ.csv,3,0,Q408,Australia
 XDJK5BIZ.csv,4,0,Q30,United States of America
@@ -12455,26 +12455,26 @@ XUPKO0E3.csv,1,0,NIL,
 XUPKO0E3.csv,2,0,NIL,
 XUPKO0E3.csv,3,0,NIL,
 XUPKO0E3.csv,4,0,NIL,
-XYQEZ14J.csv,0,0,Q55299,County Laois
+XYQEZ14J.csv,0,0,Q17577683,Laois
 XYQEZ14J.csv,1,0,Q17577683,Laois
-XYQEZ14J.csv,2,0,Q6487881,Laois
+XYQEZ14J.csv,2,0,Q17577683,Laois
 XYQEZ14J.csv,3,0,Q17577683,Laois
-XYQEZ14J.csv,4,0,Q55299,County Laois
+XYQEZ14J.csv,4,0,Q17577683,Laois
 XYQEZ14J.csv,5,0,Q17577683,Laois
 XYQEZ14J.csv,6,0,Q17577683,Laois
-XYQEZ14J.csv,7,0,Q55299,County Laois
-XYQEZ14J.csv,8,0,Q55299,County Laois
-XYQEZ14J.csv,9,0,NIL,
+XYQEZ14J.csv,7,0,Q17577683,Laois
+XYQEZ14J.csv,8,0,Q17577683,Laois
+XYQEZ14J.csv,9,0,Q17577683,Laois
 XYQEZ14J.csv,10,0,Q17577683,Laois
 XYQEZ14J.csv,11,0,Q17577683,Laois
-XYQEZ14J.csv,12,0,Q55299,County Laois
+XYQEZ14J.csv,12,0,Q17577683,Laois
 XYQEZ14J.csv,13,0,Q6487881,Laois
 XYQEZ14J.csv,14,0,Q17577683,Laois
 XYQEZ14J.csv,15,0,Q17577683,Laois
 XYQEZ14J.csv,16,0,Q17577683,Laois
-XYQEZ14J.csv,17,0,Q55299,County Laois
-XYQEZ14J.csv,18,0,Q6487881,Laois
-XYQEZ14J.csv,19,0,Q55299,County Laois
+XYQEZ14J.csv,17,0,Q17577683,Laois
+XYQEZ14J.csv,18,0,Q17577683,Laois
+XYQEZ14J.csv,19,0,Q17577683,Laois
 XYQEZ14J.csv,0,2,Q233199,Belgian First Division B
 XYQEZ14J.csv,1,2,Q233199,Belgian First Division B
 XYQEZ14J.csv,2,2,Q233199,Belgian First Division B
@@ -12494,7 +12494,7 @@ XYQEZ14J.csv,15,2,Q5284430,Division 4
 XYQEZ14J.csv,16,2,Q5284440,NCAA Division III
 XYQEZ14J.csv,17,2,Q2842604,NCAA Division I
 XYQEZ14J.csv,18,2,Q2842604,NCAA Division I
-XYQEZ14J.csv,19,2,Q5284430,Division 4
+XYQEZ14J.csv,19,2,Q5284440,NCAA Division III
 XZBZLBCQ.csv,0,0,NIL,
 XZBZLBCQ.csv,1,0,NIL,
 XZBZLBCQ.csv,2,0,NIL,
@@ -12830,7 +12830,7 @@ YZ6IUTFC.csv,25,2,NIL,
 YZ6IUTFC.csv,26,2,NIL,
 YZ6IUTFC.csv,27,2,NIL,
 Z5QG9NEQ.csv,0,0,NIL,
-Z5QG9NEQ.csv,1,0,NIL,
+Z5QG9NEQ.csv,1,0,Q1542536,The Atlantic
 Z5QG9NEQ.csv,2,0,NIL,
 Z5QG9NEQ.csv,3,0,Q5107,continent
 Z5QG9NEQ.csv,4,0,NIL,
@@ -12852,10 +12852,10 @@ Z8WNPJYZ.csv,8,1,NIL,
 Z8WNPJYZ.csv,9,1,NIL,
 Z8WNPJYZ.csv,10,1,NIL,
 Z8WNPJYZ.csv,11,1,Q17005637,Live in Cologne
-ZA15UASL.csv,0,0,NIL,
+ZA15UASL.csv,0,0,Q105415085,Italy
 ZA15UASL.csv,1,0,Q105415085,Italy
 ZA15UASL.csv,2,0,Q105415085,Italy
-ZA15UASL.csv,3,0,Q38,Italy
+ZA15UASL.csv,3,0,Q105415085,Italy
 ZB30WXH2.csv,0,0,NIL,
 ZB30WXH2.csv,1,0,Q15714673,Taro Daniel
 ZB30WXH2.csv,2,0,NIL,

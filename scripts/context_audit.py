@@ -4,6 +4,7 @@ import json
 from collections import Counter
 
 from scripts.complete_sample import ROOT
+from scripts.guard import resolve
 from scripts.validation import R, W, predictions
 from src.agents.contextual import snippet
 
@@ -13,6 +14,7 @@ def inspect(folder):
     plans = json.loads((folder / "decisions.json").read_text("utf8"))
     primary = predictions(folder / "before")
     final = predictions(folder)
+    raw = predictions(folder / "reviewer") if folder == ROOT else final
     sequences = set()
     decisions = Counter()
     counts = Counter()
@@ -39,7 +41,9 @@ def inspect(folder):
             if (
                 k in seen
                 or r["before"] != primary[k]["entity_id"]
-                or r["after"] != final[k]["entity_id"]
+                or r["after"] != raw[k]["entity_id"]
+                or (folder == ROOT and resolve(r["before"], r["after"], r["candidates"])
+                    != final[k]["entity_id"])
             ):
                 raise ValueError(("Mismatch", k))
             seen.add(k)
@@ -74,7 +78,7 @@ def inspect(folder):
             ]:
                 counts["initial_outside_top_two"] += 1
                 counts["kept_outside_top_two"] += int(r["after"] == r["before"])
-    if seen != set(primary) or seen != set(final):
+    if seen != set(primary) or seen != set(final) or seen != set(raw):
         raise ValueError("Incomplete trace")
     return dict(
         tables=len(plans),
