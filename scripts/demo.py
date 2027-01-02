@@ -26,12 +26,6 @@ def main():
             "-",
             x["regressed"],
         )
-    m = trials["mammotab_complete"]
-    print("MammoTab: аннотатор %.4f, проверяющий %.4f, точные совпадения %.4f, итог %.4f" %
-          tuple(m[k]["f1"] for k in ("before", "reviewer", "exact", "after")))
-    check = m["splits"]["check"]
-    print("Вне разработки, 350 таблиц. Верно до и после:",
-          check["before"]["correct"], check["after"]["correct"])
     for kind in ("fixed", "regressed"):
         row = next((r for r in read(M / "changes.csv") if r["effect"] == kind), None)
         if row:
